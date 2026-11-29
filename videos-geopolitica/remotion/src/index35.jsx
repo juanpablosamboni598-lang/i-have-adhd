@@ -539,9 +539,24 @@ const Thumb4 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width=
   <Arrow d="M270 215 Q 320 280 350 330 M350 330 l -48 -14 M350 330 l 2 -50" />
   <Lbl x={1000} y={1010} txt="¿y el de ELLA?" c="#FFD23F" sz={104} rot={-3} />
   <Vignette o={0.35} /></svg></AbsoluteFill>;
+const Llave = ({ x, y, s = 1, r = 0 }) => <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}><Glow x={0} y={0} r={160} c="#FFD23F" o={0.7} /><circle cx="-60" cy="0" r="46" fill="none" stroke="#FFD23F" strokeWidth="22" /><circle cx="-60" cy="0" r="46" fill="none" stroke={OUT} strokeWidth="4" /><rect x="-14" y="-12" width="150" height="24" fill="#FFD23F" stroke={OUT} strokeWidth="4" /><rect x="90" y="10" width="18" height="34" fill="#FFD23F" stroke={OUT} strokeWidth="4" /><rect x="120" y="10" width="16" height="24" fill="#FFD23F" stroke={OUT} strokeWidth="4" /></g>;
+const Thumb5 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ filter: 'saturate(1.3) contrast(1.06)' }}>
+  {SETS.pasillo(1.2).bg}<rect width={W} height={H} fill="#0A1040" opacity="0.6" /><Glow x={1000} y={560} r={700} c="#FFF2C0" o={0.25} />
+  <Glow x={450} y={560} r={600} c="#38E8FF" o={0.45} /><Glow x={1450} y={560} r={600} c="#FF3FA4" o={0.5} />
+  <g transform="translate(960 150)"><rect x="-150" y="-90" width="300" height="180" rx="20" fill="#9A6A40" stroke={OUT} strokeWidth="8" /><path d="M-60 -60 Q-60 -150 0 -150 Q60 -150 60 -60" stroke="#B8BCC8" strokeWidth="22" fill="none" /><rect x="-80" y="-70" width="160" height="140" rx="18" fill="#E8B83A" stroke={OUT} strokeWidth="7" /><circle cx="0" cy="-10" r="16" fill={OUT} /></g>
+  <g style={{ filter: 'drop-shadow(0 0 5px #FF5FB4) drop-shadow(0 0 30px #FF5FB4)' }}><Char k="S" exp="riendo" x={1450} y={760} s={2.2} t={0.4} /></g>
+  <Llave x={1800} y={720} s={0.95} r={-60} />
+  <g style={{ filter: 'drop-shadow(0 0 5px #5FF0FF) drop-shadow(0 0 30px #5FF0FF)' }}><Char k="X" exp="sorprendido" x={470} y={790} s={2.4} t={0.2} /></g>
+  <Bang x={780} y={330} s={0.85} t={2} />
+  <Lbl x={230} y={175} txt="TÚ" c="#fff" sz={140} rot={-6} />
+  <Arrow d="M1700 330 Q 1810 420 1800 560 M1800 560 l -30 -40 M1800 560 l 34 -34" />
+  <Lbl x={1600} y={300} txt="¿y esto?" c="#FFD23F" sz={80} rot={4} />
+  <Lbl x={960} y={1010} txt="7 DÍAS ENCERRADOS" c="#FFD23F" sz={110} rot={-2} />
+  <Vignette o={0.35} /></svg></AbsoluteFill>;
 const Sheet = ({ at }) => { const f = useCurrentFrame(); return <Scene i={f % D.length} at={at} />; };
 registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V35-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
+  <Composition id="THUMB5" component={Thumb5} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB4" component={Thumb4} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB3" component={Thumb3} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB2" component={Thumb2} durationInFrames={1} fps={30} width={W} height={H} />
