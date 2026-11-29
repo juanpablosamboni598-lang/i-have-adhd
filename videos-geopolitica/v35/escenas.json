@@ -1,0 +1,714 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Llevas cinco días encerrado en tu colegio. Solo. Bueno… casi solo. Con la chica que te gusta desde primero. Sin señal, sin adultos y con cuatro paquetes de galletas. Y hace un minuto viste algo en su bolsillo. Una llave. Y esto apenas está empezando.",
+  "planos": [
+   {
+    "v": "escalera;nite;X=sorprendido@0.35;S=normal@0.68;sh",
+    "f": "Llevas cinco días encerrado en tu colegio. Solo. Bueno… casi solo."
+   },
+   {
+    "v": "pasillo;nite;S=riendo@0.5;cu",
+    "f": "Con la chica que te gusta desde primero."
+   },
+   {
+    "v": "neutro;info:galleta*4|4 PAQUETES",
+    "f": "Sin señal, sin adultos y con cuatro paquetes de galletas."
+   },
+   {
+    "v": "enfermeria;nite;S=normal@0.5;cu;kw:¿UNA LLAVE?",
+    "f": "Y hace un minuto viste algo en su bolsillo. Una llave. Y esto apenas está empezando."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "5/7",
+    "ENCERRADOS"
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "impacto"
+   ],
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.244,
+    "swish"
+   ],
+   [
+    0.442,
+    "pop"
+   ],
+   [
+    0.654,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Siete días antes. Último día de clases antes de vacaciones. El profe explicaba fracciones y tú pensabas en ella. Sofía. Primera fila. La que se ríe con los ojos cerrados. En la última hora fuiste a la biblioteca a devolver un libro. Y te sentaste un segundo. Solo un segundo. Ese segundo duró cuatro horas. Cuando abriste los ojos eran las seis y media de la tarde. Silencio total. Saliste al patio. Ni un carro afuera. Ni una luz en las aulas.",
+  "planos": [
+   {
+    "v": "salon;T=normal@0.68;X=pensando@0.3;gente",
+    "f": "Siete días antes. Último día de clases antes de vacaciones. El profe explicaba fracciones y tú pensabas en ella."
+   },
+   {
+    "v": "salon;S=riendo@0.5;cu",
+    "f": "Sofía. Primera fila. La que se ríe con los ojos cerrados."
+   },
+   {
+    "v": "biblio;X=normal@0.35;D=normal@0.72",
+    "f": "En la última hora fuiste a la biblioteca a devolver un libro. Y te sentaste un segundo. Solo un segundo."
+   },
+   {
+    "v": "biblio;X=pensando@0.5;cu;th:zzz…",
+    "f": "Ese segundo duró cuatro horas."
+   },
+   {
+    "v": "neutro;obj:reloj",
+    "f": "Cuando abriste los ojos eran las seis y media de la tarde. Silencio total."
+   },
+   {
+    "v": "patio;nite;X=sorprendido@0.5",
+    "f": "Saliste al patio. Ni un carro afuera. Ni una luz en las aulas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null
+  },
+  "sfx": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    0.232,
+    "swish"
+   ],
+   [
+    0.366,
+    "swish"
+   ],
+   [
+    0.61,
+    "swish"
+   ],
+   [
+    0.691,
+    "pop"
+   ],
+   [
+    0.841,
+    "swish"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El pasillo estaba oscuro. Ni un ruido. Ni un profe. Ni Mateo robándote el jugo. Corriste a la puerta principal. Candado. Cadena. Y un letrero: cerrado por vacaciones, volvemos en siete días. Sacaste el celular. Sin señal. Batería: tres por ciento. Perfecto. Subiste y bajaste las escaleras tres veces buscando otra salida. Todas las puertas con candado. Hasta la del baño de profes. Y lo peor: nadie te iba a buscar. Le habías dicho a tu mamá que pasabas la semana en la finca de Mateo. Entonces escuchaste un grito en la enfermería. Y ahí estaba ella. Sofía. Se había quedado dormida con dolor de cabeza. ¿Qué haces aquí?, te dijo. Lo mismo que tú: dormir donde no debía. Y su familia la creía donde la abuela.",
+  "planos": [
+   {
+    "v": "pasillo;nite;X=sorprendido@0.5;sh",
+    "f": "El pasillo estaba oscuro. Ni un ruido. Ni un profe. Ni Mateo robándote el jugo."
+   },
+   {
+    "v": "neutro;obj:puerta",
+    "f": "Corriste a la puerta principal. Candado. Cadena. Y un letrero: cerrado por vacaciones, volvemos en siete días."
+   },
+   {
+    "v": "neutro;obj:celu",
+    "f": "Sacaste el celular. Sin señal. Batería: tres por ciento. Perfecto."
+   },
+   {
+    "v": "escalera;nite;X=preocupado@0.5",
+    "f": "Subiste y bajaste las escaleras tres veces buscando otra salida. Todas las puertas con candado. Hasta la del baño de profes."
+   },
+   {
+    "v": "cuarto;X=preocupado@0.5;cu;th:la finca de Mateo…",
+    "f": "Y lo peor: nadie te iba a buscar. Le habías dicho a tu mamá que pasabas la semana en la finca de Mateo."
+   },
+   {
+    "v": "enfermeria;S=sorprendido@0.65;X=sorprendido@0.3;sh;kw:¡¿SOFÍA?!",
+    "f": "Entonces escuchaste un grito en la enfermería. Y ahí estaba ella. Sofía. Se había quedado dormida con dolor de cabeza."
+   },
+   {
+    "v": "enfermeria;S=preocupado@0.5;cu",
+    "f": "¿Qué haces aquí?, te dijo. Lo mismo que tú: dormir donde no debía. Y su familia la creía donde la abuela."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1/7",
+    "ENCERRADOS"
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.138,
+    "pop"
+   ],
+   [
+    0.272,
+    "pop"
+   ],
+   [
+    0.331,
+    "swish"
+   ],
+   [
+    0.496,
+    "swish"
+   ],
+   [
+    0.687,
+    "impacto"
+   ],
+   [
+    0.835,
+    "swish"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "La primera noche fue increíble. Todo el colegio para ustedes dos. Jugaron baloncesto. Ella encestó once. Tú, uno. Y fue de rebote en tu cabeza. Cenaron en el comedor como reyes. El menú: lo que había en la nevera. O sea, tres yogures y una papa. Te sentaste en el escritorio del profe y te pusiste un diez en matemáticas. Ella se puso un once. Sobre diez. Subieron a la azotea a ver la ciudad. Todas las luces encendidas. Y ustedes adentro, como en una película. Y con el plano del colegio repartieron el territorio. Tú dormirías en la biblioteca. Ella, en la enfermería. Lejos. Muy lejos. Porque eres un caballero. Y porque roncas.",
+  "planos": [
+   {
+    "v": "gimnasio;X=riendo@0.3;S=riendo@0.7",
+    "f": "La primera noche fue increíble. Todo el colegio para ustedes dos."
+   },
+   {
+    "v": "gimnasio;S=riendo@0.5;cu;fx:pelota",
+    "f": "Jugaron baloncesto. Ella encestó once. Tú, uno. Y fue de rebote en tu cabeza."
+   },
+   {
+    "v": "comedor;X=riendo@0.5;cu",
+    "f": "Cenaron en el comedor como reyes. El menú: lo que había en la nevera. O sea, tres yogures y una papa."
+   },
+   {
+    "v": "salon;nite;X=riendo@0.5;cu",
+    "f": "Te sentaste en el escritorio del profe y te pusiste un diez en matemáticas. Ella se puso un once. Sobre diez."
+   },
+   {
+    "v": "azotea;X=riendo@0.3;S=riendo@0.7",
+    "f": "Subieron a la azotea a ver la ciudad. Todas las luces encendidas. Y ustedes adentro, como en una película."
+   },
+   {
+    "v": "neutro;obj:plano",
+    "f": "Y con el plano del colegio repartieron el territorio."
+   },
+   {
+    "v": "biblio;X=normal@0.5;cu",
+    "f": "Tú dormirías en la biblioteca. Ella, en la enfermería. Lejos. Muy lejos. Porque eres un caballero. Y porque roncas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1/7",
+    "ENCERRADOS"
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    0.096,
+    "swish"
+   ],
+   [
+    0.219,
+    "swish"
+   ],
+   [
+    0.404,
+    "swish"
+   ],
+   [
+    0.588,
+    "swish"
+   ],
+   [
+    0.774,
+    "pop"
+   ],
+   [
+    0.833,
+    "swish"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día dos empezaron los problemas. La comida. Solo quedaba la máquina de snacks. Y ninguno tenía monedas. Buscaron en el cuarto del conserje. Escobas, baldes y un tablero con catorce llaves. Ninguna de la puerta principal. Sofía se quedó mirando ese tablero un rato largo. Tú pensaste que era por las escobas. Al final le diste un golpe a la máquina. Y cayeron cuatro paquetes de galletas. Cuatro paquetes para seis días. Hiciste la cuenta: un tercio de galleta por comida. Para cada uno. Sofía no protestó. Ni un poquito. Raro, para alguien que se come dos almuerzos.",
+  "planos": [
+   {
+    "v": "neutro;dia:2",
+    "f": "El día dos empezaron los problemas."
+   },
+   {
+    "v": "neutro;obj:maquina",
+    "f": "La comida. Solo quedaba la máquina de snacks. Y ninguno tenía monedas."
+   },
+   {
+    "v": "conserje;X=pensando@0.3;S=normal@0.72",
+    "f": "Buscaron en el cuarto del conserje. Escobas, baldes y un tablero con catorce llaves. Ninguna de la puerta principal."
+   },
+   {
+    "v": "conserje;S=pensando@0.5;cu",
+    "f": "Sofía se quedó mirando ese tablero un rato largo. Tú pensaste que era por las escobas."
+   },
+   {
+    "v": "neutro;obj:maquina0;sh;kw:¡CLONK!",
+    "f": "Al final le diste un golpe a la máquina. Y cayeron cuatro paquetes de galletas."
+   },
+   {
+    "v": "neutro;info:galleta*4|4 PAQUETES · 6 DÍAS",
+    "f": "Cuatro paquetes para seis días. Hiciste la cuenta: un tercio de galleta por comida. Para cada uno."
+   },
+   {
+    "v": "conserje;S=normal@0.5;cu",
+    "f": "Sofía no protestó. Ni un poquito. Raro, para alguien que se come dos almuerzos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "2/7",
+    "ENCERRADOS"
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.081,
+    "pop"
+   ],
+   [
+    0.182,
+    "swish"
+   ],
+   [
+    0.374,
+    "swish"
+   ],
+   [
+    0.545,
+    "impacto"
+   ],
+   [
+    0.707,
+    "pop"
+   ],
+   [
+    0.859,
+    "swish"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día tres, Sofía dijo algo inteligente. Como siempre. Sin comida una persona aguanta semanas. Sin agua, más o menos tres días. Así que lo primero era el agua. El laboratorio tenía un grifo y cuarenta tubos de ensayo. Bebieron agua en tubos de ensayo, como científicos locos. Por la tarde fueron al salón de música. Tú tocaste el piano. Mal. Ella cantó. Peor. Y se rieron tanto que se les olvidó el hambre por media hora. Esa noche vieron el atardecer desde la azotea. Ella apoyó la cabeza en tu hombro tres segundos. Contaste cada uno. Después dijo que fue sin querer. Tú dijiste que claro. Ninguno de los dos se lo creyó.",
+  "planos": [
+   {
+    "v": "lab;X=pensando@0.3;S=normal@0.7",
+    "f": "El día tres, Sofía dijo algo inteligente. Como siempre."
+   },
+   {
+    "v": "neutro;info:botella*8|PRIMERO EL AGUA",
+    "f": "Sin comida una persona aguanta semanas. Sin agua, más o menos tres días. Así que lo primero era el agua."
+   },
+   {
+    "v": "lab;S=riendo@0.5;cu",
+    "f": "El laboratorio tenía un grifo y cuarenta tubos de ensayo. Bebieron agua en tubos de ensayo, como científicos locos."
+   },
+   {
+    "v": "musica;X=riendo@0.3;S=riendo@0.7",
+    "f": "Por la tarde fueron al salón de música. Tú tocaste el piano. Mal. Ella cantó. Peor."
+   },
+   {
+    "v": "musica;S=riendo@0.5;cu",
+    "f": "Y se rieron tanto que se les olvidó el hambre por media hora."
+   },
+   {
+    "v": "azotea;S=sonrojado@0.62;X=sonrojado@0.3",
+    "f": "Esa noche vieron el atardecer desde la azotea. Ella apoyó la cabeza en tu hombro tres segundos. Contaste cada uno."
+   },
+   {
+    "v": "azotea;X=sonrojado@0.5;cu;th:1… 2… 3…",
+    "f": "Después dijo que fue sin querer. Tú dijiste que claro. Ninguno de los dos se lo creyó."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "3/7",
+    "ENCERRADOS"
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    0.099,
+    "pop"
+   ],
+   [
+    0.254,
+    "swish"
+   ],
+   [
+    0.421,
+    "swish"
+   ],
+   [
+    0.561,
+    "swish"
+   ],
+   [
+    0.675,
+    "swish"
+   ],
+   [
+    0.851,
+    "swish"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día cuatro llegó la tormenta. Truenos, lluvia, y se fue la luz del todo. Solo tenían una linterna. Así que se acabaron los territorios. Tu celular se murió del todo. Ahora sí, ni un tres por ciento de esperanza. Se sentaron en la biblioteca, cada uno con su manta, a un metro de distancia. Un metro exacto. Lo mediste. Y por primera vez hablaron de verdad. De su perro. De que le da miedo hablar en público. De que su comida favorita es la arepa con queso. Un trueno sonó tan fuerte que ella te agarró la mano. Y no la soltó en un buen rato. Tú casi le dices que te gusta. Casi. Pero solo dijiste: a mí también me gusta la arepa.",
+  "planos": [
+   {
+    "v": "azotea;fx:lluvia;X=preocupado@0.5",
+    "f": "El día cuatro llegó la tormenta. Truenos, lluvia, y se fue la luz del todo."
+   },
+   {
+    "v": "neutro;obj:linterna",
+    "f": "Solo tenían una linterna. Así que se acabaron los territorios."
+   },
+   {
+    "v": "neutro;obj:celu",
+    "f": "Tu celular se murió del todo. Ahora sí, ni un tres por ciento de esperanza."
+   },
+   {
+    "v": "biblio;nite;X=sonrojado@0.3;S=sonrojado@0.7",
+    "f": "Se sentaron en la biblioteca, cada uno con su manta, a un metro de distancia. Un metro exacto. Lo mediste."
+   },
+   {
+    "v": "biblio;nite;S=normal@0.5;cu",
+    "f": "Y por primera vez hablaron de verdad. De su perro. De que le da miedo hablar en público. De que su comida favorita es la arepa con queso."
+   },
+   {
+    "v": "biblio;nite;S=sorprendido@0.5;cu;sh",
+    "f": "Un trueno sonó tan fuerte que ella te agarró la mano. Y no la soltó en un buen rato."
+   },
+   {
+    "v": "biblio;nite;X=sonrojado@0.5;cu;th:no lo digas…",
+    "f": "Tú casi le dices que te gusta. Casi. Pero solo dijiste: a mí también me gusta la arepa."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "4/7",
+    "ENCERRADOS"
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    0.14,
+    "pop"
+   ],
+   [
+    0.22,
+    "pop"
+   ],
+   [
+    0.32,
+    "swish"
+   ],
+   [
+    0.48,
+    "swish"
+   ],
+   [
+    0.714,
+    "impacto"
+   ],
+   [
+    0.856,
+    "swish"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día cinco. Fuiste a llevarle su tercio de galleta. Y viste algo brillar en su bolsillo. Corriste al cuarto del conserje. En el tablero ya no había catorce llaves. Había trece. Hiciste memoria. El día dos. El tablero. Sofía mirándolo un rato largo. No eran las escobas. Bajaste a la puerta del gimnasio. Probaste la llave que le faltaba al tablero. Clic. Se abrió. La salida estaba abierta desde el día dos.",
+  "planos": [
+   {
+    "v": "neutro;dia:5",
+    "f": "Día cinco."
+   },
+   {
+    "v": "enfermeria;nite;S=normal@0.65;X=sorprendido@0.3;sh",
+    "f": "Fuiste a llevarle su tercio de galleta. Y viste algo brillar en su bolsillo."
+   },
+   {
+    "v": "conserje;nite;X=sorprendido@0.5;cu;kw:FALTA UNA",
+    "f": "Corriste al cuarto del conserje. En el tablero ya no había catorce llaves. Había trece."
+   },
+   {
+    "v": "pasillo;nite;X=pensando@0.5;cu;th:¿desde el día dos?",
+    "f": "Hiciste memoria. El día dos. El tablero. Sofía mirándolo un rato largo. No eran las escobas."
+   },
+   {
+    "v": "neutro;obj:abierta",
+    "f": "Bajaste a la puerta del gimnasio. Probaste la llave que le faltaba al tablero. Clic. Se abrió."
+   },
+   {
+    "v": "gimnasio;X=enojado@0.5;cu",
+    "f": "La salida estaba abierta desde el día dos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "5/7",
+    "ENCERRADOS"
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.038,
+    "impacto"
+   ],
+   [
+    0.232,
+    "impacto"
+   ],
+   [
+    0.431,
+    "swish"
+   ],
+   [
+    0.673,
+    "pop"
+   ],
+   [
+    0.889,
+    "swish"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Volviste y le preguntaste por qué. Ella se puso roja hasta las orejas. Porque en tres años nunca me habías hablado más de cinco minutos. Y aquí hablamos días enteros. Pensé que si salíamos, el lunes todo volvía a ser normal. Tú en tu puesto. Yo en el mío. Y ni un hola. Tres años. Y tú creías que ella ni sabía tu nombre. Te dio una nota que había escrito el día dos y nunca se atrevió a entregarte. Y ahí, con una linterna y media galleta, por fin lo dijiste. Me gustas. Desde primero. Ella se rió con los ojos cerrados. Ya lo sé, dijo. Roncas mi nombre.",
+  "planos": [
+   {
+    "v": "enfermeria;S=preocupado@0.5;cu",
+    "f": "Volviste y le preguntaste por qué. Ella se puso roja hasta las orejas."
+   },
+   {
+    "v": "enfermeria;S=sonrojado@0.5;cu;kw:¿POR QUÉ?",
+    "f": "Porque en tres años nunca me habías hablado más de cinco minutos. Y aquí hablamos días enteros."
+   },
+   {
+    "v": "enfermeria;S=llorando@0.5;cu",
+    "f": "Pensé que si salíamos, el lunes todo volvía a ser normal. Tú en tu puesto. Yo en el mío. Y ni un hola."
+   },
+   {
+    "v": "enfermeria;X=sorprendido@0.5;cu;th:¿tres años?",
+    "f": "Tres años. Y tú creías que ella ni sabía tu nombre."
+   },
+   {
+    "v": "neutro;nota:Perdón por la llave.|No quería que se acabara.|— Sofía",
+    "f": "Te dio una nota que había escrito el día dos y nunca se atrevió a entregarte."
+   },
+   {
+    "v": "enfermeria;X=sonrojado@0.3;S=sonrojado@0.7;fx:brillo",
+    "f": "Y ahí, con una linterna y media galleta, por fin lo dijiste. Me gustas. Desde primero."
+   },
+   {
+    "v": "enfermeria;S=riendo@0.5;cu;fx:brillo",
+    "f": "Ella se rió con los ojos cerrados. Ya lo sé, dijo. Roncas mi nombre."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "5/7",
+    "ENCERRADOS"
+   ]
+  },
+  "sfx": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    0.128,
+    "impacto"
+   ],
+   [
+    0.273,
+    "swish"
+   ],
+   [
+    0.482,
+    "swish"
+   ],
+   [
+    0.602,
+    "pop"
+   ],
+   [
+    0.727,
+    "swish"
+   ],
+   [
+    0.873,
+    "swish"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Salieron por la puerta del gimnasio, directo a la panadería más cercana. Tu mamá te abrazó y te castigó en la misma frase. Un mes sin celular. Valió totalmente la pena. Mateo se enteró y casi se desmaya. ¿Siete días? ¿Con Sofía? ¿Y te comiste mi yogur de la nevera? Y el lunes, en clase, Sofía ya no se sentó en primera fila. Se sentó al lado tuyo. Y tú, si te quedaras encerrado siete días con tu crush, ¿usarías la llave… o te quedarías? Te leo en los comentarios.",
+  "planos": [
+   {
+    "v": "entrada;X=riendo@0.3;S=riendo@0.7;gente",
+    "f": "Salieron por la puerta del gimnasio, directo a la panadería más cercana."
+   },
+   {
+    "v": "cocina;M=enojado@0.62;X=preocupado@0.3",
+    "f": "Tu mamá te abrazó y te castigó en la misma frase. Un mes sin celular. Valió totalmente la pena."
+   },
+   {
+    "v": "pasillo;MT=sorprendido@0.5;cu;gente",
+    "f": "Mateo se enteró y casi se desmaya. ¿Siete días? ¿Con Sofía? ¿Y te comiste mi yogur de la nevera?"
+   },
+   {
+    "v": "salon;S=riendo@0.68;X=sonrojado@0.32;gente",
+    "f": "Y el lunes, en clase, Sofía ya no se sentó en primera fila. Se sentó al lado tuyo."
+   },
+   {
+    "v": "neutro;X=pensando@0.5;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Y tú, si te quedaras encerrado siete días con tu crush, ¿usarías la llave… o te quedarías? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null
+  },
+  "sfx": [
+   [
+    0.0,
+    "whoosh"
+   ],
+   [
+    0.133,
+    "swish"
+   ],
+   [
+    0.344,
+    "swish"
+   ],
+   [
+    0.556,
+    "swish"
+   ],
+   [
+    0.756,
+    "swish"
+   ]
+  ]
+ }
+]
