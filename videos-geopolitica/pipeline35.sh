@@ -22,7 +22,7 @@ TEMPO=$TEMPO LEAD=0.05 TAIL=0.25 python3 prep.py $F
 (cd remotion && python3 mkdata_words.py 35)
 (cd remotion && timeout 900 npx remotion bundle src/index35.jsx --out-dir $B --log=error)
 mkdir -p $F/render35
-for pass in 1 2; do for i in $(seq -w 0 $((N-1))); do [ -s $F/render35/e$i.mp4 ] && continue
+for pass in 1 2; do for i in $(seq -f %02g 0 $((N-1))); do [ -s $F/render35/e$i.mp4 ] && continue
   (cd remotion && timeout 3600 npx remotion render $B V35-$i ../$F/render35/e$i.mp4 --browser-executable=/opt/pw-browsers/chromium --concurrency=3 --crf=18 --timeout=120000 --log=error >/dev/null 2>../$F/render35/err$i.txt) || { rm -f $F/render35/e$i.mp4; log "escena $i falló"; }
 done; done
 [ $(ls $F/render35/e*.mp4 | wc -l) -ge $N ] || { log "render incompleto"; exit 1; }
