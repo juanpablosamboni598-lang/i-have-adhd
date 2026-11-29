@@ -1,6 +1,6 @@
 # Plan del v36: ¿Qué pasaría si tu crush pudiera LEER TU MENTE por 24 horas?
 
-Historia de ficción, unos 6 minutos. Motor `index36` (luz de cine por lugar, personajes v3 y planos variados). Voz: marco3.
+Historia de ficción, unos 6 minutos. Motor `index36` (luz de cine por lugar, personajes v3 y planos variados). Voz: marco3. Miniatura: `miniatura.jpg` (THUMB6).
 
 ## Objetivos de calidad
 
@@ -8,9 +8,9 @@ Historia de ficción, unos 6 minutos. Motor `index36` (luz de cine por lugar, pe
 - **Intro:** el título "¿QUÉ PASARÍA SI / TU CRUSH PUDIERA / LEER TU MENTE?" entra línea por línea con un barrido de luz. Le siguen 3 adelantos con flash: comedor, biblioteca y silueta en la azotea.
 - **Planos:** cada plano del guion fija el primer tipo. Los subplanos (cada ~2,3 s) rotan entre general, medio, primer plano, sobre el hombro, contrapicado, detalle de ojos y silueta, sin repetir el anterior.
 - **Cámara por tipo:** el general se abre despacio, el primer plano se acerca, el contrapicado sube, el plano sobre el hombro se mueve de lado con el primer término desenfocado y el detalle de ojos lleva barras de cine.
-- **Luz:** cada lugar tiene su luz principal y su dirección, sombra propia en los personajes, borde de luz, neblina de fondo, rayos, viñeta y grano. La noche es azul.
+- **Luz:** cada lugar tiene su luz principal y su dirección, sombra propia en los personajes, borde de luz, neblina de fondo, rayos, viñeta y grano. La noche es azul. El público de fondo son personajes reales desenfocados.
 - **Transiciones:** corte limpio casi siempre. Latigazo solo en golpes (palabra clave o temblor), flash en los ojos y en las siluetas, y fundido a negro al empezar cada escena.
-- **Sonido:** voz, música con compresión lateral, efectos reales en los golpes y un ambiente por escena (colegio, ciudad, viento, cuarto). El gancho lleva golpe grave y un riser hasta el sting.
+- **Sonido:** voz, música con compresión lateral, efectos reales en los golpes (densidad baja: sin golpecitos de relleno) y un ambiente por escena (colegio, ciudad, viento, cuarto). El gancho lleva golpe grave y un riser hasta el sting.
 - **Dato real:** el experimento del oso blanco de Daniel Wegner (1987). Intentar no pensar en algo lo hace volver. Se cuenta sin cifras.
 
 ## Escenas y planos
@@ -74,7 +74,7 @@ Historia de ficción, unos 6 minutos. Motor `index36` (luz de cine por lugar, pe
 | 1 | patio | contrapicado |  | Plan de emergencia: no pensar en ella. Fácil. Solo había que poner la mente en blanco. |
 | 2 | patio | primer plano | th:no pienses en Sofía | No pienses en Sofía. No pienses en Sofía. No pienses en su risa. |
 | 3 | patio | contrapicado | th:7 × 8 = … Sofía | Probaste con la tabla del siete. Siete por ocho… cincuenta y seis. Siete por nueve… Sofía. |
-| 4 | neutro | automático | nota:Experimento del oso blanco/Daniel Wegner, 1987/Si intentas NO pensar en algo, vuelve más | Esto tiene nombre. En 1987, el psicólogo Daniel Wegner pidió a un grupo de personas no pensar en un oso blanco. Y el oso aparecía en su mente una y otra vez. |
+| 4 | neutro | automático | nota:Experimento del oso blanco / Daniel Wegner, 1987 / Si intentas NO pensar en algo, / vuelve más a tu mente | Esto tiene nombre. En 1987, el psicólogo Daniel Wegner pidió a un grupo de personas no pensar en un oso blanco. Y el oso aparecía en su mente una y otra vez. |
 | 5 | patio | automático | fx:mente | Tú eras el oso blanco. Y Sofía escuchaba todo desde la banca, muerta de risa. |
 
 ### 6. El comedor (12:30, quedan 18 h) · ambiente: colegio
@@ -123,7 +123,7 @@ Historia de ficción, unos 6 minutos. Motor `index36` (luz de cine por lugar, pe
 | 2 | pasillo | primer plano | gente | ¿Desde cuándo ustedes dos se hablan? |
 | 3 | pasillo | primer plano |  | Desde que él dejó de pensar tanto, dijo Sofía. Y empezó a hablar. |
 | 4 | pasillo | sobre el hombro |  | Ella te miró. Tú la miraste. Y sin decir nada, los dos supieron exactamente lo que pensaba el otro. |
-| 5 | neutro | automático | ui:¿QUÉ ESCUCHARÍA? | Y tú: si tu crush pudiera leer tu mente durante veinticuatro horas, ¿qué sería lo primero que escucharía? Te leo en los comentarios. |
+| 5 | azotea | medio | nite, ui:¿QUÉ ESCUCHARÍA? | Y tú: si tu crush pudiera leer tu mente durante veinticuatro horas, ¿qué sería lo primero que escucharía? Te leo en los comentarios. |
 
 ## Revisión antes de entregar
 

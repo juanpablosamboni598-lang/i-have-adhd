@@ -637,9 +637,22 @@ const Thumb5 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width=
   <Lbl x={1600} y={300} txt="¿y esto?" c="#FFD23F" sz={80} rot={4} />
   <Lbl x={960} y={1010} txt="7 DÍAS ENCERRADOS" c="#FFD23F" sz={110} rot={-2} />
   <Vignette o={0.35} /></svg></AbsoluteFill>;
+
+const Thumb6 = () => { const L = lookOf('salon'); return <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ filter: 'saturate(1.15) contrast(1.12)' }}>
+  <BlurG s={8}>{SETS.salon(1).bg}</BlurG><rect width={W} height={H} fill="#0A0620" opacity="0.5" />
+  <Glow x={1420} y={420} r={820} c="#8FE8FF" o={0.55} /><Glow x={420} y={520} r={600} c="#FFB46B" o={0.35} />
+  {[0, 1, 2, 3].map((j) => <circle key={j} cx={1420} cy={490} r={230 + j * 105} fill="none" stroke="#8FE8FF" strokeWidth={12 - j * 2} opacity={0.75 - j * 0.15} />)}
+  <path d="M700 420 C900 300 1100 300 1290 430" stroke="#8FE8FF" strokeWidth="16" fill="none" strokeDasharray="4 26" strokeLinecap="round" opacity="0.95" />
+  <Lit L={{ ...L, key: '#8FE8FF', d: 1 }} s={1.85}><Char k="S" exp="picaro" x={1420} y={560} s={1.85} t={0.3} /></Lit>
+  <Lit L={{ ...L, key: '#FFD9A8', d: -1 }} s={1.8}><Char k="X" exp="asustado" x={500} y={600} s={1.8} t={0.1} /></Lit>
+  <Nube x={960} y={150} txt="es tan bonita…" t={2} s={1.05} />
+  <text x="960" y="1010" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="150" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">LEE TU MENTE</text>
+  <g transform="translate(220 110) rotate(-8)"><rect x="-150" y="-56" width="300" height="100" rx="22" fill="#E8344A" stroke={OUT} strokeWidth="8" /><text y="16" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="58" fill="#fff">24 HORAS</text></g>
+  <Vignette o={0.5} /></svg></AbsoluteFill>; };
 const Sheet = ({ at }) => { const f = useCurrentFrame(); return <Scene i={f % D.length} at={at} />; };
 registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V36-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
+  <Composition id="THUMB6" component={Thumb6} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB5" component={Thumb5} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB4" component={Thumb4} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB3" component={Thumb3} durationInFrames={1} fps={30} width={W} height={H} />
