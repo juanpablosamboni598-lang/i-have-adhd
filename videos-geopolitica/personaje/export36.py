@@ -28,6 +28,24 @@ G = {'C': {'#6A3C2A': '#D0482C', '#2A160E': '#6E1E12', '#9A5E44': '#FF8A6A', '#4
      'D': {'#6A3C2A': '#B8B8C4', '#2A160E': '#6A6A78', '#9A5E44': '#E8E8F0', '#4A2A1E': '#5A5A66', '#9A80F0': '#2E3A6A', '#C6AEFF': '#4A5A94', '#7A5ED0': '#1E2648', '#B79CFF': '#3A4A80', '#7E62D6': '#1E2648', '#DCCEFF': '#8A9AD0', '#5E46B0': '#141A34'}}
 for k, mp in G.items():
     C[k] = pack(chica3, chica3, k, chica3.POSES, mp)
+
+class Mama:  # la mamá: mismo cuerpo que Sofía pero con moño, lentes y pelo corto (sin pinza de estrella) para no confundirlas
+    OUT = '#1A1424'
+    @staticmethod
+    def head(e):
+        s = chica3.head(e)
+        s = re.sub(r'<g transform="translate\(78 -92\) rotate\(15\)">.*?</g>', '', s, count=1)
+        bun = f'<circle cx="0" cy="-176" r="48" fill="url(#hcB)" stroke="{Mama.OUT}" stroke-width="5"/><path d="M-30 -196 Q0 -214 26 -190" stroke="#C88A6A" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.7"/>'
+        s = s.replace('<path d="M-100 -30 Q-104 60', bun + '<path d="M-100 -30 Q-104 60', 1)
+        gl = (f'<g fill="none" stroke="#3A2A40" stroke-width="6"><rect x="-96" y="-38" width="92" height="80" rx="30"/><rect x="4" y="-38" width="92" height="80" rx="30"/>'
+              f'<path d="M-4 -6 Q0 -14 4 -6 M-96 -10 L-108 -16 M96 -10 L108 -16"/></g><path d="M-80 -26 l20 -6 M20 -26 l20 -6" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.7"/>')
+        i = s.find('<path d="M3 42 q6 7 -2 11"')
+        return s[:i] + gl + s[i:]
+    @staticmethod
+    def body(p):
+        s = chica3.body(p)
+        return re.sub(r'<g transform="translate\(0 -40\)">.*?</g>', '', s, count=1)
+C['M'] = pack(Mama, Mama, 'M', chica3.POSES, G['M'])
 GREEN = ['#2FB86A', '#1E8048', '#7BE0A6', '#22A15A', '#43CC7E', '#18703E', '#14603A']
 B = {'H': ['#2E6FD8', '#1E4EA8', '#9CC2FF', '#2A62C8', '#4C8EF0', '#163A80', '#123070'],
      'MT': ['#C8283A', '#8A1424', '#FF9AA6', '#B8202E', '#E84A5A', '#6A0E1A', '#5A0A14'],

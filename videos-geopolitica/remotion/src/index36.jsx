@@ -357,7 +357,7 @@ const Moneda = ({ x, y, u }) => { if (u < -0.4 || u > 1.6) return null;
     {u > 0 && <g opacity={cl(1.4 - u)} transform={`translate(${x + 90} ${y - 120 - u * 60})`}><text textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="74" fill="#7CF0A0" stroke={OUT} strokeWidth="10" paintOrder="stroke">+$1</text></g>}</g>; };
 const Monedas = ({ t }) => <g>{Array.from({ length: 46 }).map((_, k) => { const u = (t * (0.55 + rnd(k) * 0.5) + rnd(k + 3)) % 1.4;
   return <COIN key={k} x={rnd(k + 7) * W} y={-120 + u * 1000} r={26 + rnd(k + 11) * 26} rot={t * 300 + k * 40} sq={Math.abs(Math.cos(t * 6 + k)) * 0.7 + 0.3} />; })}</g>;
-const Impacto = ({ t }) => { const k = cl(1 - t / 0.35); if (k <= 0) return null; return <g>{Array.from({ length: 28 }).map((_, j) => { const a = j / 28 * Math.PI * 2 + rnd(j) * 0.2, r0 = 380 + rnd(j + 1) * 200;
+const Impacto = ({ t }) => { if (t < 0) return null; const k = cl(1 - t / 0.35); if (k <= 0) return null; return <g>{Array.from({ length: 28 }).map((_, j) => { const a = j / 28 * Math.PI * 2 + rnd(j) * 0.2, r0 = 380 + rnd(j + 1) * 200;
   return <path key={j} d={`M${960 + Math.cos(a) * r0} ${540 + Math.sin(a) * r0} L${960 + Math.cos(a) * 1300} ${540 + Math.sin(a) * 1300}`} stroke="#fff" strokeWidth={6 + rnd(j + 2) * 14} opacity={k * 0.85} />; })}
   <rect width={W} height={H} fill="#fff" opacity={cl(1 - t / 0.08) * 0.6} /></g>; };
 const Confeti = ({ t }) => <g>{Array.from({ length: 90 }).map((_, k) => { const u = (t * (0.35 + rnd(k) * 0.3) + rnd(k + 5)) % 1.3;
@@ -389,8 +389,25 @@ const Plano = ({ t }) => { const u = cl(t / 2.2); const P = [[340, 760], [340, 4
   return <g><rect width={W} height={H} fill="#1E4A8A" />{Array.from({ length: 48 }).map((_, k) => <path key={k} d={`M${k * 40} 0 L${k * 40} 1080 M0 ${k * 40} L1920 ${k * 40}`} stroke="#3A6AAA" strokeWidth="2" />)}
   {[[200, 600, 300, 300, 'AULAS'], [560, 160, 500, 200, 'BIBLIOTECA'], [1140, 120, 520, 220, 'GIMNASIO'], [1200, 480, 380, 260, 'COMEDOR'], [640, 520, 420, 300, 'ENFERMERÍA']].map(([x, y, w, h, s], k) => <g key={k}><rect x={x} y={y} width={w} height={h} fill="none" stroke="#E8F4FF" strokeWidth="6" /><text x={x + w / 2} y={y + h / 2 + 12} textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="34" fill="#E8F4FF">{s}</text></g>)}
   <path d={d} stroke="#FFD23F" strokeWidth="12" fill="none" strokeDasharray="3000" strokeDashoffset={3000 * (1 - u)} strokeLinecap="round" /><text x="1560" y="1000" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="44" fill="#FFD23F">COLEGIO · PLANO</text></g>; };
-const Nota = ({ t, txt }) => <g><rect width={W} height={H} fill="#8A6A4A" />{Array.from({ length: 12 }).map((_, k) => <rect key={k} x="0" y={k * 90} width={W} height="4" fill="#7A5A3A" />)}<g transform={`translate(960 520) rotate(${-4 + Math.sin(t) * 1.5}) scale(${pop(t, 0.1)})`}><rect x="-480" y="-320" width="960" height="640" fill="#FFF6B8" stroke={OUT} strokeWidth="8" /><rect x="-60" y="-350" width="120" height="60" fill="#B8E8FF" opacity="0.8" />
-  {(() => { const ls = (txt || '').split('|'); const fz = Math.min(66, Math.floor(840 / (Math.max(...ls.map((l) => l.length)) * 0.52))); return ls.map((l, k) => <text key={k} x="-410" y={-170 + k * Math.max(90, fz * 1.6)} fontFamily="Comic Sans MS, Inter" fontWeight="700" fontSize={k === 0 ? Math.min(72, fz + 6) : fz} fill={k === 0 ? '#C8344A' : '#2A3A8A'}>{l}</text>); })()}</g></g>;
+// Nota: entra una vez por plano (t = tiempo del plano, no del subplano); las líneas se escriben una por una, la última se subraya
+// y aparece un oso polar dibujado. La cámara alterna encuadre general / detalle según el subplano (j).
+const OsoPolar = ({ x, y, t }) => { const k = pop(t, 0); if (k <= 0) return null; return <g transform={`translate(${x} ${y + Math.sin(t * 2.4) * 6}) rotate(${Math.sin(t * 1.7) * 4}) scale(${k})`}>
+  <ellipse cx="0" cy="90" rx="120" ry="92" fill="#FFFFFF" stroke={OUT} strokeWidth="7" /><circle cx="-70" cy="-50" r="26" fill="#FFFFFF" stroke={OUT} strokeWidth="7" /><circle cx="70" cy="-50" r="26" fill="#FFFFFF" stroke={OUT} strokeWidth="7" />
+  <circle cx="0" cy="0" r="90" fill="#FFFFFF" stroke={OUT} strokeWidth="7" /><circle cx="-70" cy="-50" r="11" fill="#E8D8E8" /><circle cx="70" cy="-50" r="11" fill="#E8D8E8" />
+  <circle cx="-32" cy="-6" r="10" fill={OUT} /><circle cx="32" cy="-6" r="10" fill={OUT} /><circle cx="-29" cy="-10" r="3.5" fill="#fff" /><circle cx="35" cy="-10" r="3.5" fill="#fff" />
+  <ellipse cx="0" cy="34" rx="34" ry="24" fill="#F4ECF4" /><ellipse cx="0" cy="24" rx="13" ry="9" fill={OUT} /><path d="M-10 44 Q0 52 10 44" stroke={OUT} strokeWidth="5" fill="none" strokeLinecap="round" />
+  <ellipse cx="-50" cy="20" rx="14" ry="8" fill="#FFB8C8" opacity="0.8" /><ellipse cx="50" cy="20" rx="14" ry="8" fill="#FFB8C8" opacity="0.8" /></g>; };
+const Nota = ({ t, txt, j = 0 }) => { const ls = (txt || '').split('|'); const fz = Math.min(66, Math.floor(840 / (Math.max(...ls.map((l) => l.length)) * 0.52)));
+  const step = 1.25, at = (k) => 0.35 + k * step, oso = at(ls.length) + 0.2, lh = Math.max(90, fz * 1.6);
+  const enc = [[1, 0, 0], [1.42, 230, 170], [1.18, -120, 0], [1.5, 120, -150]][j % 4];
+  return <g><rect width={W} height={H} fill="#8A6A4A" />{Array.from({ length: 12 }).map((_, k) => <rect key={k} x="0" y={k * 90} width={W} height="4" fill="#7A5A3A" />)}
+  <radialGradient id="notaV"><stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.45" /></radialGradient>
+  <g transform={`translate(${960 + enc[1]} ${540 + enc[2]}) scale(${enc[0]}) translate(-960 -540)`}>
+  <g transform={`translate(960 520) rotate(${-4 + Math.sin(t) * 1.5}) scale(${pop(t, 0.1)})`}><rect x="-472" y="-306" width="960" height="640" fill="#000" opacity="0.25" /><rect x="-480" y="-320" width="960" height="640" fill="#FFF6B8" stroke={OUT} strokeWidth="8" />
+  {Array.from({ length: 6 }).map((_, k) => <rect key={k} x="-460" y={-200 + k * 90} width="920" height="2" fill="#E8D890" />)}<rect x="-60" y="-350" width="120" height="60" fill="#B8E8FF" opacity="0.8" />
+  {ls.map((l, k) => { const u = cl((t - at(k)) / 0.9); if (u <= 0) return null; const n = Math.ceil(l.length * u); return <g key={k}><text x="-410" y={-170 + k * lh} fontFamily="Comic Sans MS, Inter" fontWeight="700" fontSize={k === 0 ? Math.min(72, fz + 6) : fz} fill={k === 0 ? '#C8344A' : '#2A3A8A'}>{l.slice(0, n)}</text>
+    {k === ls.length - 1 && u >= 1 && <path d={`M-414 ${-150 + k * lh} q${l.length * fz * 0.27} ${10 + Math.sin(t) * 2} ${l.length * fz * 0.52} -4`} stroke="#E8344A" strokeWidth="7" fill="none" strokeLinecap="round" strokeDasharray="900" strokeDashoffset={900 * (1 - cl((t - at(k) - 0.9) / 0.5))} />}</g>; })}
+  </g><OsoPolar x={1430} y={720} t={t - oso} /></g><rect width={W} height={H} fill="url(#notaV)" /></g>; };
 const Maquina = ({ t, n = 3 }) => <g><rect width={W} height={H} fill="#3A3A5A" /><g transform="translate(960 540)"><rect x="-380" y="-480" width="760" height="960" rx="20" fill="#E8344A" stroke={OUT} strokeWidth="10" /><rect x="-320" y="-420" width="480" height="720" fill="#1A2A4A" stroke={OUT} strokeWidth="6" />
   {Array.from({ length: 12 }).map((_, k) => { const empty = k >= n; return <g key={k} transform={`translate(${-250 + (k % 3) * 170} ${-330 + Math.floor(k / 3) * 170})`}>{!empty && <rect x="-50" y="-60" width="100" height="110" rx="10" fill={['#FFD23F', '#7CC07A', '#FF9AE8', '#8FE8FF'][k % 4]} stroke={OUT} strokeWidth="4" />}<rect x="-70" y="56" width="140" height="10" fill="#8A8A9A" /></g>; })}
   <rect x="200" y="-300" width="140" height="300" rx="10" fill="#3A3A48" />{Array.from({ length: 9 }).map((_, k) => <circle key={k} cx={235 + (k % 3) * 35} cy={-250 + Math.floor(k / 3) * 50} r="14" fill="#C8C8D8" />)}<text x="0" y="420" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="56" fill="#fff">SNACKS</text></g></g>;
@@ -453,7 +470,7 @@ const shotOf = (pl, lt, ld, si) => {
   if (o.fx === 'chat' && o.chars.length) fxNode = <g transform={`translate(${cu ? 1500 : 1380} 380) scale(0.42) rotate(8)`}><Chat t={lt} f={pl.f} txt={o.chat} /></g>;
   if (o.obj && OBJ[o.obj]) fxNode = o.chars.length ? <g transform={`translate(${cu ? 1240 : 1300} 160) scale(0.36)`}><rect x="-20" y="-20" width={W + 40} height={H + 40} rx="40" fill={OUT} />{OBJ[o.obj](lt)}</g> : OBJ[o.obj](lt);
   if (o.info) fxNode = <Info t={lt} spec={o.info} />;
-  if (o.nota) fxNode = <Nota t={lt} txt={o.nota} />;
+  if (o.nota) fxNode = <Nota t={(pl.pa !== undefined ? pl.a - pl.pa : 0) + lt} txt={o.nota} j={pl.j} />;
   if (o.dia) fxNode = <Calendario t={lt} d={o.dia} />;
   if (o.fx === 'dibujos') fxNode = <Dibujos t={lt} />;
   if (o.fx === 'espejo') fxNode = <Espejo t={lt} />;
@@ -482,7 +499,9 @@ const shotOf = (pl, lt, ld, si) => {
   if (o.fx === 'mente') { const it = itS || items[0]; if (it) { const hx = it.x, hy = it.y - 40 * s; fxNode = <g style={{ mixBlendMode: 'screen' }}>{[0, 1, 2, 3].map((j) => { const u = (lt * 0.8 + j / 4) % 1; return <circle key={j} cx={hx} cy={hy} r={(150 + u * 520) * s * (cu ? 0.55 : 1)} fill="none" stroke="#8FE8FF" strokeWidth={10 * (1 - u) + 2} opacity={(1 - u) * 0.75} />; })}
     <Glow x={hx} y={hy} r={260 * s} c="#8FE8FF" o={0.35 + 0.1 * Math.sin(lt * 6)} />{Array.from({ length: 10 }).map((_, j) => { const a = j / 10 * Math.PI * 2 + lt * 0.9, r = (210 + 40 * Math.sin(lt * 3 + j)) * s; return <circle key={`p${j}`} cx={hx + Math.cos(a) * r} cy={hy + Math.sin(a) * r * 0.8} r={5 + (j % 3) * 2} fill="#DFFBFF" opacity={0.8} />; })}</g>; } }
   if (o.fx === 'rayo' && itX && itS) fxNode = <Rayo x1={itX.x} y1={itX.y - 40 * s} x2={itS.x} y2={itS.y - 40 * s} t={lt} />;
-  const nubeNode = o.th ? (() => { const it = items[0]; if (!it) return <Nube x={960} y={300} txt={o.th} t={lt} s={1.3} />; return cu ? <Nube x={1330} y={230} txt={o.th} t={lt} s={1.0} /> : <Nube x={Math.min(1500, it.x + 260)} y={Math.max(180, it.y - 380 * s)} txt={o.th} t={lt} s={0.9} />; })() : null;
+  const nubeAt = (x, y, sc) => { const w = Math.max(320, o.th.length * 30 + 120), hw = 0.64 * w * sc + 30; let X = Math.min(1880 - hw, Math.max(40 + hw, x)), Y = Math.max(40 + 140 * sc, y);
+    if (Y - 140 * sc < 150 && X + hw > 1580) { X = Math.max(40 + hw, 1580 - hw); if (X + hw > 1580) Y = 150 + 140 * sc; } return <Nube x={X} y={Y} txt={o.th} t={lt} s={sc} />; };
+  const nubeNode = o.th ? (() => { const it = items[0]; if (!it) return nubeAt(960, 300, 1.3); return cu ? nubeAt(1330, 230, 1.0) : nubeAt(Math.min(1500, it.x + 260), Math.max(180, it.y - 380 * s), 0.9); })() : null;
   const brillo = o.fx === 'brillo' ? <g>{Array.from({ length: 14 }).map((_, k) => <Sparkle key={k} x={rnd(k) * W} y={120 + rnd(k + 5) * 700} r={18 + (k % 3) * 10} t={lt} k={k} />)}</g> : null;
   const h = hash(pl.v + pl.j); const dir = h % 2 ? 1 : -1;
   const CAM = { pp: [dir * 6, -3, 3.2], ojos: [0, -2, 2.2], low: [dir * 4, -26, 1.6], gp: [dir * 26, 0, -4.0], ots: [dir * -40, 0, 1.2], sil: [dir * 8, 0, 2.8], pm: [dir * (20 + h % 14), (h % 3 - 1) * 6, h % 4 === 0 ? -3.0 : 3.0], pd: [dir * 10, -4, 3.6], tit: [0, 0, 3] };
@@ -536,7 +555,7 @@ const Scene = ({ i, at }) => {
   const z0 = zz < 0 ? 1.08 + (-zz / 100) * ld : 1.08; const zf = zz < 0 ? z0 - (-zz / 100) * ld * e : 1.08 + (zz / 100) * ld * e;
   const dx = px * ld * (e - 0.5) * 1.5, dy = py * ld * (e - 0.5) * 1.5;
   const h2 = hash(pl.v + pl.j + i), dir = h2 % 2 ? 1 : -1, ent = 1 - eo(cl(lt / 0.22));
-  const tr = S.tr || (pl.i === 0 && pl.j === 0 && i > 0 ? 'negro' : pl.j === 0 && S.kwOn ? 'latigo' : S.tipo === 'ojos' || S.tipo === 'sil' ? 'flash' : 'corte');
+  const tr = (i === 0 && pl.i === 0 && pl.j === 0) ? 'corte' : S.tr || (pl.i === 0 && pl.j === 0 && i > 0 ? 'negro' : pl.j === 0 && S.kwOn ? 'latigo' : S.tipo === 'ojos' || S.tipo === 'sil' ? 'flash' : 'corte');
   const whip = tr === 'latigo' ? dir * 260 * ent : 0; const kick = 1 + (tr === 'latigo' ? 0.16 : 0.035) * (1 - eo(cl(lt / 0.2)));
   const shk = S.shT >= 0 && S.shT < 0.5 ? (1 - S.shT / 0.5) * 22 : 0; const sx = shk * Math.sin(t * 95), sy = shk * Math.cos(t * 81);
   const blur = tr === 'latigo' ? 16 * (1 - lt / 0.14) : 0; const bx = Math.max(0, blur), by = Math.max(0, blur * 0.25);
