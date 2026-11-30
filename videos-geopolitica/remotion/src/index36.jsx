@@ -668,10 +668,33 @@ const Thumb6 = () => { const L = lookOf('salon'); return <AbsoluteFill style={{ 
   <text x="960" y="1010" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="150" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">LEE TU MENTE</text>
   <g transform="translate(220 110) rotate(-8)"><rect x="-150" y="-56" width="300" height="100" rx="22" fill="#E8344A" stroke={OUT} strokeWidth="8" /><text y="16" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="58" fill="#fff">24 HORAS</text></g>
   <Vignette o={0.5} /></svg></AbsoluteFill>; };
+const Thumb7 = () => { const L = lookOf('salon'); return <AbsoluteFill style={{ background: '#0A0618' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ filter: 'saturate(1.25) contrast(1.15)' }}>
+  <BlurG s={12}>{SETS.salon(1).bg}</BlurG><rect width={W} height={H} fill="#07031A" opacity="0.62" />
+  <Glow x={430} y={600} r={760} c="#FF4A5E" o={0.5} /><Glow x={1500} y={520} r={700} c="#38E8FF" o={0.6} />
+  {[0, 1, 2, 3, 4].map((j) => <circle key={j} cx={1500} cy={470} r={170 + j * 95} fill="none" stroke="#8FE8FF" strokeWidth={14 - j * 2.4} opacity={0.85 - j * 0.15} />)}
+  <Lit L={{ ...L, key: '#8FE8FF', d: 1 }} s={1.7}><g style={{ filter: 'drop-shadow(0 0 6px #5FF0FF) drop-shadow(0 0 34px #5FF0FF)' }}><Char k="S" exp="picaro" x={1500} y={600} s={1.7} t={0.3} /></g></Lit>
+  <Lit L={{ ...L, key: '#FF8A8A', d: -1 }} s={2.5}><g style={{ filter: 'drop-shadow(0 0 6px #FF5F6E) drop-shadow(0 0 30px #FF5F6E)' }}><Char k="X" exp="asustado" x={470} y={640} s={2.5} t={0.1} /></g></Lit>
+  <path d="M760 330 C960 210 1150 230 1330 360" stroke="#8FE8FF" strokeWidth="18" fill="none" strokeDasharray="4 28" strokeLinecap="round" />
+  <Nube x={1010} y={190} txt="me gusta…" t={2} s={1.15} />
+  <text x="960" y="1020" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="138" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">LO ESCUCHÓ TODO</text>
+  <Vignette o={0.6} /></svg></AbsoluteFill>; };
+const Thumb8 = () => { const L = lookOf('salon'); return <AbsoluteFill style={{ background: '#0A0618' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ filter: 'saturate(1.2) contrast(1.14)' }}>
+  <BlurG s={12}>{SETS.salon(1).bg}</BlurG><rect width={W} height={H} fill="#100626" opacity="0.6" />
+  <Glow x={960} y={520} r={820} c="#B04FFF" o={0.55} /><Glow x={960} y={470} r={420} c="#8FE8FF" o={0.5} />
+  {[0, 1, 2, 3].map((j) => <circle key={j} cx={960} cy={460} r={260 + j * 110} fill="none" stroke="#8FE8FF" strokeWidth={12 - j * 2.5} opacity={0.8 - j * 0.17} />)}
+  <Lit L={{ ...L, key: '#C9F4FF', d: 1 }} s={2.3}><g style={{ filter: 'drop-shadow(0 0 6px #5FF0FF) drop-shadow(0 0 36px #B04FFF)' }}><Char k="S" exp="picaro" x={960} y={640} s={2.3} t={0.3} /></g></Lit>
+  <Nube x={340} y={250} txt="me gusta…" t={2} s={0.95} />
+  <Nube x={1500} y={250} txt="no pienses en ella" t={2} s={0.85} />
+  <Lit L={{ ...L, key: '#FFD9A8', d: -1 }} s={1.25}><Char k="X" exp="asustado" x={250} y={700} s={1.25} t={0.1} /></Lit>
+  <Bang x={420} y={470} s={0.7} t={2} />
+  <text x="960" y="1015" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="160" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">¿TE ESCUCHÓ?</text>
+  <Vignette o={0.55} /></svg></AbsoluteFill>; };
 const Sheet = ({ at }) => { const f = useCurrentFrame(); return <Scene i={f % D.length} at={at} />; };
 registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V36-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
-  <Composition id="THUMB6" component={Thumb6} durationInFrames={1} fps={30} width={W} height={H} />
+  <Composition id="THUMB7" component={Thumb7} durationInFrames={1} fps={30} width={W} height={H} />
+  <Composition id="THUMB8" component={Thumb8} durationInFrames={1} fps={30} width={W} height={H} />
+  <Composition id="THUMB6"component={Thumb6} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB5" component={Thumb5} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB4" component={Thumb4} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB3" component={Thumb3} durationInFrames={1} fps={30} width={W} height={H} />
