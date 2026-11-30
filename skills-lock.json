@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "free-llm-apis": {
+      "source": "mnfst/awesome-free-llm-apis",
+      "commit": "00db3fa67863529601034c5ba046e4ed4e513938",
+      "sourceType": "github",
+      "skillPath": "free-llm-apis/SKILL.md",
+      "computedHash": "9000b0a45f5a3309a57c059716771fb4533b7d5f6e0a1b1ea2391ed5750c31e0"
+    }
+  }
+}
