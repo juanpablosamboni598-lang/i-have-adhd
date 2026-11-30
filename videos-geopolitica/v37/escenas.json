@@ -1,0 +1,616 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Acabas de tirarle el jugo encima a tu crush. Tranquilo. Puedes rebobinar diez segundos. El problema: solo te queda uno. Y lo peor del día todavía no ha pasado.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;X=asustado@0.34;S=sorprendido@0.66;gente;pm;sh;fx:jugo;kw:¡SPLASH!",
+    "f": "Acabas de tirarle el jugo encima a tu crush."
+   },
+   {
+    "v": "comedor;X=decidido@0.5;pp;fx:rebobinar",
+    "f": "Tranquilo. Puedes rebobinar diez segundos."
+   },
+   {
+    "v": "comedor;X=preocupado@0.5;ojos",
+    "f": "El problema: solo te queda uno. Y lo peor del día todavía no ha pasado."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "1",
+    "REBOBINADOS"
+   ],
+   "seed": 1,
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.0,
+    "impacto"
+   ],
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.315,
+    "fallo"
+   ],
+   [
+    0.33,
+    "whoosh_largo"
+   ],
+   [
+    0.483,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esto es lo que pasaría si pudieras rebobinar diez segundos cada vez que la riegas con tu crush. Un hola que salió mal tres veces. Una chica que empieza a sospechar. Y un secreto que no esperabas.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "tit",
+    "f": "Esto es lo que pasaría si pudieras rebobinar diez segundos cada vez que la riegas con tu crush."
+   },
+   {
+    "v": "calle;X=sonrojado@0.5;pp;tr:flash",
+    "f": "Un hola que salió mal tres veces."
+   },
+   {
+    "v": "salon;S=picaro@0.5;ojos;tr:flash",
+    "f": "Una chica que empieza a sospechar."
+   },
+   {
+    "v": "azotea;X=preocupado@0.36;S=sonrisa@0.64;sil;tr:flash",
+    "f": "Y un secreto que no esperabas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "titulo": [
+    "¿QUÉ PASARÍA SI",
+    "PUDIERAS REBOBINAR",
+    "10 SEGUNDOS?"
+   ],
+   "titLugar": "comedor",
+   "titChars": [
+    [
+     "X",
+     "asustado",
+     0.14
+    ],
+    [
+     "S",
+     "sorprendido",
+     0.86
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.676,
+    "whoosh_largo"
+   ],
+   [
+    0.838,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Todo empezó con un reloj viejo. Era de tu abuelo, y tenía un botón raro que nunca habías tocado. Tu mamá decía que estaba dañado desde siempre. Lo giraste, lo sacudiste, le soplaste el polvo. Nada. Parecía un reloj normal, de esos que ya nadie usa. Encima decía: diez. Y una flechita hacia atrás. Esa mañana tumbaste la taza del desayuno. Por reflejo, apretaste el botón. Y la taza volvió a la mesa. Entera. Diez segundos antes. El número del reloj ahora decía nueve. Diez oportunidades por día. Y tú sabías perfectamente en quién las ibas a gastar.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "cuarto;X=normal@0.5;gp",
+    "f": "Todo empezó con un reloj viejo. Era de tu abuelo, y tenía un botón raro que nunca habías tocado. Tu mamá decía que estaba dañado desde siempre."
+   },
+   {
+    "v": "cuarto;X=pensando@0.5;pp;th:¿qué hace esto?",
+    "f": "Lo giraste, lo sacudiste, le soplaste el polvo. Nada. Parecía un reloj normal, de esos que ya nadie usa."
+   },
+   {
+    "v": "cuarto;obj:reloj10",
+    "f": "Encima decía: diez. Y una flechita hacia atrás."
+   },
+   {
+    "v": "cocina;X=asustado@0.5;pp;sh;kw:¡CRASH!",
+    "f": "Esa mañana tumbaste la taza del desayuno. Por reflejo, apretaste el botón."
+   },
+   {
+    "v": "cocina;X=sorprendido@0.5;low;fx:rebobinar",
+    "f": "Y la taza volvió a la mesa. Entera. Diez segundos antes."
+   },
+   {
+    "v": "cocina;X=pensando@0.5;pp;th:¿diez… rebobinadas?",
+    "f": "El número del reloj ahora decía nueve. Diez oportunidades por día. Y tú sabías perfectamente en quién las ibas a gastar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "10",
+    "REBOBINADOS"
+   ],
+   "seed": 3
+  },
+  "sfx": [
+   [
+    0.489,
+    "pop"
+   ],
+   [
+    0.561,
+    "impacto"
+   ],
+   [
+    0.678,
+    "fallo"
+   ],
+   [
+    0.693,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Sofía estaba en la parada del bus, como todos los días. Tres años viéndola. Cero palabras. Respiraste y le dijiste: hola, buenas… noches. A las siete de la mañana. Rebobinar. Segundo intento. Caminaste seguro hacia ella… y te tropezaste con la banca. Rebobinar. Tercer intento. Hola, Sofía. Normal. Perfecto. Ella sonrió y te dijo hola. Hablaron todo el camino. Del profe de matemáticas, de una serie que los dos veían, de un perro que les ladró desde una ventana. Por primera vez en tres años, el bus llegó demasiado rápido. Siete rebobinadas. Y apenas iban a dar las siete y media.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "calle;X=normal@0.3;S=pensando@0.7;gp",
+    "f": "Sofía estaba en la parada del bus, como todos los días. Tres años viéndola. Cero palabras."
+   },
+   {
+    "v": "calle;X=sonrojado@0.36;S=sorprendido@0.64;ots1;kw:¿BUENAS NOCHES?",
+    "f": "Respiraste y le dijiste: hola, buenas… noches. A las siete de la mañana."
+   },
+   {
+    "v": "calle;X=asustado@0.5;pp;fx:rebobinar",
+    "f": "Rebobinar."
+   },
+   {
+    "v": "calle;X=decidido@0.5;low;sh",
+    "f": "Segundo intento. Caminaste seguro hacia ella… y te tropezaste con la banca."
+   },
+   {
+    "v": "calle;X=preocupado@0.5;ojos;fx:rebobinar",
+    "f": "Rebobinar."
+   },
+   {
+    "v": "calle;X=sonrisa@0.36;S=sonrisa@0.64;ots0",
+    "f": "Tercer intento. Hola, Sofía. Normal. Perfecto. Ella sonrió y te dijo hola."
+   },
+   {
+    "v": "calle;X=riendo@0.36;S=riendo@0.64;gp",
+    "f": "Hablaron todo el camino. Del profe de matemáticas, de una serie que los dos veían, de un perro que les ladró desde una ventana. Por primera vez en tres años, el bus llegó demasiado rápido."
+   },
+   {
+    "v": "calle;X=pensando@0.5;pp;th:quedan siete…",
+    "f": "Siete rebobinadas. Y apenas iban a dar las siete y media."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "9",
+    "REBOBINADOS"
+   ],
+   "seed": 4
+  },
+  "sfx": [
+   [
+    0.168,
+    "impacto"
+   ],
+   [
+    0.292,
+    "fallo"
+   ],
+   [
+    0.307,
+    "whoosh_largo"
+   ],
+   [
+    0.307,
+    "impacto"
+   ],
+   [
+    0.421,
+    "fallo"
+   ],
+   [
+    0.436,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En clase, el profe te pidió leer tu respuesta en voz alta. La tenías escrita… más o menos. Dijiste cuatro. Era cuarenta. Todo el salón se rió. Rebobinar. Cuarenta. El profe asintió. Luego Sofía te pidió un lápiz y le diste… tu cepillo de dientes. No preguntes por qué lo tenías. Rebobinar. Esta vez le diste el lápiz. Pero ella te miró raro. Como si algo no cuadrara. Dos veces la pillaste mirándote de reojo. Como cuando ves una película por segunda vez y notas que una escena cambió. Cinco rebobinadas. Y ella había empezado a notar algo.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;T=normal@0.68;X=preocupado@0.3;gente;gp",
+    "f": "En clase, el profe te pidió leer tu respuesta en voz alta. La tenías escrita… más o menos."
+   },
+   {
+    "v": "salon;X=asustado@0.5;pp;kw:¿CUATRO?",
+    "f": "Dijiste cuatro. Era cuarenta. Todo el salón se rió."
+   },
+   {
+    "v": "salon;X=decidido@0.5;low;fx:rebobinar",
+    "f": "Rebobinar. Cuarenta. El profe asintió."
+   },
+   {
+    "v": "salon;X=sonrojado@0.5;pp;th:¿me prestas un lápiz?",
+    "f": "Luego Sofía te pidió un lápiz y le diste… tu cepillo de dientes. No preguntes por qué lo tenías."
+   },
+   {
+    "v": "salon;X=preocupado@0.5;ojos;fx:rebobinar",
+    "f": "Rebobinar."
+   },
+   {
+    "v": "salon;S=picaro@0.5;pp",
+    "f": "Esta vez le diste el lápiz. Pero ella te miró raro. Como si algo no cuadrara."
+   },
+   {
+    "v": "salon;S=pensando@0.5;ojos",
+    "f": "Dos veces la pillaste mirándote de reojo. Como cuando ves una película por segunda vez y notas que una escena cambió."
+   },
+   {
+    "v": "salon;X=pensando@0.5;pp;th:quedan cinco",
+    "f": "Cinco rebobinadas. Y ella había empezado a notar algo."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "7",
+    "REBOBINADOS"
+   ],
+   "seed": 0
+  },
+  "sfx": [
+   [
+    0.194,
+    "impacto"
+   ],
+   [
+    0.281,
+    "fallo"
+   ],
+   [
+    0.296,
+    "whoosh_largo"
+   ],
+   [
+    0.525,
+    "fallo"
+   ],
+   [
+    0.54,
+    "whoosh_largo"
+   ],
+   [
+    0.694,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el recreo te sentías invencible. Ningún error. Ninguna vergüenza. Pero esto tiene nombre. En 1966, el psicólogo Elliot Aronson hizo un experimento: una persona muy capaz que, al final, derramaba su café, caía más simpática que la misma persona sin el error. Y tú estabas borrando justamente eso. Cada error. Cada momento humano. Piénsalo: alguien que nunca se equivoca parece de mentira. Y nadie se enamora de alguien de mentira.",
+  "amb": "viento",
+  "planos": [
+   {
+    "v": "patio;X=decidido@0.5;low",
+    "f": "En el recreo te sentías invencible. Ningún error. Ninguna vergüenza."
+   },
+   {
+    "v": "neutro;nota:Efecto del error|Elliot Aronson, 1966|Alguien que lo hace bien y comete|un pequeño error cae MÁS simpático",
+    "f": "Pero esto tiene nombre. En 1966, el psicólogo Elliot Aronson hizo un experimento: una persona muy capaz que, al final, derramaba su café, caía más simpática que la misma persona sin el error."
+   },
+   {
+    "v": "patio;X=pensando@0.5;pp;th:¿estoy borrando lo bueno?",
+    "f": "Y tú estabas borrando justamente eso. Cada error. Cada momento humano."
+   },
+   {
+    "v": "patio;S=riendo@0.66;X=preocupado@0.32;gp",
+    "f": "Piénsalo: alguien que nunca se equivoca parece de mentira. Y nadie se enamora de alguien de mentira."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "5",
+    "REBOBINADOS"
+   ],
+   "seed": 1
+  },
+  "sfx": [
+   [
+    0.161,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Al mediodía, Sofía te invitó a sentarte con ella. Con ella. En el comedor. Mateo casi se atraganta con el sándwich. Y ahí pasó. El jugo. Encima de ella. Rebobinar. Volviste a intentarlo. Más despacio. Pero Mateo pasó corriendo, te empujó… y el jugo terminó otra vez encima de ella. Rebobinar. Y otra. Y otra. Ella se rió y te dijo: qué cuidadoso estás hoy. Tú sonreíste, como si no le hubieras tirado el jugo encima cuatro veces seguidas. Cuando por fin salió bien, el reloj decía uno. Una sola rebobinada. Y quedaba toda la tarde.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;S=normal@0.6;MT=normal@0.3;gente;gp",
+    "f": "Al mediodía, Sofía te invitó a sentarte con ella. Con ella. En el comedor. Mateo casi se atraganta con el sándwich."
+   },
+   {
+    "v": "comedor;X=asustado@0.34;S=sorprendido@0.66;pm;sh;fx:jugo;kw:¡SPLASH!",
+    "f": "Y ahí pasó. El jugo. Encima de ella."
+   },
+   {
+    "v": "comedor;X=preocupado@0.5;ojos;fx:rebobinar",
+    "f": "Rebobinar. Volviste a intentarlo. Más despacio."
+   },
+   {
+    "v": "comedor;MT=picaro@0.32;S=sorprendido@0.68;pm;sh;fx:jugo;kw:¡OTRA VEZ!",
+    "f": "Pero Mateo pasó corriendo, te empujó… y el jugo terminó otra vez encima de ella."
+   },
+   {
+    "v": "comedor;X=asustado@0.5;pp;fx:rebobinar",
+    "f": "Rebobinar. Y otra. Y otra."
+   },
+   {
+    "v": "comedor;S=sonrisa@0.5;pp",
+    "f": "Ella se rió y te dijo: qué cuidadoso estás hoy. Tú sonreíste, como si no le hubieras tirado el jugo encima cuatro veces seguidas."
+   },
+   {
+    "v": "comedor;X=preocupado@0.5;pp;th:queda una…",
+    "f": "Cuando por fin salió bien, el reloj decía uno. Una sola rebobinada. Y quedaba toda la tarde."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "5",
+    "REBOBINADOS"
+   ],
+   "seed": 2
+  },
+  "sfx": [
+   [
+    0.229,
+    "impacto"
+   ],
+   [
+    0.307,
+    "fallo"
+   ],
+   [
+    0.322,
+    "whoosh_largo"
+   ],
+   [
+    0.375,
+    "impacto"
+   ],
+   [
+    0.526,
+    "fallo"
+   ],
+   [
+    0.541,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En la biblioteca, Sofía cerró su libro y te miró fijo. Hoy estás raro, dijo. Todo te sale perfecto. Demasiado perfecto. Como si ensayaras todo antes de hacerlo. Antes eras más gracioso, dijo. Me gustaba cuando te ponías nervioso y decías cosas sin sentido. ¿Le gustaba eso? ¿Justo lo que llevabas todo el día borrando? Tragaste saliva. Ella no podía saberlo. ¿O sí? Te dijo: nos vemos en la azotea a las seis. Tengo que contarte algo. Y se fue sin explicar nada.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "biblio;X=normal@0.35;S=pensando@0.66;gp",
+    "f": "En la biblioteca, Sofía cerró su libro y te miró fijo."
+   },
+   {
+    "v": "biblio;S=picaro@0.5;pp",
+    "f": "Hoy estás raro, dijo. Todo te sale perfecto. Demasiado perfecto."
+   },
+   {
+    "v": "biblio;S=sonrisa@0.5;pp",
+    "f": "Como si ensayaras todo antes de hacerlo."
+   },
+   {
+    "v": "biblio;S=sonrojado@0.5;pp",
+    "f": "Antes eras más gracioso, dijo. Me gustaba cuando te ponías nervioso y decías cosas sin sentido."
+   },
+   {
+    "v": "biblio;X=pensando@0.5;pp;th:¿le gustaba eso?",
+    "f": "¿Le gustaba eso? ¿Justo lo que llevabas todo el día borrando?"
+   },
+   {
+    "v": "biblio;X=asustado@0.5;ojos",
+    "f": "Tragaste saliva. Ella no podía saberlo. ¿O sí?"
+   },
+   {
+    "v": "biblio;X=preocupado@0.32;S=sonrisa@0.68;ots0",
+    "f": "Te dijo: nos vemos en la azotea a las seis. Tengo que contarte algo. Y se fue sin explicar nada."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "1",
+    "REBOBINADOS"
+   ],
+   "seed": 3
+  },
+  "sfx": [
+   [
+    0.663,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "A las seis, el cielo estaba naranja. Era ahora o nunca. Ella se quedó callada. Tú también. El viento le movía el pelo, y el reloj pesaba en tu muñeca como una piedra. Sofía, me gus… me gusta… el atardecer. El dedo ya estaba en el botón. La última rebobinada. Pero esta vez no lo apretaste. Respiraste y lo dijiste mal, rojo y temblando: me gustas. Desde hace tres años. Ella se rió. No de ti. Contigo. Me encanta cuando te pones así, dijo. Así eres tú. Y te mostró su muñeca. Un reloj igualito al tuyo. En cero. Yo también tengo uno, dijo. Gasté las diez rebobinadas hoy. Todas para volver a escucharte decir hola. Ninguno de los dos había sido perfecto. Y por eso funcionó.",
+  "amb": "viento",
+  "planos": [
+   {
+    "v": "azotea;X=decidido@0.5;low",
+    "f": "A las seis, el cielo estaba naranja. Era ahora o nunca."
+   },
+   {
+    "v": "azotea;X=preocupado@0.36;S=pensando@0.64;gp",
+    "f": "Ella se quedó callada. Tú también. El viento le movía el pelo, y el reloj pesaba en tu muñeca como una piedra."
+   },
+   {
+    "v": "azotea;X=sonrojado@0.36;S=sonrisa@0.64;ots1;kw:¿EL ATARDECER?",
+    "f": "Sofía, me gus… me gusta… el atardecer."
+   },
+   {
+    "v": "azotea;X=asustado@0.5;pp;obj:reloj1",
+    "f": "El dedo ya estaba en el botón. La última rebobinada."
+   },
+   {
+    "v": "azotea;X=decidido@0.5;ojos",
+    "f": "Pero esta vez no lo apretaste. Respiraste y lo dijiste mal, rojo y temblando: me gustas. Desde hace tres años."
+   },
+   {
+    "v": "azotea;S=riendo@0.5;pp",
+    "f": "Ella se rió. No de ti. Contigo. Me encanta cuando te pones así, dijo. Así eres tú."
+   },
+   {
+    "v": "azotea;S=picaro@0.5;pp;obj:reloj0;kw:¿OTRO RELOJ?",
+    "f": "Y te mostró su muñeca. Un reloj igualito al tuyo. En cero."
+   },
+   {
+    "v": "azotea;S=sonrojado@0.5;pp",
+    "f": "Yo también tengo uno, dijo. Gasté las diez rebobinadas hoy. Todas para volver a escucharte decir hola."
+   },
+   {
+    "v": "azotea;X=riendo@0.36;S=riendo@0.64;sil;fx:brillo",
+    "f": "Ninguno de los dos había sido perfecto. Y por eso funcionó."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "1",
+    "REBOBINADOS"
+   ],
+   "seed": 4
+  },
+  "sfx": [
+   [
+    0.27,
+    "impacto"
+   ],
+   [
+    0.335,
+    "pop"
+   ],
+   [
+    0.394,
+    "whoosh_largo"
+   ],
+   [
+    0.695,
+    "impacto"
+   ],
+   [
+    0.933,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Al día siguiente, los dos relojes se quedaron en el cajón. Mateo les preguntó qué les pasaba. Nada, dijo Sofía. Solo dejamos de ensayar. Y cuando volviste a regarte el jugo encima, ella solo se rió y te pasó una servilleta. Y tú: si pudieras rebobinar diez segundos con tu crush, ¿qué momento borrarías? ¿O lo dejarías igual? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "entrada;X=riendo@0.32;S=riendo@0.68;gente;gp",
+    "f": "Al día siguiente, los dos relojes se quedaron en el cajón."
+   },
+   {
+    "v": "pasillo;MT=sorprendido@0.5;pp;gente",
+    "f": "Mateo les preguntó qué les pasaba. Nada, dijo Sofía. Solo dejamos de ensayar."
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.36;S=riendo@0.64;ots1",
+    "f": "Y cuando volviste a regarte el jugo encima, ella solo se rió y te pasó una servilleta."
+   },
+   {
+    "v": "azotea;nite;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿LO BORRARÍAS?",
+    "f": "Y tú: si pudieras rebobinar diez segundos con tu crush, ¿qué momento borrarías? ¿O lo dejarías igual? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0
+  },
+  "sfx": []
+ }
+]
