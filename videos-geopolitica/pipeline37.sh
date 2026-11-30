@@ -32,4 +32,4 @@ MUSVOL=0.4 SFXREL=1.3 RENDER=render37 VBITRATE=1700k SFXREAL=1 SFXDENS=1.1 AMB=1
 python3 qc_video.py $F/$OUTF $F/timeline.json > $F/qc.txt
 log "listo: $(tr '\n' ' ' < $F/qc.txt) duración $(ffprobe -v error -show_entries format=duration -of csv=p=0 $F/$OUTF) tamaño $(stat -c %s $F/$OUTF)"
 rm -rf $F/vonly; rm -f $F/crudo.mp4 $F/mudo.mp4 $F/sin_sting.mp4 $F/x264pass-0.log* $F/xs-0.log*
-log FINV36
+log FINV37
