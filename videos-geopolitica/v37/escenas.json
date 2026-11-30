@@ -382,7 +382,7 @@
   "amb": "colegio",
   "planos": [
    {
-    "v": "comedor;S=normal@0.6;MT=normal@0.3;gente;gp",
+    "v": "comedor;X=sonrojado@0.3;S=sonrisa@0.6;MT=sorprendido@0.85;gente;gp",
     "f": "Al mediodía, Sofía te invitó a sentarte con ella. Con ella. En el comedor. Mateo casi se atraganta con el sándwich."
    },
    {

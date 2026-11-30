@@ -737,9 +737,26 @@ const Thumb8 = () => { const L = lookOf('salon'); return <AbsoluteFill style={{ 
   <Bang x={420} y={470} s={0.7} t={2} />
   <text x="960" y="1015" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="160" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">¿TE ESCUCHÓ?</text>
   <Vignette o={0.55} /></svg></AbsoluteFill>; };
+const Thumb9 = () => { const L = lookOf('comedor'); return <AbsoluteFill style={{ background: '#0A0618' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ filter: 'saturate(1.25) contrast(1.14)' }}>
+  <BlurG s={10}>{SETS.comedor(1).bg}</BlurG><rect width={W} height={H} fill="#0A0A2A" opacity="0.5" />
+  <rect width={W} height={H} fill="#2A6BFF" opacity="0.22" style={{ mixBlendMode: 'color' }} />
+  <Glow x={1400} y={560} r={640} c="#FF9A1E" o={0.45} /><Glow x={480} y={560} r={640} c="#38E8FF" o={0.45} />
+  <Lit L={{ ...L, key: '#FFD8A8', d: 1 }} s={1.8}><Char k="S" exp="sorprendido" x={1430} y={620} s={1.8} t={0.3} /></Lit>
+  <Jugo t={0.6} x={1510} y={620 + 140 * 1.8} s={1.2} />
+  <Lit L={{ ...L, key: '#9FE8FF', d: -1 }} s={2.5}><g style={{ filter: 'drop-shadow(0 0 6px #5FF0FF) drop-shadow(0 0 30px #2A6BFF)' }}><Char k="X" exp="asustado" x={470} y={640} s={2.5} t={0.1} /></g></Lit>
+  {Array.from({ length: 54 }).map((_, k) => <rect key={k} x="0" y={k * 20} width={W} height="3" fill="#000" opacity="0.14" />)}
+  <rect x="0" y="300" width={W} height="34" fill="#fff" opacity="0.12" /><rect x="0" y="350" width={W} height="8" fill="#9FE8FF" opacity="0.3" />
+  <g transform="translate(110 110)"><rect x="-50" y="-62" width="640" height="124" rx="22" fill="#0A0A18" opacity="0.85" stroke="#9FE8FF" strokeWidth="5" />
+    <path d="M44 -36 L0 0 L44 36 Z M96 -36 L52 0 L96 36 Z" fill="#fff" />
+    <text x="130" y="19" fontFamily={FONT} fontWeight="900" fontSize="54" fill="#fff" letterSpacing="3">REBOBINAR</text></g>
+  <g transform="translate(1690 110)"><rect x="-170" y="-58" width="340" height="116" rx="20" fill="#0A0A18" opacity="0.85" stroke="#FFD23F" strokeWidth="5" />
+    <text x="0" y="22" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="66" fill="#FFD23F">−00:10</text></g>
+  <text x="830" y="1020" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="140" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">SOLO QUEDA 1</text>
+  <Vignette o={0.55} /></svg></AbsoluteFill>; };
 const Sheet = ({ at }) => { const f = useCurrentFrame(); return <Scene i={f % D.length} at={at} />; };
 registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V37-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
+  <Composition id="THUMB9" component={Thumb9} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB7" component={Thumb7} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB8" component={Thumb8} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB6"component={Thumb6} durationInFrames={1} fps={30} width={W} height={H} />

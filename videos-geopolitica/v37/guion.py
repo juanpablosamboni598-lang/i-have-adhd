@@ -78,7 +78,7 @@ esc('narr', [
 
 # 6 EL COMEDOR (llega el gancho)
 esc('narr', [
-  ('comedor;S=normal@0.6;MT=normal@0.3;gente;gp', 'Al mediodía, Sofía te invitó a sentarte con ella. Con ella. En el comedor. Mateo casi se atraganta con el sándwich.'),
+  ('comedor;X=sonrojado@0.3;S=sonrisa@0.6;MT=sorprendido@0.85;gente;gp', 'Al mediodía, Sofía te invitó a sentarte con ella. Con ella. En el comedor. Mateo casi se atraganta con el sándwich.'),
   ('comedor;X=asustado@0.34;S=sorprendido@0.66;pm;sh;fx:jugo;kw:¡SPLASH!', 'Y ahí pasó. El jugo. Encima de ella.'),
   ('comedor;X=preocupado@0.5;ojos;fx:rebobinar', 'Rebobinar. Volviste a intentarlo. Más despacio.'),
   ('comedor;MT=picaro@0.32;S=sorprendido@0.68;pm;sh;fx:jugo;kw:¡OTRA VEZ!', 'Pero Mateo pasó corriendo, te empujó… y el jugo terminó otra vez encima de ella.'),
