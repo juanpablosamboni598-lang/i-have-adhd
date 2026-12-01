@@ -777,9 +777,21 @@ const Thumb9 = () => { const L = lookOf('comedor'); return <AbsoluteFill style={
     <text x="0" y="22" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="66" fill="#FFD23F">−00:10</text></g>
   <text x="830" y="1020" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="140" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">SOLO QUEDA 1</text>
   <Vignette o={0.55} /></svg></AbsoluteFill>; };
+const Thumb10 = () => { const L = lookOf('patio'); return <AbsoluteFill style={{ background: '#0A0618' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ filter: 'saturate(1.25) contrast(1.14)' }}>
+  <BlurG s={10}>{SETS.patio(1).bg}</BlurG><rect width={W} height={H} fill="#140A02" opacity="0.45" />
+  <Glow x={560} y={520} r={760} c="#FFC83D" o={0.55} /><Glow x={1480} y={560} r={600} c="#FF7AB0" o={0.35} />
+  {[0, 1, 2].map((j) => <circle key={j} cx={560} cy={470} r={300 + j * 120} fill="none" stroke="#FFE27A" strokeWidth={14 - j * 4} opacity={0.75 - j * 0.2} />)}
+  <Monedas t={0.9} />
+  <Lit L={{ ...L, key: '#FFE8B0', d: 1 }} s={1.5}><Char k="S" exp="sorprendido" x={1500} y={640} s={1.5} t={0.3} /></Lit>
+  <Lit L={{ ...L, key: '#FFE27A', d: -1 }} s={2.5}><g style={{ filter: 'drop-shadow(0 0 8px #FFD23F) drop-shadow(0 0 34px #FFB000)' }}><Char k="X" exp="sorprendido" x={560} y={640} s={2.5} t={0.1} /></g></Lit>
+  <Arrow d="M1080 300 C980 300 930 330 880 380" c="#fff" /><path d="M870 330 L872 392 L930 372" fill="none" stroke="#fff" strokeWidth="14" strokeLinecap="round" strokeLinejoin="round" />
+  <Lbl x={1170} y={330} txt="TÚ" c="#FFD23F" sz={130} rot={-6} />
+  <text x="960" y="1020" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="150" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">SE CUMPLE TODO</text>
+  <Vignette o={0.5} /></svg></AbsoluteFill>; };
 const Sheet = ({ at }) => { const f = useCurrentFrame(); return <Scene i={f % D.length} at={at} />; };
 registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V38-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
+  <Composition id="THUMB10" component={Thumb10} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB9" component={Thumb9} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB7" component={Thumb7} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB8" component={Thumb8} durationInFrames={1} fps={30} width={W} height={H} />
