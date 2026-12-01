@@ -16,7 +16,11 @@ if [ -n "$VBITRATE" ]; then
 else
   ffmpeg -y -loglevel error -i crudo.mp4 -vf "$VF" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -an mudo.mp4
 fi
-python3 ../musica.py $TOTAL musica.wav $3
+if python3 -c "import json,sys;sys.exit(0 if any((e.get('p') or {}).get('mus') for e in json.load(open('escenas.json'))) else 1)"; then
+  python3 ../musica_escenas.py . musica.wav $3   # música distinta por escena (p.mus)
+else
+  python3 ../musica.py $TOTAL musica.wav $3
+fi
 python3 ../sfx.py .
 SFXG=1
 if [ -n "$SFXREAL" ]; then  # efectos REALES (sfx_lib CC0): misma sonoridad que los sintéticos x SFXREL (0.85 = 15 % más bajos)
@@ -37,5 +41,16 @@ fc=';'.join(filt)+';'+''.join(f'[w{i}]' for i in range(len(starts)))+f"amix=inpu
 subprocess.run(['ffmpeg','-y','-loglevel','error','-f','lavfi','-i','anoisesrc=d=1:c=pink:a=0.6','-filter_complex',fc,'-map','[out]','-ac','2','-ar','44100','whoosh.wav'],check=True)
 PY
 if [ -n "$AMB" ]; then python3 ../ambiente36.py .; else ffmpeg -y -loglevel error -f lavfi -i anullsrc=r=44100:cl=stereo -t $TOTAL amb.wav; fi
-ffmpeg -y -loglevel error -i mudo.mp4 -i narracion.wav -i musica.wav -i whoosh.wav -i sfx.wav -i amb.wav -filter_complex "[1:a]asplit=3[v][sc][sc2];[5:a]volume=${AMBVOL:-1.0}[amb];[2:a]volume=${MUSVOL:-0.45}[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];[3:a]volume=${WVOL:-0.7}[w];[4:a]volume=$(python3 -c "print(${SFXVOL:-0.9}*$SFXG)")[fx];[fx][sc2]sidechaincompress=threshold=0.05:ratio=3:attack=10:release=300[fxd];[v][md][w][fxd][amb]amix=inputs=5:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -movflags +faststart "$2"
+NARR=narracion.wav
+if [ "${MEZCLA:-2}" = "2" ]; then  # mezcla v38: voz tratada + música MUSDB dB por debajo de la voz (antes quedaba ~3 dB por debajo)
+  ffmpeg -y -loglevel error -i narracion.wav -af "highpass=f=80,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3,acompressor=threshold=0.08:ratio=3:attack=5:release=90:makeup=2,alimiter=limit=0.95" voz_tratada.wav
+  NARR=voz_tratada.wav
+  MUSVOL=$(python3 -c "
+import subprocess,re
+l=lambda f: float(re.findall(r'I:\s+(-?[0-9.]+) LUFS',subprocess.run(['ffmpeg','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
+v,m=l('voz_tratada.wav'),l('musica.wav'); print(round(10**(((v-${MUSDB:-11})-m)/20),4))")
+  SFXG=$(python3 -c "print(round($SFXG*0.85,4))")
+  echo "mezcla 2: música x$MUSVOL (${MUSDB:-11} dB bajo la voz)"
+fi
+ffmpeg -y -loglevel error -i mudo.mp4 -i $NARR -i musica.wav -i whoosh.wav -i sfx.wav -i amb.wav -filter_complex "[1:a]asplit=3[v][sc][sc2];[5:a]volume=${AMBVOL:-1.0}[amb];[2:a]volume=${MUSVOL:-0.45}[m];[m][sc]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=450[md];[3:a]volume=${WVOL:-0.7}[w];[4:a]volume=$(python3 -c "print(${SFXVOL:-0.9}*$SFXG)")[fx];[fx][sc2]sidechaincompress=threshold=0.05:ratio=3:attack=10:release=300[fxd];[v][md][w][fxd][amb]amix=inputs=5:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -movflags +faststart "$2"
 ffprobe -v error -show_entries format=duration,size -of default=nw=1 "$2"

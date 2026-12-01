@@ -26,7 +26,7 @@ esc('susp', [
   ('patio;X=sorprendido@0.5;gente;pm;sh;fx:monedas;kw:¡LLUEVE DINERO!', 'Dijiste en voz alta: ojalá lloviera dinero. Y empezó a llover dinero en el colegio.'),
   ('patio;X=decidido@0.5;pp;fx:deseo', 'Hoy, todo lo que desees en voz alta se vuelve realidad.'),
   ('fiesta;nite;X=preocupado@0.36;S=sonrisa@0.64;ojos', 'Y esta noche vas a estar a una sola frase de obligar a tu crush a enamorarse de ti.'),
-], chip=Q('14 h'), sfx=[[0.0, 'impacto']], amb='colegio', gancho=True, seed=1)
+], mus='epico', chip=Q('14 h'), sfx=[[0.0, 'impacto']], amb='colegio', gancho=True, seed=1)
 
 # 1 INTRO: título + 3 adelantos
 esc('narr', [
@@ -34,7 +34,7 @@ esc('narr', [
   ('salon;X=riendo@0.5;pp;tr:flash', 'Un examen de una sola pregunta.'),
   ('pasillo;X=asustado@0.5;gente;sil;tr:flash', 'Un deseo que te dejó completamente solo.'),
   ('fiesta;nite;S=sorprendido@0.5;ojos;tr:flash', 'Y una frase que no te atreviste a terminar.'),
-], amb='silencio', seed=2, titulo=['¿QUÉ PASARÍA SI', 'TUS DESEOS SE VOLVIERAN', 'REALIDAD?'], titLugar='patio', titChars=[['X', 'sorprendido', 0.14], ['S', 'sonrisa', 0.86]])
+], mus='tension', amb='silencio', seed=2, titulo=['¿QUÉ PASARÍA SI', 'TUS DESEOS SE VOLVIERAN', 'REALIDAD?'], titLugar='patio', titChars=[['X', 'sorprendido', 0.14], ['S', 'sonrisa', 0.86]])
 
 # 2 CÓMO EMPEZÓ
 esc('narr', [
@@ -48,7 +48,7 @@ esc('narr', [
   ('cuarto;X=pensando@0.5;pp;th:¿todo lo que deseo?', 'Probaste otra vez frente al espejo. Ojalá mi pelo se viera bien. Y por primera vez en tu vida, el remolino se rindió.'),
   ('cuarto;X=decidido@0.5;low', 'La regla era sencilla: si empezaba con ojalá, se cumplía. Y el deseo duraba hasta la siguiente medianoche.'),
   ('cuarto;X=picaro@0.5;pp;th:hoy mando yo', 'Diecisiete horas por delante. Y una lista larguísima de deseos.'),
-], chip=Q('17 h'), amb='cuarto', seed=3)
+], mus='magia', chip=Q('17 h'), amb='cuarto', seed=3)
 
 # 3 ESCALADA 1: deseos pequeños en el colegio
 esc('narr', [
@@ -61,7 +61,7 @@ esc('narr', [
   ('salon;S=pensando@0.5;pp', 'Pero en la fila de al lado, Sofía no se reía. Te estaba mirando. Como si supiera exactamente lo que acababas de hacer.'),
   ('salon;X=sonrojado@0.5;ojos', 'Sofía. La chica que te gusta desde séptimo. Con la que nunca habías hablado más de dos frases seguidas.'),
   ('salon;X=pensando@0.5;pp;th:¿y si deseo que…?', 'Y ahí se te ocurrió la idea más peligrosa del día. Pero primero querías algo más grande.'),
-], chip=Q('15 h'), amb='colegio', seed=4)
+], mus='comedia', chip=Q('15 h'), amb='colegio', seed=4)
 
 # 4 ESCALADA 2: el dinero y la fama (paga el gancho)
 esc('narr', [
@@ -74,7 +74,7 @@ esc('narr', [
   ('pasillo;X=riendo@0.36;S=pensando@0.64;ots1', 'Pero cuando pasaste al lado de Sofía, ella no te pidió nada. Solo te preguntó: ¿y tú qué quieres de verdad?'),
   ('pasillo;X=pensando@0.5;pp;th:¿qué quiero de verdad?', 'Te quedaste callado. Tenías todo el poder del mundo. Y no supiste qué contestar.'),
   ('pasillo;T=enojado@0.5;pp;kw:¡A RECTORÍA!', 'Entonces apareció el rector. Alguien le había contado lo de las monedas. Y te mandó a su oficina.'),
-], chip=Q('14 h'), amb='colegio', seed=0)
+], mus='fiesta', chip=Q('14 h'), amb='colegio', seed=0)
 
 # 4b LOS DESEOS DE LOS DEMÁS (el poder se sale de control)
 esc('narr', [
@@ -85,7 +85,7 @@ esc('narr', [
   ('comedor;X=pensando@0.5;pp;th:esto se está saliendo…', 'Y entonces alguien pidió que su gato pudiera hablar. Concedido también.'),
   ('comedor;X=asustado@0.5;pp;sh;kw:¡MIAU… QUÉ ABURRIDOS!', 'Media hora después, el gato estaba en la ventana del salón de profesores, diciéndoles a todos exactamente lo que pensaba de ellos.'),
   ('comedor;X=preocupado@0.5;ojos', 'Ahí entendiste algo: cada deseo traía cosas que nadie había pedido. Y ya no había forma de borrarlas.'),
-], chip=Q('14 h'), amb='colegio', seed=3)
+], mus='comedia', chip=Q('14 h'), amb='colegio', seed=3)
 
 # 5 DATO REAL: efecto Pigmalión
 esc('narr', [
@@ -93,7 +93,7 @@ esc('narr', [
   ('neutro;nota:Efecto Pigmalión|Rosenthal y Jacobson, 1968|Si alguien espera más de ti,|tiendes a rendir más', 'Y hay un experimento real sobre eso. En 1968, los psicólogos Robert Rosenthal y Lenore Jacobson le dijeron a unos profesores que ciertos alumnos iban a mejorar muchísimo. Pero esos alumnos habían sido elegidos al azar.'),
   ('neutro;X=sorprendido@0.5;pp', 'Aun así, al final del año, esos niños mejoraron más que sus compañeros, sobre todo los más pequeños. Lo que los profes esperaban de ellos se volvió, en parte, realidad.'),
   ('pasillo;X=pensando@0.5;pp;th:las palabras pesan', 'Tus palabras, ese día, tenían magia de verdad. Y eso, de repente, te dio un poquito de miedo.'),
-], chip=Q('13 h'), amb='viento', seed=1)
+], mus='suave', chip=Q('13 h'), amb='viento', seed=1)
 
 # 6 ESCALADA 3: el peligro (un deseo mal dicho)
 esc('narr', [
@@ -112,7 +112,7 @@ esc('narr', [
   ('biblio;X=pensando@0.5;pp;th:piensa cada palabra', 'Esta vez no podías equivocarte. Una palabra mal dicha y podías empeorarlo todo.'),
   ('biblio;X=decidido@0.5;pp;fx:deseo', 'Respiraste y lo dijiste despacio: ojalá todos volvieran a verme. Como me veían esta mañana. Sin monedas, sin deseos. Solo yo.'),
   ('biblio;S=sorprendido@0.5;pp;kw:¿DE DÓNDE SALISTE?', 'Sofía dio un brinco. ¿De dónde saliste?, te preguntó. Y nunca te había alegrado tanto que alguien te viera.'),
-], chip=Q('7 h'), amb='colegio', seed=2)
+], mus='triste', chip=Q('7 h'), amb='colegio', seed=2)
 
 # 7 LA BIBLIOTECA y la tentación
 esc('narr', [
@@ -123,7 +123,7 @@ esc('narr', [
   ('biblio;X=sonrojado@0.5;ojos', 'Dijiste que sí antes de pensarlo. Sin ojalá. Sin magia.'),
   ('entrada;MT=picaro@0.5;pp;th:solo dilo', 'A la salida, Mateo te agarró del brazo. Te quedan seis horas, dijo. Solo di: ojalá Sofía estuviera enamorada de mí. Y listo.'),
   ('entrada;X=preocupado@0.5;pp;th:¿y si lo digo?', 'Sonaba tan fácil. Una frase. Tres años de nervios resueltos en tres segundos.'),
-], chip=Q('6 h'), amb='cuarto', seed=3)
+], mus='romance', chip=Q('6 h'), amb='cuarto', seed=3)
 
 # 8 LA FIESTA: el clímax
 esc('narr', [
@@ -141,7 +141,7 @@ esc('narr', [
   ('fiesta;nite;S=picaro@0.5;pp;kw:¿POR QUÉ PARASTE?', 'Te vi empezar esa frase, te dijo. ¿Por qué paraste?'),
   ('fiesta;nite;X=sonrisa@0.36;S=sonrisa@0.64;ots0', 'Porque si pasa, quiero que sea de verdad, le dijiste.'),
   ('fiesta;nite;X=riendo@0.36;S=riendo@0.64;sil;fx:brillo', 'Pues sí pasa, te dijo ella. Desde hace rato.'),
-], chip=Q('2 min'), amb='fiesta', seed=4)
+], mus='romance', chip=Q('2 min'), amb='fiesta', seed=4)
 
 # 9 CIERRE + PREGUNTA
 esc('narr', [
@@ -149,7 +149,7 @@ esc('narr', [
   ('cocina;M=sonrisa@0.6;X=sonrisa@0.32;gp', 'Y en tu casa, tu mamá te preguntó: ¿pediste bien tu deseo?'),
   ('cocina;X=sonrisa@0.5;pp', 'Le dijiste que sí. Que el mejor deseo del día fue el que no pediste.'),
   ('azotea;nite;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿CUÁL PEDIRÍAS?', 'Y tú: si tuvieras veinticuatro horas de deseos, ¿cuál sería el primero? ¿Y cuál nunca dirías en voz alta? Te leo en los comentarios.'),
-], amb='colegio', seed=0)
+], mus='suave', amb='colegio', seed=0)
 
 json.dump(E, open(__file__.replace('guion.py', 'escenas.json'), 'w'), ensure_ascii=False, indent=1)
 print(len(E), 'escenas', sum(len(e['planos']) for e in E), 'planos', sum(len(e['texto'].split()) for e in E), 'palabras')

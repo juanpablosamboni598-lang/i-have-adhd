@@ -29,6 +29,7 @@
     "DE DESEOS"
    ],
    "seed": 1,
+   "mus": "epico",
    "gancho": true
   },
   "sfx": [
@@ -84,6 +85,7 @@
    "flash": false,
    "chip": null,
    "seed": 2,
+   "mus": "tension",
    "titulo": [
     "¿QUÉ PASARÍA SI",
     "TUS DESEOS SE VOLVIERAN",
@@ -171,7 +173,8 @@
     "17 h",
     "DE DESEOS"
    ],
-   "seed": 3
+   "seed": 3,
+   "mus": "magia"
   },
   "sfx": [
    [
@@ -245,7 +248,8 @@
     "15 h",
     "DE DESEOS"
    ],
-   "seed": 4
+   "seed": 4,
+   "mus": "comedia"
   },
   "sfx": [
    [
@@ -315,7 +319,8 @@
     "14 h",
     "DE DESEOS"
    ],
-   "seed": 0
+   "seed": 0,
+   "mus": "fiesta"
   },
   "sfx": [
    [
@@ -377,7 +382,8 @@
     "14 h",
     "DE DESEOS"
    ],
-   "seed": 3
+   "seed": 3,
+   "mus": "comedia"
   },
   "sfx": [
    [
@@ -443,7 +449,8 @@
     "13 h",
     "DE DESEOS"
    ],
-   "seed": 1
+   "seed": 1,
+   "mus": "suave"
   },
   "sfx": [
    [
@@ -529,7 +536,8 @@
     "7 h",
     "DE DESEOS"
    ],
-   "seed": 2
+   "seed": 2,
+   "mus": "triste"
   },
   "sfx": [
    [
@@ -619,7 +627,8 @@
     "6 h",
     "DE DESEOS"
    ],
-   "seed": 3
+   "seed": 3,
+   "mus": "romance"
   },
   "sfx": [
    [
@@ -701,7 +710,8 @@
     "2 min",
     "DE DESEOS"
    ],
-   "seed": 4
+   "seed": 4,
+   "mus": "romance"
   },
   "sfx": [
    [
@@ -755,7 +765,8 @@
    "med": null,
    "flash": false,
    "chip": null,
-   "seed": 0
+   "seed": 0,
+   "mus": "suave"
   },
   "sfx": []
  }
