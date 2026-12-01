@@ -1,0 +1,762 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Dijiste en voz alta: ojalá lloviera dinero. Y empezó a llover dinero en el colegio. Hoy, todo lo que desees en voz alta se vuelve realidad. Y esta noche vas a estar a una sola frase de obligar a tu crush a enamorarse de ti.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;X=sorprendido@0.5;gente;pm;sh;fx:monedas;kw:¡LLUEVE DINERO!",
+    "f": "Dijiste en voz alta: ojalá lloviera dinero. Y empezó a llover dinero en el colegio."
+   },
+   {
+    "v": "patio;X=decidido@0.5;pp;fx:deseo",
+    "f": "Hoy, todo lo que desees en voz alta se vuelve realidad."
+   },
+   {
+    "v": "fiesta;nite;X=preocupado@0.36;S=sonrisa@0.64;ojos",
+    "f": "Y esta noche vas a estar a una sola frase de obligar a tu crush a enamorarse de ti."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "14 h",
+    "DE DESEOS"
+   ],
+   "seed": 1,
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.0,
+    "impacto"
+   ],
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.338,
+    "brillo"
+   ],
+   [
+    0.353,
+    "whoosh_largo"
+   ],
+   [
+    0.578,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esto es lo que pasaría si todo lo que desearas en voz alta se hiciera realidad durante veinticuatro horas. Un examen de una sola pregunta. Un deseo que te dejó completamente solo. Y una frase que no te atreviste a terminar.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "tit",
+    "f": "Esto es lo que pasaría si todo lo que desearas en voz alta se hiciera realidad durante veinticuatro horas."
+   },
+   {
+    "v": "salon;X=riendo@0.5;pp;tr:flash",
+    "f": "Un examen de una sola pregunta."
+   },
+   {
+    "v": "pasillo;X=asustado@0.5;gente;sil;tr:flash",
+    "f": "Un deseo que te dejó completamente solo."
+   },
+   {
+    "v": "fiesta;nite;S=sorprendido@0.5;ojos;tr:flash",
+    "f": "Y una frase que no te atreviste a terminar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "titulo": [
+    "¿QUÉ PASARÍA SI",
+    "TUS DESEOS SE VOLVIERAN",
+    "REALIDAD?"
+   ],
+   "titLugar": "patio",
+   "titChars": [
+    [
+     "X",
+     "sorprendido",
+     0.14
+    ],
+    [
+     "S",
+     "sonrisa",
+     0.86
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.61,
+    "whoosh_largo"
+   ],
+   [
+    0.78,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Todo empezó a medianoche, el día de tu cumpleaños. Tu mamá te trajo un pastelito con una sola vela. Pide un deseo, te dijo. Pero pídelo bien. Tú te reíste y soplaste. Ojalá todo lo que diga se haga realidad, dijiste. Por molestar. La vela se apagó sola. Y por un segundo, el humo brilló dorado. A la mañana siguiente, en el desayuno, solo había arepa. Medio dormido, murmuraste: ojalá hubiera pizza. Y en tu plato apareció una pizza. Caliente. Con el queso todavía derritiéndose. Tu mamá miró la pizza, te miró a ti, y dijo: yo no compré eso. Probaste otra vez frente al espejo. Ojalá mi pelo se viera bien. Y por primera vez en tu vida, el remolino se rindió. La regla era sencilla: si empezaba con ojalá, se cumplía. Y el deseo duraba hasta la siguiente medianoche. Diecisiete horas por delante. Y una lista larguísima de deseos.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "noche;obj:pastel",
+    "f": "Todo empezó a medianoche, el día de tu cumpleaños. Tu mamá te trajo un pastelito con una sola vela."
+   },
+   {
+    "v": "noche;M=sonrisa@0.62;X=normal@0.32;gp",
+    "f": "Pide un deseo, te dijo. Pero pídelo bien."
+   },
+   {
+    "v": "noche;X=riendo@0.5;pp;th:¿pedirlo bien?",
+    "f": "Tú te reíste y soplaste. Ojalá todo lo que diga se haga realidad, dijiste. Por molestar."
+   },
+   {
+    "v": "noche;X=sorprendido@0.5;ojos;fx:brillo",
+    "f": "La vela se apagó sola. Y por un segundo, el humo brilló dorado."
+   },
+   {
+    "v": "cocina;X=pensando@0.5;pm",
+    "f": "A la mañana siguiente, en el desayuno, solo había arepa. Medio dormido, murmuraste: ojalá hubiera pizza."
+   },
+   {
+    "v": "cocina;X=sorprendido@0.5;low;fx:deseo;kw:¿PIZZA?",
+    "f": "Y en tu plato apareció una pizza. Caliente. Con el queso todavía derritiéndose."
+   },
+   {
+    "v": "cocina;M=sorprendido@0.5;pp",
+    "f": "Tu mamá miró la pizza, te miró a ti, y dijo: yo no compré eso."
+   },
+   {
+    "v": "cuarto;X=pensando@0.5;pp;th:¿todo lo que deseo?",
+    "f": "Probaste otra vez frente al espejo. Ojalá mi pelo se viera bien. Y por primera vez en tu vida, el remolino se rindió."
+   },
+   {
+    "v": "cuarto;X=decidido@0.5;low",
+    "f": "La regla era sencilla: si empezaba con ojalá, se cumplía. Y el deseo duraba hasta la siguiente medianoche."
+   },
+   {
+    "v": "cuarto;X=picaro@0.5;pp;th:hoy mando yo",
+    "f": "Diecisiete horas por delante. Y una lista larguísima de deseos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "17 h",
+    "DE DESEOS"
+   ],
+   "seed": 3
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.305,
+    "brillo"
+   ],
+   [
+    0.482,
+    "brillo"
+   ],
+   [
+    0.497,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ojalá el bus llegara ya, dijiste en la esquina. Llegó. Vacío. Con el asiento de la ventana libre. En el colegio había examen de química. Y tú no habías estudiado nada. Así que lo susurraste: ojalá el examen fuera fácil. El profe repartió las hojas. Tenían una sola pregunta: ¿cómo te llamas? El profe juraba que él no había escrito eso. Mateo, tu mejor amigo, se volteó con los ojos enormes. Tú solo le guiñaste un ojo. Pero en la fila de al lado, Sofía no se reía. Te estaba mirando. Como si supiera exactamente lo que acababas de hacer. Sofía. La chica que te gusta desde séptimo. Con la que nunca habías hablado más de dos frases seguidas. Y ahí se te ocurrió la idea más peligrosa del día. Pero primero querías algo más grande.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "calle;X=riendo@0.5;gp",
+    "f": "Ojalá el bus llegara ya, dijiste en la esquina. Llegó. Vacío. Con el asiento de la ventana libre."
+   },
+   {
+    "v": "salon;T=normal@0.68;X=preocupado@0.3;gente;gp",
+    "f": "En el colegio había examen de química. Y tú no habías estudiado nada."
+   },
+   {
+    "v": "salon;X=pensando@0.5;pp;th:ojalá fuera fácil…",
+    "f": "Así que lo susurraste: ojalá el examen fuera fácil."
+   },
+   {
+    "v": "salon;fx:examen",
+    "f": "El profe repartió las hojas. Tenían una sola pregunta: ¿cómo te llamas?"
+   },
+   {
+    "v": "salon;T=sorprendido@0.5;pp;kw:¿QUÉ?",
+    "f": "El profe juraba que él no había escrito eso."
+   },
+   {
+    "v": "salon;MT=riendo@0.5;pp",
+    "f": "Mateo, tu mejor amigo, se volteó con los ojos enormes. Tú solo le guiñaste un ojo."
+   },
+   {
+    "v": "salon;S=pensando@0.5;pp",
+    "f": "Pero en la fila de al lado, Sofía no se reía. Te estaba mirando. Como si supiera exactamente lo que acababas de hacer."
+   },
+   {
+    "v": "salon;X=sonrojado@0.5;ojos",
+    "f": "Sofía. La chica que te gusta desde séptimo. Con la que nunca habías hablado más de dos frases seguidas."
+   },
+   {
+    "v": "salon;X=pensando@0.5;pp;th:¿y si deseo que…?",
+    "f": "Y ahí se te ocurrió la idea más peligrosa del día. Pero primero querías algo más grande."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "15 h",
+    "DE DESEOS"
+   ],
+   "seed": 4
+  },
+  "sfx": [
+   [
+    0.314,
+    "pop"
+   ],
+   [
+    0.392,
+    "impacto"
+   ],
+   [
+    0.735,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el recreo, frente a todo el colegio, te subiste a una banca y levantaste las manos. Mateo te dijo: no te atrevas. Y tú dijiste: ojalá lloviera dinero. Y llovió. Monedas por todas partes. Rebotando en el piso, en las canecas, en la cabeza del coordinador. Todos gritaban con las manos llenas. Mateo se llenó la maleta hasta que ya no cerraba. En una hora eras famoso. Todos tenían un deseo para ti. Mateo se nombró tu mánager. Cobraba por pedirte deseos. En monedas. Las mismas que tú habías hecho llover. Pero cuando pasaste al lado de Sofía, ella no te pidió nada. Solo te preguntó: ¿y tú qué quieres de verdad? Te quedaste callado. Tenías todo el poder del mundo. Y no supiste qué contestar. Entonces apareció el rector. Alguien le había contado lo de las monedas. Y te mandó a su oficina.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;X=decidido@0.5;low;gente",
+    "f": "En el recreo, frente a todo el colegio, te subiste a una banca y levantaste las manos."
+   },
+   {
+    "v": "patio;MT=preocupado@0.5;pp",
+    "f": "Mateo te dijo: no te atrevas. Y tú dijiste: ojalá lloviera dinero."
+   },
+   {
+    "v": "patio;X=sorprendido@0.4;MT=riendo@0.72;gente;gp;sh;fx:monedas;kw:¡LLUEVE DINERO!",
+    "f": "Y llovió. Monedas por todas partes. Rebotando en el piso, en las canecas, en la cabeza del coordinador."
+   },
+   {
+    "v": "patio;MT=riendo@0.5;gente;pm;fx:monedas",
+    "f": "Todos gritaban con las manos llenas. Mateo se llenó la maleta hasta que ya no cerraba."
+   },
+   {
+    "v": "pasillo;X=riendo@0.5;gente;gp",
+    "f": "En una hora eras famoso. Todos tenían un deseo para ti."
+   },
+   {
+    "v": "pasillo;MT=picaro@0.5;pp;th:soy tu mánager",
+    "f": "Mateo se nombró tu mánager. Cobraba por pedirte deseos. En monedas. Las mismas que tú habías hecho llover."
+   },
+   {
+    "v": "pasillo;X=riendo@0.36;S=pensando@0.64;ots1",
+    "f": "Pero cuando pasaste al lado de Sofía, ella no te pidió nada. Solo te preguntó: ¿y tú qué quieres de verdad?"
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pp;th:¿qué quiero de verdad?",
+    "f": "Te quedaste callado. Tenías todo el poder del mundo. Y no supiste qué contestar."
+   },
+   {
+    "v": "pasillo;T=enojado@0.5;pp;kw:¡A RECTORÍA!",
+    "f": "Entonces apareció el rector. Alguien le había contado lo de las monedas. Y te mandó a su oficina."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "14 h",
+    "DE DESEOS"
+   ],
+   "seed": 0
+  },
+  "sfx": [
+   [
+    0.21,
+    "impacto"
+   ],
+   [
+    0.344,
+    "brillo"
+   ],
+   [
+    0.886,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Camino a rectoría, Mateo ya tenía una fila de clientes. Y tú, emocionado, cumplías deseos. Ojalá el equipo ganara el partido de hoy, pidió el capitán. Concedido. Ganaron cuarenta a cero. El otro equipo pidió revisar el balón. Dos veces. Ojalá el comedor sirviera postre todos los días, pidió una niña de sexto. Concedido. Y entonces alguien pidió que su gato pudiera hablar. Concedido también. Media hora después, el gato estaba en la ventana del salón de profesores, diciéndoles a todos exactamente lo que pensaba de ellos. Ahí entendiste algo: cada deseo traía cosas que nadie había pedido. Y ya no había forma de borrarlas.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "gimnasio;MT=picaro@0.5;gente;pm",
+    "f": "Camino a rectoría, Mateo ya tenía una fila de clientes. Y tú, emocionado, cumplías deseos."
+   },
+   {
+    "v": "gimnasio;X=riendo@0.5;pp;fx:deseo",
+    "f": "Ojalá el equipo ganara el partido de hoy, pidió el capitán. Concedido."
+   },
+   {
+    "v": "gimnasio;gente;X=sorprendido@0.5;gp;sh;kw:¡40 A 0!",
+    "f": "Ganaron cuarenta a cero. El otro equipo pidió revisar el balón. Dos veces."
+   },
+   {
+    "v": "comedor;X=riendo@0.5;gente;pm;fx:deseo",
+    "f": "Ojalá el comedor sirviera postre todos los días, pidió una niña de sexto. Concedido."
+   },
+   {
+    "v": "comedor;X=pensando@0.5;pp;th:esto se está saliendo…",
+    "f": "Y entonces alguien pidió que su gato pudiera hablar. Concedido también."
+   },
+   {
+    "v": "comedor;X=asustado@0.5;pp;sh;kw:¡MIAU… QUÉ ABURRIDOS!",
+    "f": "Media hora después, el gato estaba en la ventana del salón de profesores, diciéndoles a todos exactamente lo que pensaba de ellos."
+   },
+   {
+    "v": "comedor;X=preocupado@0.5;ojos",
+    "f": "Ahí entendiste algo: cada deseo traía cosas que nadie había pedido. Y ya no había forma de borrarlas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "14 h",
+    "DE DESEOS"
+   ],
+   "seed": 3
+  },
+  "sfx": [
+   [
+    0.148,
+    "brillo"
+   ],
+   [
+    0.163,
+    "whoosh_largo"
+   ],
+   [
+    0.267,
+    "impacto"
+   ],
+   [
+    0.386,
+    "brillo"
+   ],
+   [
+    0.401,
+    "whoosh_largo"
+   ],
+   [
+    0.629,
+    "impacto"
+   ],
+   [
+    0.829,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Afuera de rectoría pensaste algo raro: las palabras cambian las cosas, incluso sin magia. Y hay un experimento real sobre eso. En 1968, los psicólogos Robert Rosenthal y Lenore Jacobson le dijeron a unos profesores que ciertos alumnos iban a mejorar muchísimo. Pero esos alumnos habían sido elegidos al azar. Aun así, al final del año, esos niños mejoraron más que sus compañeros, sobre todo los más pequeños. Lo que los profes esperaban de ellos se volvió, en parte, realidad. Tus palabras, ese día, tenían magia de verdad. Y eso, de repente, te dio un poquito de miedo.",
+  "amb": "viento",
+  "planos": [
+   {
+    "v": "pasillo;X=pensando@0.5;pm",
+    "f": "Afuera de rectoría pensaste algo raro: las palabras cambian las cosas, incluso sin magia."
+   },
+   {
+    "v": "neutro;nota:Efecto Pigmalión|Rosenthal y Jacobson, 1968|Si alguien espera más de ti,|tiendes a rendir más",
+    "f": "Y hay un experimento real sobre eso. En 1968, los psicólogos Robert Rosenthal y Lenore Jacobson le dijeron a unos profesores que ciertos alumnos iban a mejorar muchísimo. Pero esos alumnos habían sido elegidos al azar."
+   },
+   {
+    "v": "neutro;X=sorprendido@0.5;pp",
+    "f": "Aun así, al final del año, esos niños mejoraron más que sus compañeros, sobre todo los más pequeños. Lo que los profes esperaban de ellos se volvió, en parte, realidad."
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pp;th:las palabras pesan",
+    "f": "Tus palabras, ese día, tenían magia de verdad. Y eso, de repente, te dio un poquito de miedo."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "13 h",
+    "DE DESEOS"
+   ],
+   "seed": 1
+  },
+  "sfx": [
+   [
+    0.163,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El rector te regañó diez minutos seguidos. Que iba a llamar a tus papás. Y tú saliste de ahí rojo de rabia, diciendo lo peor que podías decir ese día. Ojalá todos me dejaran en paz. Y el pasillo se quedó en silencio. La gente seguía ahí… pero nadie te miraba. Nadie te escuchaba. Mateo pasó a tu lado como si no existieras. Le gritaste su nombre. Ni siquiera parpadeó. En el comedor te sentaste solo. Nadie te pidió nada. Era justo lo que habías pedido. Y era horrible. Fuiste a buscar a Sofía a la biblioteca. Le hablaste. Le moviste la mano frente a la cara. Nada. Entonces viste el reloj de la pared: las cinco de la tarde. ¿Y si a medianoche el deseo se quedaba así para siempre? Tenías que arreglarlo. Primero lo intentaste rápido: ojalá Mateo me viera. Y Mateo te vio. Solo a ti: ahora no veía a nadie más. Salió corriendo y gritando que había un fantasma. Ojalá Mateo volviera a ver a todo el mundo, dijiste rápido. Y Mateo se calmó… pero a ti tampoco te veía. Esta vez no podías equivocarte. Una palabra mal dicha y podías empeorarlo todo. Respiraste y lo dijiste despacio: ojalá todos volvieran a verme. Como me veían esta mañana. Sin monedas, sin deseos. Solo yo. Sofía dio un brinco. ¿De dónde saliste?, te preguntó. Y nunca te había alegrado tanto que alguien te viera.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;T=enojado@0.66;X=preocupado@0.32;gp",
+    "f": "El rector te regañó diez minutos seguidos. Que iba a llamar a tus papás."
+   },
+   {
+    "v": "pasillo;X=enojado@0.5;pp;sh",
+    "f": "Y tú saliste de ahí rojo de rabia, diciendo lo peor que podías decir ese día."
+   },
+   {
+    "v": "pasillo;X=enojado@0.5;ojos;fx:deseo;kw:¡DÉJENME EN PAZ!",
+    "f": "Ojalá todos me dejaran en paz."
+   },
+   {
+    "v": "pasillo;X=preocupado@0.5;gente;gp",
+    "f": "Y el pasillo se quedó en silencio. La gente seguía ahí… pero nadie te miraba. Nadie te escuchaba."
+   },
+   {
+    "v": "pasillo;MT=normal@0.5;pp",
+    "f": "Mateo pasó a tu lado como si no existieras. Le gritaste su nombre. Ni siquiera parpadeó."
+   },
+   {
+    "v": "comedor;X=triste@0.5;gente;pm",
+    "f": "En el comedor te sentaste solo. Nadie te pidió nada. Era justo lo que habías pedido."
+   },
+   {
+    "v": "comedor;X=triste@0.5;ojos",
+    "f": "Y era horrible."
+   },
+   {
+    "v": "biblio;S=pensando@0.5;gp",
+    "f": "Fuiste a buscar a Sofía a la biblioteca. Le hablaste. Le moviste la mano frente a la cara. Nada."
+   },
+   {
+    "v": "biblio;X=llorando@0.5;pp;th:¿y si es para siempre?",
+    "f": "Entonces viste el reloj de la pared: las cinco de la tarde. ¿Y si a medianoche el deseo se quedaba así para siempre?"
+   },
+   {
+    "v": "biblio;X=decidido@0.5;low",
+    "f": "Tenías que arreglarlo. Primero lo intentaste rápido: ojalá Mateo me viera."
+   },
+   {
+    "v": "patio;MT=asustado@0.5;pp;sh;kw:¡UN FANTASMA!",
+    "f": "Y Mateo te vio. Solo a ti: ahora no veía a nadie más. Salió corriendo y gritando que había un fantasma."
+   },
+   {
+    "v": "patio;X=preocupado@0.5;pp;fx:deseo",
+    "f": "Ojalá Mateo volviera a ver a todo el mundo, dijiste rápido. Y Mateo se calmó… pero a ti tampoco te veía."
+   },
+   {
+    "v": "biblio;X=pensando@0.5;pp;th:piensa cada palabra",
+    "f": "Esta vez no podías equivocarte. Una palabra mal dicha y podías empeorarlo todo."
+   },
+   {
+    "v": "biblio;X=decidido@0.5;pp;fx:deseo",
+    "f": "Respiraste y lo dijiste despacio: ojalá todos volvieran a verme. Como me veían esta mañana. Sin monedas, sin deseos. Solo yo."
+   },
+   {
+    "v": "biblio;S=sorprendido@0.5;pp;kw:¿DE DÓNDE SALISTE?",
+    "f": "Sofía dio un brinco. ¿De dónde saliste?, te preguntó. Y nunca te había alegrado tanto que alguien te viera."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "7 h",
+    "DE DESEOS"
+   ],
+   "seed": 2
+  },
+  "sfx": [
+   [
+    0.069,
+    "impacto"
+   ],
+   [
+    0.132,
+    "brillo"
+   ],
+   [
+    0.147,
+    "whoosh_largo"
+   ],
+   [
+    0.363,
+    "whoosh_largo"
+   ],
+   [
+    0.609,
+    "impacto"
+   ],
+   [
+    0.693,
+    "brillo"
+   ],
+   [
+    0.708,
+    "whoosh_largo"
+   ],
+   [
+    0.836,
+    "brillo"
+   ],
+   [
+    0.851,
+    "whoosh_largo"
+   ],
+   [
+    0.93,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Se quedaron hablando hasta que cerraron la biblioteca. Hablando de verdad. Sin un solo deseo. Hoy hiciste llover dinero, te dijo. Y aun así te veías más triste que nunca. Nadie más lo había notado. Solo ella. Esta noche es la fiesta de fin de año, te dijo. Vas a ir, ¿no? Dijiste que sí antes de pensarlo. Sin ojalá. Sin magia. A la salida, Mateo te agarró del brazo. Te quedan seis horas, dijo. Solo di: ojalá Sofía estuviera enamorada de mí. Y listo. Sonaba tan fácil. Una frase. Tres años de nervios resueltos en tres segundos.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "biblio;X=sonrojado@0.36;S=sonrisa@0.64;ots0",
+    "f": "Se quedaron hablando hasta que cerraron la biblioteca. Hablando de verdad. Sin un solo deseo."
+   },
+   {
+    "v": "biblio;S=picaro@0.5;pp",
+    "f": "Hoy hiciste llover dinero, te dijo. Y aun así te veías más triste que nunca."
+   },
+   {
+    "v": "biblio;X=pensando@0.5;pp;th:ella sí lo notó",
+    "f": "Nadie más lo había notado. Solo ella."
+   },
+   {
+    "v": "biblio;S=sonrisa@0.5;pp",
+    "f": "Esta noche es la fiesta de fin de año, te dijo. Vas a ir, ¿no?"
+   },
+   {
+    "v": "biblio;X=sonrojado@0.5;ojos",
+    "f": "Dijiste que sí antes de pensarlo. Sin ojalá. Sin magia."
+   },
+   {
+    "v": "entrada;MT=picaro@0.5;pp;th:solo dilo",
+    "f": "A la salida, Mateo te agarró del brazo. Te quedan seis horas, dijo. Solo di: ojalá Sofía estuviera enamorada de mí. Y listo."
+   },
+   {
+    "v": "entrada;X=preocupado@0.5;pp;th:¿y si lo digo?",
+    "f": "Sonaba tan fácil. Una frase. Tres años de nervios resueltos en tres segundos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "6 h",
+    "DE DESEOS"
+   ],
+   "seed": 3
+  },
+  "sfx": [
+   [
+    0.531,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "La fiesta estaba llena. Luces, música, confeti. Y Sofía, al fondo, riéndose con sus amigas. Mateo, desde la pista, te hacía señas como loco. Con los labios te decía: dilo, dilo, dilo. Sofía bailaba fatal. Se reía de sí misma, se tropezaba, y no le importaba nada. A ti te pareció lo más bonito del mundo. Faltaban dos minutos para la medianoche. Dos minutos de poder. Caminaste hacia ella. Ella te sonrió. Y abriste la boca. Ojalá Sofía… Y te detuviste. Porque si lo decías, nunca ibas a saber si lo que ella sintiera era de verdad. Como las monedas. Algo que no te ganaste. ¿Ojalá Sofía qué?, te preguntó. Entonces el reloj dio las doce. Y lo dijiste igual. Pero sin ojalá: me gustas. Desde séptimo. El poder ya se había acabado. Lo que pasara ahora era completamente real. Sofía se quedó callada un segundo eterno. Y luego sonrió. Te vi empezar esa frase, te dijo. ¿Por qué paraste? Porque si pasa, quiero que sea de verdad, le dijiste. Pues sí pasa, te dijo ella. Desde hace rato.",
+  "amb": "fiesta",
+  "planos": [
+   {
+    "v": "fiesta;nite;gente;X=normal@0.5;gp;fx:confeti",
+    "f": "La fiesta estaba llena. Luces, música, confeti. Y Sofía, al fondo, riéndose con sus amigas."
+   },
+   {
+    "v": "fiesta;nite;MT=picaro@0.5;pp;th:¡dilo ya!",
+    "f": "Mateo, desde la pista, te hacía señas como loco. Con los labios te decía: dilo, dilo, dilo."
+   },
+   {
+    "v": "fiesta;nite;S=riendo@0.5;pp",
+    "f": "Sofía bailaba fatal. Se reía de sí misma, se tropezaba, y no le importaba nada. A ti te pareció lo más bonito del mundo."
+   },
+   {
+    "v": "fiesta;nite;X=pensando@0.5;pp;th:las 11:58…",
+    "f": "Faltaban dos minutos para la medianoche. Dos minutos de poder."
+   },
+   {
+    "v": "fiesta;nite;X=preocupado@0.36;S=sonrisa@0.64;ots1",
+    "f": "Caminaste hacia ella. Ella te sonrió. Y abriste la boca."
+   },
+   {
+    "v": "fiesta;nite;X=decidido@0.5;ojos;kw:OJALÁ SOFÍA…",
+    "f": "Ojalá Sofía…"
+   },
+   {
+    "v": "fiesta;nite;X=pensando@0.5;pp;th:sería de mentira",
+    "f": "Y te detuviste. Porque si lo decías, nunca ibas a saber si lo que ella sintiera era de verdad. Como las monedas. Algo que no te ganaste."
+   },
+   {
+    "v": "fiesta;nite;S=sorprendido@0.5;pp",
+    "f": "¿Ojalá Sofía qué?, te preguntó."
+   },
+   {
+    "v": "fiesta;nite;X=sonrojado@0.5;ojos",
+    "f": "Entonces el reloj dio las doce. Y lo dijiste igual. Pero sin ojalá: me gustas. Desde séptimo."
+   },
+   {
+    "v": "fiesta;nite;X=asustado@0.5;pp",
+    "f": "El poder ya se había acabado. Lo que pasara ahora era completamente real."
+   },
+   {
+    "v": "fiesta;nite;S=sonrojado@0.5;pp",
+    "f": "Sofía se quedó callada un segundo eterno. Y luego sonrió."
+   },
+   {
+    "v": "fiesta;nite;S=picaro@0.5;pp;kw:¿POR QUÉ PARASTE?",
+    "f": "Te vi empezar esa frase, te dijo. ¿Por qué paraste?"
+   },
+   {
+    "v": "fiesta;nite;X=sonrisa@0.36;S=sonrisa@0.64;ots0",
+    "f": "Porque si pasa, quiero que sea de verdad, le dijiste."
+   },
+   {
+    "v": "fiesta;nite;X=riendo@0.36;S=riendo@0.64;sil;fx:brillo",
+    "f": "Pues sí pasa, te dijo ella. Desde hace rato."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "QUEDAN",
+    "2 min",
+    "DE DESEOS"
+   ],
+   "seed": 4
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.435,
+    "impacto"
+   ],
+   [
+    0.615,
+    "whoosh_largo"
+   ],
+   [
+    0.848,
+    "impacto"
+   ],
+   [
+    0.97,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Al día siguiente, Mateo intentó pagar en la tienda con sus monedas mágicas. Nadie se las recibió. Y en tu casa, tu mamá te preguntó: ¿pediste bien tu deseo? Le dijiste que sí. Que el mejor deseo del día fue el que no pediste. Y tú: si tuvieras veinticuatro horas de deseos, ¿cuál sería el primero? ¿Y cuál nunca dirías en voz alta? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "entrada;X=riendo@0.32;S=riendo@0.68;gente;gp",
+    "f": "Al día siguiente, Mateo intentó pagar en la tienda con sus monedas mágicas. Nadie se las recibió."
+   },
+   {
+    "v": "cocina;M=sonrisa@0.6;X=sonrisa@0.32;gp",
+    "f": "Y en tu casa, tu mamá te preguntó: ¿pediste bien tu deseo?"
+   },
+   {
+    "v": "cocina;X=sonrisa@0.5;pp",
+    "f": "Le dijiste que sí. Que el mejor deseo del día fue el que no pediste."
+   },
+   {
+    "v": "azotea;nite;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿CUÁL PEDIRÍAS?",
+    "f": "Y tú: si tuvieras veinticuatro horas de deseos, ¿cuál sería el primero? ¿Y cuál nunca dirías en voz alta? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0
+  },
+  "sfx": []
+ }
+]
