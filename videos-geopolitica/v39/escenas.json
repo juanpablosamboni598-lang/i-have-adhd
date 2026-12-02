@@ -1,0 +1,723 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Te despertaste, te miraste al espejo… y eras Sofía. Tu crush. ¿Qué? ¿Esta es mi voz? Y al otro lado de la ciudad, Sofía se despertó en tu cuerpo. Con tu celular en la mano. Ese celular tiene un chat con cuarenta mensajes sobre ella. Tienes veinticuatro horas para volver a tu cuerpo. Antes de que ella lo lea.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "cuarto;S=asustado@0.5;pm;sh;fx:cambio;kw:¡ERES ELLA!",
+    "f": "Te despertaste, te miraste al espejo… y eras Sofía. Tu crush."
+   },
+   {
+    "v": "cuarto;S=sorprendido@0.5;pp",
+    "f": "¿Qué? ¿Esta es mi voz?",
+    "dice": "S",
+    "mente": "X"
+   },
+   {
+    "v": "calle;X=picaro@0.5;pm;th:tu celular…",
+    "f": "Y al otro lado de la ciudad, Sofía se despertó en tu cuerpo. Con tu celular en la mano."
+   },
+   {
+    "v": "neutro;obj:celu;kw:40 MENSAJES",
+    "f": "Ese celular tiene un chat con cuarenta mensajes sobre ella."
+   },
+   {
+    "v": "cuarto;S=preocupado@0.5;ojos",
+    "f": "Tienes veinticuatro horas para volver a tu cuerpo. Antes de que ella lo lea."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "VUELVES EN",
+    "24 h",
+    "A TU CUERPO"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.0,
+    "impacto"
+   ],
+   [
+    0.005,
+    "whoosh_largo"
+   ],
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.603,
+    "impacto"
+   ],
+   [
+    0.763,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esto es lo que pasaría si cambiaras de cuerpo con tu crush durante veinticuatro horas. Una exposición que no sabías hacer. Un mejor amigo que habló de más. Y una frase que solo podía decir con su propia voz.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "tit",
+    "f": "Esto es lo que pasaría si cambiaras de cuerpo con tu crush durante veinticuatro horas."
+   },
+   {
+    "v": "salon;S=asustado@0.5;gente;pp;tr:flash",
+    "f": "Una exposición que no sabías hacer."
+   },
+   {
+    "v": "pasillo;X=enojado@0.5;gente;pm;tr:flash",
+    "f": "Un mejor amigo que habló de más."
+   },
+   {
+    "v": "azotea;nite;S=sonrojado@0.5;ojos;tr:flash",
+    "f": "Y una frase que solo podía decir con su propia voz."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "tension",
+   "titulo": [
+    "¿QUÉ PASARÍA SI",
+    "CAMBIARAS DE CUERPO",
+    "CON TU CRUSH?"
+   ],
+   "titLugar": "patio",
+   "titChars": [
+    [
+     "X",
+     "sorprendido",
+     0.14
+    ],
+    [
+     "S",
+     "sorprendido",
+     0.86
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.718,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El celular de Sofía sonó. En la pantalla decía: Xeno. Te estabas llamando a ti mismo. ¡Xeno! Soy yo, Sofía. Estoy en tu cuerpo. Y tu cuarto huele a medias. Perdón, perdón. Yo tampoco sé qué pasó. Regla uno: nadie se puede enterar. Regla dos: no toques mi celular. Y regla tres: tú tampoco abres el mío. Le dijiste que sí. Pero no le dijiste que en tu celular había un chat con Mateo… lleno de mensajes sobre ella. ¡Sofi, el desayuno! ¡Se te hace tarde! Era la mamá de Sofía. Bajaste las escaleras, te sentaste y respondiste con la voz de ella. Nadie notó nada. Mientras tanto, en tu casa, Sofía tendió tu cama y lavó su plato. Mijo… ¿te sientes bien? ¿Desde cuándo tiendes la cama?",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "cuarto;S=pensando@0.5;pp;th:¿me estoy llamando?",
+    "f": "El celular de Sofía sonó. En la pantalla decía: Xeno. Te estabas llamando a ti mismo."
+   },
+   {
+    "v": "cuarto;X=enojado@0.5;pp",
+    "f": "¡Xeno! Soy yo, Sofía. Estoy en tu cuerpo. Y tu cuarto huele a medias.",
+    "dice": "X",
+    "mente": "S"
+   },
+   {
+    "v": "cuarto;S=sonrojado@0.5;pp",
+    "f": "Perdón, perdón. Yo tampoco sé qué pasó.",
+    "dice": "S",
+    "mente": "X"
+   },
+   {
+    "v": "cuarto;X=decidido@0.5;pm;ui:REGLAS",
+    "f": "Regla uno: nadie se puede enterar. Regla dos: no toques mi celular. Y regla tres: tú tampoco abres el mío.",
+    "dice": "X",
+    "mente": "S"
+   },
+   {
+    "v": "cuarto;S=preocupado@0.5;ojos;th:el chat…",
+    "f": "Le dijiste que sí. Pero no le dijiste que en tu celular había un chat con Mateo… lleno de mensajes sobre ella."
+   },
+   {
+    "v": "cocina;S=sorprendido@0.5;pm",
+    "f": "¡Sofi, el desayuno! ¡Se te hace tarde!",
+    "dice": "SM",
+    "mente": "SM"
+   },
+   {
+    "v": "cocina;S=riendo@0.5;pp;kw:¡SOFI!",
+    "f": "Era la mamá de Sofía. Bajaste las escaleras, te sentaste y respondiste con la voz de ella. Nadie notó nada."
+   },
+   {
+    "v": "cocina;M=sorprendido@0.62;X=sonrisa@0.32;gp",
+    "f": "Mientras tanto, en tu casa, Sofía tendió tu cama y lavó su plato."
+   },
+   {
+    "v": "cocina;M=sorprendido@0.5;pp",
+    "f": "Mijo… ¿te sientes bien? ¿Desde cuándo tiendes la cama?",
+    "dice": "M",
+    "mente": "M"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "VUELVES EN",
+    "22 h",
+    "A TU CUERPO"
+   ],
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.309,
+    "pop"
+   ],
+   [
+    0.445,
+    "whoosh_largo"
+   ],
+   [
+    0.682,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el colegio, todo el mundo saludaba a Sofía. Y tú no te sabías ni la mitad de los nombres. Y en tu cuerpo, Sofía era amable con todos. Hasta le dio las gracias al conserje. Hermano, ¿por qué hablas tan bonito hoy? Me estás asustando. Señorita Sofía. Su exposición sobre los volcanes. Adelante. No tenías ni idea de volcanes. Toda la clase te miraba. Desde la última fila, Sofía, en tu cuerpo, te soplaba cada palabra. Magma… presión… erupción… Y tú repetías todo con su voz. Te salió perfecto. Excelente, Sofía. Como siempre. Como siempre. Ella hacía eso todos los días. Y nunca te habías dado cuenta.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "entrada;S=asustado@0.5;gente;pm",
+    "f": "En el colegio, todo el mundo saludaba a Sofía. Y tú no te sabías ni la mitad de los nombres."
+   },
+   {
+    "v": "pasillo;MT=riendo@0.66;X=sonrisa@0.34;gp",
+    "f": "Y en tu cuerpo, Sofía era amable con todos. Hasta le dio las gracias al conserje."
+   },
+   {
+    "v": "pasillo;MT=sorprendido@0.5;pp",
+    "f": "Hermano, ¿por qué hablas tan bonito hoy? Me estás asustando.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "salon;T=normal@0.66;S=asustado@0.34;gente;gp",
+    "f": "Señorita Sofía. Su exposición sobre los volcanes. Adelante.",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;S=asustado@0.5;ojos;kw:¿VOLCANES?",
+    "f": "No tenías ni idea de volcanes. Toda la clase te miraba."
+   },
+   {
+    "v": "salon;X=decidido@0.5;pp;th:yo te digo",
+    "f": "Desde la última fila, Sofía, en tu cuerpo, te soplaba cada palabra."
+   },
+   {
+    "v": "salon;X=sorprendido@0.5;pp",
+    "f": "Magma… presión… erupción…",
+    "dice": "X",
+    "mente": "S"
+   },
+   {
+    "v": "salon;S=decidido@0.5;pp",
+    "f": "Y tú repetías todo con su voz. Te salió perfecto."
+   },
+   {
+    "v": "salon;T=sonrisa@0.5;pm;ui:5.0",
+    "f": "Excelente, Sofía. Como siempre.",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;S=pensando@0.5;pp;th:¿como siempre?",
+    "f": "Como siempre. Ella hacía eso todos los días. Y nunca te habías dado cuenta."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "VUELVES EN",
+    "19 h",
+    "A TU CUERPO"
+   ],
+   "seed": 4,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.51,
+    "impacto"
+   ],
+   [
+    0.853,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Después vino educación física. Y resulta que Sofía era la capitana del equipo de voleibol. Te pasaron el balón para sacar. Tú nunca habías jugado voleibol en tu vida. ¡Con la muñeca! ¡Mira el balón, no a la gente! ¿Desde cuándo tú sabes de voleibol, hermano? Cerraste los ojos y golpeaste. Y el cuerpo de Sofía hizo el resto, como si se acordara solo. ¡Punto directo! Todo el equipo te abrazó. Y desde la banca, tu propio cuerpo te aplaudía como loco. Por un segundo se te olvidó que estaban en el cuerpo equivocado. Solo eran dos personas ganando juntas.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "gimnasio;S=asustado@0.5;gente;pm;kw:¡CAPITANA!",
+    "f": "Después vino educación física. Y resulta que Sofía era la capitana del equipo de voleibol."
+   },
+   {
+    "v": "gimnasio;S=asustado@0.5;pp;th:¿cómo se saca?",
+    "f": "Te pasaron el balón para sacar. Tú nunca habías jugado voleibol en tu vida."
+   },
+   {
+    "v": "gimnasio;X=decidido@0.5;pm",
+    "f": "¡Con la muñeca! ¡Mira el balón, no a la gente!",
+    "dice": "X",
+    "mente": "S"
+   },
+   {
+    "v": "gimnasio;MT=sorprendido@0.5;pp",
+    "f": "¿Desde cuándo tú sabes de voleibol, hermano?",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "gimnasio;S=decidido@0.5;ojos;sh",
+    "f": "Cerraste los ojos y golpeaste. Y el cuerpo de Sofía hizo el resto, como si se acordara solo."
+   },
+   {
+    "v": "gimnasio;S=riendo@0.5;gente;pp;fx:confeti;kw:¡PUNTO!",
+    "f": "¡Punto directo! Todo el equipo te abrazó. Y desde la banca, tu propio cuerpo te aplaudía como loco."
+   },
+   {
+    "v": "gimnasio;X=riendo@0.5;pp",
+    "f": "Por un segundo se te olvidó que estaban en el cuerpo equivocado. Solo eran dos personas ganando juntas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "VUELVES EN",
+    "18 h",
+    "A TU CUERPO"
+   ],
+   "seed": 3,
+   "mus": "fiesta"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.47,
+    "impacto"
+   ],
+   [
+    0.65,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el recreo, el celular de Sofía vibró sin parar. Mensajes, tareas, favores. Todo el mundo le pedía algo. Y en su cabeza había una vocecita que ahora también era tuya: ¿y si dije algo raro? ¿Y si todos lo notaron? Esa vocecita no se callaba nunca. Ser popular, desde adentro, era agotador. Y eso tiene nombre. En el año dos mil, unos psicólogos pusieron a estudiantes a entrar a un salón con una camiseta vergonzosa. Ellos creían que cerca de la mitad del salón la iba a notar. En realidad, la notó más o menos uno de cada cuatro. Se llama efecto foco. Creemos que todos nos miran. Casi nadie lo nota. Así que hiciste algo que Sofía nunca hacía: dijiste que no. A todos los favores. Y no pasó nada. Nadie se enojó. Por primera vez en todo el día, el cuerpo de Sofía se sintió ligero.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;S=preocupado@0.5;gente;pm;obj:celu",
+    "f": "En el recreo, el celular de Sofía vibró sin parar. Mensajes, tareas, favores. Todo el mundo le pedía algo."
+   },
+   {
+    "v": "comedor;S=pensando@0.5;pp;th:¿y si se burlan?",
+    "f": "Y en su cabeza había una vocecita que ahora también era tuya: ¿y si dije algo raro? ¿Y si todos lo notaron?"
+   },
+   {
+    "v": "comedor;S=triste@0.5;pp",
+    "f": "Esa vocecita no se callaba nunca. Ser popular, desde adentro, era agotador."
+   },
+   {
+    "v": "neutro;nota:Efecto foco|Gilovich, Medvec y Savitsky, 2000|Creemos que todos nos miran.|Casi nadie lo nota.",
+    "f": "Y eso tiene nombre. En el año dos mil, unos psicólogos pusieron a estudiantes a entrar a un salón con una camiseta vergonzosa."
+   },
+   {
+    "v": "neutro;S=sorprendido@0.5;pp",
+    "f": "Ellos creían que cerca de la mitad del salón la iba a notar. En realidad, la notó más o menos uno de cada cuatro."
+   },
+   {
+    "v": "comedor;S=sonrisa@0.5;pp;th:nadie lo notó",
+    "f": "Se llama efecto foco. Creemos que todos nos miran. Casi nadie lo nota."
+   },
+   {
+    "v": "comedor;S=decidido@0.5;pm",
+    "f": "Así que hiciste algo que Sofía nunca hacía: dijiste que no. A todos los favores."
+   },
+   {
+    "v": "comedor;S=riendo@0.5;pp;fx:brillo",
+    "f": "Y no pasó nada. Nadie se enojó. Por primera vez en todo el día, el cuerpo de Sofía se sintió ligero."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "VUELVES EN",
+    "17 h",
+    "A TU CUERPO"
+   ],
+   "seed": 1,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.376,
+    "pop"
+   ],
+   [
+    0.879,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Pero en el otro pasillo, Mateo acorraló a tu cuerpo. Con Sofía adentro. Bueno, ¿y qué? ¿Hoy sí le vas a decir a Sofía lo que me escribiste anoche? ¿Qué te escribí anoche? Mira, aquí está. Cuarenta mensajes, hermano. Cuarenta. Y Sofía lo leyó todo. Con tus ojos. Desde ese momento, ella dejó de hablarte. Le escribiste diez veces. No contestó ninguna. Toda la tarde, tu propio cuerpo te evitó por el colegio. Y en la mano tenías su celular. Desbloqueado. Con todos sus chats. Podías leer lo que ella pensaba de ti. Bastaba con un toque. Y no lo hiciste.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;MT=picaro@0.66;X=normal@0.34;gp",
+    "f": "Pero en el otro pasillo, Mateo acorraló a tu cuerpo. Con Sofía adentro."
+   },
+   {
+    "v": "pasillo;MT=picaro@0.5;pp",
+    "f": "Bueno, ¿y qué? ¿Hoy sí le vas a decir a Sofía lo que me escribiste anoche?",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;X=sorprendido@0.5;pp",
+    "f": "¿Qué te escribí anoche?",
+    "dice": "X",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;MT=riendo@0.5;pp;obj:celu",
+    "f": "Mira, aquí está. Cuarenta mensajes, hermano. Cuarenta.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.5;ojos;kw:LO LEYÓ",
+    "f": "Y Sofía lo leyó todo. Con tus ojos."
+   },
+   {
+    "v": "pasillo;S=asustado@0.5;sil;sh",
+    "f": "Desde ese momento, ella dejó de hablarte."
+   },
+   {
+    "v": "patio;S=triste@0.5;pm;th:no contesta",
+    "f": "Le escribiste diez veces. No contestó ninguna."
+   },
+   {
+    "v": "patio;S=triste@0.5;pp",
+    "f": "Toda la tarde, tu propio cuerpo te evitó por el colegio."
+   },
+   {
+    "v": "biblio;S=pensando@0.5;pp;obj:celu",
+    "f": "Y en la mano tenías su celular. Desbloqueado. Con todos sus chats."
+   },
+   {
+    "v": "biblio;S=decidido@0.5;ojos;kw:NO LO ABRISTE",
+    "f": "Podías leer lo que ella pensaba de ti. Bastaba con un toque. Y no lo hiciste."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "VUELVES EN",
+    "9 h",
+    "A TU CUERPO"
+   ],
+   "seed": 2,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.347,
+    "pop"
+   ],
+   [
+    0.406,
+    "impacto"
+   ],
+   [
+    0.485,
+    "impacto"
+   ],
+   [
+    0.743,
+    "pop"
+   ],
+   [
+    0.852,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esa noche cenaste en la casa de Sofía. Su mamá te miraba raro. Sofi, hoy te noto distinta. Más tranquila. Ni siquiera has mirado el celular. Es que hoy aprendí a decir que no. ¿Y ya hablaste con el niño de la gorra? Ese que te hace reír tanto. El niño de la gorra. Tú eras el único del salón que usaba gorra. Faltaban veinte minutos para la medianoche. Saliste corriendo.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "cocina;nite;S=pensando@0.5;pm",
+    "f": "Esa noche cenaste en la casa de Sofía. Su mamá te miraba raro."
+   },
+   {
+    "v": "cocina;nite;S=sorprendido@0.5;pp",
+    "f": "Sofi, hoy te noto distinta. Más tranquila. Ni siquiera has mirado el celular.",
+    "dice": "SM",
+    "mente": "SM"
+   },
+   {
+    "v": "cocina;nite;S=sonrisa@0.5;pp",
+    "f": "Es que hoy aprendí a decir que no.",
+    "dice": "S",
+    "mente": "X"
+   },
+   {
+    "v": "cocina;nite;S=sorprendido@0.5;ojos",
+    "f": "¿Y ya hablaste con el niño de la gorra? Ese que te hace reír tanto.",
+    "dice": "SM",
+    "mente": "SM"
+   },
+   {
+    "v": "cocina;nite;S=sonrojado@0.5;ojos;kw:¿LA GORRA?",
+    "f": "El niño de la gorra. Tú eras el único del salón que usaba gorra."
+   },
+   {
+    "v": "calle;nite;S=decidido@0.5;pm;th:¡faltan 20 min!",
+    "f": "Faltaban veinte minutos para la medianoche. Saliste corriendo."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "VUELVES EN",
+    "20 min",
+    "A TU CUERPO"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.479,
+    "whoosh_largo"
+   ],
+   [
+    0.7,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "A las once y cincuenta de la noche, la encontraste en la azotea del colegio. Tu cuerpo, sentado, mirando la ciudad. Leí el chat. Mateo me lo mostró. Ya sé. Perdón. No era así como quería que lo supieras. ¿Y tú abriste el mío? No. Eran tus cosas. Sofía sonrió. Con tu cara. Fue rarísimo. Pues si lo hubieras abierto, habrías visto un chat con mi mejor amiga. Lleva cuarenta y tres mensajes. Sobre ti. Cuarenta y tres. Tres más que tú. Y en ese momento sonaron las doce. Un mareo. Un destello. Y volviste a tu cuerpo. Ella se tocó la cara, la suya, y respiró hondo. Quería decírtelo con mi voz. Tú también me gustas. Y esta vez, la voz que te contestó era la tuya. Desde séptimo.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "azotea;nite;X=triste@0.66;S=preocupado@0.34;gp",
+    "f": "A las once y cincuenta de la noche, la encontraste en la azotea del colegio. Tu cuerpo, sentado, mirando la ciudad."
+   },
+   {
+    "v": "azotea;nite;X=triste@0.5;pp",
+    "f": "Leí el chat. Mateo me lo mostró.",
+    "dice": "X",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;S=sonrojado@0.5;pp",
+    "f": "Ya sé. Perdón. No era así como quería que lo supieras.",
+    "dice": "S",
+    "mente": "X"
+   },
+   {
+    "v": "azotea;nite;X=pensando@0.5;pp",
+    "f": "¿Y tú abriste el mío?",
+    "dice": "X",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;S=decidido@0.5;pp",
+    "f": "No. Eran tus cosas.",
+    "dice": "S",
+    "mente": "X"
+   },
+   {
+    "v": "azotea;nite;X=sonrisa@0.5;pp;th:lo sabía",
+    "f": "Sofía sonrió. Con tu cara. Fue rarísimo."
+   },
+   {
+    "v": "azotea;nite;X=sonrojado@0.5;ojos",
+    "f": "Pues si lo hubieras abierto, habrías visto un chat con mi mejor amiga. Lleva cuarenta y tres mensajes. Sobre ti.",
+    "dice": "X",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;S=sorprendido@0.5;ojos;kw:43",
+    "f": "Cuarenta y tres. Tres más que tú."
+   },
+   {
+    "v": "azotea;nite;X=sonrisa@0.36;S=sonrisa@0.64;sil;fx:cambio",
+    "f": "Y en ese momento sonaron las doce. Un mareo. Un destello. Y volviste a tu cuerpo."
+   },
+   {
+    "v": "azotea;nite;S=sonrojado@0.5;pp",
+    "f": "Ella se tocó la cara, la suya, y respiró hondo."
+   },
+   {
+    "v": "azotea;nite;S=sonrisa@0.5;ojos",
+    "f": "Quería decírtelo con mi voz. Tú también me gustas.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;X=riendo@0.36;S=riendo@0.64;ots0;fx:confeti",
+    "f": "Y esta vez, la voz que te contestó era la tuya."
+   },
+   {
+    "v": "azotea;nite;X=sonrojado@0.5;pp",
+    "f": "Desde séptimo.",
+    "dice": "X",
+    "mente": "X"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "VUELVES EN",
+    "0 min",
+    "A TU CUERPO"
+   ],
+   "seed": 4,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.423,
+    "whoosh_largo"
+   ],
+   [
+    0.587,
+    "impacto"
+   ],
+   [
+    0.636,
+    "whoosh_largo"
+   ],
+   [
+    0.651,
+    "brillo"
+   ],
+   [
+    0.831,
+    "whoosh_largo"
+   ],
+   [
+    0.92,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Al día siguiente, Mateo los vio llegar juntos. Y por primera vez en su vida, se quedó sin palabras. Mijo, ya no tendiste la cama. Todo había vuelto a la normalidad. Bueno, casi todo. Y tú: si cambiaras de cuerpo con alguien por un día, ¿con quién sería? ¿Y qué es lo primero que harías? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;MT=sorprendido@0.6;X=sonrisa@0.32;gp",
+    "f": "Al día siguiente, Mateo los vio llegar juntos. Y por primera vez en su vida, se quedó sin palabras."
+   },
+   {
+    "v": "cocina;M=sonrisa@0.6;X=sonrisa@0.32;gp",
+    "f": "Mijo, ya no tendiste la cama.",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cocina;X=riendo@0.5;pp",
+    "f": "Todo había vuelto a la normalidad. Bueno, casi todo."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿CON QUIÉN?",
+    "f": "Y tú: si cambiaras de cuerpo con alguien por un día, ¿con quién sería? ¿Y qué es lo primero que harías? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.587,
+    "pop"
+   ]
+  ]
+ }
+]
