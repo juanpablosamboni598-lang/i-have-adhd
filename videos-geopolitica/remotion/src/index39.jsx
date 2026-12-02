@@ -807,9 +807,22 @@ const Thumb10 = () => { const L = lookOf('patio'); return <AbsoluteFill style={{
   <Lbl x={1170} y={330} txt="TÚ" c="#FFD23F" sz={130} rot={-6} />
   <text x="960" y="1020" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="150" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">SE CUMPLE TODO</text>
   <Vignette o={0.5} /></svg></AbsoluteFill>; };
+const Thumb11 = () => { const L = lookOf('cuarto'); return <AbsoluteFill style={{ background: '#0A0618' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ filter: 'saturate(1.25) contrast(1.14)' }}>
+  <BlurG s={10}>{SETS.cuarto(1).bg}</BlurG><rect width={W} height={H} fill="#12061E" opacity="0.5" />
+  <Glow x={560} y={520} r={760} c="#FF4FB8" o={0.5} /><Glow x={1480} y={560} r={620} c="#38E8FF" o={0.4} />
+  <g transform="translate(1010 470)" opacity="0.95">
+    <path d="M-120 -60 A 150 150 0 0 1 120 -60" fill="none" stroke="#38E8FF" strokeWidth="26" strokeLinecap="round" /><path d="M95 -105 L128 -52 L68 -40" fill="none" stroke="#38E8FF" strokeWidth="22" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M120 60 A 150 150 0 0 1 -120 60" fill="none" stroke="#FF4FB8" strokeWidth="26" strokeLinecap="round" /><path d="M-95 105 L-128 52 L-68 40" fill="none" stroke="#FF4FB8" strokeWidth="22" strokeLinecap="round" strokeLinejoin="round" /></g>
+  <Lit L={{ ...L, key: '#C8F4FF', d: 1 }} s={1.5}><Char k="X" exp="picaro" x={1500} y={640} s={1.5} t={0.3} /></Lit>
+  <Lit L={{ ...L, key: '#FFC8E8', d: -1 }} s={2.5}><g style={{ filter: 'drop-shadow(0 0 8px #FF7AC8) drop-shadow(0 0 34px #FF4FB8)' }}><Char k="S" exp="asustado" x={560} y={640} s={2.5} t={0.1} /></g></Lit>
+  <Arrow d="M1080 250 C980 250 930 280 880 330" c="#fff" /><path d="M870 280 L872 342 L930 322" fill="none" stroke="#fff" strokeWidth="14" strokeLinecap="round" strokeLinejoin="round" />
+  <Lbl x={1170} y={280} txt="TÚ" c="#FFD23F" sz={130} rot={-6} />
+  <text x="960" y="1020" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="160" fill="#FFD23F" stroke={OUT} strokeWidth="26" paintOrder="stroke">ERES ELLA</text>
+  <Vignette o={0.5} /></svg></AbsoluteFill>; };
 const Sheet = ({ at }) => { const f = useCurrentFrame(); return <Scene i={f % D.length} at={at} />; };
 registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V39-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
+  <Composition id="THUMB11" component={Thumb11} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB10" component={Thumb10} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB9" component={Thumb9} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB7" component={Thumb7} durationInFrames={1} fps={30} width={W} height={H} />
