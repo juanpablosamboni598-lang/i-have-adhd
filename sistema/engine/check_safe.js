@@ -6,7 +6,7 @@ const SAFE = { x0: 0.08, x1: 0.84, y0: 0.12, y1: 0.76 };
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   await p.goto('file://' + path.join(__dirname, v.player), { waitUntil: 'networkidle' });
   await p.evaluate(x => window.setup(x), v); await p.evaluate(() => document.fonts.ready);
-  const bounds = v.scenes.flatMap(s => [s.start, s.end]); const bad = [];
+  const bounds = v.scenes.flatMap(s => [s.start, s.end]).filter(x => x > 0.01); const bad = [];
   for (let t = 0; t < v.duration; t += 0.2) {
     if (bounds.some(x => Math.abs(t - x) < 0.36)) continue;
     await p.evaluate(tt => window.renderAt(tt), t);
