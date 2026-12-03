@@ -1,0 +1,635 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "El billete de lotería que te regaló tu abuela acaba de ganar. Dos mil millones de pesos. ¿Dos mil… millones? ¿Con eme? Y esa misma mañana, Sofía, tu crush, dijo delante de todo el salón: A mí no me importa la plata. Me gustan los que son sencillos. Así que tomaste una decisión: nadie se iba a enterar. Ni siquiera ella. Por lo menos durante siete días.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "cuarto;X=sorprendido@0.5;pm;sh;fx:monedas;kw:¡2.000 MILLONES!",
+    "f": "El billete de lotería que te regaló tu abuela acaba de ganar. Dos mil millones de pesos."
+   },
+   {
+    "v": "cuarto;X=asustado@0.5;pp",
+    "f": "¿Dos mil… millones? ¿Con eme?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "salon;S=sonrisa@0.5;pm;th:¿y si se entera?",
+    "f": "Y esa misma mañana, Sofía, tu crush, dijo delante de todo el salón:"
+   },
+   {
+    "v": "salon;S=sonrisa@0.5;pp",
+    "f": "A mí no me importa la plata. Me gustan los que son sencillos.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "cuarto;X=decidido@0.5;ojos;kw:NADIE PUEDE SABERLO",
+    "f": "Así que tomaste una decisión: nadie se iba a enterar. Ni siquiera ella. Por lo menos durante siete días."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE MILLONARIO"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.0,
+    "impacto"
+   ],
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.726,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esto es lo que pasaría si ganaras la lotería y tu crush no lo supiera. Un mejor amigo que no sabe guardar secretos. Cuarenta amigos nuevos que salieron de la nada. Y una pregunta que ninguna plata podía contestar.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "tit",
+    "f": "Esto es lo que pasaría si ganaras la lotería y tu crush no lo supiera."
+   },
+   {
+    "v": "comedor;MT=riendo@0.5;gente;pp;tr:flash",
+    "f": "Un mejor amigo que no sabe guardar secretos."
+   },
+   {
+    "v": "patio;X=preocupado@0.5;gente;pm;tr:flash",
+    "f": "Cuarenta amigos nuevos que salieron de la nada."
+   },
+   {
+    "v": "azotea;nite;S=sonrojado@0.5;ojos;tr:flash",
+    "f": "Y una pregunta que ninguna plata podía contestar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "tension",
+   "titulo": [
+    "¿QUÉ PASARÍA SI",
+    "GANARAS LA LOTERÍA",
+    "Y TU CRUSH NO LO SUPIERA?"
+   ],
+   "titLugar": "patio",
+   "titChars": [
+    [
+     "X",
+     "sorprendido",
+     0.14
+    ],
+    [
+     "S",
+     "sonrisa",
+     0.86
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.795,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Tu mamá revisó el billete cinco veces. Después se sentó en el piso de la cocina. Mijo… vamos a cobrarlo yo. Y tú no le dices a nadie. A nadie. Hicieron tres reglas. Uno: nada de carros nuevos. Dos: nada de ropa cara en el colegio. Y tres: nadie se entera. Duraste exactamente un día. Mateo te vio sonriendo solo en el pasillo. Hermano, esa sonrisa es de plata. ¿Qué pasó? Si te cuento, me juras que no le dices a nadie. Se lo dijiste al oído. Mateo se cayó sentado. Tranquilo. Yo soy una tumba. Una tumba millonaria.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "cocina;M=sorprendido@0.62;X=sonrisa@0.32;gp",
+    "f": "Tu mamá revisó el billete cinco veces. Después se sentó en el piso de la cocina."
+   },
+   {
+    "v": "cocina;M=llorando@0.5;pp",
+    "f": "Mijo… vamos a cobrarlo yo. Y tú no le dices a nadie. A nadie.",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cocina;X=decidido@0.5;pp;ui:REGLAS",
+    "f": "Hicieron tres reglas. Uno: nada de carros nuevos. Dos: nada de ropa cara en el colegio. Y tres: nadie se entera."
+   },
+   {
+    "v": "pasillo;MT=picaro@0.66;X=normal@0.34;gp",
+    "f": "Duraste exactamente un día. Mateo te vio sonriendo solo en el pasillo."
+   },
+   {
+    "v": "pasillo;MT=sorprendido@0.5;pp",
+    "f": "Hermano, esa sonrisa es de plata. ¿Qué pasó?",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;X=preocupado@0.5;pp",
+    "f": "Si te cuento, me juras que no le dices a nadie.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;MT=sorprendido@0.5;ojos;sh;kw:¡¿QUÉ?!",
+    "f": "Se lo dijiste al oído. Mateo se cayó sentado."
+   },
+   {
+    "v": "pasillo;MT=riendo@0.5;pp",
+    "f": "Tranquilo. Yo soy una tumba. Una tumba millonaria.",
+    "dice": "MT",
+    "mente": "MT"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "2",
+    "DE MILLONARIO"
+   ],
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.323,
+    "pop"
+   ],
+   [
+    0.838,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El problema es que tener plata y no usarla es muy difícil. El miércoles, todo el colegio almorzó pizza gratis. Una donación anónima, dijo el rector. ¡Una donación anónima! ¡Qué misterio tan grande! Mateo lo dijo mirándote a ti. Guiñando el ojo. Tres veces. Y Sofía lo notó. Sofía lo notaba todo. Qué raro. Mateo nunca ha guardado un secreto en su vida. Te dio un ataque de tos que duró toda la clase.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;X=picaro@0.5;gente;pm",
+    "f": "El problema es que tener plata y no usarla es muy difícil."
+   },
+   {
+    "v": "comedor;X=picaro@0.5;gente;pp;fx:confeti;kw:PIZZA GRATIS",
+    "f": "El miércoles, todo el colegio almorzó pizza gratis. Una donación anónima, dijo el rector."
+   },
+   {
+    "v": "comedor;MT=riendo@0.5;pp",
+    "f": "¡Una donación anónima! ¡Qué misterio tan grande!",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;X=enojado@0.5;pp",
+    "f": "Mateo lo dijo mirándote a ti. Guiñando el ojo. Tres veces."
+   },
+   {
+    "v": "salon;S=pensando@0.5;pm;th:¿anónima?",
+    "f": "Y Sofía lo notó. Sofía lo notaba todo."
+   },
+   {
+    "v": "salon;S=pensando@0.5;pp",
+    "f": "Qué raro. Mateo nunca ha guardado un secreto en su vida.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;X=sonrojado@0.5;ojos",
+    "f": "Te dio un ataque de tos que duró toda la clase."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "3",
+    "DE MILLONARIO"
+   ],
+   "seed": 4,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.172,
+    "impacto"
+   ],
+   [
+    0.851,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Al final de la clase, Sofía se sentó a tu lado. Por primera vez en todo el año. Oye, ¿me prestas para el bus? Se me quedó la billetera. Tenías dos mil millones de pesos en el banco. Y en el bolsillo, tres mil pesos en monedas. Le diste las monedas. Exactas. Ni un peso más. Gracias. Mañana te las devuelvo. Y al otro día te las devolvió. En una bolsita. Con un dulce de café adentro, el que tú siempre compras. Nunca le habías dicho cuál era tu dulce favorito.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;S=picaro@0.64;X=sorprendido@0.32;gp",
+    "f": "Al final de la clase, Sofía se sentó a tu lado. Por primera vez en todo el año."
+   },
+   {
+    "v": "salon;S=picaro@0.5;pp",
+    "f": "Oye, ¿me prestas para el bus? Se me quedó la billetera.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;X=preocupado@0.5;pp;th:¿es una prueba?",
+    "f": "Tenías dos mil millones de pesos en el banco. Y en el bolsillo, tres mil pesos en monedas."
+   },
+   {
+    "v": "salon;X=decidido@0.5;pp;obj:celu",
+    "f": "Le diste las monedas. Exactas. Ni un peso más."
+   },
+   {
+    "v": "salon;S=sonrisa@0.5;ojos",
+    "f": "Gracias. Mañana te las devuelvo.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pm",
+    "f": "Y al otro día te las devolvió. En una bolsita. Con un dulce de café adentro, el que tú siempre compras."
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.5;pp;kw:¿CÓMO SABE?",
+    "f": "Nunca le habías dicho cuál era tu dulce favorito."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "3",
+    "DE MILLONARIO"
+   ],
+   "seed": 2,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.536,
+    "pop"
+   ],
+   [
+    0.615,
+    "whoosh_largo"
+   ],
+   [
+    0.911,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El jueves, el rumor ya estaba en todo el colegio. Y pasó algo rarísimo: tenías cuarenta amigos nuevos. Gente que nunca te había saludado te invitaba a fiestas. Te pedían prestado. Se reían de todos tus chistes. Hasta de los malos. Y por primera vez te preguntaste: ¿esto es por mí… o por la plata? Hay un estudio famoso sobre eso. En mil novecientos setenta y ocho, unos psicólogos entrevistaron a ganadores de la lotería en Illinois. Un tiempo después del premio, no eran más felices que la gente que no había ganado nada. Y algo más: disfrutaban menos las cosas pequeñas. Un chiste, un desayuno, una conversación. Y tú lo sentiste. Todo el mundo te hablaba. Y nunca te habías sentido tan solo. La única que no se te acercó en toda la semana fue Sofía.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;X=sorprendido@0.5;gente;pm;kw:+40 AMIGOS",
+    "f": "El jueves, el rumor ya estaba en todo el colegio. Y pasó algo rarísimo: tenías cuarenta amigos nuevos."
+   },
+   {
+    "v": "patio;X=preocupado@0.5;gente;pp",
+    "f": "Gente que nunca te había saludado te invitaba a fiestas. Te pedían prestado. Se reían de todos tus chistes. Hasta de los malos."
+   },
+   {
+    "v": "patio;X=triste@0.5;pp;th:¿me quieren a mí?",
+    "f": "Y por primera vez te preguntaste: ¿esto es por mí… o por la plata?"
+   },
+   {
+    "v": "neutro;nota:Ganadores de lotería|Brickman y otros, 1978|No eran más felices|que los demás.",
+    "f": "Hay un estudio famoso sobre eso. En mil novecientos setenta y ocho, unos psicólogos entrevistaron a ganadores de la lotería en Illinois."
+   },
+   {
+    "v": "neutro;X=sorprendido@0.5;pp",
+    "f": "Un tiempo después del premio, no eran más felices que la gente que no había ganado nada."
+   },
+   {
+    "v": "neutro;X=pensando@0.5;pp;th:hmm",
+    "f": "Y algo más: disfrutaban menos las cosas pequeñas. Un chiste, un desayuno, una conversación."
+   },
+   {
+    "v": "patio;X=triste@0.5;pm",
+    "f": "Y tú lo sentiste. Todo el mundo te hablaba. Y nunca te habías sentido tan solo."
+   },
+   {
+    "v": "patio;S=normal@0.5;pp",
+    "f": "La única que no se te acercó en toda la semana fue Sofía."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "4",
+    "DE MILLONARIO"
+   ],
+   "seed": 1,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.421,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El viernes, Sofía no fue al colegio. Mateo, por una vez, trajo una noticia que no era tuya. La panadería de la mamá de Sofía va a cerrar. Deben tres meses de arriendo. Doce millones de pesos. Para ti era menos del uno por ciento del premio. Pero si pagabas, ella iba a saber que era verdad. Que eras el millonario del rumor. Y nunca ibas a saber si le gustabas tú. Lo pensaste toda la noche. ¿Estás seguro, mijo? Puede que nunca sepa que fuiste tú. Mejor. Así no le debe nada a nadie. El lunes, la panadería amaneció abierta. Con un sobre debajo de la puerta que decía: pagado.",
+  "amb": "calle",
+  "planos": [
+   {
+    "v": "calle;S=triste@0.5;pm",
+    "f": "El viernes, Sofía no fue al colegio. Mateo, por una vez, trajo una noticia que no era tuya."
+   },
+   {
+    "v": "pasillo;MT=preocupado@0.5;pp",
+    "f": "La panadería de la mamá de Sofía va a cerrar. Deben tres meses de arriendo.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "calle;X=pensando@0.5;pp;kw:12 MILLONES",
+    "f": "Doce millones de pesos. Para ti era menos del uno por ciento del premio."
+   },
+   {
+    "v": "calle;X=preocupado@0.5;ojos;th:si pago, se entera",
+    "f": "Pero si pagabas, ella iba a saber que era verdad. Que eras el millonario del rumor. Y nunca ibas a saber si le gustabas tú."
+   },
+   {
+    "v": "calle;X=decidido@0.5;sil;sh",
+    "f": "Lo pensaste toda la noche."
+   },
+   {
+    "v": "cocina;M=sonrisa@0.6;X=decidido@0.32;gp",
+    "f": "¿Estás seguro, mijo? Puede que nunca sepa que fuiste tú.",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cocina;X=decidido@0.5;pp",
+    "f": "Mejor. Así no le debe nada a nadie.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "calle;S=sorprendido@0.5;pm;fx:brillo;kw:PAGADO",
+    "f": "El lunes, la panadería amaneció abierta. Con un sobre debajo de la puerta que decía: pagado."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "6",
+    "DE MILLONARIO"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.307,
+    "impacto"
+   ],
+   [
+    0.423,
+    "whoosh_largo"
+   ],
+   [
+    0.659,
+    "impacto"
+   ],
+   [
+    0.866,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esa noche llamaste a tu abuela. La del billete. Abuela, todo el mundo me quiere por la plata. Ya no sé quién es de verdad. Tu abuela se rio. Tu mamá tenía el altavoz puesto y también se rio. Ella te dijo: es fácil, mijo. Los de verdad son los que estaban antes del billete. Antes del billete. Mateo estaba. Tu mamá estaba. Y Sofía… Sofía no estaba. ¿O sí?",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "cocina;nite;X=triste@0.5;pm",
+    "f": "Esa noche llamaste a tu abuela. La del billete."
+   },
+   {
+    "v": "cocina;nite;X=triste@0.5;pp",
+    "f": "Abuela, todo el mundo me quiere por la plata. Ya no sé quién es de verdad.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "cocina;nite;M=sonrisa@0.5;pp",
+    "f": "Tu abuela se rio. Tu mamá tenía el altavoz puesto y también se rio."
+   },
+   {
+    "v": "cocina;nite;X=pensando@0.5;pp;th:¿fácil?",
+    "f": "Ella te dijo: es fácil, mijo. Los de verdad son los que estaban antes del billete."
+   },
+   {
+    "v": "cocina;nite;X=decidido@0.5;ojos;kw:ANTES DEL BILLETE",
+    "f": "Antes del billete. Mateo estaba. Tu mamá estaba. Y Sofía… Sofía no estaba. ¿O sí?"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "7",
+    "DE MILLONARIO"
+   ],
+   "seed": 3,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.796,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El último día, Sofía te pidió que subieras a la azotea del colegio. Tenía una bolsa de papel en la mano. Pan de la panadería. Recién hecho. Mi mamá dice que es para el del sobre. ¿Y por qué me lo das a mí? Porque el sobre tenía tu letra. Esa ge rara que haces. La conozco desde séptimo. Lo sabía. Lo supo todo el tiempo. Entonces ya nunca voy a saber si te gusto yo… o la plata. Sofía sacó su celular. Te mostró una foto. Era de hace un año: tú, en la cafetería, compartiendo tu almuerzo con ella. Cuando no tenías ni para el bus. Esa foto la tengo guardada desde antes de tu lotería. Ahí ya me gustabas. Y por primera vez en toda la semana, te sentiste rico de verdad.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "azotea;nite;S=sonrisa@0.64;X=preocupado@0.32;gp",
+    "f": "El último día, Sofía te pidió que subieras a la azotea del colegio. Tenía una bolsa de papel en la mano."
+   },
+   {
+    "v": "azotea;nite;S=sonrisa@0.5;pp",
+    "f": "Pan de la panadería. Recién hecho. Mi mamá dice que es para el del sobre.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;X=sonrojado@0.5;pp",
+    "f": "¿Y por qué me lo das a mí?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "azotea;nite;S=picaro@0.5;pp",
+    "f": "Porque el sobre tenía tu letra. Esa ge rara que haces. La conozco desde séptimo.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;X=sorprendido@0.5;ojos;kw:¡LO SABÍA!",
+    "f": "Lo sabía. Lo supo todo el tiempo."
+   },
+   {
+    "v": "azotea;nite;X=triste@0.5;pp",
+    "f": "Entonces ya nunca voy a saber si te gusto yo… o la plata.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "azotea;nite;S=sonrisa@0.5;pp;obj:celu",
+    "f": "Sofía sacó su celular. Te mostró una foto. Era de hace un año: tú, en la cafetería, compartiendo tu almuerzo con ella. Cuando no tenías ni para el bus."
+   },
+   {
+    "v": "azotea;nite;S=sonrojado@0.5;ojos",
+    "f": "Esa foto la tengo guardada desde antes de tu lotería. Ahí ya me gustabas.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;X=riendo@0.36;S=riendo@0.64;ots0;fx:confeti",
+    "f": "Y por primera vez en toda la semana, te sentiste rico de verdad."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "7",
+    "DE MILLONARIO"
+   ],
+   "seed": 4,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.447,
+    "impacto"
+   ],
+   [
+    0.605,
+    "pop"
+   ],
+   [
+    0.8,
+    "whoosh_largo"
+   ],
+   [
+    0.924,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Al otro día, Mateo los vio compartiendo el mismo pan en el recreo. ¿Dos mil millones y comparten un pan? Ustedes están locos. Puede ser. Pero era el mejor pan del mundo. Y tú: si ganaras la lotería mañana, ¿se lo contarías a tu crush? ¿O lo esconderías como Xeno? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;MT=sorprendido@0.6;X=sonrisa@0.32;gp",
+    "f": "Al otro día, Mateo los vio compartiendo el mismo pan en el recreo."
+   },
+   {
+    "v": "comedor;MT=riendo@0.5;pp",
+    "f": "¿Dos mil millones y comparten un pan? Ustedes están locos.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;X=riendo@0.5;pp",
+    "f": "Puede ser. Pero era el mejor pan del mundo."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿LE CONTARÍAS?",
+    "f": "Y tú: si ganaras la lotería mañana, ¿se lo contarías a tu crush? ¿O lo esconderías como Xeno? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.602,
+    "pop"
+   ]
+  ]
+ }
+]
