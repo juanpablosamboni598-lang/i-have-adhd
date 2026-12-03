@@ -25,6 +25,7 @@ const silent = tmp + '_silent.mp4';
 
   for (let f = 0; f < total; f++) {
     await page.evaluate(t => window.renderAt(t), f / fps);
+    await page.evaluate(() => window.waitVideos ? window.waitVideos() : null);
     const buf = await page.screenshot({ type: 'jpeg', quality: 92 });
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
     if (f % 150 === 0) console.log(`frame ${f}/${total}`);
