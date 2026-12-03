@@ -860,7 +860,7 @@ const SubsV = ({ sc, t, pl }) => {
   return <div style={{ position: 'absolute', top: 1330, width: '100%', textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 84, lineHeight: 1.1, color: '#fff', textShadow: '0 0 10px #000, 0 6px 0 #1A1424, 0 -3px 0 #1A1424, 5px 0 0 #1A1424, -5px 0 0 #1A1424', padding: '0 70px', boxSizing: 'border-box' }}>
     {hab && <div style={{ display: 'inline-block', fontSize: 40, letterSpacing: 3, color: '#120A1E', background: hc, borderRadius: 16, padding: '6px 24px', marginBottom: 14, textShadow: 'none', boxShadow: '0 5px 0 #120A1E' }}>{hab[0]}</div>}
     {hab && <br />}
-    {chunk.map((w, j) => <span key={j} style={{ color: g + j === cur ? hc : '#fff', marginRight: 22, display: 'inline-block', transform: g + j === cur ? 'scale(1.08)' : 'none' }}>{w}</span>)}</div>;
+    {chunk.map((w, j) => <span key={j} style={{ color: g + j === cur ? hc : '#fff', margin: '0 13px', display: 'inline-block' }}>{w}</span>)}</div>;
 };
 const SceneV = ({ i, at }) => {
   const f0 = useCurrentFrame(); const sc = D[i];
