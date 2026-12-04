@@ -204,3 +204,8 @@ dejando 5–6 h desde la publicación anterior (YouTube + Facebook a la vez). Re
 - **Estilo:** seguir con nuestros personajes; copiar técnicas (actuación facial, cortes rápidos, gestos en palabras clave), no la apariencia de otro canal.
 - **Fondos (PENDIENTE desde v41):** más detalle y elementos que vayan con la escena (objetos, ambiente), profundidad (capas adelante y atrás), texturas e iluminación; vida con movimientos sutiles (luces, partículas, humo, sombras, objetos que se mueven poco); más ricos pero sin distraer: personajes y lo importante siguen centrados.
 - Nota técnica: Qwen a veces no se detiene en una frase; multivoz limita la duración (max_new_tokens) y repite hasta 3 veces. Con la voz generándose a la vez, renderizar con concurrency=3 deja cuadros rotos (falta memoria): renderizar después de las voces.
+
+### v40 programado (4 dic 2026)
+- YouTube (Zernio post 6b12d21bca96e5ab2f241f81): 4 dic 12:00 Bogotá, público, containsSyntheticMedia=true, miniatura propia, capítulos en la descripción.
+- Facebook Quatoom (Buffer post 6b12d22a27b613328e9946cb): 4 dic 17:30 Bogotá, tipo post (5 h 30 min después de YouTube).
+- QC: 5:31.9, 66,8 MB, 1920x1080, 0 tramos congelados.
