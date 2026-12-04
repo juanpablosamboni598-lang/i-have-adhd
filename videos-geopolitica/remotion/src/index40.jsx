@@ -230,6 +230,10 @@ const TALK = { words: [], ts: 0, who: null };   // lo llena Scene antes de dibuj
 const enfasis = (ts) => { let e = 0; for (const w of TALK.words) { const d = ts - w[1]; if (d < -0.1) break; if (d > 0.7) continue;
   const peso = Math.min(1, w[0].replace(/[^0-9A-Za-zÁÉÍÓÚáéíóúÑñ]/g, '').length / 7) + (/[!?¡¿…]/.test(w[0]) ? 0.4 : 0);
   e = Math.max(e, peso * (d < 0 ? 0 : d < 0.09 ? eio(d / 0.09) : Math.exp(-(d - 0.09) / 0.24))); } return Math.min(1, e); };
+const boca = (ts) => { const Wd = TALK.words; for (let i = 0; i < Wd.length; i++) { const a = Wd[i][1]; if (a > ts) break;
+    const e = i + 1 < Wd.length ? Math.min(Wd[i + 1][1], a + 0.6) : a + 0.45; if (ts >= e) continue;
+    const syl = Math.max(1, (Wd[i][0].toLowerCase().match(/[aeiouáéíóúü]+/g) || []).length), v = Math.abs(Math.sin(Math.PI * syl * (ts - a) / (e - a)));
+    return v > 0.66 ? 1 : v > 0.25 ? 0.5 : 0.12; } return 0; };
 const EYE = /<clipPath id="(ce[^"]+)"><ellipse cx="([-\d.]+)" cy="([-\d.]+)" rx="([\d.]+)" ry="([\d.]+)"\/><\/clipPath>([\s\S]*?)<g clip-path="url\(#\1\)">([\s\S]*?)<\/g>/g;
 const PIEL = {};   // color de piel de cada personaje (tono medio de su degradado), para el párpado
 const pielOf = (hb, k) => PIEL[k] || (PIEL[k] = ((hb.match(/id="skA_[^"]+"[^>]*>[\s\S]*?<stop offset="0\.65" stop-color="([^"]+)"/) || [])[1] || '#F2EFF8'));
@@ -246,16 +250,25 @@ const Char = ({ k, exp = 'normal', pose = 'normal', x, y, s, t, ph = 0, flip = f
   const em = enfasis(TALK.ts) * habla;
   const tg = TALK.ts + ph * 0.37 + (TALK.ts ? 0 : t);   // tiempo de la escena: el parpadeo y las poses siguen entre cortes (los planos duran ~2 s)
   const br = Math.sin(tg * 2 * Math.PI / 3.8 + ph);                       // respiración ~16 por minuto
-  const sway = hold(tg, sd, 2.8, 0.45) * 6;                               // cambio de peso, se sostiene y se mueve suave
-  const rot = hold(tg + 0.5, sd + 11, 3.4, 0.5) * 1.3 - em * 1.1;         // hombros
-  const hRot = hold(tg + 0.2, sd + 23, 2.2, 0.38) * 4 + em * 2.6 * (rnd(Math.floor(TALK.ts * 2) + sd) > 0.5 ? 1 : -1);
-  const hx = hold(tg + 1.1, sd + 31, 3.0, 0.4) * 3, nod = em * 6;          // cabeceo en la palabra acentuada
-  const b = exp === 'riendo' ? 0 : parpadeo(tg, sd);
+  // Guía de las referencias del usuario: el cuerpo casi quieto, la actuación en la CARA (párpados, boca que habla) y gestos en las palabras clave.
+  const sway = hold(tg, sd, 2.8, 0.45) * 4;                               // cambio de peso, se sostiene y se mueve suave
+  const rot = hold(tg + 0.5, sd + 11, 3.4, 0.5) * 1.0 - em * 1.0;         // hombros
+  const hRot = hold(tg + 0.2, sd + 23, 2.2, 0.38) * 3 + em * 2.4 * (rnd(Math.floor(TALK.ts * 2) + sd) > 0.5 ? 1 : -1);
+  const hx = hold(tg + 1.1, sd + 31, 3.0, 0.4) * 2.5, nod = em * 6;        // cabeceo en la palabra acentuada
+  // párpados a media asta por momentos (mirada de "ajá", de duda o de cansancio), como en las referencias
+  const medio = /normal|picaro|pensando|decidido|enojado|triste|preocupado/.test(exp) ? 0.34 * eio(cl((hold(tg, sd + 41, 2.6, 0.5) - 0.35) / 0.3)) : 0;
+  const b = exp === 'riendo' ? 0 : Math.max(medio, parpadeo(tg, sd));
   const hb = conParpadeo(c.h[exp] || c.h.normal, k, b), bb = c.b[pose] || c.b.normal;
+  // boca que habla: solo el personaje que tiene la línea; 3 formas (casi cerrada, media, abierta) por sílaba
+  const m = TALK.who === k && !/sorprendido|riendo|asustado|llorando/.test(exp) ? boca(TALK.ts) : 0;
+  const my = /^(X|H|MT|T|K)$/.test(k) ? 79 : 88, mw = 13 + 6 * m, mh = 3 + 22 * m;
+  const mouth = m > 0 ? <g><ellipse cx="0" cy={my} rx="31" ry="15" fill={pielOf(hb, k)} />
+    <path d={`M${-mw} ${my - 2} Q0 ${my - 7} ${mw} ${my - 2} Q${mw * 1.05} ${my + mh} 0 ${my + mh + 2} Q${-mw * 1.05} ${my + mh} ${-mw} ${my - 2}Z`} fill="#5A1A2A" stroke="#1A1424" strokeWidth="5" strokeLinejoin="round" />
+    {m > 0.9 ? <ellipse cx="0" cy={my + mh - 4} rx={mw * 0.55} ry="5" fill="#FF7E93" /> : null}</g> : null;
   const sc = s * (k === 'H' ? 0.82 : k === 'P' ? 0.75 : 1);
   const body = <g transform={`translate(${x + sway * s} ${y - em * 2 * s}) scale(${flip ? -sc : sc} ${sc}) rotate(${rot} 0 830)`}>
     <g transform={`translate(0 830) scale(${1 + 0.004 * br} ${1 + 0.006 * br}) translate(0 -830)`}><Raw html={bb} /></g>
-    <g transform={`translate(${hx} ${-40 - br * 4.5 + nod}) rotate(${hRot} 0 60)`}><Raw html={hb} /></g></g>;
+    <g transform={`translate(${hx} ${-40 - br * 4.5 + nod}) rotate(${hRot} 0 60)`}><Raw html={hb} />{mouth}</g></g>;
   if (!inv) return body;
   return <g><g opacity={0.26 + 0.06 * Math.sin(t * 3 + ph)} style={{ filter: 'drop-shadow(0 0 10px #8FE8FF) drop-shadow(0 0 3px #FFFFFF)' }}>{body}</g>
     {Array.from({ length: 9 }).map((_, j) => { const u = (t * 0.6 + j / 9) % 1; return <circle key={j} cx={x + Math.sin(j * 2.3 + t) * 140 * s * 1.4} cy={y + (-120 + u * 900) * s} r={5 + (j % 3) * 3} fill="#CFF6FF" opacity={Math.sin(u * Math.PI) * 0.9} />; })}</g>;
