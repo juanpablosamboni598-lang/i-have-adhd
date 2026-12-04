@@ -113,7 +113,14 @@ if modo == 'narr':
                 partes = [(txt, sc.get('voz', 'narr'))]
             for frase, tono in partes:
                 REF, REFTXT = VOCES[f"marco3_{tono}"]
-                w, sr = m.generate_voice_clone(text=frase, language='Spanish', ref_audio=REF, ref_text=REFTXT, x_vector_only_mode=False)
+                # límite de duración por frase: a veces el modelo no se detiene y genera audio sin fin (v40, 4 dic)
+                esperado = len(frase.split()) / 2.4 + 1.0          # segundos aproximados a ritmo normal
+                for intento in range(3):
+                    torch.manual_seed(1234 + intento)
+                    w, sr = m.generate_voice_clone(text=frase, language='Spanish', ref_audio=REF, ref_text=REFTXT, x_vector_only_mode=False,
+                                                   max_new_tokens=int(esperado * 2.2 * 12) + 24)
+                    if len(w[0]) / sr <= esperado * 2.0: break
+                    print(i, k, 'frase demasiado larga, repito', round(len(w[0]) / sr, 1), flush=True)
                 a = recorta(np.asarray(w[0], dtype=np.float32), sr) * GANANCIA.get(tono, 1.0)
                 # pausa corta y a propósito: más larga solo después de "…" o de una pregunta
                 pausa = 0.28 if frase.rstrip().endswith(('…', '...')) else 0.18 if frase.rstrip().endswith('?') else 0.1
