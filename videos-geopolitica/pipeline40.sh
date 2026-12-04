@@ -24,7 +24,7 @@ TEMPO=$TEMPO LEAD=0.05 TAIL=0.25 python3 prep.py $F
 (cd remotion && timeout 900 npx remotion bundle src/index40.jsx --out-dir $B --log=error)
 mkdir -p $F/render40
 for pass in 1; do for i in ${ESCENAS:-$(seq -f %02g 0 $((N-1)))}; do [ -s $F/render40/e$i.mp4 ] && continue
-  (cd remotion && timeout 6600 npx remotion render $B V40-$i ../$F/render40/e$i.mp4 --browser-executable=/opt/pw-browsers/chromium --concurrency=3 --crf=18 --timeout=300000 --log=error >/dev/null 2>../$F/render40/err$i.txt) || { rm -f $F/render40/e$i.mp4; log "escena $i falló"; }
+  (cd remotion && timeout 6600 npx remotion render $B V40-$i ../$F/render40/e$i.mp4 --browser-executable=/opt/pw-browsers/chromium --concurrency=1 --crf=18 --timeout=300000 --log=error >/dev/null 2>../$F/render40/err$i.txt) || { rm -f $F/render40/e$i.mp4; log "escena $i falló"; }
 done; done
 [ $(ls $F/render40/e*.mp4 | wc -l) -ge $N ] || { log "render incompleto (por ahora)"; exit 0; }
 log "render40 listo"
