@@ -217,11 +217,45 @@ const Bars = ({ k = 1 }) => <g><rect width={W} height={130 * k} fill="#05030A" /
 const ShadowF = ({ x, y, s }) => <ellipse cx={x} cy={y} rx={190 * s} ry={30 * s} fill="#0B0716" opacity="0.32" />;
 
 // ---------- personajes ----------
+// ---------- movimiento natural (desde v40) ----------
+// En vez de ondas seno constantes (se ven robóticas): poses que se SOSTIENEN y luego pasan a la siguiente con aceleración y frenado,
+// respiración lenta, parpadeo con ritmo irregular y gestos (cabeceo, giro de cabeza, hombros) en las palabras acentuadas del audio.
+const eio = (u) => (u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2);
+const hold = (t, seed, per = 2.4, hp = 0.4) => { const n = Math.floor(t / per), u = t / per - n;
+  const a = rnd(n * 7.3 + seed) * 2 - 1, b = rnd((n + 1) * 7.3 + seed) * 2 - 1; return a + (b - a) * eio(cl((u - hp) / (1 - hp))); };
+const parpadeo = (t, seed) => { const per = 3.0 + rnd(seed) * 1.8, tt = t + seed * 1.37, n = Math.floor(tt / per), u = tt - n * per;
+  const one = (v) => (v < 0 ? 0 : v < 0.07 ? v / 0.07 : v < 0.2 ? 1 - (v - 0.07) / 0.13 : 0);
+  return Math.max(one(u - 0.4), rnd(n + seed * 3) > 0.8 ? one(u - 0.7) : 0); };
+const TALK = { words: [], ts: 0, who: null };   // lo llena Scene antes de dibujar cada plano
+const enfasis = (ts) => { let e = 0; for (const w of TALK.words) { const d = ts - w[1]; if (d < -0.1) break; if (d > 0.7) continue;
+  const peso = Math.min(1, w[0].replace(/[^0-9A-Za-zÁÉÍÓÚáéíóúÑñ]/g, '').length / 7) + (/[!?¡¿…]/.test(w[0]) ? 0.4 : 0);
+  e = Math.max(e, peso * (d < 0 ? 0 : d < 0.09 ? eio(d / 0.09) : Math.exp(-(d - 0.09) / 0.24))); } return Math.min(1, e); };
+const EYE = /<clipPath id="(ce[^"]+)"><ellipse cx="([-\d.]+)" cy="([-\d.]+)" rx="([\d.]+)" ry="([\d.]+)"\/><\/clipPath>([\s\S]*?)<g clip-path="url\(#\1\)">([\s\S]*?)<\/g>/g;
+const PIEL = {};   // color de piel de cada personaje (tono medio de su degradado), para el párpado
+const pielOf = (hb, k) => PIEL[k] || (PIEL[k] = ((hb.match(/id="skA_[^"]+"[^>]*>[\s\S]*?<stop offset="0\.65" stop-color="([^"]+)"/) || [])[1] || '#F2EFF8'));
+const conParpadeo = (hb, k, b) => b < 0.05 ? hb : hb.replace(EYE, (m, id, cx, cy, rx, ry, mid, inner) => { cx = +cx; cy = +cy; rx = +rx; ry = +ry;
+  const piel = pielOf(hb, k), top = cy - ry - 4, h = (2 * ry + 8) * b, yb = cy - ry + 1.4 * ry * b;
+  // párpado que baja dentro del ojo; al cerrarse del todo tapa también el contorno y queda solo la línea curva de las pestañas
+  const tapa = b > 0.55 ? `<ellipse cx="${cx}" cy="${cy}" rx="${rx + 5}" ry="${ry + 5}" fill="${piel}" opacity="${Math.min(1, (b - 0.55) / 0.35)}"/>` : '';
+  return `<clipPath id="${id}"><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/></clipPath>${mid}<g clip-path="url(#${id})">${inner}`
+    + `<rect x="${cx - rx - 5}" y="${top}" width="${2 * rx + 10}" height="${h}" fill="${piel}"/></g>${tapa}`
+    + `<path d="M${cx - rx - 2} ${yb - ry * 0.12 * b} Q${cx} ${yb + ry * 0.38 * b} ${cx + rx + 2} ${yb - ry * 0.12 * b}" stroke="#1A1424" stroke-width="${5 + 2 * b}" stroke-linecap="round" fill="none"/>`; });
 const Char = ({ k, exp = 'normal', pose = 'normal', x, y, s, t, ph = 0, flip = false, inv = false }) => {
-  const c = CH[k] || CH.X; const bob = Math.sin(t * 2.2 + ph) * 6, rot = Math.sin(t * 1.3 + ph) * 1.4;
-  const hb = c.h[exp] || c.h.normal, bb = c.b[pose] || c.b.normal;
+  const c = CH[k] || CH.X; const sd = ph * 3.7 + k.charCodeAt(0) * 0.61;
+  const habla = TALK.who === k ? 1 : TALK.who ? 0.3 : 0.55;           // quien habla gesticula más; los demás reaccionan poco
+  const em = enfasis(TALK.ts) * habla;
+  const tg = TALK.ts + ph * 0.37 + (TALK.ts ? 0 : t);   // tiempo de la escena: el parpadeo y las poses siguen entre cortes (los planos duran ~2 s)
+  const br = Math.sin(tg * 2 * Math.PI / 3.8 + ph);                       // respiración ~16 por minuto
+  const sway = hold(tg, sd, 2.8, 0.45) * 6;                               // cambio de peso, se sostiene y se mueve suave
+  const rot = hold(tg + 0.5, sd + 11, 3.4, 0.5) * 1.3 - em * 1.1;         // hombros
+  const hRot = hold(tg + 0.2, sd + 23, 2.2, 0.38) * 4 + em * 2.6 * (rnd(Math.floor(TALK.ts * 2) + sd) > 0.5 ? 1 : -1);
+  const hx = hold(tg + 1.1, sd + 31, 3.0, 0.4) * 3, nod = em * 6;          // cabeceo en la palabra acentuada
+  const b = exp === 'riendo' ? 0 : parpadeo(tg, sd);
+  const hb = conParpadeo(c.h[exp] || c.h.normal, k, b), bb = c.b[pose] || c.b.normal;
   const sc = s * (k === 'H' ? 0.82 : k === 'P' ? 0.75 : 1);
-  const body = <g transform={`translate(${x} ${y + bob}) scale(${flip ? -sc : sc} ${sc}) rotate(${rot})`}><Raw html={bb} /><g transform={`translate(0 -40) rotate(${Math.sin(t * 1.7 + ph) * 2.5})`}><Raw html={hb} /></g></g>;
+  const body = <g transform={`translate(${x + sway * s} ${y - em * 2 * s}) scale(${flip ? -sc : sc} ${sc}) rotate(${rot} 0 830)`}>
+    <g transform={`translate(0 830) scale(${1 + 0.004 * br} ${1 + 0.006 * br}) translate(0 -830)`}><Raw html={bb} /></g>
+    <g transform={`translate(${hx} ${-40 - br * 4.5 + nod}) rotate(${hRot} 0 60)`}><Raw html={hb} /></g></g>;
   if (!inv) return body;
   return <g><g opacity={0.26 + 0.06 * Math.sin(t * 3 + ph)} style={{ filter: 'drop-shadow(0 0 10px #8FE8FF) drop-shadow(0 0 3px #FFFFFF)' }}>{body}</g>
     {Array.from({ length: 9 }).map((_, j) => { const u = (t * 0.6 + j / 9) % 1; return <circle key={j} cx={x + Math.sin(j * 2.3 + t) * 140 * s * 1.4} cy={y + (-120 + u * 900) * s} r={5 + (j % 3) * 3} fill="#CFF6FF" opacity={Math.sin(u * Math.PI) * 0.9} />; })}</g>;
@@ -641,6 +675,7 @@ const Scene = ({ i, at }) => {
   const f0 = useCurrentFrame(); const sc = D[i];
   const f = at !== undefined ? Math.round(sc.frames * at) : f0; const t = f / 30;
   const pls = planesOf(sc); const pl = pls.find((x) => t >= x.a && t < x.b) || pls[pls.length - 1];
+  TALK.words = sc.words || []; TALK.ts = t; TALK.who = ((sc.planos || [])[pl.i] || {}).dice || null;
   const lt = t - pl.a, ld = pl.b - pl.a; const S = shotOf(pl, lt, ld, i);
   const [px, py, zz] = S.cam; const e = eo(lt / Math.max(0.5, ld));
   const z0 = zz < 0 ? 1.08 + (-zz / 100) * ld : 1.08; const zf = zz < 0 ? z0 - (-zz / 100) * ld * e : 1.08 + (zz / 100) * ld * e;

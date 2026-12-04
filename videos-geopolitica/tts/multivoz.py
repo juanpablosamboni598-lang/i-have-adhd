@@ -30,6 +30,67 @@ def grupos(sc):
     return out
 
 def ruta(i, k): return os.path.join(seg_dir, f'a{i:02d}_{k:02d}.wav')
+
+# ---- tono por frase (desde v40): la voz de Marco cambia según lo que pasa, con sus propias muestras de cada tono ----
+import re
+MUS_TONO = {'susp': 'susp', 'tension': 'tension', 'triste': 'tierno', 'suave': 'tierno', 'romance': 'tierno', 'epico': 'emo'}
+P_SUSP = re.compile(r'…|\bnadie\b|secreto|silencio|oscur|de repente|\bentonces\b|sin saber|no sabías|misterio|sospech', re.I)
+P_TENS = re.compile(r'\bdeuda\b|\bdebe\b|cerrar|\bcorre|rápido|cuidado|problema|peligro|última vez|se acaba|ahora o nunca', re.I)
+P_TIER = re.compile(r'abuela|sonri|gustabas|te gusta|\bfoto\b|coraz|despacio|en voz baja|abraz|sencill', re.I)
+P_DATO = re.compile(r'\b(19|20)\d\d\b|estudio|psicólog|investiga|por ciento|%|científic', re.I)
+GANANCIA = {'emo': 1.12, 'tension': 1.08, 'susp': 0.9, 'tierno': 0.9}
+
+P_EMO = re.compile(r'rarísim|increíble|de pronto|millones|gratis|\bnunca\b|cuarenta|todo el colegio|en serio|imposible|exactamente', re.I)
+
+def tono_frase(fr, sc, n=0):
+    """n = posición de la frase en la escena: las frases sin pista alternan el tono de la escena con el narrador normal."""
+    t = _tono(fr, sc, n)
+    return 'susp' if t == 'tierno' and sc.get('voz') == 'susp' else t   # el gancho nunca va en tono tierno
+
+def _tono(fr, sc, n):
+    base = MUS_TONO.get((sc.get('p') or {}).get('mus'), sc.get('voz', 'narr') if sc.get('voz') in ('susp', 'dato') else 'narr')
+    if P_DATO.search(fr): return 'dato'
+    if '¡' in fr or fr.rstrip().endswith('!'): return 'tension' if base == 'tension' or P_TENS.search(fr) else 'emo'
+    if P_TENS.search(fr): return 'tension'
+    if P_EMO.search(fr): return 'emo'
+    if '¿' in fr or P_SUSP.search(fr): return 'susp'
+    if P_TIER.search(fr): return 'tierno'
+    return base if n % 2 == 0 else ('narr' if base != 'narr' else 'narr')
+
+def frases(txt, sc):
+    """Parte el texto en frases y le da un tono a cada una. Frases muy cortas se juntan con la anterior si tienen el mismo tono."""
+    out = []
+    for n, fr in enumerate([x.strip() for x in re.split(r'(?<=[.!?…])\s+', txt) if x.strip()]):
+        t = tono_frase(fr, sc, n)
+        if out and (out[-1][1] == t and len((out[-1][0] + ' ' + fr).split()) <= 28 or len(fr.split()) <= 2):
+            out[-1] = (out[-1][0] + ' ' + fr, out[-1][1])
+        else:
+            out.append((fr, t))
+    return out
+
+def recorta(a, sr, umbral=0.012):
+    """Quita silencio al inicio/final y acorta silencios internos de más de 0,35 s a 0,22 s (sin huecos incómodos)."""
+    import numpy as np
+    v = np.abs(a); idx = np.where(v > umbral)[0]
+    if len(idx) == 0: return a
+    a = a[max(0, idx[0] - int(0.02 * sr)): idx[-1] + int(0.06 * sr)]
+    win = int(0.02 * sr); n = len(a) // win
+    if n < 3: return a
+    rms = np.sqrt(np.mean(a[:n * win].reshape(n, win) ** 2, axis=1)); quieto = rms < umbral * 0.6
+    keep, j = [], 0
+    while j < n:
+        if quieto[j]:
+            e = j
+            while e < n and quieto[e]: e += 1
+            largo = e - j
+            mx = int(0.22 / 0.02)
+            if largo * 0.02 > 0.35: keep += list(range(j, j + mx // 2)) + list(range(e - mx // 2, e))
+            else: keep += list(range(j, e))
+            j = e
+        else:
+            keep.append(j); j += 1
+    out = np.concatenate([a[x * win:(x + 1) * win] for x in keep] + [a[n * win:]])
+    return out
 force = os.environ.get('FORCE') == '1'
 
 if modo == 'narr':
@@ -40,14 +101,25 @@ if modo == 'narr':
     src = open(os.path.join(here, 'mivoz.py')).read()
     VOCES = {}; exec(src[src.index('VOCES = {'):src.index('VOZ = os.environ')], {'os': os, 'here': here}, ns := {}); VOCES = ns['VOCES']
     m = Qwen3TTSModel.from_pretrained(f"Qwen/Qwen3-TTS-12Hz-{os.environ.get('MODEL', '1.7B')}-Base", device_map='cpu', dtype=torch.float32, attn_implementation='eager')
+    import numpy as np
     for i, sc in enumerate(esc):
-        REF, REFTXT = VOCES[f"marco3_{sc.get('voz', 'narr')}"]
         for k, (q, txt) in enumerate(grupos(sc)):
             f = ruta(i, k)
             if q or (os.path.exists(f) and not force): continue
-            t0 = time.time()
-            w, sr = m.generate_voice_clone(text=txt, language='Spanish', ref_audio=REF, ref_text=REFTXT, x_vector_only_mode=False)
-            sf.write(f, w[0], sr); print(i, k, 'narr', round(len(w[0]) / sr, 1), 's en', round(time.time() - t0), 's', flush=True)
+            t0 = time.time(); trozos = []
+            if os.environ.get('TONOS', '1') == '1' and 'marco3_emo' in VOCES:
+                partes = frases(txt, sc)   # desde v40: cada frase con el tono de Marco que le toca
+            else:
+                partes = [(txt, sc.get('voz', 'narr'))]
+            for frase, tono in partes:
+                REF, REFTXT = VOCES[f"marco3_{tono}"]
+                w, sr = m.generate_voice_clone(text=frase, language='Spanish', ref_audio=REF, ref_text=REFTXT, x_vector_only_mode=False)
+                a = recorta(np.asarray(w[0], dtype=np.float32), sr) * GANANCIA.get(tono, 1.0)
+                # pausa corta y a propósito: más larga solo después de "…" o de una pregunta
+                pausa = 0.28 if frase.rstrip().endswith(('…', '...')) else 0.18 if frase.rstrip().endswith('?') else 0.1
+                trozos += [a, np.zeros(int(sr * pausa), dtype=np.float32)]
+                print(i, k, tono, '|', frase[:50], flush=True)
+            sf.write(f, np.concatenate(trozos[:-1]), sr); print(i, k, 'narr', round(sum(len(x) for x in trozos[:-1]) / sr, 1), 's en', round(time.time() - t0), 's', flush=True)
 
 elif modo == 'pers':
     import asyncio, edge_tts

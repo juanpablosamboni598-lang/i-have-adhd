@@ -35,6 +35,13 @@ VOCES = {
               'Una persona parpadea unas quince o veinte veces por minuto. Eso son más de veinte mil parpadeos al día. El corazón late, en promedio, unas cien mil veces al día y bombea cerca de siete mil litros de sangre. La Tierra está a ciento cincuenta millones de kilómetros del Sol. La luz tarda ocho minutos y veinte segundos en llegar hasta aquí.'),
     'marco3_susp': (os.path.join(here, 'amigo', 'ref3_susp.wav'),
               'Esa noche no pudiste dormir. Algo se movía en el pasillo. Escuchaste pasos. Uno… dos… tres. Luego, silencio. La puerta de tu cuarto se abrió apenas un centímetro. Contuviste la respiración. Y entonces, desde la oscuridad, alguien dijo tu nombre.'),
+    # Desde v40: más tonos de la misma grabación 3 (emoción, tensión y ternura) para que la narración cambie según lo que pasa.
+    'marco3_emo': (os.path.join(here, 'amigo', 'ref3_emo.wav'),
+              '¡No puede ser! ¿En serio? ¡Eso es imposible! ¡Wow! ¡Mira eso! ¡Es gigante! ¡Ha! ¡Te lo dije! ¡Te lo dije desde el principio!'),
+    'marco3_tension': (os.path.join(here, 'amigo', 'ref3_tension.wav'),
+              '¡No, no, no! ¡Esto no está pasando! ¡Corre! ¡Corre que nos alcanza! ¡Uff! Eso estuvo cerca.'),
+    'marco3_tierno': (os.path.join(here, 'amigo', 'ref3_tierno.wav'),
+              'De verdad lo siento. No quería que pasara así. A veces las cosas no salen como uno quiere. Y está bien. Me acuerdo de esa tarde como si fuera ayer. Ella se rió, me miró y me dijo, ¡Hola, tostada! Y yo no supe qué responder.'),
     'dueno': (os.path.join(here, 'mivoz', 'ref.wav'),
               'Autorizo clonar mi propia voz y usarla en todos los videos de mis canales, YouTube jxseng y Facebook Quatoom. '
               'Largos, shorts y reels, sin pedirme permiso cada vez.'),
