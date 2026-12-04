@@ -28,7 +28,7 @@ for pass in 1; do for i in ${ESCENAS:-$(seq -f %02g 0 $((N-1)))}; do [ -s $F/ren
 done; done
 [ $(ls $F/render40/e*.mp4 | wc -l) -ge $N ] || { log "render incompleto (por ahora)"; exit 0; }
 log "render40 listo"
-MUSVOL=0.4 SFXREL=1.3 RENDER=render40 VBITRATE=1400k SFXREAL=1 SFXDENS=1.1 AMB=1 SFXVOL=0.85 NOSUBS=1 ./ensamblar_cartoon.sh $F $OUTF 5
+MUSVOL=0.4 SFXREL=1.3 RENDER=render40 VBITRATE=1400k SFXREAL=1 SFXDENS=1.1 AMB=1 SFXVOL=0.5 NOSUBS=1 ./ensamblar_cartoon.sh $F $OUTF 5
 python3 qc_video.py $F/$OUTF $F/timeline.json > $F/qc.txt
 log "listo: $(tr '\n' ' ' < $F/qc.txt) duración $(ffprobe -v error -show_entries format=duration -of csv=p=0 $F/$OUTF) tamaño $(stat -c %s $F/$OUTF)"
 rm -rf $F/vonly; rm -f $F/crudo.mp4 $F/mudo.mp4 $F/sin_sting.mp4 $F/x264pass-0.log* $F/xs-0.log*
