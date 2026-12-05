@@ -33,3 +33,7 @@ gta6/*/tts.log
 gta6/*/pipeline.log
 !sfx_lib/**/*.wav
 tts/amigo/comp/
+
+# datos de la grabación privada de Marco y registros temporales de voz
+tts/amigo/*.json
+v*/tts_*.log
