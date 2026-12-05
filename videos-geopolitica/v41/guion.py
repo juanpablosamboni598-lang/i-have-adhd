@@ -132,7 +132,7 @@ esc('narr', [
   ('patio;K=triste@0.5;pm;et:K=142#r', 'Después, viste a Bruno solo en las escaleras. Con su ciento cuarenta y dos. Y con cara de que el mundo se había acabado.'),
   ('patio;X=normal@0.5;pp', '@X Oye. Si quieres, el lunes practicas con nosotros.'),
   ('patio;K=sorprendido@0.5;pp', '@K ¿Con un cien?'),
-  ('patio;X=sonrisa@0.5;pp;kw:CON UN CIEN', '@X Con un cien que acaba de ganarte.'),
+  ('patio;X=sonrisa@0.5;pp;kw:CON UN CIEN', '@X Con un cien que te acaba de ganar.'),
   ('azotea;nite;S=sonrisa@0.64;X=sonrojado@0.32;gp', 'Esa tarde, en la azotea, por fin le preguntaste a Sofía por qué te había escogido.'),
   ('azotea;nite;S=sonrojado@0.5;pp', '@S Porque todo el mundo me pregunta qué saqué en el examen. Tú eres el único que me pregunta cómo estoy.'),
   ('azotea;nite;X=sorprendido@0.5;ojos', 'Y te diste cuenta de algo: llevabas un rato sin mirar el número de nadie.'),

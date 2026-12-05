@@ -37,3 +37,4 @@ tts/amigo/comp/
 # datos de la grabación privada de Marco y registros temporales de voz
 tts/amigo/*.json
 v*/tts_*.log
+v*/pipe_*.log

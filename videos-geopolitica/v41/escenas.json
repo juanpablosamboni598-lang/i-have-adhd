@@ -683,7 +683,7 @@
   "tipo": "planos",
   "titulo": "",
   "voz": "narr",
-  "texto": "Después, viste a Bruno solo en las escaleras. Con su ciento cuarenta y dos. Y con cara de que el mundo se había acabado. Oye. Si quieres, el lunes practicas con nosotros. ¿Con un cien? Con un cien que acaba de ganarte. Esa tarde, en la azotea, por fin le preguntaste a Sofía por qué te había escogido. Porque todo el mundo me pregunta qué saqué en el examen. Tú eres el único que me pregunta cómo estoy. Y te diste cuenta de algo: llevabas un rato sin mirar el número de nadie. Seguían ahí, flotando. Pero ya no te importaban tanto.",
+  "texto": "Después, viste a Bruno solo en las escaleras. Con su ciento cuarenta y dos. Y con cara de que el mundo se había acabado. Oye. Si quieres, el lunes practicas con nosotros. ¿Con un cien? Con un cien que te acaba de ganar. Esa tarde, en la azotea, por fin le preguntaste a Sofía por qué te había escogido. Porque todo el mundo me pregunta qué saqué en el examen. Tú eres el único que me pregunta cómo estoy. Y te diste cuenta de algo: llevabas un rato sin mirar el número de nadie. Seguían ahí, flotando. Pero ya no te importaban tanto.",
   "amb": "noche",
   "planos": [
    {
@@ -704,7 +704,7 @@
    },
    {
     "v": "patio;X=sonrisa@0.5;pp;kw:CON UN CIEN",
-    "f": "Con un cien que acaba de ganarte.",
+    "f": "Con un cien que te acaba de ganar.",
     "dice": "X",
     "mente": "X"
    },
@@ -741,15 +741,15 @@
     "ding"
    ],
    [
-    0.353,
+    0.35,
     "impacto"
    ],
    [
-    0.765,
+    0.767,
     "whoosh_largo"
    ],
    [
-    0.932,
+    0.933,
     "brillo"
    ]
   ]
