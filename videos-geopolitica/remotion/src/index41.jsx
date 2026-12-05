@@ -582,6 +582,7 @@ const titShot = (lt, si) => { const sc = D[si]; const p = sc.p || {}; const line
       <rect x={sweep * W} y="0" width="220" height={H} fill="#fff" opacity="0.10" transform={`skewX(-18)`} /></g> };
 };
 
+const G25 = { on: false };
 const shotOf = (pl, lt, ld, si) => {
   if (pl.v === 'tit') return titShot(lt, si);
   if (pl.v === 'titOLD') return { bg: <>{SETS.londres(lt).bg}<rect width={W} height={H} fill="#140E1A" opacity="0.45" /><Reflectores t={lt} /><Char k="X" exp="sorprendido" x={330} y={700} s={0.95} t={lt} /><Ecuaciones t={lt} /></>, cam: [0, 0, 3],
@@ -591,8 +592,9 @@ const shotOf = (pl, lt, ld, si) => {
   const tipo = pl.tipo || 'pm', base = tipo.replace(/\d/, ''), fi = Number((tipo.match(/\d/) || ['0'])[0]) % Math.max(1, o.chars.length);
   const cu = base === 'pp' || base === 'ojos'; const foco = o.chars[fi];
   const third = foco && foco.x < 0.5 ? 0.4 : 0.6;
-  const chars = base === 'pp' ? [{ ...foco, x: third }] : base === 'ojos' ? [{ ...foco, x: 0.5 }] : base === 'low' ? [{ ...foco, x: foco.x < 0.5 ? 0.42 : 0.58 }] : base === 'ots' ? [{ ...foco, x: 0.64 }] : o.chars;
-  const s = base === 'pp' ? 1.95 : base === 'ojos' ? 3.7 : base === 'low' ? 1.0 : base === 'gp' ? 0.4 : base === 'ots' ? 0.78 : (o.chars.some((c) => c.k === 'P') && o.chars.length === 1 ? 0.8 : 0.66);
+  const chars = G25.on ? o.chars : base === 'pp' ? [{ ...foco, x: third }] : base === 'ojos' ? [{ ...foco, x: 0.5 }] : base === 'low' ? [{ ...foco, x: foco.x < 0.5 ? 0.42 : 0.58 }] : base === 'ots' ? [{ ...foco, x: 0.64 }] : o.chars;
+  let s = base === 'pp' ? 1.95 : base === 'ojos' ? 3.7 : base === 'low' ? 1.0 : base === 'gp' ? 0.4 : base === 'ots' ? 0.78 : (o.chars.some((c) => c.k === 'P') && o.chars.length === 1 ? 0.8 : 0.66);
+  if (G25.on) s = G25.sc;
   const yOf = () => base === 'pp' ? 600 : base === 'ojos' ? 690 : base === 'low' ? 420 : base === 'ots' ? 1040 - 830 * s : base === 'gp' ? 1000 - 830 * s : 1010 - 830 * s;
   const items = chars.map((c, i) => { const x = c.x * W, y = yOf(); let ex = c.exp, pz = c.pose;
     if (o.fx === 'caida' && c.k === 'X') { const u = eo((lt - 0.5) / 0.55); return { c, node: <g key={i}><Caida t={lt} x={x} y={y + 830 * s} s={s} /><g transform={`rotate(${-80 * u} ${x} ${y + 830 * s}) translate(${u * -60} 0)`}><Char k={c.k} exp={u > 0.1 ? 'sorprendido' : ex} pose={pz} x={x} y={y} s={s} t={lt} ph={i} /></g></g>, x, y }; }
@@ -600,6 +602,7 @@ const shotOf = (pl, lt, ld, si) => {
     const marks = ex === 'sorprendido' ? <Bang x={x + 170 * s} y={y - 190 * s} s={0.5 * s} t={lt} /> : ex === 'sonrojado' ? <Corazones x={x} y={y - 200 * s} s={s} t={lt} /> : ex === 'preocupado' || ex === 'llorando' ? <Tiemblo x={x} y={y - 120 * s} s={s} t={lt} /> : null;
     const feet = !cu && base !== 'low' ? <ShadowF x={x} y={y + 830 * s} s={s} /> : null;
     return { c, node: <g key={i}>{feet}<Lit L={L} s={s} sil={base === 'sil'}><Char inv={c.inv} k={c.k} exp={ex} pose={pz} x={x} y={y} s={s} t={lt} ph={i * 1.3} flip={base === 'ots' ? false : c.flip} /></Lit>{base !== 'sil' && base !== 'ojos' && marks}</g>, x, y }; });
+  if (G25.on) items.forEach((it) => { const q = G25.cabeza(it.c); if (q) { it.x = q.x; it.y = q.y; } });
   const otro = base === 'ots' ? o.chars.find((c, i) => i !== fi) : null;
   const otsNode = otro ? <BlurG s={9}><g style={{ filter: 'brightness(0.32) saturate(0.6)' }}><Char k={otro.k} exp="normal" pose="normal" x={190} y={760} s={1.9} t={lt} flip /></g></BlurG> : null;
   const hearts = []; Object.entries(o.nums).forEach(([k, val]) => { if (k === '0') { hearts.push(<Corazon key="h0" x={960} y={480} val={val} t={lt} s={2.2} />); return; }
@@ -656,6 +659,7 @@ const shotOf = (pl, lt, ld, si) => {
   const shT = o.sh ? (o.fx === 'moneda' ? tp - land : tp) : -9; const kwT = o.kw ? tp - 0.05 : -9;
   return { shT, kw: o.kw ? <Palabra txt={o.kw} t={kwT} y={base === 'ojos' ? 250 : 760} /> : null, imp: o.kw ? <Impacto t={kwT} /> : null,
     L, tipo: base, tr: o.tr, kwOn: !!o.kw || !!o.sh,
+    parts: { setBg: set.bg, gente: o.gente, lookBg: <LookBg L={L} t={lt} sil={base === 'sil'} />, fxNode, nubeNode, brillo, hearts, o, L, base, foco, fi, cu },
     bg: <>{cu || base === 'low' ? <BlurG s={cu ? 7 : 3}><g transform={base === 'low' ? 'translate(960 760) scale(1.18) translate(-960 -560)' : undefined}>{set.bg}</g></BlurG> : set.bg}{o.gente && <Gente t={lt} />}
       <LookBg L={L} t={lt} sil={base === 'sil'} />{items.map((q) => q.node)}{hearts}{fxNode}{nubeNode}{brillo}</>,
     fg: otsNode || (!cu && base !== 'low' && set.fg && h % 3 !== 0 ? set.fg : null), cam, blur: false, bars: base === 'ojos' || base === 'sil',
@@ -771,6 +775,80 @@ const Thumb41 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width
   <Etiqueta x={1420} y={125} val="151 IQ#v" t={2} s={1.75} />
   <text x="960" y="620" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="150" fill="#fff" stroke={OUT} strokeWidth="22" paintOrder="stroke" transform="rotate(-6 960 620)">VS</text>
   <Vignette o={0.45} /></svg></AbsoluteFill>;
+// ---------- v41 · ESCENA 2.5D a 60 fps (estilo aprobado por el dueño el 5 dic 2026) ----------
+// Fondo partido en pared (z -900) y piso (plano horizontal con la parte baja del mismo fondo), público en capa intermedia,
+// personajes 2D como recortes parados en el piso y cámara 3D por tipo de plano. Efectos, nubes, etiquetas y subtítulos van
+// encima, en pantalla, ubicados con la proyección real de cada cabeza. Cada capa recibe la cámara por separado (sin ordenar profundidad).
+const PISO = { cuarto: 820, noche: 820, cocina: 760, calle: 760, entrada: 920, salon: 800, pasillo: 800, comedor: 760, patio: 700, biblio: 820, londres: 760, refugio: 760, bletchley: 760, museo: 780, balcon: 740, fiesta: 800, gimnasio: 740, azotea: 640, lab: 760, enfermeria: 780, musica: 760, conserje: 780, escalera: 900, neutro: 1080 };
+const PER = 1200, FLY = 300, ZPARED = -900, ANCHO = 6200, OY = 0.45;
+const camStr = (c) => `translateZ(${c.dz}px) rotateX(${-c.rx}deg) rotateY(${c.ry}deg) translate3d(${-c.px}px, ${-c.py}px, 0px)`;
+const proj25 = (c, x, y, z) => { const X = x - c.px, Y = y - c.py, a = c.ry * Math.PI / 180, b = -c.rx * Math.PI / 180;
+  const x1 = X * Math.cos(a) + z * Math.sin(a), z1 = -X * Math.sin(a) + z * Math.cos(a);
+  const y2 = Y * Math.cos(b) - z1 * Math.sin(b), z2 = Y * Math.sin(b) + z1 * Math.cos(b) + c.dz;
+  const k = PER / (PER - z2), ox = W / 2, oy = H * OY; return { x: ox + (W / 2 + x1 - ox) * k, y: oy + (H / 2 + y2 - oy) * k, k }; };
+const wpos = (c, i) => ({ x: (c.x - 0.5) * 1500, z: [0, -70, 40][i % 3] });
+// cámara por tipo de plano (dz: acercar; py: altura del centro de mirada; ry: giro; rx: inclinación). e = avance del plano 0→1
+const cam25 = (base, fx, nch, e, dir, h) => { const sw = (a, b) => a + (b - a) * e;
+  if (base === 'gp') return { dz: sw(-1050, -940), py: -330, px: sw(-dir * 60, dir * 60), ry: sw(-dir * 9, dir * 7), rx: 5 };
+  if (base === 'pp') return { dz: sw(170, 250), py: -650, px: fx - dir * 90, ry: sw(dir * 6, dir * 3), rx: 2 };
+  if (base === 'ojos') return { dz: sw(610, 660), py: -705, px: fx, ry: dir * 2, rx: 1 };
+  if (base === 'low') return { dz: sw(-300, -220), py: -380, px: fx * 0.8, ry: sw(dir * 7, dir * 3), rx: -9 };
+  if (base === 'ots') return { dz: sw(120, 190), py: -640, px: fx + dir * 60, ry: dir * 14, rx: 2 };
+  if (base === 'sil') return { dz: sw(-620, -540), py: -400, px: fx * 0.5, ry: sw(-dir * 4, dir * 4), rx: 3 };
+  return { dz: sw(nch > 1 ? -600 : -420, nch > 1 ? -520 : -350), py: -640, px: fx * (nch > 1 ? 0.3 : 0.75), ry: sw(-dir * (5 + h % 4), dir * 4), rx: 4 }; };
+const Capa3 = ({ cam, x, y, z, w, h, ry = 0, children, style }) => <div style={{ position: 'absolute', left: W / 2, top: H / 2, width: w, height: h, transformOrigin: '0 0', transform: `${cam} translate3d(${x - w / 2}px, ${y - h}px, ${z}px) translate(${w / 2}px, ${h}px) rotateY(${ry}deg) translate(${-w / 2}px, ${-h}px)`, ...style }}>{children}</div>;
+const Carta25 = ({ c, L, t, ph, sil, extra }) => { const x = 380, y = 200, ex = c.exp;
+  const marks = ex === 'sorprendido' ? <Bang x={x + 170} y={y - 190} s={0.5} t={t} /> : ex === 'sonrojado' ? <Corazones x={x} y={y - 200} s={1} t={t} /> : ex === 'preocupado' || ex === 'llorando' ? <Tiemblo x={x} y={y - 120} s={1} t={t} /> : null;
+  return <svg width={760} height={1060} viewBox="0 0 760 1060" style={{ display: 'block', overflow: 'visible', filter: extra || 'drop-shadow(12px 16px 0 rgba(30,15,10,0.22))' }}>
+    <Lit L={L} s={1} sil={sil}><Char inv={c.inv} k={c.k} exp={ex} pose={c.pose} x={x} y={y} s={1} t={t} ph={ph} flip={c.flip} /></Lit>{!sil && marks}</svg>; };
+const Scene25 = ({ i }) => {
+  const f = useCurrentFrame(); const sc = D[i]; const t = f / 60;
+  const pls = planesOf(sc); const pl = pls.find((x) => t >= x.a && t < x.b) || pls[pls.length - 1];
+  const o0 = parse(pl.v);
+  if (pl.v === 'tit' || !o0.chars.length) return <Scene i={i} at={Math.min(0.9999, t * 30 / sc.frames)} />;
+  TALK.words = sc.words || []; TALK.ts = t; TALK.who = ((sc.planos || [])[pl.i] || {}).dice || null;
+  const lt = t - pl.a, ld = pl.b - pl.a, e = eo(lt / Math.max(0.5, ld));
+  const tipo = pl.tipo || 'pm', base = tipo.replace(/\d/, ''), fi = Number((tipo.match(/\d/) || ['0'])[0]) % o0.chars.length, foco = o0.chars[fi];
+  const W0 = o0.chars.map((c, k) => ({ ...c, ...wpos(c, k) })), fx = W0[fi].x;
+  const h2 = hash(pl.v + pl.j + i), dir = h2 % 2 ? 1 : -1;
+  const cam = cam25(base, fx, o0.chars.length, e, dir, h2); const cs = camStr(cam);
+  G25.on = true; G25.sc = proj25(cam, fx, FLY - 860, W0[fi].z).k * 1.0;
+  G25.cabeza = (c) => { const q = W0.find((w) => w.k === c.k); return q ? proj25(cam, q.x, FLY - 860, q.z) : null; };
+  const S = shotOf(pl, lt, ld, i); G25.on = false; const P = S.parts;
+  const fy = PISO[o0.lugar] || 800, hasFloor = fy < 1075, wallH = ANCHO * fy / 1920;
+  // golpes de pantalla como en 2D: latigazo, temblor, flash, negro
+  const ent = 1 - eo(cl(lt / 0.22));
+  const trn = (i === 0 && pl.i === 0 && pl.j === 0) ? 'corte' : S.tr || (pl.i === 0 && pl.j === 0 && i > 0 ? 'negro' : pl.j === 0 && S.kwOn ? 'latigo' : base === 'ojos' || base === 'sil' ? 'flash' : 'corte');
+  const whip = trn === 'latigo' ? dir * 240 * ent : 0, kick = 1 + (trn === 'latigo' ? 0.12 : 0.03) * (1 - eo(cl(lt / 0.2)));
+  const shk = S.shT >= 0 && S.shT < 0.5 ? (1 - S.shT / 0.5) * 20 : 0, sx = shk * Math.sin(t * 95), sy = shk * Math.cos(t * 81);
+  const blur = trn === 'latigo' ? Math.max(0, 14 * (1 - lt / 0.14)) : 0;
+  const negro = trn === 'negro' ? 1 - cl(lt / 0.35) : 0, flash = trn === 'flash' ? 0.85 * (1 - cl(lt / 0.16)) : 0;
+  const L = P.L, sil = base === 'sil';
+  const orden = W0.map((c, k) => ({ c, k })).sort((a, b) => a.c.z - b.c.z);
+  const otro = base === 'ots' ? W0.find((c, k) => k !== fi) : null;
+  return <AbsoluteFill style={{ background: '#140E1A', overflow: 'hidden' }}>
+    <div style={{ position: 'absolute', inset: 0, perspective: PER, perspectiveOrigin: `50% ${OY * 100}%`, transform: `translate(${whip + sx}px, ${sy}px) scale(${kick})`, filter: `${blur > 0.3 ? `blur(${blur}px) ` : ''}saturate(${(L || {}).sat || 1}) contrast(1.12) brightness(0.98)` }}>
+      <Capa3 cam={cs} x={0} y={FLY} z={ZPARED} w={ANCHO} h={wallH}><svg width="100%" height="100%" viewBox={`0 0 1920 ${fy}`} preserveAspectRatio="none" style={{ display: 'block' }}>{P.setBg}{P.lookBg}</svg></Capa3>
+      {hasFloor && <div style={{ position: 'absolute', left: W / 2, top: H / 2, width: ANCHO, height: 1700, transformOrigin: '0 0', transform: `${cs} translate3d(${-ANCHO / 2}px, ${FLY}px, ${ZPARED}px) rotateX(90deg)` }}>
+        <svg width="100%" height="100%" viewBox={`0 ${fy} 1920 ${1080 - fy}`} preserveAspectRatio="none" style={{ display: 'block' }}>{P.setBg}</svg>
+        {W0.map((c) => <div key={c.k} style={{ position: 'absolute', left: ANCHO / 2 + c.x - 200, top: -ZPARED + c.z - 55, width: 400, height: 110, borderRadius: '50%', background: 'radial-gradient(rgba(40,20,10,0.5), rgba(40,20,10,0) 70%)' }} />)}
+      </div>}
+      {P.gente && <Capa3 cam={cs} x={0} y={FLY} z={-560} w={2900} h={1510}><svg width="100%" height="100%" viewBox="0 0 1920 1000" preserveAspectRatio="xMidYMax meet" style={{ display: 'block' }}><Gente t={lt} n={9} /></svg></Capa3>}
+      {orden.map(({ c, k }) => <Capa3 key={c.k} cam={cs} x={c.x} y={FLY} z={c.z} w={760} h={1060} ry={c.x < -10 ? 7 : c.x > 10 ? -7 : 0}><Carta25 c={c} L={L} t={lt} ph={k * 1.3} sil={sil} /></Capa3>)}
+      {otro && <Capa3 cam={cs} x={fx - dir * 520} y={FLY + 120} z={460} w={760} h={1060}><Carta25 c={{ ...otro, exp: 'normal' }} L={L} t={lt} ph={2} extra="blur(9px) brightness(0.35) saturate(0.6)" /></Capa3>}
+    </div>
+    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute', inset: 0 }}>
+      {P.hearts}{P.fxNode}{P.nubeNode}{P.brillo}
+      {L && <LookTop L={L} />}{S.imp}{S.kw}
+      <Vignette o={0.55} /><Grain o={0.06} seed={i} />{S.bars && <Bars />}
+      {negro > 0 && <rect width={W} height={H} fill="#000" opacity={negro} />}{flash > 0 && <rect width={W} height={H} fill="#FFF8E8" opacity={flash} />}
+      <defs><linearGradient id="sb25" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.6" /></linearGradient></defs><rect y="860" width={W} height="220" fill="url(#sb25)" />
+      {S.ui}
+    </svg>
+    <Chip c={(sc.p || {}).chip} />
+    <Subs sc={sc} t={t} pl={pl} />
+  </AbsoluteFill>;
+};
 const Thumb = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
   {SETS.balcon(1.2).bg}<rect width={W} height={H} fill="#1A0A3A" opacity="0.35" />
   <Glow x={560} y={420} r={560} c="#38E8FF" o={0.35} /><Glow x={1450} y={520} r={500} c="#FF3FA4" o={0.38} />
@@ -925,7 +1003,8 @@ const Thumb11 = () => { const L = lookOf('cuarto'); return <AbsoluteFill style={
   <Vignette o={0.5} /></svg></AbsoluteFill>; };
 const Sheet = ({ at }) => { const f = useCurrentFrame(); return <Scene i={f % D.length} at={at} />; };
 registerRoot(() => <>
-  {D.map((sc, i) => <Composition key={i} id={`V41-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
+  {D.map((sc, i) => <Composition key={i} id={`V41-${String(i).padStart(2, '0')}`} component={Scene25} defaultProps={{ i }} durationInFrames={sc.frames * 2} fps={60} width={W} height={H} />)}
+  {D.map((sc, i) => <Composition key={`2d${i}`} id={`V41PLANO-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
   <Composition id="P25" component={P25} durationInFrames={300} fps={60} width={W} height={H} />
   <Composition id="THUMB41" component={Thumb41} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB11" component={Thumb11} durationInFrames={1} fps={30} width={W} height={H} />
