@@ -96,4 +96,6 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 ## Pendientes
 - v40 (lotería): revisar si la voz se traba repitiendo "y tú" en la última escena (no se ha confirmado). No tocar el video publicado sin permiso.
 - Desde v41: aplicar las reglas de fondos, planos y gancho de este archivo.
-- Investigación de canales virales (dic 2026): Zetta Data, What If Hero, Then What?, StoryBox Animated. Muestran "tú" como protagonista, un contador o reloj en pantalla, un dato real dentro de la historia, una regla clara al inicio, mucho SFX y un giro final con pregunta.
+- Investigación de canales virales (5 dic 2026, sin terminar): Zetta Data (UCUPsfuWLpBni9GKbAQfdckQ, Colombia, creado el 30 oct 2026), What If Hero (UCAKHpKPS8gcxnRu_sR7Rl7g), Then What? (UC0ff0BE0FwdLOrb1PDzWXSg) y StoryBox Animated (UCTo5eS7vsk-stGqAO6_0bHg).
+  - Lo que se vio: "tú" como protagonista y una regla clara al inicio. Contador, reloj o barra de riesgo en pantalla todo el video. Un dato real dentro de la historia ("Eso es real"). Planos de 3 a 5 s (12 a 18 cortes por minuto). 30 a 40 SFX por minuto. Gancho que arranca en plena acción y luego retrocede. Giro final con pregunta a los comentarios.
+  - Límites ya gastados ese día: NexLev outliers 5 de 5 (se renueva cada 24 h). vidIQ: quedan unos 12 créditos hasta el 24 dic.
