@@ -1,0 +1,810 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Final del concurso del colegio. Última pregunta. Bruno, el genio del salón, tiene ciento cuarenta y dos de IQ. Tú tienes cien. Justo el promedio. Lo sabes porque puedes ver el número de todo el mundo. Y tu compañera de equipo, Sofía, tu crush, tiene ciento cincuenta y uno. Y tú acabas de apretar el botón antes que nadie. Sin saber la respuesta. ¿Qué hiciste? Pero espera. Para entender esto, hay que volver al lunes.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "gimnasio;K=picaro@0.3;X=asustado@0.7;gente;gp;et:K=142 IQ#r;et:X=100 IQ#d;sh",
+    "f": "Final del concurso del colegio. Última pregunta. Bruno, el genio del salón, tiene ciento cuarenta y dos de IQ."
+   },
+   {
+    "v": "gimnasio;X=asustado@0.5;pp;et:X=100 IQ#d",
+    "f": "Tú tienes cien. Justo el promedio. Lo sabes porque puedes ver el número de todo el mundo."
+   },
+   {
+    "v": "gimnasio;S=decidido@0.5;pp;et:S=151 IQ#v",
+    "f": "Y tu compañera de equipo, Sofía, tu crush, tiene ciento cincuenta y uno."
+   },
+   {
+    "v": "gimnasio;X=asustado@0.5;ojos;kw:¡BZZZ!",
+    "f": "Y tú acabas de apretar el botón antes que nadie. Sin saber la respuesta."
+   },
+   {
+    "v": "gimnasio;S=sorprendido@0.5;pp",
+    "f": "¿Qué hiciste?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "gimnasio;X=asustado@0.5;sil;fx:rebobinar",
+    "f": "Pero espera. Para entender esto, hay que volver al lunes."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.273,
+    "ding"
+   ],
+   [
+    0.5,
+    "ding"
+   ],
+   [
+    0.663,
+    "impacto"
+   ],
+   [
+    0.867,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esto es lo que pasaría si pudieras ver el IQ de todos. Un genio que nunca ha perdido. Una chica que sabe más de lo que dice. Y un número que no dice lo que tú crees.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "tit",
+    "f": "Esto es lo que pasaría si pudieras ver el IQ de todos."
+   },
+   {
+    "v": "pasillo;K=picaro@0.5;gente;pp;tr:flash;et:K=142#r",
+    "f": "Un genio que nunca ha perdido."
+   },
+   {
+    "v": "biblio;S=pensando@0.5;pm;tr:flash;et:S=151#v",
+    "f": "Una chica que sabe más de lo que dice."
+   },
+   {
+    "v": "gimnasio;X=decidido@0.5;gente;ojos;tr:flash",
+    "f": "Y un número que no dice lo que tú crees."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "tension",
+   "titulo": [
+    "¿QUÉ PASARÍA SI",
+    "PUDIERAS VER",
+    "EL IQ DE TODOS?"
+   ],
+   "titLugar": "pasillo",
+   "titChars": [
+    [
+     "X",
+     "sorprendido",
+     0.14
+    ],
+    [
+     "S",
+     "pensando",
+     0.86
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.344,
+    "ding"
+   ],
+   [
+    0.506,
+    "ding"
+   ],
+   [
+    0.73,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El lunes te despertaste y te miraste al espejo. Encima de tu cabeza flotaba un número. Cien. Con dos letras al lado: IQ. Te frotaste los ojos. Seguía ahí. Lo buscaste en el celular para saber si cien era bueno o malo. Y esto es real: las pruebas de IQ están hechas para que el promedio sea cien. Dos de cada tres personas quedan entre ochenta y cinco y ciento quince. O sea que soy… normal. Exactamente normal. En la cocina, tu mamá tenía ciento dieciocho. Estaba quemando las arepas. ¿Qué me miras tanto la cabeza? ¿Tengo piojos? No, ma. Tienes ciento dieciocho. Ella no entendió. Pero se arregló el pelo por si acaso.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "cuarto;X=normal@0.5;pm",
+    "f": "El lunes te despertaste y te miraste al espejo. Encima de tu cabeza flotaba un número."
+   },
+   {
+    "v": "cuarto;X=sorprendido@0.5;pp;et:X=100 IQ#d;kw:100 IQ",
+    "f": "Cien. Con dos letras al lado: IQ."
+   },
+   {
+    "v": "cuarto;X=pensando@0.5;pp;et:X=100 IQ#d;th:¿y eso es bueno?",
+    "f": "Te frotaste los ojos. Seguía ahí. Lo buscaste en el celular para saber si cien era bueno o malo."
+   },
+   {
+    "v": "neutro;nota:IQ promedio = 100|2 de cada 3 personas|están entre 85 y 115|(así se diseñan las pruebas)",
+    "f": "Y esto es real: las pruebas de IQ están hechas para que el promedio sea cien. Dos de cada tres personas quedan entre ochenta y cinco y ciento quince."
+   },
+   {
+    "v": "cuarto;X=triste@0.5;pp;et:X=100 IQ#d",
+    "f": "O sea que soy… normal. Exactamente normal.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "cocina;M=sonrisa@0.6;X=normal@0.32;gp;et:M=118#a",
+    "f": "En la cocina, tu mamá tenía ciento dieciocho. Estaba quemando las arepas."
+   },
+   {
+    "v": "cocina;M=sorprendido@0.5;pp;et:M=118#a",
+    "f": "¿Qué me miras tanto la cabeza? ¿Tengo piojos?",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cocina;X=riendo@0.5;pp",
+    "f": "No, ma. Tienes ciento dieciocho.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "cocina;M=pensando@0.5;pp;th:¿118 qué?",
+    "f": "Ella no entendió. Pero se arregló el pelo por si acaso."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "5",
+    "DÍAS · FINAL"
+   ],
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.15,
+    "impacto"
+   ],
+   [
+    0.222,
+    "ding"
+   ],
+   [
+    0.388,
+    "pop"
+   ],
+   [
+    0.643,
+    "ding"
+   ],
+   [
+    0.704,
+    "ding"
+   ],
+   [
+    0.809,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el colegio, todos tenían número. Mateo, tu mejor amigo: noventa y siete. ¿Y el mío qué? Dime que es alto. Dime que es alto. Es… casi cien. ¡Casi cien! ¡Eso es casi perfecto! Y entonces pasó Bruno. Primero en todas las notas. Medalla de matemáticas. Y encima de la cabeza, ciento cuarenta y dos. ¿Qué tanto me miras, Xeno? ¿Estás copiando cómo se ve un genio? Todo el pasillo se rio. Y tú, por primera vez, no tenías cómo contestar. Él era más inteligente. Lo decía el número.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;MT=riendo@0.5;gente;pm;et:MT=97#a",
+    "f": "En el colegio, todos tenían número. Mateo, tu mejor amigo: noventa y siete."
+   },
+   {
+    "v": "pasillo;MT=picaro@0.5;pp;et:MT=97#a",
+    "f": "¿Y el mío qué? Dime que es alto. Dime que es alto.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pp",
+    "f": "Es… casi cien.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;MT=riendo@0.5;pp;fx:confeti;kw:¡CASI CIEN!",
+    "f": "¡Casi cien! ¡Eso es casi perfecto!",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;K=picaro@0.5;gente;low;et:K=142 IQ#r;sh",
+    "f": "Y entonces pasó Bruno. Primero en todas las notas. Medalla de matemáticas. Y encima de la cabeza, ciento cuarenta y dos."
+   },
+   {
+    "v": "pasillo;K=picaro@0.5;pp;et:K=142#r",
+    "f": "¿Qué tanto me miras, Xeno? ¿Estás copiando cómo se ve un genio?",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "pasillo;X=enojado@0.5;pp;th:142… claro",
+    "f": "Todo el pasillo se rio. Y tú, por primera vez, no tenías cómo contestar. Él era más inteligente. Lo decía el número."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "5",
+    "DÍAS · FINAL"
+   ],
+   "seed": 4,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.166,
+    "ding"
+   ],
+   [
+    0.325,
+    "impacto"
+   ],
+   [
+    0.392,
+    "impacto"
+   ],
+   [
+    0.638,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En clase, el profesor anunció la Gran Final de Preguntas. Por parejas. El premio: un viaje al planetario. Bruno se volteó de una hacia Sofía. Y ahí lo viste: encima de Sofía decía ciento cincuenta y uno. Ciento cincuenta y uno. La chica que te gustaba desde séptimo era más inteligente que el genio del salón. Sofía, tú y yo. Equipo perfecto. Ganamos sin estudiar. Gracias, Bruno. Pero ya tengo pareja. Y te señaló a ti. Bruno te miró como si fueras un error de la naturaleza. Y tú pensaste lo mismo. Tranquilo, hermano. Si necesitan un tercero, yo tengo casi cien.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;T=normal@0.5;pm;ui:GRAN FINAL DE PREGUNTAS",
+    "f": "En clase, el profesor anunció la Gran Final de Preguntas. Por parejas. El premio: un viaje al planetario."
+   },
+   {
+    "v": "salon;K=picaro@0.3;S=normal@0.7;gp;et:K=142#r;et:S=151#v",
+    "f": "Bruno se volteó de una hacia Sofía. Y ahí lo viste: encima de Sofía decía ciento cincuenta y uno."
+   },
+   {
+    "v": "salon;X=sorprendido@0.5;ojos;kw:151",
+    "f": "Ciento cincuenta y uno. La chica que te gustaba desde séptimo era más inteligente que el genio del salón."
+   },
+   {
+    "v": "salon;K=picaro@0.5;pp",
+    "f": "Sofía, tú y yo. Equipo perfecto. Ganamos sin estudiar.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "salon;S=pensando@0.5;pp",
+    "f": "Gracias, Bruno. Pero ya tengo pareja.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;S=sonrisa@0.64;X=sorprendido@0.32;gp;sh;kw:¿YO?",
+    "f": "Y te señaló a ti."
+   },
+   {
+    "v": "salon;X=asustado@0.5;pp;th:¿por qué yo?",
+    "f": "Bruno te miró como si fueras un error de la naturaleza. Y tú pensaste lo mismo."
+   },
+   {
+    "v": "salon;MT=riendo@0.5;pp;et:MT=97#a",
+    "f": "Tranquilo, hermano. Si necesitan un tercero, yo tengo casi cien.",
+    "dice": "MT",
+    "mente": "MT"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "4",
+    "DÍAS · FINAL"
+   ],
+   "seed": 2,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.196,
+    "ding"
+   ],
+   [
+    0.373,
+    "impacto"
+   ],
+   [
+    0.706,
+    "impacto"
+   ],
+   [
+    0.922,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El martes empezaron a practicar en la biblioteca. Y tú decidiste parecer inteligente. Este problema es, eh, fenomenológicamente, bastante… cuántico. ¿Qué? No sabías qué significaba. Ella tampoco, porque no significaba nada. Y Sofía se rio. No de ti. Contigo. Una risa de verdad, de esas que hacen ruido. Xeno, no tienes que hablar raro. Solo dime lo que ves. Y resultó que veías cosas. Lento, pero las veías. Cuando ella se trababa en un problema, tú encontrabas el detalle que faltaba.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "biblio;S=normal@0.62;X=decidido@0.32;gp",
+    "f": "El martes empezaron a practicar en la biblioteca. Y tú decidiste parecer inteligente."
+   },
+   {
+    "v": "biblio;X=picaro@0.5;pp",
+    "f": "Este problema es, eh, fenomenológicamente, bastante… cuántico.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "biblio;S=sorprendido@0.5;pp",
+    "f": "¿Qué?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "biblio;X=preocupado@0.5;pp;th:ni yo sé",
+    "f": "No sabías qué significaba. Ella tampoco, porque no significaba nada."
+   },
+   {
+    "v": "biblio;S=riendo@0.5;pp;fx:brillo",
+    "f": "Y Sofía se rio. No de ti. Contigo. Una risa de verdad, de esas que hacen ruido."
+   },
+   {
+    "v": "biblio;S=sonrisa@0.5;pp;et:S=151#v",
+    "f": "Xeno, no tienes que hablar raro. Solo dime lo que ves.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "biblio;X=pensando@0.5;pm",
+    "f": "Y resultó que veías cosas. Lento, pero las veías. Cuando ella se trababa en un problema, tú encontrabas el detalle que faltaba."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "4",
+    "DÍAS · FINAL"
+   ],
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.403,
+    "brillo"
+   ],
+   [
+    0.613,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Mientras tanto, Bruno no practicaba. Para qué. Todo el mundo le decía genio desde los cinco años. ¿Sabes qué es lo más raro de Bruno? Nunca intenta nada difícil. Nunca. Hay un estudio real sobre eso. En mil novecientos noventa y ocho, dos psicólogas felicitaron a niños de quinto de primaria por un examen. A unos les dijeron: qué inteligente eres. A otros: qué bien te esforzaste. Los que oyeron qué inteligente eres escogieron después tareas más fáciles. Y cuando fallaron, les fue peor que a los otros. Les daba miedo perder la etiqueta. A mí me pasaba igual. Por eso ahora estudio todos los días. Hasta tarde. Ciento cincuenta y uno. Y estudiaba hasta tarde. El número no decía eso.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;K=picaro@0.5;gente;pm;et:K=142#r",
+    "f": "Mientras tanto, Bruno no practicaba. Para qué. Todo el mundo le decía genio desde los cinco años."
+   },
+   {
+    "v": "biblio;S=pensando@0.5;pp;et:S=151#v",
+    "f": "¿Sabes qué es lo más raro de Bruno? Nunca intenta nada difícil. Nunca.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "neutro;nota:Elogiar la inteligencia|Mueller y Dweck, 1998|Los niños eligieron|tareas más fáciles",
+    "f": "Hay un estudio real sobre eso. En mil novecientos noventa y ocho, dos psicólogas felicitaron a niños de quinto de primaria por un examen."
+   },
+   {
+    "v": "neutro;X=sorprendido@0.5;pp",
+    "f": "A unos les dijeron: qué inteligente eres. A otros: qué bien te esforzaste."
+   },
+   {
+    "v": "neutro;X=pensando@0.5;pp;th:hmm",
+    "f": "Los que oyeron qué inteligente eres escogieron después tareas más fáciles. Y cuando fallaron, les fue peor que a los otros. Les daba miedo perder la etiqueta."
+   },
+   {
+    "v": "biblio;S=triste@0.5;pp",
+    "f": "A mí me pasaba igual. Por eso ahora estudio todos los días. Hasta tarde.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "biblio;X=sorprendido@0.5;ojos;kw:¿ELLA ESTUDIA?",
+    "f": "Ciento cincuenta y uno. Y estudiaba hasta tarde. El número no decía eso."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "3",
+    "DÍAS · FINAL"
+   ],
+   "seed": 1,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.16,
+    "ding"
+   ],
+   [
+    0.268,
+    "pop"
+   ],
+   [
+    0.903,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El jueves, Bruno te encontró solo en el patio. Ella te escogió por lástima, ¿sabías? Con un cien vas a hacer que pierda. Y lo peor es que tenía sentido. Los números no mentían. Cien contra ciento cuarenta y dos. Esa noche casi le escribes a Sofía para salirte del equipo. Pero ella te escribió primero. Un dato raro de planetas, como todas las noches esa semana. En Venus, un día dura más que un año. Venus gira tan lento sobre sí mismo que le da la vuelta al Sol antes de completar un día. Eso también es real. Te dormiste con el celular en la mano. Y con la respuesta que ibas a necesitar.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "patio;K=picaro@0.5;X=normal@0.3;gente;gp;et:K=142#r;et:X=100#d",
+    "f": "El jueves, Bruno te encontró solo en el patio."
+   },
+   {
+    "v": "patio;K=picaro@0.5;pp",
+    "f": "Ella te escogió por lástima, ¿sabías? Con un cien vas a hacer que pierda.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "patio;X=triste@0.5;pp;et:X=100#d",
+    "f": "Y lo peor es que tenía sentido. Los números no mentían. Cien contra ciento cuarenta y dos."
+   },
+   {
+    "v": "cuarto;nite;X=triste@0.5;pm;et:X=100#d",
+    "f": "Esa noche casi le escribes a Sofía para salirte del equipo."
+   },
+   {
+    "v": "cuarto;nite;X=pensando@0.5;pp;obj:celu",
+    "f": "Pero ella te escribió primero. Un dato raro de planetas, como todas las noches esa semana."
+   },
+   {
+    "v": "cuarto;nite;X=riendo@0.5;pp;nota:Venus|su día dura más|que su año",
+    "f": "En Venus, un día dura más que un año. Venus gira tan lento sobre sí mismo que le da la vuelta al Sol antes de completar un día. Eso también es real."
+   },
+   {
+    "v": "cuarto;nite;X=sonrojado@0.5;ojos",
+    "f": "Te dormiste con el celular en la mano. Y con la respuesta que ibas a necesitar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "1",
+    "DÍAS · FINAL"
+   ],
+   "seed": 2,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.22,
+    "ding"
+   ],
+   [
+    0.368,
+    "ding"
+   ],
+   [
+    0.463,
+    "pop"
+   ],
+   [
+    0.603,
+    "pop"
+   ],
+   [
+    0.861,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El viernes, el gimnasio estaba lleno. La final era Bruno contra ustedes dos. Bruno contestó rápido las primeras cinco. Sin mirar. Como siempre. Sofía contestó las de química. Tú, la del mapa, porque viste el detalle que nadie vio. Empate. Última pregunta. ¿Qué planeta tiene un día más largo que su año? Y Bruno se congeló. Por primera vez no sabía. Y no se atrevía a adivinar. Ahí fue cuando apretaste el botón. Al principio no te acordabas de nada. Y entonces te acordaste del mensaje de la noche anterior. Venus. Correcto. El gimnasio explotó. Mateo gritó tan duro que el profesor le quitó el silbato.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "gimnasio;X=preocupado@0.32;S=decidido@0.5;K=picaro@0.78;gente;gp",
+    "f": "El viernes, el gimnasio estaba lleno. La final era Bruno contra ustedes dos."
+   },
+   {
+    "v": "gimnasio;K=riendo@0.5;gente;pm;et:K=142#r",
+    "f": "Bruno contestó rápido las primeras cinco. Sin mirar. Como siempre."
+   },
+   {
+    "v": "gimnasio;S=decidido@0.5;pp;et:S=151#v",
+    "f": "Sofía contestó las de química. Tú, la del mapa, porque viste el detalle que nadie vio."
+   },
+   {
+    "v": "gimnasio;T=normal@0.5;pm;ui:EMPATE",
+    "f": "Empate. Última pregunta. ¿Qué planeta tiene un día más largo que su año?",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "gimnasio;K=asustado@0.5;pp;et:K=142#r;th:¿y si fallo?",
+    "f": "Y Bruno se congeló. Por primera vez no sabía. Y no se atrevía a adivinar."
+   },
+   {
+    "v": "gimnasio;X=asustado@0.5;ojos;sh;kw:¡BZZZ!",
+    "f": "Ahí fue cuando apretaste el botón. Al principio no te acordabas de nada."
+   },
+   {
+    "v": "gimnasio;X=pensando@0.5;pp;th:el mensaje…",
+    "f": "Y entonces te acordaste del mensaje de la noche anterior."
+   },
+   {
+    "v": "gimnasio;X=decidido@0.5;pp",
+    "f": "Venus.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "gimnasio;X=riendo@0.36;S=riendo@0.64;gente;pm;fx:confeti;kw:¡CORRECTO!",
+    "f": "Correcto. El gimnasio explotó. Mateo gritó tan duro que el profesor le quitó el silbato."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "0",
+    "DÍAS · FINAL"
+   ],
+   "seed": 4,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.143,
+    "ding"
+   ],
+   [
+    0.237,
+    "ding"
+   ],
+   [
+    0.388,
+    "pop"
+   ],
+   [
+    0.511,
+    "ding"
+   ],
+   [
+    0.642,
+    "impacto"
+   ],
+   [
+    0.868,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Después, viste a Bruno solo en las escaleras. Con su ciento cuarenta y dos. Y con cara de que el mundo se había acabado. Oye. Si quieres, el lunes practicas con nosotros. ¿Con un cien? Con un cien que acaba de ganarte. Esa tarde, en la azotea, por fin le preguntaste a Sofía por qué te había escogido. Porque todo el mundo me pregunta qué saqué en el examen. Tú eres el único que me pregunta cómo estoy. Y te diste cuenta de algo: llevabas un rato sin mirar el número de nadie. Seguían ahí, flotando. Pero ya no te importaban tanto.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "patio;K=triste@0.5;pm;et:K=142#r",
+    "f": "Después, viste a Bruno solo en las escaleras. Con su ciento cuarenta y dos. Y con cara de que el mundo se había acabado."
+   },
+   {
+    "v": "patio;X=normal@0.5;pp",
+    "f": "Oye. Si quieres, el lunes practicas con nosotros.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "patio;K=sorprendido@0.5;pp",
+    "f": "¿Con un cien?",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "patio;X=sonrisa@0.5;pp;kw:CON UN CIEN",
+    "f": "Con un cien que acaba de ganarte.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "azotea;nite;S=sonrisa@0.64;X=sonrojado@0.32;gp",
+    "f": "Esa tarde, en la azotea, por fin le preguntaste a Sofía por qué te había escogido."
+   },
+   {
+    "v": "azotea;nite;S=sonrojado@0.5;pp",
+    "f": "Porque todo el mundo me pregunta qué saqué en el examen. Tú eres el único que me pregunta cómo estoy.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;X=sorprendido@0.5;ojos",
+    "f": "Y te diste cuenta de algo: llevabas un rato sin mirar el número de nadie."
+   },
+   {
+    "v": "azotea;nite;X=riendo@0.36;S=riendo@0.64;ots0;fx:brillo",
+    "f": "Seguían ahí, flotando. Pero ya no te importaban tanto."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.353,
+    "impacto"
+   ],
+   [
+    0.765,
+    "whoosh_largo"
+   ],
+   [
+    0.932,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El lunes, Mateo llegó corriendo con una noticia. ¡Hermano! ¡Hice un test de IQ en internet y me salió doscientos! Encima de su cabeza seguía diciendo noventa y siete. No le dijiste nada. Y tú: si pudieras ver el IQ de tu crush antes de la primera cita, ¿lo mirarías? ¿O preferirías no saberlo? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;MT=sorprendido@0.6;X=sonrisa@0.32;gp;et:MT=97#a",
+    "f": "El lunes, Mateo llegó corriendo con una noticia."
+   },
+   {
+    "v": "comedor;MT=riendo@0.5;pp;et:MT=97#a",
+    "f": "¡Hermano! ¡Hice un test de IQ en internet y me salió doscientos!",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;X=riendo@0.5;pp;et:MT=97#a",
+    "f": "Encima de su cabeza seguía diciendo noventa y siete. No le dijiste nada."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿QUERRÍAS SABERLO?",
+    "f": "Y tú: si pudieras ver el IQ de tu crush antes de la primera cita, ¿lo mirarías? ¿O preferirías no saberlo? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.156,
+    "ding"
+   ],
+   [
+    0.359,
+    "ding"
+   ],
+   [
+    0.579,
+    "pop"
+   ]
+  ]
+ }
+]

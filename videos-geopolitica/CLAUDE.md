@@ -67,8 +67,8 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 - Si una tarea en segundo plano muere al límite de 2 h, no reiniciarla sola: avisar.
 
 ## Proceso técnico
-- `pipeline40.sh`: voces (multivoz narr, pers, unir) → recorte → palabras (faster-whisper) → prep → datos → render Remotion por escena con `--concurrency=1` (con 3 salen frames rotos) → `ensamblar_cartoon.sh` → `qc_video.py`.
-- Animación en `remotion/src/index40.jsx`: respiración, parpadeo, énfasis con las palabras y boca sincronizada.
+- `pipeline41.sh` (último; igual a `pipeline40.sh`): voces (multivoz narr, pers, unir) → recorte → palabras (faster-whisper) → prep → datos → render Remotion por escena con `--concurrency=1` (con 3 salen frames rotos) → `ensamblar_cartoon.sh` → `qc_video.py`.
+- Animación en `remotion/src/index41.jsx`: respiración, parpadeo, énfasis con las palabras y boca sincronizada. Etiqueta de neón sobre la cabeza con `et:X=100 IQ#d` (colores: v verde, r rojo, a azul, d dorado, m magenta). Miniatura: composición `THUMB41`.
 - Entornos: `/home/user/tools/qwen-venv` (Qwen3-TTS), `tts-venv` (edge-tts) y `stt-venv` (faster-whisper; pasarle el audio como array numpy).
 
 ## Herramientas instaladas
@@ -95,7 +95,15 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 
 ## Pendientes
 - v40 (lotería): revisar si la voz se traba repitiendo "y tú" en la última escena (no se ha confirmado). No tocar el video publicado sin permiso.
-- Desde v41: aplicar las reglas de fondos, planos y gancho de este archivo.
-- Investigación de canales virales (5 dic 2026, sin terminar): Zetta Data (UCUPsfuWLpBni9GKbAQfdckQ, Colombia, creado el 30 oct 2026), What If Hero (UCAKHpKPS8gcxnRu_sR7Rl7g), Then What? (UC0ff0BE0FwdLOrb1PDzWXSg) y StoryBox Animated (UCTo5eS7vsk-stGqAO6_0bHg).
-  - Lo que se vio: "tú" como protagonista y una regla clara al inicio. Contador, reloj o barra de riesgo en pantalla todo el video. Un dato real dentro de la historia ("Eso es real"). Planos de 3 a 5 s (12 a 18 cortes por minuto). 30 a 40 SFX por minuto. Gancho que arranca en plena acción y luego retrocede. Giro final con pregunta a los comentarios.
-  - Límites ya gastados ese día: NexLev outliers 5 de 5 (se renueva cada 24 h). vidIQ: quedan unos 12 créditos hasta el 24 dic.
+- v41 (IQ de todos): guion, motor `index41.jsx`, miniatura y `pipeline41.sh` listos. Falta la voz de Marco: las muestras (`tts/amigo/*.wav`) y los entornos (`/home/user/tools/*-venv`) no están en contenedores nuevos. `remotion/src/data41.json` es de prueba; `pipeline41.sh` lo regenera.
+
+## Patrón de los virales "What If" (investigación del 5 dic 2026, terminada)
+Fuentes: NexLev, 314 videos virales de canales con menos de 50 mil suscriptores (últimos 90 días). Ejemplos: ConChaser "What If You Could See Everyone's IQ?" (3,5 M), Minute Zero (2,5 M), What If Effect (1,9 M), Ifinite (1,9 M), IFNation (1,7 M). También Zetta Data, What If Hero, Then What? y StoryBox Animated.
+- Título: "What If You Could See Everyone's X?". Un superpoder de percepción, con "tú" de protagonista, de 6 a 9 palabras.
+- Gancho en frío: arranca en el clímax ("el más listo tenía 70 de IQ y se reía de mi examen") y retrocede ("déjame explicarte, todo empezó esa mañana").
+- Un número de neón sobre la cabeza de cada personaje durante todo el video. Hay un rival con el número opuesto.
+- Gags que vuelven (el amigo con 94 de IQ) y un chiste cada 10 a 15 s.
+- Duración de 9 a 14 min, con 3 escaladas y una moraleja sin sermón. Termina con una pregunta doble a los comentarios.
+- Miniatura: 2 personajes y 2 números de neón enfrentados (160 vs 70, DÍA 1 vs DÍA 30), con 1 a 3 palabras. Sin barras de texto. Fondo con luz y saturado.
+- Prioridades para nuestros videos: 1) gancho en frío desde el clímax, 2) etiqueta de neón y rival, 3) miniatura con 2 números y sin barra, 4) títulos más cortos, 5) gag que vuelve, 6) acercarse a 8 o 9 min (máximo permitido).
+- Límites del plan gratis de NexLev: 5 outliers y 5 transcripciones al día. "Ver video" no está incluido. vidIQ: quedan unos 12 créditos hasta el 24 dic.

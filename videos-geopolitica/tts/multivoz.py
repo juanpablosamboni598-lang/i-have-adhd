@@ -17,6 +17,7 @@ PERS = {
     'M':  ('es-US-PalomaNeural', '-2Hz', '+0%'),     # mamá de Xeno
     'SM': ('es-AR-ElenaNeural', '-4Hz', '+0%'),      # mamá de Sofía
     'T':  ('es-ES-AlvaroNeural', '-10Hz', '-4%'),    # profesor
+    'K':  ('es-VE-SebastianNeural', '+6Hz', '+6%'),  # Bruno (v41): rival creído
     'H':  ('es-US-AlonsoNeural', '+4Hz', '+2%'),     # Leo (Shorts s01): serio
 }
 
