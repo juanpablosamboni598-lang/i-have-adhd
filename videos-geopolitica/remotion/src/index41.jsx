@@ -299,7 +299,7 @@ const Etiqueta = ({ x, y, val, t, s = 1 }) => { const k = pop(t, 0.15); if (k <=
   const fs = 74 * s, w = Math.max(200 * s, txt.length * fs * 0.62 + 70 * s), h = fs * 1.35, yy = y + Math.sin(t * 2.2) * 8 * s;
   return <g transform={`translate(${x} ${yy}) scale(${k})`} opacity={fl}>
     <Glow x={0} y={0} r={w * 0.75} c={c} o={0.32} />
-    <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={h * 0.28} fill="#0B0816" fillOpacity="0.82" stroke={c} strokeWidth={6 * s} style={{ filter: `drop-shadow(0 0 ${14 * s}px ${c})` }} />
+    <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={h * 0.28} fill="#0B0816" fillOpacity="0.94" stroke={c} strokeWidth={6 * s} style={{ filter: `drop-shadow(0 0 ${14 * s}px ${c})` }} />
     <path d={`M${-16 * s} ${h / 2} L0 ${h / 2 + 22 * s} L${16 * s} ${h / 2}Z`} fill={c} />
     <text y={fs * 0.35} textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize={fs} fill={c} stroke="#0B0816" strokeWidth={4 * s} paintOrder="stroke" style={{ filter: `drop-shadow(0 0 ${10 * s}px ${c})` }}>{txt}</text></g>; };
 const Corazones = ({ x, y, s = 1, t = 0 }) => <g>{[[-170, 0, 0.5], [160, -40, 0.65], [40, -120, 0.42]].map(([dx, dy, hs], j) => { const u = (t * 0.5 + j / 3) % 1; return <path key={j} d={HEART} transform={`translate(${x + dx * s} ${y + dy * s - u * 80 * s}) scale(${hs * s * (0.6 + 0.4 * Math.sin(u * Math.PI))})`} fill="#FF4F7B" stroke={OUT} strokeWidth="4" opacity={Math.sin(u * Math.PI)} />; })}</g>;
@@ -730,6 +730,37 @@ const Scene = ({ i, at }) => {
   </AbsoluteFill>;
 };
 // v41 · miniatura con el patrón viral: 2 personajes, 2 números de neón enfrentados sobre la cabeza, fondo con luz, cero barras de texto.
+// ---------- v41 · 2.5D: personajes 2D (recortes planos) dentro de un espacio 3D real (CSS 3D), 60 fps ----------
+// Capas con profundidad: pared (z -900), público (z -520), piso en perspectiva, personajes de cartón y primer plano desenfocado.
+// La cámara gira y se acerca: el paralaje real hace que se sienta 3D, pero el dibujo sigue siendo 2D.
+const FPS25 = 60;
+// cada capa recibe la transformación de la cámara por separado y se pinta en orden (fondo → frente): sin errores de profundidad de Chrome
+const CAM25 = React.createContext('');
+const Capa25 = ({ x, y, z, w, h, ry = 0, children, style }) => { const cam = React.useContext(CAM25);
+  return <div style={{ position: 'absolute', left: W / 2, top: H / 2, width: w, height: h, transformOrigin: '0 0', transform: `${cam} translate3d(${x - w / 2}px, ${y - h}px, ${z}px) translate(${w / 2}px, ${h}px) rotateY(${ry}deg) translate(${-w / 2}px, ${-h}px)`, ...style }}>{children}</div>; };
+const Recorte25 = ({ k, exp, t, w = 760, h = 1060, ph = 0, flip = false, et }) => <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} style={{ display: 'block', overflow: 'visible', filter: 'drop-shadow(10px 14px 0 rgba(40,20,10,0.25))' }}>
+  <Char k={k} exp={exp} x={w / 2} y={h - 860} s={1.0} t={t} ph={ph} flip={flip} />
+  {et && <Etiqueta x={w / 2} y={h - 860 - 330} val={et} t={t} s={1.0} />}</svg>;
+const P25 = () => { const f = useCurrentFrame(); const t = f / FPS25; const FL = 300;
+  // cámara: plano general que orbita (0–2,6 s) → corte con latigazo → se acerca a Xeno (2,6–5 s)
+  const a = t < 2.6, u = a ? eo(t / 2.6) : eo((t - 2.6) / 2.4);
+  const ry = a ? -11 + 19 * u : 9 - 5 * u, rx = a ? 5 : 2, dz = a ? -620 + 220 * u : 180 + 160 * u, px = a ? 0 : -330 + 50 * u, py = a ? -330 : -640;
+  const whip = !a && t - 2.6 < 0.12 ? (1 - (t - 2.6) / 0.12) * 50 : 0;
+  const cam = `translateZ(${dz}px) rotateX(${-rx}deg) rotateY(${ry + whip}deg) translate3d(${-px}px, ${-py}px, 0px)`;
+  const xenoZ = -40 + Math.sin(t * 1.1) * 6, step = t > 3.4 ? eo((t - 3.4) / 0.6) * 70 : 0;
+  const pers = [{ k: 'S', x: 330, z: -20, ry: -8, exp: 'sonrisa', ph: 1.3, et: '151 IQ#v' }, { k: 'X', x: -330, z: xenoZ + step, ry: 8, exp: t > 3.4 ? 'decidido' : 'asustado', ph: 0, et: '100 IQ#d' }].sort((p1, p2) => p1.z - p2.z);
+  return <AbsoluteFill style={{ background: '#E8B878', overflow: 'hidden', perspective: 1200, perspectiveOrigin: '50% 45%' }}><CAM25.Provider value={cam}>
+      <Capa25 x={0} y={FL} z={-900} w={4300} h={1657}><svg width="100%" height="100%" viewBox="0 0 1920 740" preserveAspectRatio="xMidYMax slice" style={{ display: 'block' }}>{SETS.gimnasio(t).bg}</svg></Capa25>
+      <div style={{ position: 'absolute', left: W / 2, top: H / 2, width: 5200, height: 2000, transformOrigin: '0 0', transform: `${cam} translate3d(-2600px, ${FL}px, -900px) rotateX(90deg)`, background: 'repeating-linear-gradient(90deg, #D89A52 0 76px, #C08442 76px 80px)' }}>
+        <div style={{ position: 'absolute', left: 2600 - 520, top: 640, width: 1040, height: 520, borderRadius: '50%', border: '10px solid #fff', opacity: 0.85 }} />
+        {pers.map((q) => <div key={q.k} style={{ position: 'absolute', left: 2600 + q.x - 190, top: 900 + q.z - 50, width: 380, height: 100, borderRadius: '50%', background: 'radial-gradient(rgba(60,30,10,0.5), rgba(60,30,10,0) 70%)' }} />)}
+      </div>
+      <Capa25 x={0} y={FL} z={-520} w={2900} h={1510}><svg width="100%" height="100%" viewBox="0 0 1920 1000" preserveAspectRatio="xMidYMax meet" style={{ display: 'block' }}><Gente t={t} n={9} /></svg></Capa25>
+      {pers.map((q) => <Capa25 key={q.k} x={q.x} y={FL} z={q.z} w={760} h={1060} ry={q.ry}><Recorte25 k={q.k} exp={q.exp} t={t} ph={q.ph} et={q.et} /></Capa25>)}
+      {[[-900, 420, '#E8344A'], [980, 520, '#4C7CC8']].map(([bx, bz, c], k) => <Capa25 key={k} x={bx} y={FL} z={bz} w={260} h={260}><div style={{ width: 260, height: 260, borderRadius: '50%', background: c, border: `10px solid ${OUT}`, filter: 'blur(9px)' }} /></Capa25>)}
+    </CAM25.Provider>
+    <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 30%, rgba(255,230,170,0.18), rgba(0,0,0,0) 45%), radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(20,10,30,0.5) 100%)' }} />
+  </AbsoluteFill>; };
 const Thumb41 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
   <BlurG s={5}>{SETS.salon(1.0).bg}</BlurG><rect width={W} height={H} fill="#140A2E" opacity="0.2" />
   <Glow x={500} y={520} r={620} c="#FFD23F" o={0.30} /><Glow x={1430} y={520} r={600} c="#5CFF9A" o={0.30} />
@@ -895,6 +926,7 @@ const Thumb11 = () => { const L = lookOf('cuarto'); return <AbsoluteFill style={
 const Sheet = ({ at }) => { const f = useCurrentFrame(); return <Scene i={f % D.length} at={at} />; };
 registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V41-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
+  <Composition id="P25" component={P25} durationInFrames={300} fps={60} width={W} height={H} />
   <Composition id="THUMB41" component={Thumb41} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB11" component={Thumb11} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB10" component={Thumb10} durationInFrames={1} fps={30} width={W} height={H} />
