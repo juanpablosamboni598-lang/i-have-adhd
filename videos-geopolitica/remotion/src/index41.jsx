@@ -610,8 +610,10 @@ const shotOf = (pl, lt, ld, si) => {
     if (cu) { hearts.push(<Corazon key={k} x={it.x + 380} y={300} val={val} t={lt} s={1.3} />); return; }
     const hy = it.y + (k === 'P' ? -260 : -300) * s - 60; hearts.push(<Corazon key={k} x={it.x} y={Math.max(230, hy)} val={val} t={lt} s={0.95} />); });
   if (o.et) Object.entries(o.et).forEach(([k, val]) => { const it = items.find((q) => q.c.k === k); if (!it) return;
-    if (cu) { hearts.push(<Etiqueta key={`et${k}`} x={Math.min(1500, it.x + 330)} y={250} val={val} t={lt} s={1.15} />); return; }
-    hearts.push(<Etiqueta key={`et${k}`} x={Math.min(1760, Math.max(160, it.x))} y={Math.max(120, it.y - 330 * s - 40)} val={val} t={lt} s={Math.max(0.7, Math.min(1, s * 1.3))} />); });
+    if (cu && !G25.on) { hearts.push(<Etiqueta key={`et${k}`} x={Math.min(1500, it.x + 330)} y={250} val={val} t={lt} s={1.15} />); return; }
+    const sc = Math.max(0.7, Math.min(1, s * 1.3)), ancho = (String(val).split('#')[0].length * 46 + 80) * sc; let ex = Math.min(1760, Math.max(160, it.x));
+    (o.etX = o.etX || []).forEach((px) => { if (Math.abs(ex - px) < ancho) ex = px + (ex >= px ? ancho : -ancho); }); o.etX.push(ex);
+    hearts.push(<Etiqueta key={`et${k}`} x={Math.min(1800 - ancho / 2, Math.max(120 + ancho / 2, ex))} y={Math.max(120, it.y - 330 * s - 40)} val={val} t={lt} s={sc} />); });
   let fxNode = null;
   if (o.fx === 'poema' && !o.chars.length) fxNode = <Poema t={lt} />;
   if (o.fx === 'poema' && o.chars.length) fxNode = <g transform="translate(560 160) scale(0.45)"><Poema t={lt} /></g>;
