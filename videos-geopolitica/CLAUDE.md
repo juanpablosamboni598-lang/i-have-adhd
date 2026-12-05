@@ -96,7 +96,7 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 
 ## Pendientes
 - v40 (lotería): revisar si la voz se traba repitiendo "y tú" en la última escena (no se ha confirmado). No tocar el video publicado sin permiso.
-- v41 (IQ de todos): guion, motor `index41.jsx`, miniatura y `pipeline41.sh` listos. Falta la voz de Marco: las muestras (`tts/amigo/*.wav`) y los entornos (`/home/user/tools/*-venv`) no están en contenedores nuevos. `remotion/src/data41.json` es de prueba; `pipeline41.sh` lo regenera.
+- v41 (IQ de todos): renderizado el 5 dic 2026 en 2.5D a 60 fps con la voz de Marco (Qwen en modo `XVEC=1`). Pasa el QC: 6:42, 81 MB, 0 tramos congelados, sin repeticiones de voz (las 3 que hay están en el guion). No se publica hasta que el dueño confirme que la voz suena a Marco. Las muestras (`tts/amigo/*.wav`) y los entornos (`/home/user/tools/*-venv`) no están en contenedores nuevos.
 
 ## Patrón de los virales "What If" (investigación del 5 dic 2026, terminada)
 Fuentes: NexLev, 314 videos virales de canales con menos de 50 mil suscriptores (últimos 90 días). Ejemplos: ConChaser "What If You Could See Everyone's IQ?" (3,5 M), Minute Zero (2,5 M), What If Effect (1,9 M), Ifinite (1,9 M), IFNation (1,7 M). También Zetta Data, What If Hero, Then What? y StoryBox Animated.
