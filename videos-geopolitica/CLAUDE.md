@@ -96,7 +96,7 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 
 ## Pendientes
 - v40 (lotería): revisar si la voz se traba repitiendo "y tú" en la última escena (no se ha confirmado). No tocar el video publicado sin permiso.
-- v41 (IQ de todos): programado el 5 dic 2026. YouTube (Zernio, post 6b1494f726c4226079311afd) el 6 dic a las 12:00 Bogotá y Facebook Quatoom (Buffer, post 6b1495241835e1e9e9f2ffed) el 6 dic a las 17:30. Título y descripción en `v41/pub41.py` → `v41/publicacion.json`.
+- v41 (IQ de todos): programado el 5 dic 2026. YouTube (Zernio, post 6b1494f726c4226079311afd) el 6 dic a las 8:00 am Bogotá (el dueño pidió esa hora) y Facebook Quatoom (Buffer, post 6b1495241835e1e9e9f2ffed) el 6 dic a la 1:30 pm. Título y descripción en `v41/pub41.py` → `v41/publicacion.json`.
 
 ## Patrón de los virales "What If" (investigación del 5 dic 2026, terminada)
 Fuentes: NexLev, 314 videos virales de canales con menos de 50 mil suscriptores (últimos 90 días). Ejemplos: ConChaser "What If You Could See Everyone's IQ?" (3,5 M), Minute Zero (2,5 M), What If Effect (1,9 M), Ifinite (1,9 M), IFNation (1,7 M). También Zetta Data, What If Hero, Then What? y StoryBox Animated.
