@@ -186,7 +186,7 @@ elif modo == 'enfasis':
     wm = WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8')
     norm = lambda w: re.sub(r'[^a-z0-9ñ]', '', unicodedata.normalize('NFD', w.lower()).encode('ascii', 'ignore').decode().replace('n~', 'ñ'))
     NUM = re.compile(r'^(\d+|cien|ciento|mil|millon\w*|cero|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|veinte|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|doscientos|primer\w*|ultim\w*)$')
-    FUERTE = re.compile(r'nunca|jamas|todo|nadie|imposible|increible|real|genio|perder|ganar|gano|venus|correcto|empate|final|miedo|verdad|lastima|secreto', re.I)
+    FUERTE = re.compile(r'nunca|jamas|todo|nadie|imposible|increible|real|genio|perder|ganar|gano|venus|correcto|empate|final|miedo|verdad|lastima|secreto|primer\w*|nada|explot\w*|congel\w*|grit\w*|lastima|boton|solo|corazon|lento|tarde', re.I)
     for i, sc in enumerate(esc):
         clave = set()
         for p in sc['planos']:
@@ -203,7 +203,7 @@ elif modo == 'enfasis':
             # puntaje por palabra: número o kw: = 2, palabra fuerte = 1,5, con ¡! = 1
             marcas = []
             for j, w in enumerate(W):
-                n = norm(w.word); sc_ = 2 if (NUM.match(n) or n in clave) else 1.5 if FUERTE.search(n) else 1 if '!' in w.word else 0
+                n = norm(w.word); sc_ = 2 if (NUM.match(n) or n in clave) else 1.5 if FUERTE.search(n) else 1 if ('!' in w.word or (len(n) >= 5 and w.word.rstrip()[-1:] in '.?')) else 0
                 if sc_ and len(n) > 1: marcas.append((sc_, j, w))
             g = np.ones_like(a); pausas = []
             for sc_, j, w in marcas:
