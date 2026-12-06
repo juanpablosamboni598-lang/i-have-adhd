@@ -67,6 +67,7 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 - Si una tarea en segundo plano muere al límite de 2 h, no reiniciarla sola: avisar.
 
 ## Proceso técnico
+- **Guía completa del estilo de animación: `GUIA_ANIMACION.md`** (personajes, planos, transiciones, voz, mezcla, vertical, herramientas y paso a paso). Toda sesión nueva la lee antes de hacer un video.
 - `pipeline41.sh` (último; igual a `pipeline40.sh`): voces (multivoz narr, pers, unir) → recorte → palabras (faster-whisper) → prep → datos → render Remotion por escena con `--concurrency=1` (con 3 salen frames rotos) → `ensamblar_cartoon.sh` → `qc_video.py`.
 - Animación en `remotion/src/index41.jsx`: respiración, parpadeo, énfasis con las palabras y boca sincronizada. Etiqueta de neón sobre la cabeza con `et:X=100 IQ#d` (colores: v verde, r rojo, a azul, d dorado, m magenta). Miniatura: composición `THUMB41`.
 - Estilo obligatorio desde v41: 2.5D a 60 fps (lo aprobó el dueño el 5 dic 2026). Las composiciones `V41-NN` usan `Scene25`: el fondo se parte en pared y piso (línea del piso por lugar en `PISO`), el público va en una capa intermedia, los personajes 2D son recortes parados en el piso y la cámara 3D depende del tipo de plano (`cam25`). Los planos de título y los que no tienen personajes salen en 2D. La versión 2D plana sigue disponible como `V41PLANO-NN`.
