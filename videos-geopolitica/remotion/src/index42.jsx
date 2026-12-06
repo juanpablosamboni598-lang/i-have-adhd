@@ -245,6 +245,15 @@ const DET = {
     {(() => { const u = (t * 0.05) % 1, x = -100 + u * 2200, y = 160 - u * 60; return <g><rect x={x - 26} y={y - 4} width="52" height="8" rx="4" fill="#2A1E48" /><circle cx={x + 26} cy={y} r="4" fill={Math.sin(t * 5) > 0.3 ? '#FF4F5E' : '#2A1E48'} /></g>; })()}
     {(() => { const u = ((t + 3) % 9) / 0.7; if (u > 1) return null; return <path d={`M${1500 - u * 420} ${80 + u * 160} l120 -46`} stroke="#FFFFFF" strokeWidth="4" strokeLinecap="round" opacity={Math.sin(u * Math.PI)} />; })()}
     <circle cx="1650" cy="300" r="7" fill="#FF4F5E" opacity={Math.sin(t * 2.4) > 0 ? 1 : 0.2} /><Glow x={1650} y={300} r={40} c="#FF4F5E" o={Math.sin(t * 2.4) > 0 ? 0.6 : 0} /><Vapor x={300} y={510} t={t} /></>,
+  fiesta: (t) => <><Textura fy={800} t={t} c="#000" sheen="#FF9AE8" />
+    <g transform="translate(960 70)"><rect x="-2" y="-70" width="4" height="40" fill="#8A8A9A" /><circle r="44" fill="#C8C8E0" stroke={OUT} strokeWidth="4" />{Array.from({ length: 12 }).map((_, k) => <rect key={k} x={-40 + (k % 4) * 20} y={-30 + Math.floor(k / 4) * 20} width="16" height="16" fill={(k + Math.floor(t * 6)) % 3 ? '#E8E8F8' : '#FFFFFF'} opacity="0.8" />)}</g>
+    <g style={{ mixBlendMode: 'screen' }}>{Array.from({ length: 18 }).map((_, k) => { const a = k / 18 * Math.PI * 2 + t * 0.6, x = 960 + Math.cos(a) * (500 + (k % 3) * 220), y = 380 + Math.sin(a) * 260; return <circle key={k} cx={x} cy={y} r={10 + (k % 3) * 4} fill={['#FFD23F', '#FF4F7B', '#38E8FF'][k % 3]} opacity="0.35" />; })}</g>
+    {[[200, '#FF4F7B'], [340, '#FFD23F'], [1640, '#38E8FF'], [1780, '#7CF0A0']].map(([x, c], k) => { const y = 470 + Math.sin(t * 1.3 + k) * 14; return <g key={k}><path d={`M${x} ${y + 60} q${Math.sin(t + k) * 12} 60 0 240`} stroke="#E8E8F8" strokeWidth="2" fill="none" /><ellipse cx={x} cy={y} rx="46" ry="58" fill={c} stroke={OUT} strokeWidth="4" /><ellipse cx={x - 14} cy={y - 20} rx="10" ry="16" fill="#fff" opacity="0.5" /></g>; })}
+    <g transform={`translate(0 ${Math.abs(Math.sin(t * 4)) * -6})`}><Lejano t={t * 0.4} y={770} n={6} s={0.5} k0={3} /></g></>,
+  balcon: (t) => <><Pajaros t={t} y={380} n={2} />{(() => { const u = ((t + 5) % 8) / 0.7; if (u > 1) return null; return <path d={`M${300 + u * 420} ${90 + u * 150} l-120 -46`} stroke="#FFFFFF" strokeWidth="4" strokeLinecap="round" opacity={Math.sin(u * Math.PI)} />; })()}
+    {Array.from({ length: 14 }).map((_, k) => <circle key={k} cx={80 + k * 135} cy={600 + (k % 3) * 18} r="5" fill="#FFD27A" opacity={0.4 + 0.5 * Math.abs(Math.sin(t * 0.9 + k * 2))} />)}<Planta x={1780} y={740} s={0.8} t={t} /></>,
+  cocina: (t) => <><Textura fy={760} t={t} /><RelojP x={1500} y={170} t={t} /><Vapor x={520} y={620} t={t} /><Vapor x={560} y={630} t={t} k={1} />
+    {[[1180, '#FF4F7B'], [1240, '#FFD23F'], [1210, '#7CF0A0']].map(([x, c], k) => <circle key={k} cx={x} cy={360 + k * 60} r="14" fill={c} stroke={OUT} strokeWidth="3" transform={`rotate(${Math.sin(t + k) * 6} ${x} ${360 + k * 60})`} />)}<Planta x={160} y={760} s={0.8} t={t} /></>,
   salon: (t) => <><Textura fy={800} t={t} /><RelojP x={1500} y={180} t={t} /><Tubo x={500} y={30} t={t} k={6} /><Tubo x={1300} y={30} t={t} k={7} /><Afiche x={260} y={260} c="#8FE8FF" t={t} k={4} txt="A+" /><Planta x={1800} y={800} s={0.9} t={t} /></>,
   escalera: (t) => <><Textura fy={900} t={t} /><Tubo x={960} y={30} t={t} k={8} /><Afiche x={400} y={280} c="#FFD23F" t={t} k={5} txt="!" /></>,
   neutro: (t) => <g><g opacity="0.12">{Array.from({ length: 20 }).map((_, k) => <g key={k}>{Array.from({ length: 11 }).map((_, j) => <circle key={j} cx={k * 100 + 50} cy={j * 100 + 40} r="4" fill="#FFFFFF" />)}</g>)}</g>
@@ -397,13 +406,19 @@ const Bang = ({ x, y, s = 1, t = 0 }) => { const k = pop(t, 0.12); if (k <= 0) r
 // v41 · etiqueta de neón sobre la cabeza: 'et:X=100 IQ#v' (v verde, r rojo, a azul, d dorado, m magenta). Entra con pop + parpadeo de neón y flota.
 const NEON = { v: '#5CFF9A', r: '#FF4F5E', a: '#5CE8FF', d: '#FFD23F', m: '#FF6FD8' };
 const Etiqueta = ({ x, y, val, t, s = 1 }) => { const k = pop(t, 0.15); if (k <= 0) return null;
-  const [txt, cc] = String(val).split('#'); const c = NEON[cc] || NEON.a; const fl = t < 0.45 ? (Math.sin(t * 70) > 0 ? 1 : 0.35) : 0.92 + 0.08 * Math.sin(t * 9);
-  const fs = 74 * s, w = Math.max(200 * s, txt.length * fs * 0.62 + 70 * s), h = fs * 1.35, yy = y + Math.sin(t * 2.2) * 8 * s;
+  let [txt, cc] = String(val).split('#'); const c = NEON[cc] || NEON.a; const fl = t < 0.45 ? (Math.sin(t * 70) > 0 ? 1 : 0.35) : 0.92 + 0.08 * Math.sin(t * 9);
+  // v42 · batería social: "45%" dibuja una pila que se llena, "45%+" la muestra cargando (rayo y relleno que sube)
+  const bat = txt.match(/^(\d+)%(\+?)$/); const carga = bat && bat[2] === '+'; if (bat) txt = `${bat[1]}%`;
+  const fs = 74 * s, bw = bat ? 96 * s : 0, w = Math.max(200 * s, txt.length * fs * 0.62 + 70 * s) + bw, h = fs * 1.35, yy = y + Math.sin(t * 2.2) * 8 * s;
+  const lvl = bat ? Math.min(1, Math.max(0.04, Number(bat[1]) / 100)) * (carga ? 0.75 + 0.25 * ((t * 0.8) % 1) : 1) : 0;
+  const pila = bat ? <g transform={`translate(${-w / 2 + 26 * s} ${-fs * 0.32})`}><rect width={64 * s} height={fs * 0.64} rx={8 * s} fill="none" stroke={c} strokeWidth={5 * s} /><rect x={64 * s} y={fs * 0.18} width={8 * s} height={fs * 0.28} rx={3 * s} fill={c} />
+    <rect x={7 * s} y={7 * s} width={(64 - 14) * s * lvl} height={fs * 0.64 - 14 * s} rx={4 * s} fill={c} opacity={Number(bat[1]) <= 10 ? 0.5 + 0.5 * Math.sin(t * 8) : 1} />
+    {carga && <path d={`M${36 * s} ${2 * s} L${22 * s} ${fs * 0.36} L${34 * s} ${fs * 0.36} L${28 * s} ${fs * 0.64 - 2 * s} L${46 * s} ${fs * 0.26} L${34 * s} ${fs * 0.26}Z`} fill="#FFFFFF" stroke="#0B0816" strokeWidth={2 * s} />}</g> : null;
   return <g transform={`translate(${x} ${yy}) scale(${k})`} opacity={fl}>
     <Glow x={0} y={0} r={w * 0.75} c={c} o={0.32} />
     <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={h * 0.28} fill="#0B0816" fillOpacity="0.94" stroke={c} strokeWidth={6 * s} style={{ filter: `drop-shadow(0 0 ${14 * s}px ${c})` }} />
     <path d={`M${-16 * s} ${h / 2} L0 ${h / 2 + 22 * s} L${16 * s} ${h / 2}Z`} fill={c} />
-    <text y={fs * 0.35} textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize={fs} fill={c} stroke="#0B0816" strokeWidth={4 * s} paintOrder="stroke" style={{ filter: `drop-shadow(0 0 ${10 * s}px ${c})` }}>{txt}</text></g>; };
+    {pila}<text x={bw / 2} y={fs * 0.35} textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize={fs} fill={c} stroke="#0B0816" strokeWidth={4 * s} paintOrder="stroke" style={{ filter: `drop-shadow(0 0 ${10 * s}px ${c})` }}>{txt}</text></g>; };
 const Corazones = ({ x, y, s = 1, t = 0 }) => <g>{[[-170, 0, 0.5], [160, -40, 0.65], [40, -120, 0.42]].map(([dx, dy, hs], j) => { const u = (t * 0.5 + j / 3) % 1; return <path key={j} d={HEART} transform={`translate(${x + dx * s} ${y + dy * s - u * 80 * s}) scale(${hs * s * (0.6 + 0.4 * Math.sin(u * Math.PI))})`} fill="#FF4F7B" stroke={OUT} strokeWidth="4" opacity={Math.sin(u * Math.PI)} />; })}</g>;
 const Tiemblo = ({ x, y, s = 1, t = 0 }) => <g stroke="#fff" strokeWidth={7 * s} strokeLinecap="round" opacity={0.85}>{[-1, 1].map((d) => [0, 1, 2].map((j) => <path key={`${d}${j}`} d={`M${x + d * (230 + j * 26) * s} ${y + (j - 1) * 60 * s} q${d * 12 * s} ${-16 * s} 0 ${-32 * s}`} transform={`translate(${Math.sin(t * 40 + j) * 4} 0)`} fill="none" />))}</g>;
 const Neon = ({ t }) => <g style={{ mixBlendMode: 'screen' }}><Glow x={120} y={380} r={760} c="#38E8FF" o={0.26} /><Glow x={1800} y={460} r={760} c="#FF3FA4" o={0.3} />
@@ -713,7 +728,7 @@ const shotOf = (pl, lt, ld, si) => {
     const hy = it.y + (k === 'P' ? -260 : -300) * s - 60; hearts.push(<Corazon key={k} x={it.x} y={Math.max(230, hy)} val={val} t={lt} s={0.95} />); });
   if (o.et) Object.entries(o.et).forEach(([k, val]) => { const it = items.find((q) => q.c.k === k); if (!it) return;
     if (cu && !G25.on) { hearts.push(<Etiqueta key={`et${k}`} x={Math.min(1500, it.x + 330)} y={250} val={val} t={lt} s={1.15} />); return; }
-    const sc = Math.max(0.7, Math.min(1, s * 1.3)), ancho = (String(val).split('#')[0].length * 46 + 80) * sc; let ex = Math.min(1760, Math.max(160, it.x));
+    const sc = Math.max(0.7, Math.min(1, s * 1.3)), ancho = (String(val).split('#')[0].length * 46 + 80 + (/%/.test(val) ? 96 : 0)) * sc; let ex = Math.min(1760, Math.max(160, it.x));
     (o.etX = o.etX || []).forEach((px) => { if (Math.abs(ex - px) < ancho) ex = px + (ex >= px ? ancho : -ancho); }); o.etX.push(ex);
     hearts.push(<Etiqueta key={`et${k}`} x={Math.min(1800 - ancho / 2, Math.max(120 + ancho / 2, ex))} y={Math.max(120, it.y - 330 * s - 40)} val={val} t={lt} s={sc} />); });
   let fxNode = null;

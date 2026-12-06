@@ -1,0 +1,842 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Viernes por la noche. La fiesta de cumpleaños de Bruno. Todo el colegio está aquí, y encima de cada cabeza hay una pila al cien por ciento. Menos la tuya. Tú estás al tres por ciento. Y bajando. En la esquina, sola, está Sofía. La chica que te gusta desde séptimo. Cuatro por ciento. Mateo, tu mejor amigo, está bailando encima de una silla. Doscientos por ciento. Eso ni debería existir. Y de repente, Sofía cruza la sala, te agarra de la mano y te jala hacia la puerta. Pero espera. Para entender esto, hay que volver al lunes.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "fiesta;K=riendo@0.5;gente;gp;et:K=100%#v;sh",
+    "f": "Viernes por la noche. La fiesta de cumpleaños de Bruno. Todo el colegio está aquí, y encima de cada cabeza hay una pila al cien por ciento."
+   },
+   {
+    "v": "fiesta;X=preocupado@0.5;pp;et:X=3%#r",
+    "f": "Menos la tuya. Tú estás al tres por ciento. Y bajando."
+   },
+   {
+    "v": "fiesta;S=triste@0.5;pp;et:S=4%#r",
+    "f": "En la esquina, sola, está Sofía. La chica que te gusta desde séptimo. Cuatro por ciento."
+   },
+   {
+    "v": "fiesta;MT=riendo@0.5;pm;et:MT=200%#m;fx:confeti",
+    "f": "Mateo, tu mejor amigo, está bailando encima de una silla. Doscientos por ciento. Eso ni debería existir."
+   },
+   {
+    "v": "fiesta;S=decidido@0.5;X=sorprendido@0.32;pm;kw:¡VEN!",
+    "f": "Y de repente, Sofía cruza la sala, te agarra de la mano y te jala hacia la puerta."
+   },
+   {
+    "v": "fiesta;X=asustado@0.5;sil;fx:rebobinar",
+    "f": "Pero espera. Para entender esto, hay que volver al lunes."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.293,
+    "ding"
+   ],
+   [
+    0.404,
+    "ding"
+   ],
+   [
+    0.565,
+    "brillo"
+   ],
+   [
+    0.727,
+    "impacto"
+   ],
+   [
+    0.899,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esto es lo que pasaría si pudieras ver la batería social de todos. Un chico que nunca se cansa. Una chica que todos creen creída. Y una pila que solo se carga con la persona correcta.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "tit",
+    "f": "Esto es lo que pasaría si pudieras ver la batería social de todos."
+   },
+   {
+    "v": "pasillo;K=riendo@0.5;gente;pp;tr:flash;et:K=100%#v",
+    "f": "Un chico que nunca se cansa."
+   },
+   {
+    "v": "salon;S=pensando@0.5;pm;tr:flash;et:S=9%#r",
+    "f": "Una chica que todos creen creída."
+   },
+   {
+    "v": "balcon;nite;X=sonrojado@0.5;ojos;tr:flash",
+    "f": "Y una pila que solo se carga con la persona correcta."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "tension",
+   "titulo": [
+    "¿QUÉ PASARÍA SI",
+    "PUDIERAS VER",
+    "LA BATERÍA SOCIAL DE TODOS?"
+   ],
+   "titLugar": "fiesta",
+   "titChars": [
+    [
+     "X",
+     "sorprendido",
+     0.14
+    ],
+    [
+     "S",
+     "pensando",
+     0.86
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.381,
+    "ding"
+   ],
+   [
+    0.548,
+    "ding"
+   ],
+   [
+    0.694,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El lunes te despertaste, te miraste al espejo, y encima de tu cabeza flotaba una pila. Verde. Llena. Cien por ciento. Como un celular recién desconectado. Te frotaste los ojos. Seguía ahí. Y no sabías de qué era la batería, hasta que bajaste a la cocina. Tu mamá estaba al doce por ciento. Todavía no se había tomado el café. Le dio el primer sorbo y la pila subió. Treinta. Cuarenta y cinco. Sesenta. ¿Por qué me miras la cabeza? ¿Tengo canas? No, ma. Solo te faltaba café.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "cuarto;X=normal@0.5;pm",
+    "f": "El lunes te despertaste, te miraste al espejo, y encima de tu cabeza flotaba una pila. Verde. Llena."
+   },
+   {
+    "v": "cuarto;X=sorprendido@0.5;pp;et:X=100%#v;kw:100 %",
+    "f": "Cien por ciento. Como un celular recién desconectado."
+   },
+   {
+    "v": "cuarto;X=pensando@0.5;pp;et:X=100%#v;th:¿batería de qué?",
+    "f": "Te frotaste los ojos. Seguía ahí. Y no sabías de qué era la batería, hasta que bajaste a la cocina."
+   },
+   {
+    "v": "cocina;M=preocupado@0.6;X=normal@0.32;gp;et:M=12%#r",
+    "f": "Tu mamá estaba al doce por ciento. Todavía no se había tomado el café."
+   },
+   {
+    "v": "cocina;M=sonrisa@0.5;pp;et:M=60%+#d;fx:brillo",
+    "f": "Le dio el primer sorbo y la pila subió. Treinta. Cuarenta y cinco. Sesenta."
+   },
+   {
+    "v": "cocina;M=sorprendido@0.5;pp;et:M=60%#d",
+    "f": "¿Por qué me miras la cabeza? ¿Tengo canas?",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cocina;X=riendo@0.5;pp",
+    "f": "No, ma. Solo te faltaba café.",
+    "dice": "X",
+    "mente": "X"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "5",
+    "DÍAS · FIESTA"
+   ],
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.215,
+    "impacto"
+   ],
+   [
+    0.315,
+    "ding"
+   ],
+   [
+    0.543,
+    "ding"
+   ],
+   [
+    0.702,
+    "brillo"
+   ],
+   [
+    0.861,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el colegio, todo el mundo tenía pila. Y la de Mateo decía doscientos por ciento. ¿Qué me miras? ¿Tengo algo? Dime que es algo bueno. Estás… sobrecargado. ¡Sobrecargado! ¡Esa es la palabra! ¡Ponla en mi tumba! Y entonces pasó Bruno. El más popular del colegio. Saludaba a todos por su nombre. Cien por ciento, siempre. Xeno, el viernes es mi cumpleaños. Fiesta en mi casa. Va a ir todo el mundo. Y cada vez que alguien te hablaba, tu pila bajaba un poquito. Un saludo, menos tres. Una conversación, menos ocho. A la hora del almuerzo ibas en cuarenta y uno. Y ni siquiera habías hecho nada.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;MT=riendo@0.5;gente;pm;et:MT=200%#m",
+    "f": "En el colegio, todo el mundo tenía pila. Y la de Mateo decía doscientos por ciento."
+   },
+   {
+    "v": "pasillo;MT=picaro@0.5;pp;et:MT=200%#m",
+    "f": "¿Qué me miras? ¿Tengo algo? Dime que es algo bueno.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pp",
+    "f": "Estás… sobrecargado.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;MT=riendo@0.5;pp;fx:confeti;kw:¡200 %!",
+    "f": "¡Sobrecargado! ¡Esa es la palabra! ¡Ponla en mi tumba!",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;K=riendo@0.5;gente;low;et:K=100%#v;sh",
+    "f": "Y entonces pasó Bruno. El más popular del colegio. Saludaba a todos por su nombre. Cien por ciento, siempre."
+   },
+   {
+    "v": "pasillo;K=picaro@0.5;pp;et:K=100%#v",
+    "f": "Xeno, el viernes es mi cumpleaños. Fiesta en mi casa. Va a ir todo el mundo.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "pasillo;X=preocupado@0.5;pp;et:X=81%#d",
+    "f": "Y cada vez que alguien te hablaba, tu pila bajaba un poquito. Un saludo, menos tres. Una conversación, menos ocho."
+   },
+   {
+    "v": "comedor;X=triste@0.5;pm;et:X=41%#d",
+    "f": "A la hora del almuerzo ibas en cuarenta y uno. Y ni siquiera habías hecho nada."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "5",
+    "DÍAS · FIESTA"
+   ],
+   "seed": 4,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.168,
+    "ding"
+   ],
+   [
+    0.269,
+    "impacto"
+   ],
+   [
+    0.353,
+    "impacto"
+   ],
+   [
+    0.539,
+    "ding"
+   ],
+   [
+    0.687,
+    "ding"
+   ],
+   [
+    0.872,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En clase, Sofía estaba sola en la última fila. Su pila decía nueve por ciento. Todo el mundo decía que era creída, porque casi no hablaba. Bruno se acercó a invitarla a la fiesta. Sofía, el viernes. Música, gente, karaoke. Va a estar increíble. Y mientras Bruno hablaba, la pila de Sofía bajó. Nueve. Siete. Seis. Ahí lo entendiste. No era creída. Estaba cansada. Hablar con tanta gente le gastaba la batería. Gracias, Bruno. Lo voy a pensar. Yo sí voy. Yo voy a todo. Me invitaron a un bautizo de unos desconocidos y fui.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;S=normal@0.5;pm;et:S=9%#r",
+    "f": "En clase, Sofía estaba sola en la última fila. Su pila decía nueve por ciento."
+   },
+   {
+    "v": "salon;K=picaro@0.3;S=normal@0.7;gp;et:K=100%#v;et:S=9%#r",
+    "f": "Todo el mundo decía que era creída, porque casi no hablaba. Bruno se acercó a invitarla a la fiesta."
+   },
+   {
+    "v": "salon;K=riendo@0.5;pp",
+    "f": "Sofía, el viernes. Música, gente, karaoke. Va a estar increíble.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "salon;S=preocupado@0.5;pp;et:S=6%#r",
+    "f": "Y mientras Bruno hablaba, la pila de Sofía bajó. Nueve. Siete. Seis."
+   },
+   {
+    "v": "salon;X=sorprendido@0.5;ojos;kw:6 %",
+    "f": "Ahí lo entendiste. No era creída. Estaba cansada. Hablar con tanta gente le gastaba la batería."
+   },
+   {
+    "v": "salon;S=sonrisa@0.5;pp",
+    "f": "Gracias, Bruno. Lo voy a pensar.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;MT=riendo@0.5;pp;et:MT=200%#m",
+    "f": "Yo sí voy. Yo voy a todo. Me invitaron a un bautizo de unos desconocidos y fui.",
+    "dice": "MT",
+    "mente": "MT"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "4",
+    "DÍAS · FIESTA"
+   ],
+   "seed": 2,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.178,
+    "ding"
+   ],
+   [
+    0.483,
+    "ding"
+   ],
+   [
+    0.599,
+    "impacto"
+   ],
+   [
+    0.841,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El martes tuviste un plan: si Bruno era el más popular, tú ibas a ser Bruno por un día. Saludaste a todo el mundo. Contaste chistes. Le preguntaste al conserje por su perro. ¿Y su perro, don Carlos? ¿Ya le salió el diente? Y esto es real: en dos mil diecisiete, unos psicólogos de la Universidad de Helsinki siguieron a estudiantes durante sus días normales. Actuar de forma extrovertida los ponía de mejor ánimo en el momento. Pero unas tres horas después, estaban más cansados. A las tres de la tarde, tu pila estaba al dos por ciento. Te quedaste dormido encima del examen de química. El profesor te despertó con el borrador.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;X=decidido@0.5;gente;gp;et:X=100%#v",
+    "f": "El martes tuviste un plan: si Bruno era el más popular, tú ibas a ser Bruno por un día."
+   },
+   {
+    "v": "pasillo;X=riendo@0.5;pp;et:X=74%#d",
+    "f": "Saludaste a todo el mundo. Contaste chistes. Le preguntaste al conserje por su perro."
+   },
+   {
+    "v": "pasillo;X=picaro@0.5;pp;et:X=52%#d",
+    "f": "¿Y su perro, don Carlos? ¿Ya le salió el diente?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "neutro;nota:Actuar extrovertido|Leikas e Ilmarinen, 2017|mejor ánimo al momento|más cansancio 3 h después",
+    "f": "Y esto es real: en dos mil diecisiete, unos psicólogos de la Universidad de Helsinki siguieron a estudiantes durante sus días normales."
+   },
+   {
+    "v": "neutro;X=pensando@0.5;pp;th:¿3 horas?",
+    "f": "Actuar de forma extrovertida los ponía de mejor ánimo en el momento. Pero unas tres horas después, estaban más cansados."
+   },
+   {
+    "v": "salon;X=asustado@0.5;pp;et:X=2%#r",
+    "f": "A las tres de la tarde, tu pila estaba al dos por ciento."
+   },
+   {
+    "v": "salon;T=sorprendido@0.5;pm;kw:¡XENO!",
+    "f": "Te quedaste dormido encima del examen de química. El profesor te despertó con el borrador."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "4",
+    "DÍAS · FIESTA"
+   ],
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.188,
+    "ding"
+   ],
+   [
+    0.312,
+    "ding"
+   ],
+   [
+    0.401,
+    "pop"
+   ],
+   [
+    0.772,
+    "ding"
+   ],
+   [
+    0.877,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Después de clase te escondiste en la biblioteca. Y Sofía ya estaba ahí, en tu mesa de siempre. Pareces un celular a punto de apagarse. Tú también. Ella se rio. Y se quedaron ahí, sin decir casi nada. Ella leyendo. Tú haciendo la tarea. Y entonces lo viste. Encima de tu cabeza apareció un rayito. Tu pila estaba cargando. La de ella también. Nueve. Veinte. Cuarenta. Esto también es real: en dos mil dieciocho, el investigador Jeffrey Hall calculó que se necesitan unas cincuenta horas juntos para pasar de conocidos a amigos casuales. Unas noventa para ser amigos. Y más de doscientas para ser mejores amigos. Contigo no gasto batería. Es raro. Esa noche, por primera vez, empezaste a contar horas.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "biblio;S=normal@0.62;X=triste@0.32;gp;et:X=2%#r;et:S=9%#r",
+    "f": "Después de clase te escondiste en la biblioteca. Y Sofía ya estaba ahí, en tu mesa de siempre."
+   },
+   {
+    "v": "biblio;S=pensando@0.5;pp",
+    "f": "Pareces un celular a punto de apagarse.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "biblio;X=riendo@0.5;pp",
+    "f": "Tú también.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "biblio;S=riendo@0.5;pp;fx:brillo",
+    "f": "Ella se rio. Y se quedaron ahí, sin decir casi nada. Ella leyendo. Tú haciendo la tarea."
+   },
+   {
+    "v": "biblio;X=sorprendido@0.5;ojos;et:X=35%+#d;kw:CARGANDO",
+    "f": "Y entonces lo viste. Encima de tu cabeza apareció un rayito. Tu pila estaba cargando."
+   },
+   {
+    "v": "biblio;S=sonrojado@0.5;pp;et:S=40%+#d",
+    "f": "La de ella también. Nueve. Veinte. Cuarenta."
+   },
+   {
+    "v": "neutro;nota:De conocido a amigo|Jeffrey Hall, 2018|~50 h: amigo casual|~90 h: amigo · +200 h: mejor amigo",
+    "f": "Esto también es real: en dos mil dieciocho, el investigador Jeffrey Hall calculó que se necesitan unas cincuenta horas juntos para pasar de conocidos a amigos casuales. Unas noventa para ser amigos. Y más de doscientas para ser mejores amigos."
+   },
+   {
+    "v": "biblio;S=sonrisa@0.5;pp;et:S=72%+#v",
+    "f": "Contigo no gasto batería. Es raro.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "biblio;X=sonrojado@0.5;ojos",
+    "f": "Esa noche, por primera vez, empezaste a contar horas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "3",
+    "DÍAS · FIESTA"
+   ],
+   "seed": 1,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.243,
+    "brillo"
+   ],
+   [
+    0.374,
+    "impacto"
+   ],
+   [
+    0.508,
+    "ding"
+   ],
+   [
+    0.565,
+    "pop"
+   ],
+   [
+    0.896,
+    "ding"
+   ],
+   [
+    0.926,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El jueves, en el recreo, Bruno estaba rodeado de gente, como siempre. Cien por ciento. Pero cuando sonó el timbre y todos se fueron, te quedaste mirándolo. Y su pila cayó de golpe. Quince por ciento. El cien era de mentira. Lo sostenía a la fuerza. Bruno… ¿estás bien? Si dejo de ser divertido, nadie me va a invitar a nada. Así que no puedo parar. Esa noche no podías dormir. El chico más popular del colegio estaba más cansado que tú. Te llegó un mensaje de Sofía: ¿vas a ir a la fiesta? Si tú vas, yo voy.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "patio;K=riendo@0.5;gente;gp;et:K=100%#v",
+    "f": "El jueves, en el recreo, Bruno estaba rodeado de gente, como siempre. Cien por ciento."
+   },
+   {
+    "v": "patio;K=normal@0.5;pm;et:K=100%#v",
+    "f": "Pero cuando sonó el timbre y todos se fueron, te quedaste mirándolo."
+   },
+   {
+    "v": "patio;K=triste@0.5;pp;et:K=15%#r;kw:15 %",
+    "f": "Y su pila cayó de golpe. Quince por ciento. El cien era de mentira. Lo sostenía a la fuerza."
+   },
+   {
+    "v": "patio;X=sorprendido@0.5;K=triste@0.7;pm",
+    "f": "Bruno… ¿estás bien?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "patio;K=triste@0.5;pp",
+    "f": "Si dejo de ser divertido, nadie me va a invitar a nada. Así que no puedo parar.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "cuarto;nite;X=pensando@0.5;pm;et:X=58%#d",
+    "f": "Esa noche no podías dormir. El chico más popular del colegio estaba más cansado que tú."
+   },
+   {
+    "v": "cuarto;nite;X=normal@0.5;pp;obj:celu",
+    "f": "Te llegó un mensaje de Sofía: ¿vas a ir a la fiesta?"
+   },
+   {
+    "v": "cuarto;nite;X=decidido@0.5;pp;et:X=58%#d",
+    "f": "Si tú vas, yo voy.",
+    "dice": "X",
+    "mente": "X"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "1",
+    "DÍAS · FIESTA"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.172,
+    "ding"
+   ],
+   [
+    0.283,
+    "impacto"
+   ],
+   [
+    0.687,
+    "ding"
+   ],
+   [
+    0.848,
+    "pop"
+   ],
+   [
+    0.969,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El viernes, la casa de Bruno estaba llena. Música a todo volumen. Karaoke. Cien personas. En una hora ya estabas al tres por ciento. Mateo cantaba encima de una silla. Doscientos por ciento. Imparable. Y ahí fue cuando Sofía cruzó la sala, te agarró de la mano y te jaló hacia la puerta del balcón. Afuera no había nadie. Solo el ruido de la fiesta, lejos, y las luces de la ciudad. Cinco minutos. Solo necesito cinco minutos de silencio. Se sentaron en el suelo. Sin hablar. Y las dos pilas empezaron a subir al mismo tiempo. Entonces se abrió la puerta. Era Bruno. Diez por ciento. Se había escapado de su propia fiesta. Siéntate. Aquí nadie tiene que ser divertido. Bruno se sentó. No dijo nada. Y por primera vez en toda la semana, su pila subió de verdad.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "fiesta;X=preocupado@0.32;S=normal@0.5;K=riendo@0.78;gente;gp;et:K=100%#v",
+    "f": "El viernes, la casa de Bruno estaba llena. Música a todo volumen. Karaoke. Cien personas."
+   },
+   {
+    "v": "fiesta;X=preocupado@0.5;pp;et:X=3%#r",
+    "f": "En una hora ya estabas al tres por ciento."
+   },
+   {
+    "v": "fiesta;MT=riendo@0.5;pm;et:MT=200%#m;fx:confeti",
+    "f": "Mateo cantaba encima de una silla. Doscientos por ciento. Imparable."
+   },
+   {
+    "v": "fiesta;S=decidido@0.5;pp;kw:¡VEN!",
+    "f": "Y ahí fue cuando Sofía cruzó la sala, te agarró de la mano y te jaló hacia la puerta del balcón."
+   },
+   {
+    "v": "balcon;nite;S=sonrisa@0.62;X=sorprendido@0.32;gp",
+    "f": "Afuera no había nadie. Solo el ruido de la fiesta, lejos, y las luces de la ciudad."
+   },
+   {
+    "v": "balcon;nite;S=sonrisa@0.5;pp;et:S=30%+#d",
+    "f": "Cinco minutos. Solo necesito cinco minutos de silencio.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "balcon;nite;X=sonrojado@0.5;pp;et:X=30%+#d;fx:brillo",
+    "f": "Se sentaron en el suelo. Sin hablar. Y las dos pilas empezaron a subir al mismo tiempo."
+   },
+   {
+    "v": "balcon;nite;K=triste@0.5;pm;et:K=10%#r;sh",
+    "f": "Entonces se abrió la puerta. Era Bruno. Diez por ciento. Se había escapado de su propia fiesta."
+   },
+   {
+    "v": "balcon;nite;X=normal@0.5;pp",
+    "f": "Siéntate. Aquí nadie tiene que ser divertido.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "balcon;nite;K=sonrisa@0.5;pp;et:K=40%+#d;fx:brillo",
+    "f": "Bruno se sentó. No dijo nada. Y por primera vez en toda la semana, su pila subió de verdad."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "FALTAN",
+    "0",
+    "DÍAS · FIESTA"
+   ],
+   "seed": 4,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.127,
+    "ding"
+   ],
+   [
+    0.191,
+    "brillo"
+   ],
+   [
+    0.253,
+    "impacto"
+   ],
+   [
+    0.534,
+    "ding"
+   ],
+   [
+    0.591,
+    "brillo"
+   ],
+   [
+    0.703,
+    "impacto"
+   ],
+   [
+    0.884,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El lunes, las pilas seguían ahí. Pero ya las mirabas distinto. La batería no decía cuánto te gustaba la gente. Decía cuánto te costaba fingir que eras otra persona. Bruno ya no estaba siempre al cien. Ahora estaba al sesenta y cuatro. Y se reía más que antes. Y Sofía se sentaba contigo en el almuerzo. Con ella, tu pila no bajaba. Subía. Oye, ¿cuántas horas llevamos? Treinta y una. Pero quién está contando.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;S=sonrisa@0.64;X=sonrisa@0.32;gp;et:S=72%#v;et:X=80%#v",
+    "f": "El lunes, las pilas seguían ahí. Pero ya las mirabas distinto."
+   },
+   {
+    "v": "patio;X=pensando@0.5;pp",
+    "f": "La batería no decía cuánto te gustaba la gente. Decía cuánto te costaba fingir que eras otra persona."
+   },
+   {
+    "v": "patio;K=sonrisa@0.5;pm;et:K=64%#d",
+    "f": "Bruno ya no estaba siempre al cien. Ahora estaba al sesenta y cuatro. Y se reía más que antes."
+   },
+   {
+    "v": "comedor;S=sonrisa@0.6;X=riendo@0.32;pm;et:S=88%+#v",
+    "f": "Y Sofía se sentaba contigo en el almuerzo. Con ella, tu pila no bajaba. Subía."
+   },
+   {
+    "v": "comedor;S=sonrojado@0.5;pp",
+    "f": "Oye, ¿cuántas horas llevamos?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "comedor;X=sonrojado@0.5;ojos;fx:brillo",
+    "f": "Treinta y una. Pero quién está contando.",
+    "dice": "X",
+    "mente": "X"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.412,
+    "ding"
+   ],
+   [
+    0.669,
+    "ding"
+   ],
+   [
+    0.925,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ah, y Mateo. Mateo siguió al doscientos por ciento toda la semana. Hasta el lunes a las diez de la mañana, cuando su pila llegó a cero y se quedó dormido de pie en la fila de la cafetería. Lo tuvieron que despertar con un pan de bono. Y tú: ¿tu batería social se parece más a la de Mateo o a la de Sofía? ¿Y con quién se te carga? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;MT=riendo@0.5;gp;et:MT=200%#m",
+    "f": "Ah, y Mateo. Mateo siguió al doscientos por ciento toda la semana."
+   },
+   {
+    "v": "salon;MT=normal@0.5;pp;et:MT=0%#r;kw:0 %",
+    "f": "Hasta el lunes a las diez de la mañana, cuando su pila llegó a cero y se quedó dormido de pie en la fila de la cafetería."
+   },
+   {
+    "v": "salon;X=riendo@0.5;pp",
+    "f": "Lo tuvieron que despertar con un pan de bono."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿Y LA TUYA?",
+    "f": "Y tú: ¿tu batería social se parece más a la de Mateo o a la de Sofía? ¿Y con quién se te carga? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.168,
+    "impacto"
+   ],
+   [
+    0.652,
+    "pop"
+   ]
+  ]
+ }
+]
