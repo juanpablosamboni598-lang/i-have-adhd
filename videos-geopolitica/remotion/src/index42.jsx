@@ -249,8 +249,9 @@ const DET = {
   escalera: (t) => <><Textura fy={900} t={t} /><Tubo x={960} y={30} t={t} k={8} /><Afiche x={400} y={280} c="#FFD23F" t={t} k={5} txt="!" /></>,
   neutro: (t) => <g><g opacity="0.12">{Array.from({ length: 20 }).map((_, k) => <g key={k}>{Array.from({ length: 11 }).map((_, j) => <circle key={j} cx={k * 100 + 50} cy={j * 100 + 40} r="4" fill="#FFFFFF" />)}</g>)}</g>
     <path d={`M${760 + Math.sin(t * 0.4) * 40} -20 L${1160 + Math.sin(t * 0.4) * 40} -20 L1500 1080 L420 1080Z`} fill="#FFF3F8" opacity={0.1 + 0.02 * Math.sin(t * 1.3)} /><ellipse cx="960" cy="1040" rx="620" ry="90" fill="#FFF3F8" opacity="0.14" />
-    {[['?', 180, 220], ['★', 1700, 260], ['!', 300, 760], ['∑', 1600, 760], ['?', 1080, 120], ['✎', 820, 900], ['÷', 1800, 520], ['◎', 90, 500]].map(([g, x, y], k) => { const dx = Math.sin(t * 0.5 + k) * 30, dy = Math.sin(t * 0.7 + k * 2) * 24;
-      return <text key={k} x={x + dx} y={y + dy} textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize={70 + (k % 3) * 18} fill="#FFFFFF" opacity="0.32" stroke="#5A2A6A" strokeWidth="4" paintOrder="stroke" transform={`rotate(${Math.sin(t * 0.6 + k) * 12} ${x + dx} ${y + dy})`}>{g}</text>; })}
+    {Array.from({ length: 16 }).map((_, k) => { const g = ['?', '★', '!', '∑', '✎', '÷', '◎', 'π'][k % 8], x = 560 + rnd(k + 11) * 800, y = 170 + rnd(k + 23) * 600, dx = Math.sin(t * 0.5 + k) * 10, dy = Math.sin(t * 0.7 + k * 2) * 8;
+      return <text key={k} x={x + dx} y={y + dy} textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize={26 + (k % 3) * 8} fill="#FFFFFF" opacity="0.4" stroke="#5A2A6A" strokeWidth="2" paintOrder="stroke" transform={`rotate(${Math.sin(t * 0.6 + k) * 12} ${x + dx} ${y + dy})`}>{g}</text>; })}
+    <rect y="880" width={W} height="200" fill="#5A2A6A" opacity="0.55" /><ellipse cx="960" cy="960" rx={360 + 10 * Math.sin(t)} ry="70" fill="#FFF3F8" opacity="0.22" /><g opacity="0.15">{Array.from({ length: 13 }).map((_, k) => <path key={k} d={`M${k * 160} 1080 L${960 + (k - 6) * 40} 880`} stroke="#FFFFFF" strokeWidth="2" />)}</g>
     <g opacity="0.5">{Array.from({ length: 12 }).map((_, k) => { const x = (rnd(k) * W + t * (10 + k * 2)) % W, y = 100 + rnd(k + 4) * 880 + Math.sin(t * 0.5 + k) * 30; return <circle key={k} cx={x} cy={y} r={20 + (k % 4) * 14} fill="#FFFFFF" opacity="0.07" />; })}</g></g>,
 };
 const PISO0 = { cocina: 760, calle: 760, entrada: 920, londres: 760, refugio: 760, bletchley: 760, museo: 780, balcon: 740, fiesta: 800, lab: 760, enfermeria: 780, musica: 760, conserje: 780 };
@@ -896,7 +897,7 @@ const Thumb41 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width
 // Fondo partido en pared (z -900) y piso (plano horizontal con la parte baja del mismo fondo), público en capa intermedia,
 // personajes 2D como recortes parados en el piso y cámara 3D por tipo de plano. Efectos, nubes, etiquetas y subtítulos van
 // encima, en pantalla, ubicados con la proyección real de cada cabeza. Cada capa recibe la cámara por separado (sin ordenar profundidad).
-const PISO = { cuarto: 820, noche: 820, cocina: 760, calle: 760, entrada: 920, salon: 800, pasillo: 800, comedor: 760, patio: 700, biblio: 820, londres: 760, refugio: 760, bletchley: 760, museo: 780, balcon: 740, fiesta: 800, gimnasio: 740, azotea: 640, lab: 760, enfermeria: 780, musica: 760, conserje: 780, escalera: 900, neutro: 1080 };
+const PISO = { cuarto: 820, noche: 820, cocina: 760, calle: 760, entrada: 920, salon: 800, pasillo: 800, comedor: 760, patio: 700, biblio: 820, londres: 760, refugio: 760, bletchley: 760, museo: 780, balcon: 740, fiesta: 800, gimnasio: 740, azotea: 640, lab: 760, enfermeria: 780, musica: 760, conserje: 780, escalera: 900, neutro: 880 };
 const PER = 1200, FLY = 300, ZPARED = -900, ANCHO = 6200, OY = 0.45;
 const camStr = (c) => `translateZ(${c.dz}px) rotateX(${-c.rx}deg) rotateY(${c.ry}deg) translate3d(${-c.px}px, ${-c.py}px, 0px)`;
 const proj25 = (c, x, y, z) => { const X = x - c.px, Y = y - c.py, a = c.ry * Math.PI / 180, b = -c.rx * Math.PI / 180;
