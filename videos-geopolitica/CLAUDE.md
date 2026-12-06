@@ -70,6 +70,12 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 - `pipeline41.sh` (último; igual a `pipeline40.sh`): voces (multivoz narr, pers, unir) → recorte → palabras (faster-whisper) → prep → datos → render Remotion por escena con `--concurrency=1` (con 3 salen frames rotos) → `ensamblar_cartoon.sh` → `qc_video.py`.
 - Animación en `remotion/src/index41.jsx`: respiración, parpadeo, énfasis con las palabras y boca sincronizada. Etiqueta de neón sobre la cabeza con `et:X=100 IQ#d` (colores: v verde, r rojo, a azul, d dorado, m magenta). Miniatura: composición `THUMB41`.
 - Estilo obligatorio desde v41: 2.5D a 60 fps (lo aprobó el dueño el 5 dic 2026). Las composiciones `V41-NN` usan `Scene25`: el fondo se parte en pared y piso (línea del piso por lugar en `PISO`), el público va en una capa intermedia, los personajes 2D son recortes parados en el piso y la cámara 3D depende del tipo de plano (`cam25`). Los planos de título y los que no tienen personajes salen en 2D. La versión 2D plana sigue disponible como `V41PLANO-NN`.
+- Desde v42 (pedido del dueño el 6 dic 2026: "no rompas lo que funciona"): usar `pipeline42.sh` y `remotion/src/index42.jsx` (index41 queda igual). Agrega:
+  - Transición con cámara borrosa en cada corte: 0,12 s de salida y 0,34 s de entrada, con barrido y leve zoom, sin fundido a negro (`transB`, `MB`).
+  - Personajes que entran caminando en planos abiertos y dan pasos a mitad de los planos largos. Gesticulan solos cada ~1,4 s (`gestoN`: señalan en las palabras fuertes, mano al mentón si piensan, brazos cruzados al escuchar), miran a quien habla, miran alrededor y asienten. Las poses del guion (`!pose`) mandan.
+  - Más detalle en los fondos (`DET` por lugar: textura, zócalo, reloj, tubos de luz, afiches, vapor, cortinas, pájaros, gente lejana, banderines), bokeh y polvo delante de la cámara, primer plano con paralaje y cámara en mano sutil.
+  - Voz: ritmo y altura según el tono de cada frase (`PROSODIA`, porque con XVEC=1 la muestra no transmite la emoción), énfasis en palabras clave con respiro antes de las más importantes (`multivoz.py enfasis`) y personajes de edge-tts con tono según su expresión (`EXP_VOZ`).
+  - `revisar42.py`: marca tramos con personajes quietos o fondos vacíos. Corre al final del pipeline (`revision.txt`) y se revisa antes de entregar.
 - Entornos: `/home/user/tools/qwen-venv` (Qwen3-TTS), `tts-venv` (edge-tts) y `stt-venv` (faster-whisper; pasarle el audio como array numpy).
 
 ## Herramientas instaladas
