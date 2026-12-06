@@ -1,6 +1,8 @@
 """Varias voces por escena (desde v39). Un plano con 'dice' lo dice ese personaje; el resto es el narrador.
 Paso 1 (qwen-venv):  multivoz.py narr <carpeta>   -> narrador (Marco, voz marco3 con permiso) en audio2/seg/aNN_KK.wav
 Paso 2 (tts-venv):   multivoz.py pers <carpeta>   -> personajes con voces sintéticas de stock de edge-tts (NO son clones)
+Paso 2b (stt-venv, desde v42): multivoz.py enfasis <carpeta> -> sube 3,5 dB las palabras clave (números, kw:, palabras fuertes) y deja
+                    un respiro corto antes de las más importantes (máx. 2 por tramo)
 Paso 3 (cualquiera): multivoz.py unir <carpeta>   -> iguala volumen (-20 LUFS) y une cada escena en audio2/aNN.wav
 FORCE=1 rehace."""
 import sys, os, json, subprocess, time
@@ -40,6 +42,19 @@ P_TENS = re.compile(r'\bdeuda\b|\bdebe\b|cerrar|\bcorre|rápido|cuidado|problema
 P_TIER = re.compile(r'abuela|sonri|gustabas|te gusta|\bfoto\b|coraz|despacio|en voz baja|abraz|sencill', re.I)
 P_DATO = re.compile(r'\b(19|20)\d\d\b|estudio|psicólog|investiga|por ciento|%|científic', re.I)
 GANANCIA = {'emo': 1.12, 'tension': 1.08, 'susp': 0.9, 'tierno': 0.9}
+# v42 · con XVEC=1 el modelo solo copia el timbre de Marco, no la emoción de la muestra: el tono se marca después con ritmo y altura
+# (rubberband mantiene la voz natural). (tempo, semitonos). PROSODIA=0 lo apaga.
+PROSODIA = {'emo': (1.06, 0.8), 'tension': (1.08, 0.4), 'susp': (0.92, -0.7), 'tierno': (0.94, -0.4), 'dato': (0.98, 0.0), 'narr': (1.0, 0.0)}
+def prosodia(a, sr, tono):
+    tp, st = PROSODIA.get(tono, (1.0, 0.0))
+    if os.environ.get('PROSODIA', '1') != '1' or (tp == 1.0 and st == 0.0): return a
+    import numpy as np, tempfile
+    with tempfile.TemporaryDirectory() as d:
+        i, o = os.path.join(d, 'i.wav'), os.path.join(d, 'o.wav')
+        import soundfile as sf; sf.write(i, a, sr)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', i, '-af', f'rubberband=tempo={tp}:pitch={2 ** (st / 12):.5f}:formant=preserved', o], check=True)
+        b, _ = sf.read(o, dtype='float32')
+    return b.astype(np.float32)
 
 P_EMO = re.compile(r'rarísim|increíble|de pronto|millones|gratis|\bnunca\b|cuarenta|todo el colegio|en serio|imposible|exactamente', re.I)
 
@@ -92,6 +107,22 @@ def recorta(a, sr, umbral=0.012):
             keep.append(j); j += 1
     out = np.concatenate([a[x * win:(x + 1) * win] for x in keep] + [a[n * win:]])
     return out
+# v42 · los personajes cambian de tono según su expresión en el plano y la puntuación (altura en Hz y velocidad en %)
+EXP_VOZ = {'riendo': (8, 8), 'sorprendido': (12, 6), 'asustado': (10, 12), 'triste': (-8, -10), 'llorando': (-6, -12), 'enojado': (-3, 8),
+           'picaro': (3, -3), 'pensando': (-3, -8), 'sonrojado': (5, -6), 'decidido': (-4, 3), 'preocupado': (2, 4), 'sonrisa': (4, 0)}
+def exp_de(sc, q, txt):
+    for p in sc['planos']:
+        if p.get('dice') == q and p['f'] in txt:
+            m = re.search(rf'(?:^|;){q}=(\w+)@', p['v'])
+            if m: return m.group(1)
+    return 'normal'
+def ajusta(pitch, rate, ex, txt):
+    dp, dr = EXP_VOZ.get(ex, (0, 0))
+    if '¡' in txt or txt.rstrip().endswith('!'): dp += 4; dr += 4
+    if txt.rstrip().endswith('?'): dp += 3
+    if os.environ.get('EXPVOZ', '1') != '1': dp = dr = 0
+    return f"{int(pitch[:-2]) + dp:+d}Hz", f"{int(rate[:-1]) + dr:+d}%"
+
 force = os.environ.get('FORCE') == '1'
 
 if modo == 'narr':
@@ -124,7 +155,7 @@ if modo == 'narr':
                                                    max_new_tokens=int(esperado * 2.2 * 12) + 24)
                     if len(w[0]) / sr <= esperado * 2.0: break
                     print(i, k, 'frase demasiado larga, repito', round(len(w[0]) / sr, 1), flush=True)
-                a = recorta(np.asarray(w[0], dtype=np.float32), sr) * GANANCIA.get(tono, 1.0)
+                a = prosodia(recorta(np.asarray(w[0], dtype=np.float32), sr), sr, tono) * GANANCIA.get(tono, 1.0)
                 # pausa corta y a propósito: más larga solo después de "…" o de una pregunta
                 pausa = 0.28 if frase.rstrip().endswith(('…', '...')) else 0.18 if frase.rstrip().endswith('?') else 0.1
                 trozos += [a, np.zeros(int(sr * pausa), dtype=np.float32)]
@@ -141,12 +172,54 @@ elif modo == 'pers':
             f = ruta(i, k)
             if not q or (os.path.exists(f) and not force): continue
             voz, pitch, rate = PERS[q]; mp3 = f[:-4] + '.mp3'
+            ex = exp_de(sc, q, txt); pitch, rate = ajusta(pitch, rate, ex, txt)
             for intento in range(5):
                 try: asyncio.run(uno(txt, voz, pitch, rate, mp3)); break
                 except Exception as ex: print(i, k, 'reintento', intento, type(ex).__name__, flush=True); time.sleep(3 + 3 * intento)
             else: raise SystemExit(f'edge-tts falló en {i} {k}')
             subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', mp3, '-ar', '24000', '-ac', '1', f], check=True); os.remove(mp3)
-            print(i, k, q, voz, flush=True)
+            print(i, k, q, voz, ex, pitch, rate, flush=True)
+
+elif modo == 'enfasis':
+    import numpy as np, soundfile as sf, unicodedata
+    from faster_whisper import WhisperModel
+    wm = WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8')
+    norm = lambda w: re.sub(r'[^a-z0-9ñ]', '', unicodedata.normalize('NFD', w.lower()).encode('ascii', 'ignore').decode().replace('n~', 'ñ'))
+    NUM = re.compile(r'^(\d+|cien|ciento|mil|millon\w*|cero|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|veinte|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|doscientos|primer\w*|ultim\w*)$')
+    FUERTE = re.compile(r'nunca|jamas|todo|nadie|imposible|increible|real|genio|perder|ganar|gano|venus|correcto|empate|final|miedo|verdad|lastima|secreto', re.I)
+    for i, sc in enumerate(esc):
+        clave = set()
+        for p in sc['planos']:
+            m = re.search(r'kw:([^;]+)', p['v'])
+            if m: clave |= {norm(x) for x in m.group(1).split()}
+        for k, (q, txt) in enumerate(grupos(sc)):
+            f = ruta(i, k); mk = f + '.enf'
+            if not os.path.exists(f) or (os.path.exists(mk) and not force): continue
+            a, sr = sf.read(f, dtype='float32')
+            if a.ndim > 1: a = a.mean(1)
+            a16 = a if sr == 16000 else np.interp(np.arange(0, len(a), sr / 16000), np.arange(len(a)), a).astype(np.float32)
+            segs, _ = wm.transcribe(a16, language='es', word_timestamps=True, vad_filter=False)
+            W = [w for s_ in segs for w in s_.words]
+            # puntaje por palabra: número o kw: = 2, palabra fuerte = 1,5, con ¡! = 1
+            marcas = []
+            for j, w in enumerate(W):
+                n = norm(w.word); sc_ = 2 if (NUM.match(n) or n in clave) else 1.5 if FUERTE.search(n) else 1 if '!' in w.word else 0
+                if sc_ and len(n) > 1: marcas.append((sc_, j, w))
+            g = np.ones_like(a); pausas = []
+            for sc_, j, w in marcas:
+                s0, s1 = int(max(0, w.start - 0.02) * sr), int(min(len(a) / sr, w.end + 0.03) * sr)
+                if s1 <= s0: continue
+                env = np.ones(s1 - s0) * (10 ** ((3.5 if sc_ >= 1.5 else 2.0) / 20)); r = min(len(env) // 2, int(0.03 * sr))
+                if r: env[:r] = np.linspace(1, env[r], r); env[-r:] = np.linspace(env[-r - 1], 1, r)
+                g[s0:s1] = np.maximum(g[s0:s1], env)
+                if q is None and sc_ >= 2 and j > 2 and W[j - 1].end > w.start - 0.08: pausas.append((sc_, s0))
+            b = a * g
+            for _, s0 in sorted(sorted(pausas, reverse=True)[:2], key=lambda x: -x[1]):   # respiro de 0,12 s antes de las 2 palabras más importantes
+                b = np.concatenate([b[:s0], np.zeros(int(0.12 * sr), dtype=np.float32), b[s0:]])
+            pk = np.max(np.abs(b)) or 1
+            if pk > 0.98: b = b * (0.98 / pk)
+            sf.write(f, b.astype(np.float32), sr); open(mk, 'w').write(str(len(marcas)))
+            print(i, k, 'énfasis', len(marcas), 'palabras,', min(2, len(pausas)), 'respiros', flush=True)
 
 elif modo == 'unir':
     for i, sc in enumerate(esc):
