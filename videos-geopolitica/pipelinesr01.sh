@@ -5,7 +5,7 @@ F=sr01; B=${SCRATCH:-/tmp}/bsr01; OUTF=encerrado_sr01.mp4
 [ -n "$NARRADOR_OK" ] || { echo "Falta confirmar el narrador de Sin resolver con el dueño (NARRADOR_OK=1). No se genera audio."; exit 1; }
 log(){ echo "[$(date -u +%H:%M)] $*"; }
 N=$(python3 -c "import json;print(len(json.load(open('$F/escenas.json'))))")
-[ $(ls $F/audio2/a*.wav 2>/dev/null | wc -l) -ge $N ] || { THREADS=4 /home/user/tools/qwen-venv/bin/python tts/multivoz.py narr $F >> $F/tts.log 2>&1; /home/user/tools/tts-venv/bin/python tts/multivoz.py pers $F >> $F/tts.log 2>&1; /home/user/tools/stt-venv/bin/python tts/multivoz.py enfasis $F >> $F/tts.log 2>&1; python3 tts/multivoz.py unir $F >> $F/tts.log 2>&1; }
+[ $(ls $F/audio2/a*.wav 2>/dev/null | wc -l) -ge $N ] || { VOZPRE=dueno THREADS=4 /home/user/tools/qwen-venv/bin/python tts/multivoz.py narr $F >> $F/tts.log 2>&1; /home/user/tools/tts-venv/bin/python tts/multivoz.py pers $F >> $F/tts.log 2>&1; /home/user/tools/stt-venv/bin/python tts/multivoz.py enfasis $F >> $F/tts.log 2>&1; python3 tts/multivoz.py unir $F >> $F/tts.log 2>&1; }
 [ $(ls $F/audio2/a*.wav | wc -l) -ge $N ] || { log "voz incompleta"; exit 1; }
 for f in $F/audio2/a*.wav; do [ -f "$f.trim" ] && continue
   ffmpeg -v error -y -i "$f" -af "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse" "${f%.wav}_t.wav" && mv "${f%.wav}_t.wav" "$f" && touch "$f.trim"; done

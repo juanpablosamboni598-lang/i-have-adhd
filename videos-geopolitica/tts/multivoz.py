@@ -126,6 +126,8 @@ def ajusta(pitch, rate, ex, txt):
     return f"{int(pitch[:-2]) + dp:+d}Hz", f"{int(rate[:-1]) + dr:+d}%"
 
 force = os.environ.get('FORCE') == '1'
+# Voz del narrador: marco3 (jxseng y Quatoom, con permiso de Marco) o dueno (canal Sin resolver, voz del dueño, 7 dic 2026)
+VOZPRE = os.environ.get('VOZPRE', 'marco3')
 
 if modo == 'narr':
     import torch, soundfile as sf
@@ -141,12 +143,12 @@ if modo == 'narr':
             f = ruta(i, k)
             if q or (os.path.exists(f) and not force): continue
             t0 = time.time(); trozos = []
-            if os.environ.get('TONOS', '1') == '1' and 'marco3_emo' in VOCES:
+            if os.environ.get('TONOS', '1') == '1' and f"{VOZPRE}_emo" in VOCES:
                 partes = frases(txt, sc)   # desde v40: cada frase con el tono de Marco que le toca
             else:
                 partes = [(txt, sc.get('voz', 'narr'))]
             for frase, tono in partes:
-                REF, REFTXT = VOCES[f"marco3_{tono}"]
+                REF, REFTXT = VOCES[f"{VOZPRE}_{tono}"]
                 # XVEC=1 (por defecto desde 5 dic 2026): solo la huella de la voz. El modo con texto de referencia (XVEC=0) salía en jerga
                 # sin sentido con qwen-tts 0.1.1 + transformers 4.57.3 en un entorno nuevo.
                 # límite de duración por frase: a veces el modelo no se detiene y genera audio sin fin (v40, 4 dic)
