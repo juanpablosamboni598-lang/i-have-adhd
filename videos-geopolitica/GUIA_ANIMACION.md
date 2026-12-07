@@ -249,7 +249,8 @@ MUSVOL=0.4 SFXREL=1.3 RENDER=render42 VBITRATE=1400k SFXREAL=1 SFXDENS=1.1 AMB=1
   - Derecha: dejar libres unos 140 px (botones de me gusta, comentar y compartir).
   - Personajes, etiquetas, `kw:` y subtítulos van centrados.
 - **Subtítulos:** grandes y en el centro. En vertical sí se usan (no lleva `NOSUBS`).
-- **Pendiente:** indexS01 aún no tiene las mejoras de v42. Para un Short con este estilo hay que portar a `SceneV` el `transB`, el `gestoN`, el caminar, el `DET` y el bokeh. Se hace copiando esas funciones de index42, sin reescribirlas.
+- **Desde s02 (7 dic 2026): usar `indexS02.jsx` y `pipelineS02.sh`.** Es index42 completo (2.5D, transición borrosa, caminar, gestos, DET, bokeh): la escena se pinta a 1920×1080 y `VWrap` la recorta a 9:16 siguiendo al personaje del plano. Encima pone `SubsV` (subtítulos grandes en y 1220), la palabra `kw:` arriba de la cabeza (y ≈ 600), la nube `th:` pequeña junto a la cabeza y el banner del gancho (`banner=` en la escena 0, los primeros 3,5 s). En vertical: planos `pp` y `pm` con 1 o 2 personajes juntos (x 0.42/0.58), sin `tit`, sin `gp` y sin `fx:` que tapen el centro (como `espejo`). Shorts de unos 230 palabras = 1:30.
+- **Antes (s01):** indexS01 no tiene las mejoras de v42. Para un Short con este estilo hay que portar a `SceneV` el `transB`, el `gestoN`, el caminar, el `DET` y el bokeh. Se hace copiando esas funciones de index42, sin reescribirlas.
 
 ## 9. Herramientas y cómo instalarlas en una sesión nueva
 

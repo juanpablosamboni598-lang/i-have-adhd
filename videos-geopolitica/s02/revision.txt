@@ -1,0 +1,5 @@
+s02/short_s02.mp4: 89.8 s analizados
+movimiento en la franja central: mediana 15.56, mínimo por segundo 7.56 (umbral 0.6)
+detalle del fondo: mediana 5.00 (umbral 2.2)
+tramos con personajes quietos: 0 
+tramos con fondo vacío: 1 [0:54.0–0:56.0]
