@@ -21,6 +21,8 @@ PERS = {
     'T':  ('es-ES-AlvaroNeural', '-10Hz', '-4%'),    # profesor
     'K':  ('es-VE-SebastianNeural', '+6Hz', '+6%'),  # Bruno (v41): rival creído
     'H':  ('es-US-AlonsoNeural', '+4Hz', '+2%'),     # Leo (Shorts s01): serio
+    'N':  ('es-PE-AlexNeural', '+10Hz', '+5%'),      # Nico (Sin resolver): protagonista, chico curioso
+    'G':  ('es-MX-JorgeNeural', '-14Hz', '-6%'),     # Don Ramiro (Sin resolver): guardia mayor
 }
 
 def grupos(sc):
