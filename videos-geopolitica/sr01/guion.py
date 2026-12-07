@@ -43,14 +43,6 @@ esc('susp', [
   ('cuarto;nite;N=asustado@0.5;sil;fx:rebobinar', 'Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno.'),
 ], mus='epico', amb='silencio', gancho=True, seed=1)
 
-# 1 INTRO: título + 3 adelantos
-esc('narr', [
-  ('tit', 'Esto es lo que pasaría si quedaras encerrado un año en un centro comercial.'),
-  ('comedor;nite;N=riendo@0.5;pp;tr:flash;fx:monedas', 'Comida gratis para siempre.'),
-  ('mall;nite;G=enojado@0.5;low;tr:flash;et:G=60%#r', 'Un guardia que no descansa.'),
-  ('cuarto;nite;MQ=normal@0.5;ojos;tr:flash', 'Y un amigo que nunca te contesta.'),
-], mus='tension', amb='silencio', seed=2, titulo=['¿QUÉ PASARÍA SI', 'QUEDARAS ENCERRADO', '1 AÑO EN UN CENTRO COMERCIAL?'], titLugar='mall', titChars=[['N', 'sorprendido', 0.16], ['G', 'enojado', 0.84]])
-
 # 2 DÍA 1: te quedas dormido en la tienda de muebles
 esc('narr', [
   ('mall;N=normal@0.5;gente;gp', 'Todo empezó un sábado normal. Fuiste al centro comercial a comprar unos audífonos.'),
