@@ -43,3 +43,4 @@ s*/pipe_*.log
 s*/render*/
 sr*/tts.log
 */render43/
+s*/*.mp4

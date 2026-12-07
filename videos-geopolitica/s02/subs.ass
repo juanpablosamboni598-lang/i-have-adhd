@@ -1,0 +1,243 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter ExtraBold,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,3,14,0,2,80,80,70,1
+Style: Marca,Inter Medium,24,&H90D8C0B0,&H90D8C0B0,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,40,40,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.47,Sub,,0,0,0,,{\c&H3CC8FF&}Llevas{\c&HFFFFFF&} setenta y dos horas sin
+Dialogue: 0,0:00:00.47,0:00:01.01,Sub,,0,0,0,,Llevas {\c&H3CC8FF&}setenta{\c&HFFFFFF&} y dos horas sin
+Dialogue: 0,0:00:01.01,0:00:01.08,Sub,,0,0,0,,Llevas setenta {\c&H3CC8FF&}y{\c&HFFFFFF&} dos horas sin
+Dialogue: 0,0:00:01.08,0:00:01.24,Sub,,0,0,0,,Llevas setenta y {\c&H3CC8FF&}dos{\c&HFFFFFF&} horas sin
+Dialogue: 0,0:00:01.24,0:00:01.58,Sub,,0,0,0,,Llevas setenta y dos {\c&H3CC8FF&}horas{\c&HFFFFFF&} sin
+Dialogue: 0,0:00:01.58,0:00:01.85,Sub,,0,0,0,,Llevas setenta y dos horas {\c&H3CC8FF&}sin{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.85,0:00:02.47,Sub,,0,0,0,,{\c&H3CC8FF&}dormir.{\c&HFFFFFF&} Y la lámpara de tu
+Dialogue: 0,0:00:02.47,0:00:02.63,Sub,,0,0,0,,dormir. {\c&H3CC8FF&}Y{\c&HFFFFFF&} la lámpara de tu
+Dialogue: 0,0:00:02.63,0:00:02.76,Sub,,0,0,0,,dormir. Y {\c&H3CC8FF&}la{\c&HFFFFFF&} lámpara de tu
+Dialogue: 0,0:00:02.76,0:00:03.22,Sub,,0,0,0,,dormir. Y la {\c&H3CC8FF&}lámpara{\c&HFFFFFF&} de tu
+Dialogue: 0,0:00:03.22,0:00:03.40,Sub,,0,0,0,,dormir. Y la lámpara {\c&H3CC8FF&}de{\c&HFFFFFF&} tu
+Dialogue: 0,0:00:03.40,0:00:03.63,Sub,,0,0,0,,dormir. Y la lámpara de {\c&H3CC8FF&}tu{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.63,0:00:03.97,Sub,,0,0,0,,{\c&H3CC8FF&}cuarto{\c&HFFFFFF&} acaba de decirte hola. Todo
+Dialogue: 0,0:00:03.97,0:00:04.45,Sub,,0,0,0,,cuarto {\c&H3CC8FF&}acaba{\c&HFFFFFF&} de decirte hola. Todo
+Dialogue: 0,0:00:04.45,0:00:04.74,Sub,,0,0,0,,cuarto acaba {\c&H3CC8FF&}de{\c&HFFFFFF&} decirte hola. Todo
+Dialogue: 0,0:00:04.74,0:00:05.26,Sub,,0,0,0,,cuarto acaba de {\c&H3CC8FF&}decirte{\c&HFFFFFF&} hola. Todo
+Dialogue: 0,0:00:05.26,0:00:05.88,Sub,,0,0,0,,cuarto acaba de decirte {\c&H3CC8FF&}hola.{\c&HFFFFFF&} Todo
+Dialogue: 0,0:00:05.88,0:00:06.04,Sub,,0,0,0,,cuarto acaba de decirte hola. {\c&H3CC8FF&}Todo{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.04,0:00:06.63,Sub,,0,0,0,,{\c&H3CC8FF&}empezó{\c&HFFFFFF&} con una apuesta.
+Dialogue: 0,0:00:06.63,0:00:06.88,Sub,,0,0,0,,empezó {\c&H3CC8FF&}con{\c&HFFFFFF&} una apuesta.
+Dialogue: 0,0:00:06.88,0:00:07.08,Sub,,0,0,0,,empezó con {\c&H3CC8FF&}una{\c&HFFFFFF&} apuesta.
+Dialogue: 0,0:00:07.08,0:00:07.54,Sub,,0,0,0,,empezó con una {\c&H3CC8FF&}apuesta.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.99,0:00:08.08,Sub,,0,0,0,,{\c&H3CC8FF&}Te{\c&HFFFFFF&} apuesto mi almuerzo de un
+Dialogue: 0,0:00:08.08,0:00:08.33,Sub,,0,0,0,,Te {\c&H3CC8FF&}apuesto{\c&HFFFFFF&} mi almuerzo de un
+Dialogue: 0,0:00:08.33,0:00:08.54,Sub,,0,0,0,,Te apuesto {\c&H3CC8FF&}mi{\c&HFFFFFF&} almuerzo de un
+Dialogue: 0,0:00:08.54,0:00:08.99,Sub,,0,0,0,,Te apuesto mi {\c&H3CC8FF&}almuerzo{\c&HFFFFFF&} de un
+Dialogue: 0,0:00:08.99,0:00:09.15,Sub,,0,0,0,,Te apuesto mi almuerzo {\c&H3CC8FF&}de{\c&HFFFFFF&} un
+Dialogue: 0,0:00:09.15,0:00:09.29,Sub,,0,0,0,,Te apuesto mi almuerzo de {\c&H3CC8FF&}un{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.29,0:00:09.54,Sub,,0,0,0,,{\c&H3CC8FF&}mes{\c&HFFFFFF&} a que no aguantas tres
+Dialogue: 0,0:00:09.54,0:00:09.68,Sub,,0,0,0,,mes {\c&H3CC8FF&}a{\c&HFFFFFF&} que no aguantas tres
+Dialogue: 0,0:00:09.68,0:00:09.79,Sub,,0,0,0,,mes a {\c&H3CC8FF&}que{\c&HFFFFFF&} no aguantas tres
+Dialogue: 0,0:00:09.79,0:00:09.97,Sub,,0,0,0,,mes a que {\c&H3CC8FF&}no{\c&HFFFFFF&} aguantas tres
+Dialogue: 0,0:00:09.97,0:00:10.38,Sub,,0,0,0,,mes a que no {\c&H3CC8FF&}aguantas{\c&HFFFFFF&} tres
+Dialogue: 0,0:00:10.38,0:00:10.70,Sub,,0,0,0,,mes a que no aguantas {\c&H3CC8FF&}tres{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.70,0:00:10.97,Sub,,0,0,0,,{\c&H3CC8FF&}días{\c&HFFFFFF&} sin dormir. Hecho. Y prepara
+Dialogue: 0,0:00:10.97,0:00:11.27,Sub,,0,0,0,,días {\c&H3CC8FF&}sin{\c&HFFFFFF&} dormir. Hecho. Y prepara
+Dialogue: 0,0:00:11.27,0:00:11.88,Sub,,0,0,0,,días sin {\c&H3CC8FF&}dormir.{\c&HFFFFFF&} Hecho. Y prepara
+Dialogue: 0,0:00:11.88,0:00:13.18,Sub,,0,0,0,,días sin dormir. {\c&H3CC8FF&}Hecho.{\c&HFFFFFF&} Y prepara
+Dialogue: 0,0:00:13.18,0:00:13.52,Sub,,0,0,0,,días sin dormir. Hecho. {\c&H3CC8FF&}Y{\c&HFFFFFF&} prepara
+Dialogue: 0,0:00:13.52,0:00:13.95,Sub,,0,0,0,,días sin dormir. Hecho. Y {\c&H3CC8FF&}prepara{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.95,0:00:14.06,Sub,,0,0,0,,{\c&H3CC8FF&}tu{\c&HFFFFFF&} billetera. Nadie aguanta tres días.
+Dialogue: 0,0:00:14.06,0:00:14.86,Sub,,0,0,0,,tu {\c&H3CC8FF&}billetera.{\c&HFFFFFF&} Nadie aguanta tres días.
+Dialogue: 0,0:00:14.86,0:00:15.24,Sub,,0,0,0,,tu billetera. {\c&H3CC8FF&}Nadie{\c&HFFFFFF&} aguanta tres días.
+Dialogue: 0,0:00:15.24,0:00:15.56,Sub,,0,0,0,,tu billetera. Nadie {\c&H3CC8FF&}aguanta{\c&HFFFFFF&} tres días.
+Dialogue: 0,0:00:15.56,0:00:15.81,Sub,,0,0,0,,tu billetera. Nadie aguanta {\c&H3CC8FF&}tres{\c&HFFFFFF&} días.
+Dialogue: 0,0:00:15.81,0:00:17.02,Sub,,0,0,0,,tu billetera. Nadie aguanta tres {\c&H3CC8FF&}días.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.02,0:00:17.31,Sub,,0,0,0,,{\c&H3CC8FF&}Ni{\c&HFFFFFF&} mi abuela, y ella ve
+Dialogue: 0,0:00:17.31,0:00:17.38,Sub,,0,0,0,,Ni {\c&H3CC8FF&}mi{\c&HFFFFFF&} abuela, y ella ve
+Dialogue: 0,0:00:17.38,0:00:18.02,Sub,,0,0,0,,Ni mi {\c&H3CC8FF&}abuela,{\c&HFFFFFF&} y ella ve
+Dialogue: 0,0:00:18.02,0:00:18.18,Sub,,0,0,0,,Ni mi abuela, {\c&H3CC8FF&}y{\c&HFFFFFF&} ella ve
+Dialogue: 0,0:00:18.18,0:00:18.36,Sub,,0,0,0,,Ni mi abuela, y {\c&H3CC8FF&}ella{\c&HFFFFFF&} ve
+Dialogue: 0,0:00:18.36,0:00:18.49,Sub,,0,0,0,,Ni mi abuela, y ella {\c&H3CC8FF&}ve{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.49,0:00:18.95,Sub,,0,0,0,,{\c&H3CC8FF&}novelas{\c&HFFFFFF&} hasta las cuatro. El primer
+Dialogue: 0,0:00:18.95,0:00:19.13,Sub,,0,0,0,,novelas {\c&H3CC8FF&}hasta{\c&HFFFFFF&} las cuatro. El primer
+Dialogue: 0,0:00:19.13,0:00:19.31,Sub,,0,0,0,,novelas hasta {\c&H3CC8FF&}las{\c&HFFFFFF&} cuatro. El primer
+Dialogue: 0,0:00:19.31,0:00:19.99,Sub,,0,0,0,,novelas hasta las {\c&H3CC8FF&}cuatro.{\c&HFFFFFF&} El primer
+Dialogue: 0,0:00:19.99,0:00:20.15,Sub,,0,0,0,,novelas hasta las cuatro. {\c&H3CC8FF&}El{\c&HFFFFFF&} primer
+Dialogue: 0,0:00:20.15,0:00:20.43,Sub,,0,0,0,,novelas hasta las cuatro. El {\c&H3CC8FF&}primer{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.43,0:00:20.72,Sub,,0,0,0,,{\c&H3CC8FF&}día{\c&HFFFFFF&} fue fácil. Videojuegos, café y
+Dialogue: 0,0:00:20.72,0:00:20.97,Sub,,0,0,0,,día {\c&H3CC8FF&}fue{\c&HFFFFFF&} fácil. Videojuegos, café y
+Dialogue: 0,0:00:20.97,0:00:22.02,Sub,,0,0,0,,día fue {\c&H3CC8FF&}fácil.{\c&HFFFFFF&} Videojuegos, café y
+Dialogue: 0,0:00:22.02,0:00:22.74,Sub,,0,0,0,,día fue fácil. {\c&H3CC8FF&}Videojuegos,{\c&HFFFFFF&} café y
+Dialogue: 0,0:00:22.74,0:00:23.02,Sub,,0,0,0,,día fue fácil. Videojuegos, {\c&H3CC8FF&}café{\c&HFFFFFF&} y
+Dialogue: 0,0:00:23.02,0:00:23.38,Sub,,0,0,0,,día fue fácil. Videojuegos, café {\c&H3CC8FF&}y{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.38,0:00:23.49,Sub,,0,0,0,,{\c&H3CC8FF&}la{\c&HFFFFFF&} sensación de ser invencible.
+Dialogue: 0,0:00:23.49,0:00:24.06,Sub,,0,0,0,,la {\c&H3CC8FF&}sensación{\c&HFFFFFF&} de ser invencible.
+Dialogue: 0,0:00:24.06,0:00:24.22,Sub,,0,0,0,,la sensación {\c&H3CC8FF&}de{\c&HFFFFFF&} ser invencible.
+Dialogue: 0,0:00:24.22,0:00:24.40,Sub,,0,0,0,,la sensación de {\c&H3CC8FF&}ser{\c&HFFFFFF&} invencible.
+Dialogue: 0,0:00:24.40,0:00:24.99,Sub,,0,0,0,,la sensación de ser {\c&H3CC8FF&}invencible.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.44,0:00:25.56,Sub,,0,0,0,,{\c&H3CC8FF&}El{\c&HFFFFFF&} segundo día, en clase de
+Dialogue: 0,0:00:25.56,0:00:25.88,Sub,,0,0,0,,El {\c&H3CC8FF&}segundo{\c&HFFFFFF&} día, en clase de
+Dialogue: 0,0:00:25.88,0:00:26.65,Sub,,0,0,0,,El segundo {\c&H3CC8FF&}día,{\c&HFFFFFF&} en clase de
+Dialogue: 0,0:00:26.65,0:00:26.72,Sub,,0,0,0,,El segundo día, {\c&H3CC8FF&}en{\c&HFFFFFF&} clase de
+Dialogue: 0,0:00:26.72,0:00:27.01,Sub,,0,0,0,,El segundo día, en {\c&H3CC8FF&}clase{\c&HFFFFFF&} de
+Dialogue: 0,0:00:27.01,0:00:27.22,Sub,,0,0,0,,El segundo día, en clase {\c&H3CC8FF&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.22,0:00:28.13,Sub,,0,0,0,,{\c&H3CC8FF&}química,{\c&HFFFFFF&} leíste la misma frase once
+Dialogue: 0,0:00:28.13,0:00:28.53,Sub,,0,0,0,,química, {\c&H3CC8FF&}leíste{\c&HFFFFFF&} la misma frase once
+Dialogue: 0,0:00:28.53,0:00:28.69,Sub,,0,0,0,,química, leíste {\c&H3CC8FF&}la{\c&HFFFFFF&} misma frase once
+Dialogue: 0,0:00:28.69,0:00:28.94,Sub,,0,0,0,,química, leíste la {\c&H3CC8FF&}misma{\c&HFFFFFF&} frase once
+Dialogue: 0,0:00:28.94,0:00:29.38,Sub,,0,0,0,,química, leíste la misma {\c&H3CC8FF&}frase{\c&HFFFFFF&} once
+Dialogue: 0,0:00:29.38,0:00:29.94,Sub,,0,0,0,,química, leíste la misma frase {\c&H3CC8FF&}once{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.94,0:00:31.03,Sub,,0,0,0,,{\c&H3CC8FF&}veces.{\c&HFFFFFF&} ¿Xeno? Te hice una pregunta
+Dialogue: 0,0:00:31.03,0:00:32.40,Sub,,0,0,0,,veces. {\c&H3CC8FF&}¿Xeno?{\c&HFFFFFF&} Te hice una pregunta
+Dialogue: 0,0:00:32.40,0:00:32.78,Sub,,0,0,0,,veces. ¿Xeno? {\c&H3CC8FF&}Te{\c&HFFFFFF&} hice una pregunta
+Dialogue: 0,0:00:32.78,0:00:32.99,Sub,,0,0,0,,veces. ¿Xeno? Te {\c&H3CC8FF&}hice{\c&HFFFFFF&} una pregunta
+Dialogue: 0,0:00:32.99,0:00:33.17,Sub,,0,0,0,,veces. ¿Xeno? Te hice {\c&H3CC8FF&}una{\c&HFFFFFF&} pregunta
+Dialogue: 0,0:00:33.17,0:00:33.63,Sub,,0,0,0,,veces. ¿Xeno? Te hice una {\c&H3CC8FF&}pregunta{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.63,0:00:33.90,Sub,,0,0,0,,{\c&H3CC8FF&}hace{\c&HFFFFFF&} un minuto. Para ti habían
+Dialogue: 0,0:00:33.90,0:00:34.08,Sub,,0,0,0,,hace {\c&H3CC8FF&}un{\c&HFFFFFF&} minuto. Para ti habían
+Dialogue: 0,0:00:34.08,0:00:34.85,Sub,,0,0,0,,hace un {\c&H3CC8FF&}minuto.{\c&HFFFFFF&} Para ti habían
+Dialogue: 0,0:00:34.85,0:00:35.03,Sub,,0,0,0,,hace un minuto. {\c&H3CC8FF&}Para{\c&HFFFFFF&} ti habían
+Dialogue: 0,0:00:35.03,0:00:35.28,Sub,,0,0,0,,hace un minuto. Para {\c&H3CC8FF&}ti{\c&HFFFFFF&} habían
+Dialogue: 0,0:00:35.28,0:00:35.56,Sub,,0,0,0,,hace un minuto. Para ti {\c&H3CC8FF&}habían{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.56,0:00:35.97,Sub,,0,0,0,,{\c&H3CC8FF&}pasado{\c&HFFFFFF&} dos segundos.
+Dialogue: 0,0:00:35.97,0:00:36.53,Sub,,0,0,0,,pasado {\c&H3CC8FF&}dos{\c&HFFFFFF&} segundos.
+Dialogue: 0,0:00:36.53,0:00:37.07,Sub,,0,0,0,,pasado dos {\c&H3CC8FF&}segundos.{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.52,0:00:37.66,Sub,,0,0,0,,{\c&H3CC8FF&}El{\c&HFFFFFF&} tercer día metiste el celular
+Dialogue: 0,0:00:37.66,0:00:38.11,Sub,,0,0,0,,El {\c&H3CC8FF&}tercer{\c&HFFFFFF&} día metiste el celular
+Dialogue: 0,0:00:38.11,0:00:38.38,Sub,,0,0,0,,El tercer {\c&H3CC8FF&}día{\c&HFFFFFF&} metiste el celular
+Dialogue: 0,0:00:38.38,0:00:39.27,Sub,,0,0,0,,El tercer día {\c&H3CC8FF&}metiste{\c&HFFFFFF&} el celular
+Dialogue: 0,0:00:39.27,0:00:39.47,Sub,,0,0,0,,El tercer día metiste {\c&H3CC8FF&}el{\c&HFFFFFF&} celular
+Dialogue: 0,0:00:39.47,0:00:39.91,Sub,,0,0,0,,El tercer día metiste el {\c&H3CC8FF&}celular{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.91,0:00:40.25,Sub,,0,0,0,,{\c&H3CC8FF&}en{\c&HFFFFFF&} la nevera y el jugo
+Dialogue: 0,0:00:40.25,0:00:40.38,Sub,,0,0,0,,en {\c&H3CC8FF&}la{\c&HFFFFFF&} nevera y el jugo
+Dialogue: 0,0:00:40.38,0:00:40.91,Sub,,0,0,0,,en la {\c&H3CC8FF&}nevera{\c&HFFFFFF&} y el jugo
+Dialogue: 0,0:00:40.91,0:00:41.18,Sub,,0,0,0,,en la nevera {\c&H3CC8FF&}y{\c&HFFFFFF&} el jugo
+Dialogue: 0,0:00:41.18,0:00:41.34,Sub,,0,0,0,,en la nevera y {\c&H3CC8FF&}el{\c&HFFFFFF&} jugo
+Dialogue: 0,0:00:41.34,0:00:41.72,Sub,,0,0,0,,en la nevera y el {\c&H3CC8FF&}jugo{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.72,0:00:41.82,Sub,,0,0,0,,{\c&H3CC8FF&}en{\c&HFFFFFF&} la mochila. ¿Por qué hay
+Dialogue: 0,0:00:41.82,0:00:41.91,Sub,,0,0,0,,en {\c&H3CC8FF&}la{\c&HFFFFFF&} mochila. ¿Por qué hay
+Dialogue: 0,0:00:41.91,0:00:42.66,Sub,,0,0,0,,en la {\c&H3CC8FF&}mochila.{\c&HFFFFFF&} ¿Por qué hay
+Dialogue: 0,0:00:42.66,0:00:42.93,Sub,,0,0,0,,en la mochila. {\c&H3CC8FF&}¿Por{\c&HFFFFFF&} qué hay
+Dialogue: 0,0:00:42.93,0:00:43.13,Sub,,0,0,0,,en la mochila. ¿Por {\c&H3CC8FF&}qué{\c&HFFFFFF&} hay
+Dialogue: 0,0:00:43.13,0:00:43.34,Sub,,0,0,0,,en la mochila. ¿Por qué {\c&H3CC8FF&}hay{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.34,0:00:43.47,Sub,,0,0,0,,{\c&H3CC8FF&}un{\c&HFFFFFF&} celular helado al lado de
+Dialogue: 0,0:00:43.47,0:00:43.86,Sub,,0,0,0,,un {\c&H3CC8FF&}celular{\c&HFFFFFF&} helado al lado de
+Dialogue: 0,0:00:43.86,0:00:44.34,Sub,,0,0,0,,un celular {\c&H3CC8FF&}helado{\c&HFFFFFF&} al lado de
+Dialogue: 0,0:00:44.34,0:00:44.50,Sub,,0,0,0,,un celular helado {\c&H3CC8FF&}al{\c&HFFFFFF&} lado de
+Dialogue: 0,0:00:44.50,0:00:44.75,Sub,,0,0,0,,un celular helado al {\c&H3CC8FF&}lado{\c&HFFFFFF&} de
+Dialogue: 0,0:00:44.75,0:00:44.93,Sub,,0,0,0,,un celular helado al lado {\c&H3CC8FF&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.93,0:00:45.04,Sub,,0,0,0,,{\c&H3CC8FF&}la{\c&HFFFFFF&} leche? En el espejo, tu
+Dialogue: 0,0:00:45.04,0:00:45.77,Sub,,0,0,0,,la {\c&H3CC8FF&}leche?{\c&HFFFFFF&} En el espejo, tu
+Dialogue: 0,0:00:45.77,0:00:45.95,Sub,,0,0,0,,la leche? {\c&H3CC8FF&}En{\c&HFFFFFF&} el espejo, tu
+Dialogue: 0,0:00:45.95,0:00:46.07,Sub,,0,0,0,,la leche? En {\c&H3CC8FF&}el{\c&HFFFFFF&} espejo, tu
+Dialogue: 0,0:00:46.07,0:00:46.63,Sub,,0,0,0,,la leche? En el {\c&H3CC8FF&}espejo,{\c&HFFFFFF&} tu
+Dialogue: 0,0:00:46.63,0:00:46.72,Sub,,0,0,0,,la leche? En el espejo, {\c&H3CC8FF&}tu{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.72,0:00:47.22,Sub,,0,0,0,,{\c&H3CC8FF&}reflejo{\c&HFFFFFF&} parpadeó un segundo después que
+Dialogue: 0,0:00:47.22,0:00:47.79,Sub,,0,0,0,,reflejo {\c&H3CC8FF&}parpadeó{\c&HFFFFFF&} un segundo después que
+Dialogue: 0,0:00:47.79,0:00:47.91,Sub,,0,0,0,,reflejo parpadeó {\c&H3CC8FF&}un{\c&HFFFFFF&} segundo después que
+Dialogue: 0,0:00:47.91,0:00:48.29,Sub,,0,0,0,,reflejo parpadeó un {\c&H3CC8FF&}segundo{\c&HFFFFFF&} después que
+Dialogue: 0,0:00:48.29,0:00:48.61,Sub,,0,0,0,,reflejo parpadeó un segundo {\c&H3CC8FF&}después{\c&HFFFFFF&} que
+Dialogue: 0,0:00:48.61,0:00:48.95,Sub,,0,0,0,,reflejo parpadeó un segundo después {\c&H3CC8FF&}que{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.95,0:00:49.45,Sub,,0,0,0,,{\c&H3CC8FF&}tú.{\c&HFFFFFF&} Las paredes respiraban. Y el
+Dialogue: 0,0:00:49.45,0:00:49.54,Sub,,0,0,0,,tú. {\c&H3CC8FF&}Las{\c&HFFFFFF&} paredes respiraban. Y el
+Dialogue: 0,0:00:49.54,0:00:50.07,Sub,,0,0,0,,tú. Las {\c&H3CC8FF&}paredes{\c&HFFFFFF&} respiraban. Y el
+Dialogue: 0,0:00:50.07,0:00:51.00,Sub,,0,0,0,,tú. Las paredes {\c&H3CC8FF&}respiraban.{\c&HFFFFFF&} Y el
+Dialogue: 0,0:00:51.00,0:00:51.18,Sub,,0,0,0,,tú. Las paredes respiraban. {\c&H3CC8FF&}Y{\c&HFFFFFF&} el
+Dialogue: 0,0:00:51.18,0:00:51.32,Sub,,0,0,0,,tú. Las paredes respiraban. Y {\c&H3CC8FF&}el{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.32,0:00:51.72,Sub,,0,0,0,,{\c&H3CC8FF&}reloj{\c&HFFFFFF&} hacía tic, pero nunca tac.
+Dialogue: 0,0:00:51.72,0:00:52.00,Sub,,0,0,0,,reloj {\c&H3CC8FF&}hacía{\c&HFFFFFF&} tic, pero nunca tac.
+Dialogue: 0,0:00:52.00,0:00:52.63,Sub,,0,0,0,,reloj hacía {\c&H3CC8FF&}tic,{\c&HFFFFFF&} pero nunca tac.
+Dialogue: 0,0:00:52.63,0:00:52.84,Sub,,0,0,0,,reloj hacía tic, {\c&H3CC8FF&}pero{\c&HFFFFFF&} nunca tac.
+Dialogue: 0,0:00:52.84,0:00:53.11,Sub,,0,0,0,,reloj hacía tic, pero {\c&H3CC8FF&}nunca{\c&HFFFFFF&} tac.
+Dialogue: 0,0:00:53.11,0:00:53.79,Sub,,0,0,0,,reloj hacía tic, pero nunca {\c&H3CC8FF&}tac.{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.79,0:00:53.95,Sub,,0,0,0,,{\c&H3CC8FF&}Y{\c&HFFFFFF&} esa noche, la lámpara te
+Dialogue: 0,0:00:53.95,0:00:54.20,Sub,,0,0,0,,Y {\c&H3CC8FF&}esa{\c&HFFFFFF&} noche, la lámpara te
+Dialogue: 0,0:00:54.20,0:00:54.84,Sub,,0,0,0,,Y esa {\c&H3CC8FF&}noche,{\c&HFFFFFF&} la lámpara te
+Dialogue: 0,0:00:54.84,0:00:55.04,Sub,,0,0,0,,Y esa noche, {\c&H3CC8FF&}la{\c&HFFFFFF&} lámpara te
+Dialogue: 0,0:00:55.04,0:00:55.52,Sub,,0,0,0,,Y esa noche, la {\c&H3CC8FF&}lámpara{\c&HFFFFFF&} te
+Dialogue: 0,0:00:55.52,0:00:55.72,Sub,,0,0,0,,Y esa noche, la lámpara {\c&H3CC8FF&}te{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.72,0:00:56.12,Sub,,0,0,0,,{\c&H3CC8FF&}saludó.{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.57,0:00:56.71,Sub,,0,0,0,,{\c&H3CC8FF&}Y{\c&HFFFFFF&} esto es real. En mil
+Dialogue: 0,0:00:56.71,0:00:56.98,Sub,,0,0,0,,Y {\c&H3CC8FF&}esto{\c&HFFFFFF&} es real. En mil
+Dialogue: 0,0:00:56.98,0:00:57.21,Sub,,0,0,0,,Y esto {\c&H3CC8FF&}es{\c&HFFFFFF&} real. En mil
+Dialogue: 0,0:00:57.21,0:00:57.98,Sub,,0,0,0,,Y esto es {\c&H3CC8FF&}real.{\c&HFFFFFF&} En mil
+Dialogue: 0,0:00:57.98,0:00:58.09,Sub,,0,0,0,,Y esto es real. {\c&H3CC8FF&}En{\c&HFFFFFF&} mil
+Dialogue: 0,0:00:58.09,0:00:58.30,Sub,,0,0,0,,Y esto es real. En {\c&H3CC8FF&}mil{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.30,0:00:59.07,Sub,,0,0,0,,{\c&H3CC8FF&}novecientos{\c&HFFFFFF&} sesenta y cuatro, un estudiante
+Dialogue: 0,0:00:59.07,0:00:59.53,Sub,,0,0,0,,novecientos {\c&H3CC8FF&}sesenta{\c&HFFFFFF&} y cuatro, un estudiante
+Dialogue: 0,0:00:59.53,0:00:59.66,Sub,,0,0,0,,novecientos sesenta {\c&H3CC8FF&}y{\c&HFFFFFF&} cuatro, un estudiante
+Dialogue: 0,0:00:59.66,0:01:00.48,Sub,,0,0,0,,novecientos sesenta y {\c&H3CC8FF&}cuatro,{\c&HFFFFFF&} un estudiante
+Dialogue: 0,0:01:00.48,0:01:00.71,Sub,,0,0,0,,novecientos sesenta y cuatro, {\c&H3CC8FF&}un{\c&HFFFFFF&} estudiante
+Dialogue: 0,0:01:00.71,0:01:01.32,Sub,,0,0,0,,novecientos sesenta y cuatro, un {\c&H3CC8FF&}estudiante{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.32,0:01:01.48,Sub,,0,0,0,,{\c&H3CC8FF&}de{\c&HFFFFFF&} San Diego llamado Randy Gardner
+Dialogue: 0,0:01:01.48,0:01:01.71,Sub,,0,0,0,,de {\c&H3CC8FF&}San{\c&HFFFFFF&} Diego llamado Randy Gardner
+Dialogue: 0,0:01:01.71,0:01:02.05,Sub,,0,0,0,,de San {\c&H3CC8FF&}Diego{\c&HFFFFFF&} llamado Randy Gardner
+Dialogue: 0,0:01:02.05,0:01:02.37,Sub,,0,0,0,,de San Diego {\c&H3CC8FF&}llamado{\c&HFFFFFF&} Randy Gardner
+Dialogue: 0,0:01:02.37,0:01:02.96,Sub,,0,0,0,,de San Diego llamado {\c&H3CC8FF&}Randy{\c&HFFFFFF&} Gardner
+Dialogue: 0,0:01:02.96,0:01:03.50,Sub,,0,0,0,,de San Diego llamado Randy {\c&H3CC8FF&}Gardner{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.50,0:01:04.28,Sub,,0,0,0,,{\c&H3CC8FF&}aguantó{\c&HFFFFFF&} once días sin dormir. Tuvo
+Dialogue: 0,0:01:04.28,0:01:04.50,Sub,,0,0,0,,aguantó {\c&H3CC8FF&}once{\c&HFFFFFF&} días sin dormir. Tuvo
+Dialogue: 0,0:01:04.50,0:01:04.98,Sub,,0,0,0,,aguantó once {\c&H3CC8FF&}días{\c&HFFFFFF&} sin dormir. Tuvo
+Dialogue: 0,0:01:04.98,0:01:05.32,Sub,,0,0,0,,aguantó once días {\c&H3CC8FF&}sin{\c&HFFFFFF&} dormir. Tuvo
+Dialogue: 0,0:01:05.32,0:01:06.00,Sub,,0,0,0,,aguantó once días sin {\c&H3CC8FF&}dormir.{\c&HFFFFFF&} Tuvo
+Dialogue: 0,0:01:06.00,0:01:06.39,Sub,,0,0,0,,aguantó once días sin dormir. {\c&H3CC8FF&}Tuvo{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.39,0:01:07.69,Sub,,0,0,0,,{\c&H3CC8FF&}alucinaciones,{\c&HFFFFFF&} se le olvidaban las palabras
+Dialogue: 0,0:01:07.69,0:01:07.84,Sub,,0,0,0,,alucinaciones, {\c&H3CC8FF&}se{\c&HFFFFFF&} le olvidaban las palabras
+Dialogue: 0,0:01:07.84,0:01:07.98,Sub,,0,0,0,,alucinaciones, se {\c&H3CC8FF&}le{\c&HFFFFFF&} olvidaban las palabras
+Dialogue: 0,0:01:07.98,0:01:08.57,Sub,,0,0,0,,alucinaciones, se le {\c&H3CC8FF&}olvidaban{\c&HFFFFFF&} las palabras
+Dialogue: 0,0:01:08.57,0:01:08.75,Sub,,0,0,0,,alucinaciones, se le olvidaban {\c&H3CC8FF&}las{\c&HFFFFFF&} palabras
+Dialogue: 0,0:01:08.75,0:01:09.21,Sub,,0,0,0,,alucinaciones, se le olvidaban las {\c&H3CC8FF&}palabras{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.21,0:01:09.89,Sub,,0,0,0,,{\c&H3CC8FF&}y{\c&HFFFFFF&} confundió una señal de tránsito
+Dialogue: 0,0:01:09.89,0:01:10.62,Sub,,0,0,0,,y {\c&H3CC8FF&}confundió{\c&HFFFFFF&} una señal de tránsito
+Dialogue: 0,0:01:10.62,0:01:10.82,Sub,,0,0,0,,y confundió {\c&H3CC8FF&}una{\c&HFFFFFF&} señal de tránsito
+Dialogue: 0,0:01:10.82,0:01:11.34,Sub,,0,0,0,,y confundió una {\c&H3CC8FF&}señal{\c&HFFFFFF&} de tránsito
+Dialogue: 0,0:01:11.34,0:01:11.46,Sub,,0,0,0,,y confundió una señal {\c&H3CC8FF&}de{\c&HFFFFFF&} tránsito
+Dialogue: 0,0:01:11.46,0:01:12.00,Sub,,0,0,0,,y confundió una señal de {\c&H3CC8FF&}tránsito{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.00,0:01:12.25,Sub,,0,0,0,,{\c&H3CC8FF&}con{\c&HFFFFFF&} una persona. Después durmió catorce
+Dialogue: 0,0:01:12.25,0:01:12.44,Sub,,0,0,0,,con {\c&H3CC8FF&}una{\c&HFFFFFF&} persona. Después durmió catorce
+Dialogue: 0,0:01:12.44,0:01:13.19,Sub,,0,0,0,,con una {\c&H3CC8FF&}persona.{\c&HFFFFFF&} Después durmió catorce
+Dialogue: 0,0:01:13.19,0:01:13.50,Sub,,0,0,0,,con una persona. {\c&H3CC8FF&}Después{\c&HFFFFFF&} durmió catorce
+Dialogue: 0,0:01:13.50,0:01:14.16,Sub,,0,0,0,,con una persona. Después {\c&H3CC8FF&}durmió{\c&HFFFFFF&} catorce
+Dialogue: 0,0:01:14.16,0:01:14.87,Sub,,0,0,0,,con una persona. Después durmió {\c&H3CC8FF&}catorce{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.87,0:01:15.14,Sub,,0,0,0,,{\c&H3CC8FF&}horas{\c&HFFFFFF&} seguidas.
+Dialogue: 0,0:01:15.14,0:01:15.79,Sub,,0,0,0,,horas {\c&H3CC8FF&}seguidas.{\c&HFFFFFF&}
+Dialogue: 0,0:01:16.24,0:01:16.90,Sub,,0,0,0,,{\c&H3CC8FF&}Ganaste{\c&HFFFFFF&} la apuesta. Mateo te pagó
+Dialogue: 0,0:01:16.90,0:01:17.08,Sub,,0,0,0,,Ganaste {\c&H3CC8FF&}la{\c&HFFFFFF&} apuesta. Mateo te pagó
+Dialogue: 0,0:01:17.08,0:01:18.02,Sub,,0,0,0,,Ganaste la {\c&H3CC8FF&}apuesta.{\c&HFFFFFF&} Mateo te pagó
+Dialogue: 0,0:01:18.02,0:01:18.49,Sub,,0,0,0,,Ganaste la apuesta. {\c&H3CC8FF&}Mateo{\c&HFFFFFF&} te pagó
+Dialogue: 0,0:01:18.49,0:01:18.61,Sub,,0,0,0,,Ganaste la apuesta. Mateo {\c&H3CC8FF&}te{\c&HFFFFFF&} pagó
+Dialogue: 0,0:01:18.61,0:01:18.97,Sub,,0,0,0,,Ganaste la apuesta. Mateo te {\c&H3CC8FF&}pagó{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.97,0:01:19.15,Sub,,0,0,0,,{\c&H3CC8FF&}con{\c&HFFFFFF&} un mes de almuerzos. Y
+Dialogue: 0,0:01:19.15,0:01:19.29,Sub,,0,0,0,,con {\c&H3CC8FF&}un{\c&HFFFFFF&} mes de almuerzos. Y
+Dialogue: 0,0:01:19.29,0:01:19.54,Sub,,0,0,0,,con un {\c&H3CC8FF&}mes{\c&HFFFFFF&} de almuerzos. Y
+Dialogue: 0,0:01:19.54,0:01:19.65,Sub,,0,0,0,,con un mes {\c&H3CC8FF&}de{\c&HFFFFFF&} almuerzos. Y
+Dialogue: 0,0:01:19.65,0:01:20.52,Sub,,0,0,0,,con un mes de {\c&H3CC8FF&}almuerzos.{\c&HFFFFFF&} Y
+Dialogue: 0,0:01:20.52,0:01:20.68,Sub,,0,0,0,,con un mes de almuerzos. {\c&H3CC8FF&}Y{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.68,0:01:20.81,Sub,,0,0,0,,{\c&H3CC8FF&}te{\c&HFFFFFF&} los perdiste todos, porque te
+Dialogue: 0,0:01:20.81,0:01:20.93,Sub,,0,0,0,,te {\c&H3CC8FF&}los{\c&HFFFFFF&} perdiste todos, porque te
+Dialogue: 0,0:01:20.93,0:01:21.43,Sub,,0,0,0,,te los {\c&H3CC8FF&}perdiste{\c&HFFFFFF&} todos, porque te
+Dialogue: 0,0:01:21.43,0:01:22.20,Sub,,0,0,0,,te los perdiste {\c&H3CC8FF&}todos,{\c&HFFFFFF&} porque te
+Dialogue: 0,0:01:22.20,0:01:22.40,Sub,,0,0,0,,te los perdiste todos, {\c&H3CC8FF&}porque{\c&HFFFFFF&} te
+Dialogue: 0,0:01:22.40,0:01:22.61,Sub,,0,0,0,,te los perdiste todos, porque {\c&H3CC8FF&}te{\c&HFFFFFF&}
+Dialogue: 0,0:01:22.61,0:01:22.99,Sub,,0,0,0,,{\c&H3CC8FF&}quedabas{\c&HFFFFFF&} dormido encima del plato. ¿Y
+Dialogue: 0,0:01:22.99,0:01:23.40,Sub,,0,0,0,,quedabas {\c&H3CC8FF&}dormido{\c&HFFFFFF&} encima del plato. ¿Y
+Dialogue: 0,0:01:23.40,0:01:23.74,Sub,,0,0,0,,quedabas dormido {\c&H3CC8FF&}encima{\c&HFFFFFF&} del plato. ¿Y
+Dialogue: 0,0:01:23.74,0:01:23.97,Sub,,0,0,0,,quedabas dormido encima {\c&H3CC8FF&}del{\c&HFFFFFF&} plato. ¿Y
+Dialogue: 0,0:01:23.97,0:01:24.68,Sub,,0,0,0,,quedabas dormido encima del {\c&H3CC8FF&}plato.{\c&HFFFFFF&} ¿Y
+Dialogue: 0,0:01:24.68,0:01:24.77,Sub,,0,0,0,,quedabas dormido encima del plato. {\c&H3CC8FF&}¿Y{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.77,0:01:25.36,Sub,,0,0,0,,{\c&H3CC8FF&}tú?{\c&HFFFFFF&} ¿Cuánto has aguantado sin dormir?
+Dialogue: 0,0:01:25.36,0:01:25.79,Sub,,0,0,0,,tú? {\c&H3CC8FF&}¿Cuánto{\c&HFFFFFF&} has aguantado sin dormir?
+Dialogue: 0,0:01:25.79,0:01:25.93,Sub,,0,0,0,,tú? ¿Cuánto {\c&H3CC8FF&}has{\c&HFFFFFF&} aguantado sin dormir?
+Dialogue: 0,0:01:25.93,0:01:26.65,Sub,,0,0,0,,tú? ¿Cuánto has {\c&H3CC8FF&}aguantado{\c&HFFFFFF&} sin dormir?
+Dialogue: 0,0:01:26.65,0:01:26.86,Sub,,0,0,0,,tú? ¿Cuánto has aguantado {\c&H3CC8FF&}sin{\c&HFFFFFF&} dormir?
+Dialogue: 0,0:01:26.86,0:01:27.72,Sub,,0,0,0,,tú? ¿Cuánto has aguantado sin {\c&H3CC8FF&}dormir?{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.72,0:01:27.81,Sub,,0,0,0,,{\c&H3CC8FF&}Y{\c&HFFFFFF&} por favor, no lo intentes.
+Dialogue: 0,0:01:27.81,0:01:27.97,Sub,,0,0,0,,Y {\c&H3CC8FF&}por{\c&HFFFFFF&} favor, no lo intentes.
+Dialogue: 0,0:01:27.97,0:01:28.61,Sub,,0,0,0,,Y por {\c&H3CC8FF&}favor,{\c&HFFFFFF&} no lo intentes.
+Dialogue: 0,0:01:28.61,0:01:28.74,Sub,,0,0,0,,Y por favor, {\c&H3CC8FF&}no{\c&HFFFFFF&} lo intentes.
+Dialogue: 0,0:01:28.74,0:01:28.86,Sub,,0,0,0,,Y por favor, no {\c&H3CC8FF&}lo{\c&HFFFFFF&} intentes.
+Dialogue: 0,0:01:28.86,0:01:29.33,Sub,,0,0,0,,Y por favor, no lo {\c&H3CC8FF&}intentes.{\c&HFFFFFF&}
