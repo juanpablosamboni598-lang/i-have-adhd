@@ -15,7 +15,7 @@
     "f": "Tu cordura está al nueve por ciento. Y bajando."
    },
    {
-    "v": "cuarto;nite;G=enojado@0.5;low;et:G=100%#r;kw:¡TE TENGO!",
+    "v": "cuarto;nite;G=enojado@0.5;low;et:G=SOSPECHA 100%#r;kw:¡TE TENGO!",
     "f": "Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el guardia. El hombre que lleva un año buscándote."
    },
    {
@@ -197,11 +197,11 @@
     "f": "Para el día siete ya tenías una rutina. De día te escondías detrás de los probadores. De noche, el centro comercial era tuyo."
    },
    {
-    "v": "mall;nite;G=enojado@0.5;low;et:G=10%#r;sh",
+    "v": "mall;nite;G=enojado@0.5;low;et:G=SOSPECHA 10%#r;sh",
     "f": "Pero había un problema. Don Ramiro, el guardia nocturno. Treinta años de servicio. Nunca, jamás, se le había escapado nadie."
    },
    {
-    "v": "mall;nite;G=pensando@0.5;pp;et:G=10%#r",
+    "v": "mall;nite;G=pensando@0.5;pp;et:G=SOSPECHA 10%#r",
     "f": "Qué raro. Ayer había veinte pizzas en el congelador. Hoy hay diecinueve.",
     "dice": "G",
     "mente": "G"
@@ -388,7 +388,7 @@
   "amb": "viento",
   "planos": [
    {
-    "v": "mall;nite;G=decidido@0.5;low;et:G=85%#r",
+    "v": "mall;nite;G=decidido@0.5;low;et:G=SOSPECHA 85%#r",
     "f": "Para el día ciento ochenta, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Había puesto cámaras nuevas."
    },
    {
@@ -522,7 +522,7 @@
     "f": "Y así llegamos al principio. La corona de cartón. El trono de almohadas. Y la linterna de Don Ramiro en tu cara."
    },
    {
-    "v": "cuarto;nite;G=sonrisa@0.5;pp;et:G=100%#v",
+    "v": "cuarto;nite;G=sonrisa@0.5;pp;et:G=SOSPECHA 100%#v",
     "f": "Muchacho, yo sé que estás aquí desde marzo.",
     "dice": "G",
     "mente": "G"

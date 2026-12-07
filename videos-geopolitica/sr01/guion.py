@@ -37,7 +37,7 @@ C = lambda n: ['DÍA', n, 'DE 365']
 esc('susp', [
   ('cuarto;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=9%#r;sh', 'Día trescientos sesenta y cinco. Llevas un año entero viviendo dentro de un centro comercial. Tienes una corona de cartón, un trono de almohadas y un mejor amigo que es un maniquí.'),
   ('cuarto;nite;N=asustado@0.5;pp;et:N=9%#r', 'Tu cordura está al nueve por ciento. Y bajando.'),
-  ('cuarto;nite;G=enojado@0.5;low;et:G=100%#r;kw:¡TE TENGO!', 'Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el guardia. El hombre que lleva un año buscándote.'),
+  ('cuarto;nite;G=enojado@0.5;low;et:G=SOSPECHA 100%#r;kw:¡TE TENGO!', 'Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el guardia. El hombre que lleva un año buscándote.'),
   ('cuarto;nite;G=sorprendido@0.5;pp', '@G ¿Tú… vives aquí? ¿Y ese maniquí tiene nombre?'),
   ('cuarto;nite;N=picaro@0.5;pp', '@N Se llama Manolo. Y no le hable así, que es sensible.'),
   ('cuarto;nite;N=asustado@0.5;sil;fx:rebobinar', 'Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno.'),
@@ -67,8 +67,8 @@ esc('narr', [
 # 4 DÍA 7: la rutina y el guardia (rival)
 esc('narr', [
   ('mall;N=decidido@0.5;gente;pm;et:N=92%#v', 'Para el día siete ya tenías una rutina. De día te escondías detrás de los probadores. De noche, el centro comercial era tuyo.'),
-  ('mall;nite;G=enojado@0.5;low;et:G=10%#r;sh', 'Pero había un problema. Don Ramiro, el guardia nocturno. Treinta años de servicio. Nunca, jamás, se le había escapado nadie.'),
-  ('mall;nite;G=pensando@0.5;pp;et:G=10%#r', '@G Qué raro. Ayer había veinte pizzas en el congelador. Hoy hay diecinueve.'),
+  ('mall;nite;G=enojado@0.5;low;et:G=SOSPECHA 10%#r;sh', 'Pero había un problema. Don Ramiro, el guardia nocturno. Treinta años de servicio. Nunca, jamás, se le había escapado nadie.'),
+  ('mall;nite;G=pensando@0.5;pp;et:G=SOSPECHA 10%#r', '@G Qué raro. Ayer había veinte pizzas en el congelador. Hoy hay diecinueve.'),
   ('mall;nite;N=asustado@0.5;pp;et:N=88%#v', 'Y encima de su cabeza viste un número que subía. Su sospecha. Diez por ciento.'),
   ('conserje;nite;N=preocupado@0.5;pm', 'Esa noche dormiste en el cuarto del conserje, abrazado a un trapeador.'),
   ('conserje;nite;N=triste@0.5;pp', '@N Manolo, si me atrapan, diles que fui valiente.'),
@@ -96,7 +96,7 @@ esc('narr', [
 
 # 7 DÍA 180: segunda escalada (la persecución)
 esc('narr', [
-  ('mall;nite;G=decidido@0.5;low;et:G=85%#r', 'Para el día ciento ochenta, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Había puesto cámaras nuevas.'),
+  ('mall;nite;G=decidido@0.5;low;et:G=SOSPECHA 85%#r', 'Para el día ciento ochenta, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Había puesto cámaras nuevas.'),
   ('gimnasio;nite;N=riendo@0.5;pm;et:N=33%#d', 'Y tú, aburrido, estabas haciendo carreras de carritos en la tienda de deportes.'),
   ('gimnasio;nite;G=enojado@0.5;N=asustado@0.3;gp;kw:¡ALTO!;sh', 'Una luz te iluminó de golpe.'),
   ('gimnasio;nite;G=enojado@0.5;pp', '@G ¡Alto ahí! ¡Sé que estás ahí, comedor de pizza!'),
@@ -117,7 +117,7 @@ esc('narr', [
 # 9 DÍA 365: vuelve el gancho y el giro
 esc('narr', [
   ('cuarto;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=9%#r', 'Y así llegamos al principio. La corona de cartón. El trono de almohadas. Y la linterna de Don Ramiro en tu cara.'),
-  ('cuarto;nite;G=sonrisa@0.5;pp;et:G=100%#v', '@G Muchacho, yo sé que estás aquí desde marzo.'),
+  ('cuarto;nite;G=sonrisa@0.5;pp;et:G=SOSPECHA 100%#v', '@G Muchacho, yo sé que estás aquí desde marzo.'),
   ('cuarto;nite;N=sorprendido@0.5;ojos;kw:¿DESDE MARZO?', 'Te quedaste helado. ¿Lo sabía? ¿Desde cuándo?'),
   ('cuarto;nite;G=triste@0.5;pp', '@G Las pizzas que aparecían en el congelador… esas las dejaba yo. No tenía el corazón para echarte.'),
   ('cuarto;nite;N=llorando@0.5;pp', 'Después de un año escondiéndote, la persona que creías tu enemigo era la única que te estaba cuidando.'),
