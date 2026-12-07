@@ -1,0 +1,235 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Llevas setenta y dos horas sin dormir. Y la lámpara de tu cuarto acaba de decirte hola. Todo empezó con una apuesta.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "noche;X=asustado@0.5;pp;et:X=72 H#r;sh;kw:72 HORAS",
+    "f": "Llevas setenta y dos horas sin dormir. Y la lámpara de tu cuarto acaba de decirte hola."
+   },
+   {
+    "v": "noche;X=preocupado@0.5;pm;fx:rebobinar",
+    "f": "Todo empezó con una apuesta."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "tension",
+   "banner": "72 HORAS SIN DORMIR 😵"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Te apuesto mi almuerzo de un mes a que no aguantas tres días sin dormir. Hecho. Y prepara tu billetera. Nadie aguanta tres días. Ni mi abuela, y ella ve novelas hasta las cuatro. El primer día fue fácil. Videojuegos, café y la sensación de ser invencible.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;MT=picaro@0.5;pp;et:MT=0 H#v",
+    "f": "Te apuesto mi almuerzo de un mes a que no aguantas tres días sin dormir.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;X=decidido@0.5;pp;kw:¡HECHO!",
+    "f": "Hecho. Y prepara tu billetera.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "comedor;MT=riendo@0.5;pp",
+    "f": "Nadie aguanta tres días. Ni mi abuela, y ella ve novelas hasta las cuatro.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;X=riendo@0.42;MT=riendo@0.58;pm",
+    "f": "El primer día fue fácil. Videojuegos, café y la sensación de ser invencible."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.329,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El segundo día, en clase de química, leíste la misma frase once veces. ¿Xeno? Te hice una pregunta hace un minuto. Para ti habían pasado dos segundos.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;X=preocupado@0.5;pm;et:X=36 H#d",
+    "f": "El segundo día, en clase de química, leíste la misma frase once veces."
+   },
+   {
+    "v": "salon;T=sorprendido@0.5;pp",
+    "f": "¿Xeno? Te hice una pregunta hace un minuto.",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;X=asustado@0.5;pp;th:¿qué minuto?",
+    "f": "Para ti habían pasado dos segundos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "El tercer día metiste el celular en la nevera y el jugo en la mochila. ¿Por qué hay un celular helado al lado de la leche? En el espejo, tu reflejo parpadeó un segundo después que tú. Las paredes respiraban. Y el reloj hacía tic, pero nunca tac. Y esa noche, la lámpara te saludó.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "cocina;X=triste@0.5;pm;et:X=60 H#r",
+    "f": "El tercer día metiste el celular en la nevera y el jugo en la mochila."
+   },
+   {
+    "v": "cocina;M=preocupado@0.5;pp",
+    "f": "¿Por qué hay un celular helado al lado de la leche?",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cuarto;X=sorprendido@0.5;pp;fx:espejo",
+    "f": "En el espejo, tu reflejo parpadeó un segundo después que tú. Las paredes respiraban. Y el reloj hacía tic, pero nunca tac."
+   },
+   {
+    "v": "noche;X=asustado@0.5;pp;sh",
+    "f": "Y esa noche, la lámpara te saludó."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 4,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.883,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "dato",
+  "texto": "Y esto es real: en mil novecientos sesenta y cuatro, un estudiante de San Diego llamado Randy Gardner aguantó once días sin dormir. Tuvo alucinaciones, se le olvidaban las palabras y confundió una señal de tránsito con una persona. Después durmió catorce horas seguidas.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "cuarto;X=pensando@0.5;pm;kw:11 DÍAS",
+    "f": "Y esto es real: en mil novecientos sesenta y cuatro, un estudiante de San Diego llamado Randy Gardner aguantó once días sin dormir."
+   },
+   {
+    "v": "cuarto;X=sorprendido@0.5;pp",
+    "f": "Tuvo alucinaciones, se le olvidaban las palabras y confundió una señal de tránsito con una persona. Después durmió catorce horas seguidas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 5,
+   "mus": "magia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ganaste la apuesta. Mateo te pagó con un mes de almuerzos. Y te los perdiste todos, porque te quedabas dormido encima del plato. ¿Y tú? ¿Cuánto has aguantado sin dormir? Y por favor, no lo intentes.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;MT=sorprendido@0.5;pp",
+    "f": "Ganaste la apuesta. Mateo te pagó con un mes de almuerzos."
+   },
+   {
+    "v": "comedor;X=normal@0.5;pm;kw:ZZZ",
+    "f": "Y te los perdiste todos, porque te quedabas dormido encima del plato."
+   },
+   {
+    "v": "comedor;X=riendo@0.5;pp;ui:¿Y TÚ?",
+    "f": "¿Y tú? ¿Cuánto has aguantado sin dormir? Y por favor, no lo intentes."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 6,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.316,
+    "impacto"
+   ],
+   [
+    0.659,
+    "pop"
+   ]
+  ]
+ }
+]
