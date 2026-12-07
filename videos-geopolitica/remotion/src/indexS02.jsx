@@ -772,7 +772,7 @@ const shotOf = (pl, lt, ld, si) => {
   if (o.fx === 'rayo' && itX && itS) fxNode = <Rayo x1={itX.x} y1={itX.y - 40 * s} x2={itS.x} y2={itS.y - 40 * s} t={lt} />;
   const nubeAt = (x, y, sc) => { const w = Math.max(320, o.th.length * 30 + 120), hw = 0.64 * w * sc + 30; let X = Math.min(1880 - hw, Math.max(40 + hw, x)), Y = Math.max(40 + 140 * sc, y);
     if (Y - 140 * sc < 150 && X + hw > 1580) { X = Math.max(40 + hw, 1580 - hw); if (X + hw > 1580) Y = 150 + 140 * sc; } return <Nube x={X} y={Y} txt={o.th} t={lt} s={sc} />; };
-  const nubeNode = o.th ? (() => { const it = items[0]; if (!it) return nubeAt(960, 300, 1.3); return cu ? nubeAt(1330, 230, 1.0) : nubeAt(Math.min(1500, it.x + 260 + (o.et ? 240 : 0)), Math.max(180, it.y - 380 * s + (o.et ? 90 : 0)), 0.9); })() : null;
+  const nubeNode = o.th ? (() => { const it = items[0]; if (VERT) return nubeAt(1050, 250, 0.5); if (!it) return nubeAt(960, 300, 1.3); return cu ? nubeAt(1330, 230, 1.0) : nubeAt(Math.min(1500, it.x + 260 + (o.et ? 240 : 0)), Math.max(180, it.y - 380 * s + (o.et ? 90 : 0)), 0.9); })() : null;
   const brillo = o.fx === 'brillo' ? <g>{Array.from({ length: 14 }).map((_, k) => <Sparkle key={k} x={rnd(k) * W} y={120 + rnd(k + 5) * 700} r={18 + (k % 3) * 10} t={lt} k={k} />)}</g> : null;
   const h = hash(pl.v + pl.j); const dir = h % 2 ? 1 : -1;
   const CAM = { pp: [dir * 6, -3, 3.2], ojos: [0, -2, 2.2], low: [dir * 4, -26, 1.6], gp: [dir * 26, 0, -4.0], ots: [dir * -40, 0, 1.2], sil: [dir * 8, 0, 2.8], pm: [dir * (20 + h % 14), (h % 3 - 1) * 6, h % 4 === 0 ? -3.0 : 3.0], pd: [dir * 10, -4, 3.6], tit: [0, 0, 3] };
@@ -954,12 +954,13 @@ const SubsV = ({ sc, t, pl }) => {
     {chunk.map((w, j) => <span key={j} style={{ color: g + j === cur ? hc : '#fff', margin: '0 12px', display: 'inline-block' }}>{w}</span>)}</div>;
 };
 // recorta la escena horizontal a 9:16 centrando al personaje del plano (fx = su x en pantalla). Banner del gancho los primeros 3,5 s.
-const VWrap = ({ fx, sc, t, pl, i, children }) => { const left = Math.max(1080 - W * VS, Math.min(0, 540 - fx * VS)); const p = sc.p || {};
+const VWrap = ({ fx, sc, t, pl, i, kw, children }) => { const left = Math.max(1080 - W * VS, Math.min(0, 540 - fx * VS)); const p = sc.p || {};
   const bo = p.banner && i === 0 ? cl((3.5 - t) / 0.3) : 0;
   return <AbsoluteFill style={{ background: '#140E1A', overflow: 'hidden' }}>
     <div style={{ position: 'absolute', left: 0, top: 0, width: W, height: H, transformOrigin: '0 0', transform: `translateX(${left}px) scale(${VS})`, overflow: 'hidden' }}>{children}</div>
     <div style={{ position: 'absolute', left: 0, right: 0, top: 1100, height: 820, background: 'linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.55) 40%, rgba(0,0,0,0.3))' }} />
-    {bo > 0 && <div style={{ position: 'absolute', top: 240, left: 90, right: 90, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 60, lineHeight: 1.12, color: '#120A1E', background: '#FFFFFF', borderRadius: 22, padding: '18px 26px', boxShadow: '0 8px 0 #120A1E', opacity: bo, transform: `scale(${pop(t, 0.05)}) rotate(-1.5deg)` }}>{p.banner}</div>}
+    {bo > 0 && <div style={{ position: 'absolute', top: 190, left: 110, right: 110, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 52, lineHeight: 1.12, color: '#120A1E', background: '#FFFFFF', borderRadius: 22, padding: '18px 26px', boxShadow: '0 8px 0 #120A1E', opacity: bo, transform: `scale(${pop(t, 0.05)}) rotate(-1.5deg)` }}>{p.banner}</div>}
+    {kw && <svg width={1000} height={1000} viewBox="410 310 1100 1100" style={{ position: 'absolute', left: 40, top: 210, overflow: 'visible' }}>{kw}</svg>}
     {pl && pl.v !== 'tit' && <SubsV sc={sc} t={t} pl={pl} />}
   </AbsoluteFill>; };
 const Scene25 = ({ i }) => {
@@ -998,7 +999,7 @@ const Scene25 = ({ i }) => {
   const orden = W0.map((c, k) => ({ c, k })).sort((a, b) => a.c.z - b.c.z);
   const otro = base === 'ots' ? W0.find((c, k) => k !== fi) : null;
   const vfx = proj25(cam, fx, FLY - 860, W0[fi].z).x;
-  return <VWrap fx={vfx} sc={sc} t={t} pl={pl} i={i}><AbsoluteFill style={{ background: '#140E1A', overflow: 'hidden' }}>
+  return <VWrap fx={vfx} sc={sc} t={t} pl={pl} i={i} kw={S.kw}><AbsoluteFill style={{ background: '#140E1A', overflow: 'hidden' }}>
     <div style={{ position: 'absolute', inset: 0, perspective: PER, perspectiveOrigin: `50% ${OY * 100}%`, transform: `translate(${whip + sx + tb.dx}px, ${sy}px) scale(${kick * tb.z})`, filter: `${blur > 0.3 ? `url(#mb42) ` : ''}saturate(${(L || {}).sat || 1}) contrast(1.12) brightness(0.98)` }}>
       <Capa3 cam={cs} x={0} y={FLY} z={ZPARED} w={ANCHO} h={wallH}><svg width="100%" height="100%" viewBox={`0 0 1920 ${fy}`} preserveAspectRatio="none" style={{ display: 'block' }}>{P.setBg}{P.lookBg}</svg></Capa3>
       {hasFloor && <div style={{ position: 'absolute', left: W / 2, top: H / 2, width: ANCHO, height: 1700, transformOrigin: '0 0', transform: `${cs} translate3d(${-ANCHO / 2}px, ${FLY}px, ${ZPARED}px) rotateX(90deg)` }}>
@@ -1014,7 +1015,7 @@ const Scene25 = ({ i }) => {
     <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute', inset: 0 }}>
       <Bokeh t={t} px={cam.px} nite={(L || {}).nite} />
       {P.hearts}{P.fxNode}{P.nubeNode}{P.brillo}
-      {L && <LookTop L={L} />}{S.imp}{S.kw}
+      {L && <LookTop L={L} />}{S.imp}{!VERT && S.kw}
       <Vignette o={0.55} /><Grain o={0.06} seed={i} />{S.bars && <Bars />}
       {negro > 0 && <rect width={W} height={H} fill="#000" opacity={negro} />}{flash > 0 && <rect width={W} height={H} fill="#FFF8E8" opacity={flash} />}
       <defs><linearGradient id="sb25" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.6" /></linearGradient></defs><rect y="860" width={W} height="220" fill="url(#sb25)" />

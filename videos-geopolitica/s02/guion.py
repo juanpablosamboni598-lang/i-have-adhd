@@ -51,7 +51,7 @@ esc('narr', [
 esc('tension', [
   ('cocina;X=triste@0.5;pm;et:X=60 H#r', 'El tercer día metiste el celular en la nevera y el jugo en la mochila.'),
   ('cocina;M=preocupado@0.5;pp', '@M ¿Por qué hay un celular helado al lado de la leche?'),
-  ('cuarto;X=sorprendido@0.5;pp;fx:espejo', 'En el espejo, tu reflejo parpadeó un segundo después que tú. Las paredes respiraban. Y el reloj hacía tic, pero nunca tac.'),
+  ('cuarto;X=sorprendido@0.5;pp;th:¿me sigue?', 'En el espejo, tu reflejo parpadeó un segundo después que tú. Las paredes respiraban. Y el reloj hacía tic, pero nunca tac.'),
   ('noche;X=asustado@0.5;pp;sh', 'Y esa noche, la lámpara te saludó.'),
 ], mus='tension', amb='noche', seed=4)
 
