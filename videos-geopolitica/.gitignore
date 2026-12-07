@@ -39,5 +39,7 @@ tts/amigo/*.json
 v*/tts_*.log
 v*/pipe_*.log
 sr*/pipe_*.log
+s*/pipe_*.log
+s*/render*/
 sr*/tts.log
 */render43/
