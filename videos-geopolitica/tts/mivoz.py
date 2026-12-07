@@ -29,6 +29,13 @@ VOCES = {
     'marco_susp': (os.path.join(here, 'amigo', 'ref_susp.wav'),
               'Y lo peor todavía no ha pasado, porque alguien te dejó congelado. A propósito. Al final del video vas a saber quién fue. Y no lo vas a creer.'),
     # Marco, grabación 3 (22 nov 2026, 6:39 min de entrenamiento, texto_entrenamiento_marco.md): muestras más limpias por tono.
+    # Dueño del canal, grabación del 7 dic 2026 (85 s, 4 tomas): SOLO para el canal Sin resolver. Los .wav no se suben (.gitignore).
+    'dueno_narr': (os.path.join(here, 'mivoz', 'sr_narr.wav'), ''),
+    'dueno_susp': (os.path.join(here, 'mivoz', 'sr_susp.wav'), ''),
+    'dueno_emo': (os.path.join(here, 'mivoz', 'sr_emo.wav'), ''),
+    'dueno_dato': (os.path.join(here, 'mivoz', 'sr_dato.wav'), ''),
+    'dueno_tension': (os.path.join(here, 'mivoz', 'sr_emo.wav'), ''),
+    'dueno_tierno': (os.path.join(here, 'mivoz', 'sr_narr.wav'), ''),
     'marco3_narr': (os.path.join(here, 'amigo', 'ref3_narr.wav'),
               'Imagina que mañana te despiertas y todo es diferente. La luz entra por la ventana, el café huele igual que siempre, pero algo no encaja. Bajas a la cocina. Tu mamá está preparando el desayuno, como cada mañana. Tu perro mueve la cola. Tu hermano te roba la última galleta. Todo parece normal. Pero no lo es.'),
     'marco3_dato': (os.path.join(here, 'amigo', 'ref3_dato.wav'),
