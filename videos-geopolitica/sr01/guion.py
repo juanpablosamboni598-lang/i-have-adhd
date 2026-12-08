@@ -57,7 +57,7 @@ esc('narr', [
 esc('narr', [
   ('comedor;nite;N=riendo@0.5;gp;fx:confeti', 'La primera noche fue la mejor de tu vida. La plaza de comidas era tuya. Pizza, helado, papas fritas.'),
   ('comedor;nite;N=sonrisa@0.5;pp;et:N=100%#v;fx:monedas', 'Y nadie te cobraba nada. Bueno, sí. Dejaste una nota que decía: les pago después.'),
-  ('comedor;nite;N=pensando@0.5;pm;info:Regla de los tres (aproximada): 3 semanas sin comida · 3 días sin agua', 'Y esto es real: en supervivencia se dice que una persona aguanta unas tres semanas sin comida, pero solo unos tres días sin agua.'),
+  ('comedor;nite;N=pensando@0.5;pm;kw:3 DÍAS SIN AGUA', 'Y esto es real: en supervivencia se dice que una persona aguanta unas tres semanas sin comida, pero solo unos tres días sin agua.'),
   ('comedor;nite;N=decidido@0.5;pp', 'Así que lo primero que hiciste fue contar los bebederos. Había doce. Estabas salvado.'),
   ('mall;nite;N=sorprendido@0.4;MQ=normal@0.7;pm', 'De vuelta en la tienda de ropa, te topaste con un maniquí. Elegante, de color beige y con una peluca plateada horrible.'),
   ('mall;nite;N=riendo@0.5;pp', '@N Mucho gusto. Te voy a llamar Manolo.'),
