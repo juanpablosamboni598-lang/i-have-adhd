@@ -920,6 +920,18 @@ const P25 = () => { const f = useCurrentFrame(); const t = f / FPS25; const FL =
     </CAM25.Provider>
     <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 30%, rgba(255,230,170,0.18), rgba(0,0,0,0) 45%), radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(20,10,30,0.5) 100%)' }} />
   </AbsoluteFill>; };
+// sr01 · miniatura: Nico (cordura 9%) vs Don Ramiro (sospecha 100%), 2 números de neón y 2 palabras
+const ThumbSR01 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
+  <BlurG s={5}>{SETS.mall(1.0).bg}</BlurG><rect width={W} height={H} fill="#140A2E" opacity="0.15" />
+  <Glow x={520} y={540} r={640} c="#FFB13B" o={0.34} /><Glow x={1420} y={540} r={620} c="#FF4F7B" o={0.30} />
+  <Char k="MQ" exp="normal" x={960} y={640} s={1.05} t={0.5} />
+  <Char k="G" exp="enojado" x={1430} y={600} s={1.6} t={0.4} />
+  <Char k="N" exp="asustado" x={500} y={590} s={1.75} t={0.2} />
+  <Tiemblo x={500} y={460} s={1.6} t={0.3} />
+  <Etiqueta x={500} y={125} val="9%#r" t={2} s={1.75} />
+  <Etiqueta x={1430} y={125} val="SOSPECHA 100%#r" t={2} s={1.15} />
+  <text x="960" y="1010" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="170" fill="#FFD23F" stroke={OUT} strokeWidth="24" paintOrder="stroke" transform="rotate(-4 960 1010)">1 AÑO</text>
+  <Vignette o={0.45} /></svg></AbsoluteFill>;
 const Thumb41 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
   <BlurG s={5}>{SETS.salon(1.0).bg}</BlurG><rect width={W} height={H} fill="#140A2E" opacity="0.2" />
   <Glow x={500} y={520} r={620} c="#FFD23F" o={0.30} /><Glow x={1430} y={520} r={600} c="#5CFF9A" o={0.30} />
@@ -1175,6 +1187,7 @@ registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V43-${String(i).padStart(2, '0')}`} component={Scene25} defaultProps={{ i }} durationInFrames={sc.frames * 2} fps={60} width={W} height={H} />)}
   {D.map((sc, i) => <Composition key={`2d${i}`} id={`V43PLANO-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
   <Composition id="P25" component={P25} durationInFrames={300} fps={60} width={W} height={H} />
+  <Composition id="THUMBSR01" component={ThumbSR01} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB41" component={Thumb41} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB11" component={Thumb11} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB10" component={Thumb10} durationInFrames={1} fps={30} width={W} height={H} />
