@@ -140,7 +140,7 @@
     "f": "Y nadie te cobraba nada. Bueno, sí. Dejaste una nota que decía: les pago después."
    },
    {
-    "v": "comedor;nite;N=pensando@0.5;pm;info:Regla de los tres (aproximada): 3 semanas sin comida · 3 días sin agua",
+    "v": "comedor;nite;N=pensando@0.5;pm;kw:3 DÍAS SIN AGUA",
     "f": "Y esto es real: en supervivencia se dice que una persona aguanta unas tres semanas sin comida, pero solo unos tres días sin agua."
    },
    {
@@ -182,6 +182,10 @@
    [
     0.19,
     "brillo"
+   ],
+   [
+    0.314,
+    "impacto"
    ]
   ]
  },
