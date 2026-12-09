@@ -1,0 +1,649 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día treinta. Llevas un mes entero viviendo dentro de un aeropuerto. Tienes una cama hecha con cojines de cuello, una cuenta abierta en la cafetería y un mejor amigo que es un maniquí. Tu energía está al ocho por ciento. Y bajando. Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el guardia de seguridad. El hombre que lleva un mes buscándote. ¿Tú… vives en la puerta doce? ¿Y ese maniquí tiene pasaporte? Se llama Manolo. Y no tiene, por eso no nos dejan salir. Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "aero;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=8%#r;sh",
+    "f": "Día treinta. Llevas un mes entero viviendo dentro de un aeropuerto. Tienes una cama hecha con cojines de cuello, una cuenta abierta en la cafetería y un mejor amigo que es un maniquí."
+   },
+   {
+    "v": "aero;nite;N=asustado@0.5;pp;et:N=8%#r",
+    "f": "Tu energía está al ocho por ciento. Y bajando."
+   },
+   {
+    "v": "aero;nite;G=enojado@0.5;low;et:G=SOSPECHA 100%#r;kw:¡TE TENGO!",
+    "f": "Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el guardia de seguridad. El hombre que lleva un mes buscándote."
+   },
+   {
+    "v": "aero;nite;G=sorprendido@0.5;pp",
+    "f": "¿Tú… vives en la puerta doce? ¿Y ese maniquí tiene pasaporte?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "aero;nite;N=picaro@0.5;pp",
+    "f": "Se llama Manolo. Y no tiene, por eso no nos dejan salir.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "aero;nite;N=asustado@0.5;sil;fx:rebobinar",
+    "f": "Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.347,
+    "ding"
+   ],
+   [
+    0.426,
+    "impacto"
+   ],
+   [
+    0.871,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Todo empezó un viernes. Ibas a tu primer viaje solo. Maleta lista, audífonos puestos, ganas de comerte el mundo. Pero en la pantalla de salidas apareció una palabra roja al lado de tu vuelo: cancelado. Fuiste al mostrador. Te dijeron que el próximo vuelo con asientos libres salía en treinta días. Y cuando buscaste tu pasaporte para pedir un hotel… no estaba. Ni en la maleta, ni en la chaqueta, ni en ninguna parte. Sin pasaporte no podías salir del área de embarque. Sin vuelo, no podías irte. Estabas atrapado entre dos puertas. Bueno… al menos aquí hay wifi gratis.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "aero;N=sonrisa@0.5;gente;gp;et:N=100%#v",
+    "f": "Todo empezó un viernes. Ibas a tu primer viaje solo. Maleta lista, audífonos puestos, ganas de comerte el mundo."
+   },
+   {
+    "v": "aero;N=sorprendido@0.5;pm;kw:CANCELADO",
+    "f": "Pero en la pantalla de salidas apareció una palabra roja al lado de tu vuelo: cancelado."
+   },
+   {
+    "v": "aero;N=preocupado@0.5;pp;et:N=90%#v",
+    "f": "Fuiste al mostrador. Te dijeron que el próximo vuelo con asientos libres salía en treinta días."
+   },
+   {
+    "v": "aero;N=asustado@0.5;pp;obj:celu",
+    "f": "Y cuando buscaste tu pasaporte para pedir un hotel… no estaba. Ni en la maleta, ni en la chaqueta, ni en ninguna parte."
+   },
+   {
+    "v": "aero;nite;N=pensando@0.5;pp;th:¿y si me quedo?",
+    "f": "Sin pasaporte no podías salir del área de embarque. Sin vuelo, no podías irte. Estabas atrapado entre dos puertas."
+   },
+   {
+    "v": "aero;nite;N=picaro@0.5;pp",
+    "f": "Bueno… al menos aquí hay wifi gratis.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.2,
+    "impacto"
+   ],
+   [
+    0.37,
+    "ding"
+   ],
+   [
+    0.53,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "A las dos de la mañana, el aeropuerto se quedó casi vacío. Y descubriste algo increíble: las bandas que caminan solas. Las recorriste de ida y vuelta catorce veces. Corriendo. Para atrás. Acostado. En la tienda libre de impuestos te topaste con un maniquí. Beige, elegante y con una peluca plateada horrible. Tienes cara de Manolo. Desde hoy te llamas Manolo. Manolo no dijo nada. Pero tú sentiste que ya se conocían de antes. Y esto es real: un hombre llamado Mehran Karimi Nasseri vivió en un aeropuerto de París desde mil novecientos ochenta y ocho hasta dos mil seis. Unos dieciocho años durmiendo en una banca de la Terminal uno. Su historia inspiró la película La terminal.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "aero;nite;N=riendo@0.5;gp;fx:confeti",
+    "f": "A las dos de la mañana, el aeropuerto se quedó casi vacío. Y descubriste algo increíble: las bandas que caminan solas."
+   },
+   {
+    "v": "aero;nite;N=sonrisa@0.5;pm;et:N=95%#v",
+    "f": "Las recorriste de ida y vuelta catorce veces. Corriendo. Para atrás. Acostado."
+   },
+   {
+    "v": "mall;nite;N=sorprendido@0.4;MQ=normal@0.7;pm",
+    "f": "En la tienda libre de impuestos te topaste con un maniquí. Beige, elegante y con una peluca plateada horrible."
+   },
+   {
+    "v": "mall;nite;N=riendo@0.5;pp",
+    "f": "Tienes cara de Manolo. Desde hoy te llamas Manolo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "mall;nite;MQ=normal@0.5;pp;th:…",
+    "f": "Manolo no dijo nada. Pero tú sentiste que ya se conocían de antes."
+   },
+   {
+    "v": "aero;nite;N=decidido@0.5;pm;nota:Mehran Karimi Nasseri · París · 1988–2006",
+    "f": "Y esto es real: un hombre llamado Mehran Karimi Nasseri vivió en un aeropuerto de París desde mil novecientos ochenta y ocho hasta dos mil seis."
+   },
+   {
+    "v": "aero;nite;N=sorprendido@0.5;ojos;kw:18 AÑOS",
+    "f": "Unos dieciocho años durmiendo en una banca de la Terminal uno. Su historia inspiró la película La terminal."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.198,
+    "ding"
+   ],
+   [
+    0.647,
+    "pop"
+   ],
+   [
+    0.857,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Para el día cuatro ya tenías una rutina. Te bañabas en el lavamanos, desayunabas las muestras gratis de la cafetería y cargabas el celular en la puerta doce. Pero había un problema. Don Ramiro, el guardia de seguridad. Treinta años de servicio. Nunca, jamás, se le había escapado nadie. Qué raro. Ese muchacho de chaqueta amarilla lleva cuatro días esperando el mismo vuelo. Y encima de su cabeza viste un número que subía. Su sospecha. Diez por ciento. Así que empezaste a cambiar de disfraz: gorra de turista, gafas de sol, un sombrero mexicano de la tienda de recuerdos. Esa noche dormiste en el cuarto de limpieza, abrazado a un carrito de maletas. Manolo, si me atrapan, diles que nunca robé nada. Bueno, casi nada.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;N=decidido@0.5;gente;pm;et:N=88%#v",
+    "f": "Para el día cuatro ya tenías una rutina. Te bañabas en el lavamanos, desayunabas las muestras gratis de la cafetería y cargabas el celular en la puerta doce."
+   },
+   {
+    "v": "aero;G=enojado@0.5;low;et:G=SOSPECHA 10%#r;sh",
+    "f": "Pero había un problema. Don Ramiro, el guardia de seguridad. Treinta años de servicio. Nunca, jamás, se le había escapado nadie."
+   },
+   {
+    "v": "aero;G=pensando@0.5;pp;et:G=SOSPECHA 10%#r",
+    "f": "Qué raro. Ese muchacho de chaqueta amarilla lleva cuatro días esperando el mismo vuelo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "aero;N=asustado@0.5;pp;et:N=84%#v",
+    "f": "Y encima de su cabeza viste un número que subía. Su sospecha. Diez por ciento."
+   },
+   {
+    "v": "aero;N=pensando@0.5;pm;th:disfraz",
+    "f": "Así que empezaste a cambiar de disfraz: gorra de turista, gafas de sol, un sombrero mexicano de la tienda de recuerdos."
+   },
+   {
+    "v": "conserje;nite;N=preocupado@0.5;pm",
+    "f": "Esa noche dormiste en el cuarto de limpieza, abrazado a un carrito de maletas."
+   },
+   {
+    "v": "conserje;nite;N=triste@0.5;pp",
+    "f": "Manolo, si me atrapan, diles que nunca robé nada. Bueno, casi nada.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "4",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.234,
+    "impacto"
+   ],
+   [
+    0.412,
+    "ding"
+   ],
+   [
+    0.524,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día diez se te acabó el dinero. Así que hiciste lo único posible: le pediste trabajo a la señora de la cafetería. Yo lavo las tazas, usted me regala los cruasanes que sobran. ¿Trato? Y no te faltaba gente para atender. Esto también es real: el aeropuerto de Atlanta recibe más de cien millones de pasajeros al año. Es el aeropuerto con más pasajeros del mundo. Aquí no eran tantos, pero tú sentías que te miraban todos. Con las luces prendidas día y noche, empezaste a perder la cuenta de los días. Así que empezaste a marcarlos con un plumón en la caja de tu maleta.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;N=sonrisa@0.5;gente;gp;fx:monedas;et:N=70%#d",
+    "f": "El día diez se te acabó el dinero. Así que hiciste lo único posible: le pediste trabajo a la señora de la cafetería."
+   },
+   {
+    "v": "comedor;N=riendo@0.5;pp",
+    "f": "Yo lavo las tazas, usted me regala los cruasanes que sobran. ¿Trato?",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "comedor;N=pensando@0.5;pm;kw:+100 MILLONES",
+    "f": "Y no te faltaba gente para atender. Esto también es real: el aeropuerto de Atlanta recibe más de cien millones de pasajeros al año."
+   },
+   {
+    "v": "aero;N=sorprendido@0.5;gente;pm",
+    "f": "Es el aeropuerto con más pasajeros del mundo. Aquí no eran tantos, pero tú sentías que te miraban todos."
+   },
+   {
+    "v": "aero;N=preocupado@0.5;pp;th:¿qué día es?",
+    "f": "Con las luces prendidas día y noche, empezaste a perder la cuenta de los días."
+   },
+   {
+    "v": "aero;N=decidido@0.5;pp;obj:reloj",
+    "f": "Así que empezaste a marcarlos con un plumón en la caja de tu maleta."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "10",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "magia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.337,
+    "impacto"
+   ],
+   [
+    0.889,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día quince, una tormenta cerró el aeropuerto entero. Ningún avión salía. Ninguno llegaba. De repente, cientos de personas estaban durmiendo en el piso. Igual que tú. Por una noche no fuiste el raro. Fuiste el experto. Le enseñaste a todo el mundo dónde estaban los enchufes buenos. Pero cuando la tormenta pasó, todos se fueron. Y tú te quedaste hablando con Manolo hasta las cuatro de la mañana. Y esa noche, juras que Manolo te dijo algo: busca bien. ¡Ya busqué, Manolo! ¡Busqué en todas partes! ¡Tú ni siquiera tienes bolsillos!",
+  "amb": "tormenta",
+  "planos": [
+   {
+    "v": "aero;nite;N=asustado@0.5;gp;fx:rayo;sh",
+    "f": "El día quince, una tormenta cerró el aeropuerto entero. Ningún avión salía. Ninguno llegaba."
+   },
+   {
+    "v": "aero;nite;N=sorprendido@0.5;gente;pm",
+    "f": "De repente, cientos de personas estaban durmiendo en el piso. Igual que tú."
+   },
+   {
+    "v": "aero;nite;N=riendo@0.5;pp;et:N=75%#d",
+    "f": "Por una noche no fuiste el raro. Fuiste el experto. Le enseñaste a todo el mundo dónde estaban los enchufes buenos."
+   },
+   {
+    "v": "aero;nite;N=sonrisa@0.4;MQ=normal@0.7;pm;et:N=52%#d",
+    "f": "Pero cuando la tormenta pasó, todos se fueron. Y tú te quedaste hablando con Manolo hasta las cuatro de la mañana."
+   },
+   {
+    "v": "aero;nite;MQ=normal@0.5;ojos;th:busca bien",
+    "f": "Y esa noche, juras que Manolo te dijo algo: busca bien."
+   },
+   {
+    "v": "aero;nite;N=enojado@0.5;pp",
+    "f": "¡Ya busqué, Manolo! ¡Busqué en todas partes! ¡Tú ni siquiera tienes bolsillos!",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "15",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.313,
+    "ding"
+   ],
+   [
+    0.542,
+    "ding"
+   ],
+   [
+    0.75,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Para el día veintidós, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Tenía tu foto pegada en la oficina. Y tú, aburrido, estabas haciendo carreras en los carritos de maletas por el pasillo de las puertas. Una luz te iluminó de golpe. ¡Alto ahí, muchacho del sombrero mexicano! Corriste. Escaleras eléctricas, la banda de equipaje, el baño de mujeres. Perdón. Terminaste en la terraza de observación, mirando despegar los aviones. Cada luz que subía era alguien que sí podía volver a casa. Y ahí, solo, con frío, te diste cuenta de que extrañabas a tu familia.",
+  "amb": "viento",
+  "planos": [
+   {
+    "v": "aero;G=decidido@0.5;low;et:G=SOSPECHA 85%#r",
+    "f": "Para el día veintidós, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Tenía tu foto pegada en la oficina."
+   },
+   {
+    "v": "aero;nite;N=riendo@0.5;pm;et:N=38%#d",
+    "f": "Y tú, aburrido, estabas haciendo carreras en los carritos de maletas por el pasillo de las puertas."
+   },
+   {
+    "v": "aero;nite;G=enojado@0.5;N=asustado@0.3;gp;kw:¡ALTO!;sh",
+    "f": "Una luz te iluminó de golpe."
+   },
+   {
+    "v": "aero;nite;G=enojado@0.5;pp",
+    "f": "¡Alto ahí, muchacho del sombrero mexicano!",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=asustado@0.5;gp;tr:latigo",
+    "f": "Corriste. Escaleras eléctricas, la banda de equipaje, el baño de mujeres. Perdón."
+   },
+   {
+    "v": "azotea;nite;N=preocupado@0.5;sil",
+    "f": "Terminaste en la terraza de observación, mirando despegar los aviones. Cada luz que subía era alguien que sí podía volver a casa."
+   },
+   {
+    "v": "azotea;nite;N=triste@0.5;pp;et:N=20%#r",
+    "f": "Y ahí, solo, con frío, te diste cuenta de que extrañabas a tu familia."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "22",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.25,
+    "ding"
+   ],
+   [
+    0.41,
+    "impacto"
+   ],
+   [
+    0.64,
+    "whoosh_largo"
+   ],
+   [
+    0.88,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día veintiocho te sentaste frente a la puerta de llegadas internacionales. Familias, globos, abrazos. Y tú, del otro lado del vidrio, con la misma chaqueta de hace un mes. Viste a una señora abrazando a su hijo y pensaste en tu mamá. Se te apretó el pecho. Esa noche le dijiste a Manolo que ya era hora. Que el día treinta te ibas a entregar. Pero antes, Manolo, una última carrera en la banda que camina sola.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "entrada;N=triste@0.5;gente;gp;fx:brillo",
+    "f": "El día veintiocho te sentaste frente a la puerta de llegadas internacionales. Familias, globos, abrazos."
+   },
+   {
+    "v": "entrada;N=llorando@0.5;pp;et:N=12%#r",
+    "f": "Y tú, del otro lado del vidrio, con la misma chaqueta de hace un mes."
+   },
+   {
+    "v": "entrada;N=pensando@0.5;pp;th:¿y mi mamá?",
+    "f": "Viste a una señora abrazando a su hijo y pensaste en tu mamá. Se te apretó el pecho."
+   },
+   {
+    "v": "aero;nite;N=decidido@0.4;MQ=normal@0.72;pm;et:N=8%#r",
+    "f": "Esa noche le dijiste a Manolo que ya era hora. Que el día treinta te ibas a entregar."
+   },
+   {
+    "v": "aero;nite;N=riendo@0.5;pp",
+    "f": "Pero antes, Manolo, una última carrera en la banda que camina sola.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "28",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.212,
+    "ding"
+   ],
+   [
+    0.635,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Y así llegamos al principio. La cama de cojines. La cuenta en la cafetería. Y la linterna de Don Ramiro en tu cara. Muchacho, ya sé que no tienes pasaporte. Llevo un mes viéndote. Te quedaste helado. ¿Lo sabía? ¿Desde el principio? Los cruasanes de la cafetería… yo le pedía a la señora que te guardara. Y te tramité un permiso de viaje. Y entonces, al agacharte a darle las gracias, sentiste algo duro en tu chaqueta. Detrás del botón con el signo de pregunta. Un bolsillo secreto. Y adentro, tu pasaporte. Llevaba treinta días ahí. Esa mañana subiste a tu avión, con Don Ramiro despidiéndote desde la puerta doce. Y tu energía empezó a cargar.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "aero;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=8%#r",
+    "f": "Y así llegamos al principio. La cama de cojines. La cuenta en la cafetería. Y la linterna de Don Ramiro en tu cara."
+   },
+   {
+    "v": "aero;nite;G=sonrisa@0.5;pp;et:G=SOSPECHA 100%#v",
+    "f": "Muchacho, ya sé que no tienes pasaporte. Llevo un mes viéndote.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "aero;nite;N=sorprendido@0.5;ojos;kw:¿UN MES?",
+    "f": "Te quedaste helado. ¿Lo sabía? ¿Desde el principio?"
+   },
+   {
+    "v": "aero;nite;G=triste@0.5;pp",
+    "f": "Los cruasanes de la cafetería… yo le pedía a la señora que te guardara. Y te tramité un permiso de viaje.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "aero;nite;N=sorprendido@0.5;pp;obj:plano",
+    "f": "Y entonces, al agacharte a darle las gracias, sentiste algo duro en tu chaqueta. Detrás del botón con el signo de pregunta."
+   },
+   {
+    "v": "aero;nite;N=riendo@0.5;pp;kw:¡EL PASAPORTE!",
+    "f": "Un bolsillo secreto. Y adentro, tu pasaporte. Llevaba treinta días ahí."
+   },
+   {
+    "v": "aero;N=sonrisa@0.4;G=sonrisa@0.62;gente;gp;fx:brillo;et:N=60%+#d",
+    "f": "Esa mañana subiste a tu avión, con Don Ramiro despidiéndote desde la puerta doce. Y tu energía empezó a cargar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 10,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.218,
+    "ding"
+   ],
+   [
+    0.303,
+    "impacto"
+   ],
+   [
+    0.563,
+    "pop"
+   ],
+   [
+    0.743,
+    "impacto"
+   ],
+   [
+    0.848,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ah, y Manolo viajó contigo. En la bodega de equipaje. Dicen que todavía se queja de las turbulencias. Ahora dime tú: ¿dónde dormirías primero en un aeropuerto? ¿Y cuántos días aguantarías sin que te descubran? Déjalo en los comentarios. Manolo los va a leer todos.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "calle;N=riendo@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Ah, y Manolo viajó contigo. En la bodega de equipaje. Dicen que todavía se queja de las turbulencias."
+   },
+   {
+    "v": "calle;N=pensando@0.5;pp;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿dónde dormirías primero en un aeropuerto? ¿Y cuántos días aguantarías sin que te descubran?"
+   },
+   {
+    "v": "calle;N=picaro@0.5;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 11,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.42,
+    "pop"
+   ],
+   [
+    0.788,
+    "impacto"
+   ]
+  ]
+ }
+]
