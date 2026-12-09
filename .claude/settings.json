@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Zernio_YouTube",
+      "mcp__Zernio_YouTube__call_tool"
+    ]
+  }
+}
