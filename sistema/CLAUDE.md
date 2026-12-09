@@ -19,7 +19,7 @@ ElevenLabs "Will - Relaxed Optimist" (voice_id bIHbv24MWmeRgasZH58o), speed 1.2,
 Zara, Nike, Adidas, Levi's, Supreme, Ralph Lauren, Stüssy, Lacoste, Converse, The North Face, Vans, Gucci, Louis Vuitton, Chanel. En curso: Tommy Hilfiger.
 
 ## MARCAS PUBLICADAS (actualizar al publicar)
-Zara, Nike, Adidas, Levi's, Supreme, Ralph Lauren, Stüssy, Lacoste, Converse, The North Face, Vans, Gucci, Louis Vuitton, Chanel, Tommy Hilfiger.
+Zara, Nike, Adidas, Levi's, Supreme, Ralph Lauren, Stüssy, Lacoste, Converse, The North Face, Vans, Gucci, Louis Vuitton, Chanel, Tommy Hilfiger, Burberry.
 Ideas siguientes: Burberry, Puma (sin repetir Adidas), Balenciaga, Off-White/Virgil Abloh, Patagonia, Champion, New Balance, Timberland, H&M, Uniqlo, Carhartt, Dr. Martens.
 
 ## HORARIO
