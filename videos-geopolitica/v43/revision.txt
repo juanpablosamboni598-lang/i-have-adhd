@@ -1,0 +1,5 @@
+v43/mentiras_v43.mp4: 320.5 s analizados
+movimiento en la franja central: mediana 10.44, mínimo por segundo 1.97 (umbral 0.6)
+detalle del fondo: mediana 4.25 (umbral 2.2)
+tramos con personajes quietos: 0 
+tramos con fondo vacío: 12 [0:30.0–0:31.0] [2:34.0–2:35.0] [2:38.0–2:40.0] [2:43.0–2:44.0] [2:46.0–2:47.0] [2:50.0–2:51.0] [2:59.0–3:06.0] [3:07.0–3:09.0] [3:48.0–3:50.0] [3:53.0–3:55.0] [3:57.0–3:58.0] [4:05.0–4:07.0]
