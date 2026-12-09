@@ -60,7 +60,7 @@ esc('narr', [
   ('mall;nite;N=sorprendido@0.4;MQ=normal@0.7;pm', 'En la tienda libre de impuestos te topaste con un maniquí. Beige, elegante y con una peluca plateada horrible.'),
   ('mall;nite;N=riendo@0.5;pp', '@N Tienes cara de Manolo. Desde hoy te llamas Manolo.'),
   ('mall;nite;MQ=normal@0.5;pp;th:…', 'Manolo no dijo nada. Pero tú sentiste que ya se conocían de antes.'),
-  ('aero;nite;N=decidido@0.5;pm;nota:Mehran Karimi Nasseri · París · 1988–2006', 'Y esto es real: un hombre llamado Mehran Karimi Nasseri vivió en un aeropuerto de París desde mil novecientos ochenta y ocho hasta dos mil seis.'),
+  ('aero;nite;N=decidido@0.5;pm;nota:M. K. Nasseri · París · 1988–2006', 'Y esto es real: un hombre llamado Mehran Karimi Nasseri vivió en un aeropuerto de París desde mil novecientos ochenta y ocho hasta dos mil seis.'),
   ('aero;nite;N=sorprendido@0.5;ojos;kw:18 AÑOS', 'Unos dieciocho años durmiendo en una banca de la Terminal uno. Su historia inspiró la película La terminal.'),
 ], mus='comedia', chip=C('1'), amb='noche', seed=4)
 
