@@ -1,0 +1,637 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Hora veintitrés. Llevas casi un día entero encerrado en la sala de música con Sofía. La chica que te gusta desde primero. Xeno… hay algo que te tengo que decir. Tus nervios marcaban noventa y nueve. Ella respiró hondo. Abrió la boca… Y la puerta se abrió. Para entender cómo llegaste ahí, hay que volver veintitrés horas atrás.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "musica;X=sonrojado@0.42;S=sonrojado@0.58;pm;et:X=NERVIOS 99%#m;kw:HORA 23;sh",
+    "f": "Hora veintitrés. Llevas casi un día entero encerrado en la sala de música con Sofía. La chica que te gusta desde primero."
+   },
+   {
+    "v": "musica;S=sonrojado@0.5;pp",
+    "f": "Xeno… hay algo que te tengo que decir.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;X=asustado@0.5;pp;et:X=NERVIOS 99%#m",
+    "f": "Tus nervios marcaban noventa y nueve. Ella respiró hondo. Abrió la boca…"
+   },
+   {
+    "v": "musica;X=sorprendido@0.5;ojos;fx:rebobinar",
+    "f": "Y la puerta se abrió. Para entender cómo llegaste ahí, hay que volver veintitrés horas atrás."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.537,
+    "ding"
+   ],
+   [
+    0.724,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esto es lo que pasaría si quedaras encerrado veinticuatro horas con tu crush. Un estómago que ruge en el peor momento. Un amigo que no ayuda nada. Y un secreto que ella guardó hasta el final.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "tit",
+    "f": "Esto es lo que pasaría si quedaras encerrado veinticuatro horas con tu crush."
+   },
+   {
+    "v": "musica;X=asustado@0.5;pp;tr:flash;et:X=NERVIOS 80%#m",
+    "f": "Un estómago que ruge en el peor momento."
+   },
+   {
+    "v": "musica;MT=riendo@0.5;pp;tr:flash",
+    "f": "Un amigo que no ayuda nada."
+   },
+   {
+    "v": "musica;S=picaro@0.5;pp;tr:flash",
+    "f": "Y un secreto que ella guardó hasta el final."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "tension",
+   "titulo": [
+    "¿QUÉ PASARÍA SI",
+    "QUEDARAS ENCERRADO",
+    "24 HORAS CON TU CRUSH?"
+   ],
+   "titLugar": "musica",
+   "titChars": [
+    [
+     "X",
+     "sonrojado",
+     0.3
+    ],
+    [
+     "S",
+     "sonrisa",
+     0.7
+    ]
+   ]
+  },
+  "sfx": [
+   [
+    0.381,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Sábado. Excursión del colegio para preparar el concierto. El profe te mandó a guardar los atriles en la sala de música. Y adentro estaba Sofía, afinando una guitarra. Nervios: cuarenta por ciento. Y solo por verla. Entonces la puerta se cerró sola. Clic. La manija se quedó en tu mano. ¿Eso… era la manija? No. Bueno, sí. Pero tranquila, seguro alguien viene ya. Hora uno. Nadie vino. Los celulares estaban en los bolsos. Y los bolsos, en el bus.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;X=normal@0.5;gente;pm",
+    "f": "Sábado. Excursión del colegio para preparar el concierto. El profe te mandó a guardar los atriles en la sala de música."
+   },
+   {
+    "v": "musica;S=normal@0.5;pm",
+    "f": "Y adentro estaba Sofía, afinando una guitarra."
+   },
+   {
+    "v": "musica;X=sonrojado@0.5;pp;et:X=NERVIOS 40%#m",
+    "f": "Nervios: cuarenta por ciento. Y solo por verla."
+   },
+   {
+    "v": "musica;X=sorprendido@0.5;pp;obj:puerta;kw:CLIC",
+    "f": "Entonces la puerta se cerró sola. Clic. La manija se quedó en tu mano."
+   },
+   {
+    "v": "musica;S=sorprendido@0.5;pp",
+    "f": "¿Eso… era la manija?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;X=preocupado@0.5;pp;et:X=NERVIOS 60%#m",
+    "f": "No. Bueno, sí. Pero tranquila, seguro alguien viene ya.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "musica;X=preocupado@0.5;pm;kw:HORA 1",
+    "f": "Hora uno. Nadie vino. Los celulares estaban en los bolsos. Y los bolsos, en el bus."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.374,
+    "ding"
+   ],
+   [
+    0.466,
+    "impacto"
+   ],
+   [
+    0.704,
+    "ding"
+   ],
+   [
+    0.807,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Hora cuatro. Un silencio tan grande que se oía el reloj. Y entonces tu estómago rugió. Fuerte. Como un perro bravo. ¿Eso fuiste tú? Fue… la tuba. Las tubas hacen eso. Las tubas no tienen estómago, Xeno. Y en ese momento apareció una cara en la ventanita de la puerta. Mateo. ¿Qué hacen ahí los dos solitos? Uy, uy, uy. ¡Mateo, ve por el profe! ¡Estamos encerrados! ¡Ya vuelvo! No se muevan. Mateo no volvió.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "musica;X=sonrojado@0.42;S=normal@0.58;pm;kw:HORA 4",
+    "f": "Hora cuatro. Un silencio tan grande que se oía el reloj."
+   },
+   {
+    "v": "musica;X=asustado@0.5;pp;et:X=NERVIOS 85%#m;kw:GRRR",
+    "f": "Y entonces tu estómago rugió. Fuerte. Como un perro bravo."
+   },
+   {
+    "v": "musica;S=riendo@0.5;pp",
+    "f": "¿Eso fuiste tú?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;X=sonrojado@0.5;pp;et:X=NERVIOS 90%#m",
+    "f": "Fue… la tuba. Las tubas hacen eso.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "musica;S=picaro@0.5;pp",
+    "f": "Las tubas no tienen estómago, Xeno.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;MT=riendo@0.5;pp;sh",
+    "f": "Y en ese momento apareció una cara en la ventanita de la puerta. Mateo."
+   },
+   {
+    "v": "musica;MT=picaro@0.5;pp",
+    "f": "¿Qué hacen ahí los dos solitos? Uy, uy, uy.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "musica;X=enojado@0.5;pp",
+    "f": "¡Mateo, ve por el profe! ¡Estamos encerrados!",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "musica;MT=riendo@0.5;pp",
+    "f": "¡Ya vuelvo! No se muevan.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "musica;X=pensando@0.5;pm;th:no va a volver",
+    "f": "Mateo no volvió."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 4,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.157,
+    "impacto"
+   ],
+   [
+    0.34,
+    "ding"
+   ],
+   [
+    0.503,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Hora siete. Sofía sacó del bolsillo una barra de chocolate. La única comida en toda la sala. Mitad y mitad. Pero me debes una. Sus dedos rozaron los tuyos. Setenta por ciento. Y bajando, porque por fin estabas comiendo. Juguemos a algo. Preguntas. Pero de verdad, nada de mentir. Y esto es real: en mil novecientos noventa y siete, el psicólogo Arthur Aron juntó a desconocidos para que se hicieran treinta y seis preguntas, cada vez más personales. En unos cuarenta y cinco minutos, terminaron sintiéndose mucho más cercanos que los que solo hablaron del clima. ¿Qué es lo más vergonzoso que te ha pasado? Esto. Esto, ahora mismo. Lo de la tuba. Y se rio. Una risa de verdad. Y por un rato se te olvidó que estabas encerrado.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "musica;S=sonrisa@0.5;pp;kw:HORA 7",
+    "f": "Hora siete. Sofía sacó del bolsillo una barra de chocolate. La única comida en toda la sala."
+   },
+   {
+    "v": "musica;S=sonrisa@0.42;X=sonrojado@0.58;pm",
+    "f": "Mitad y mitad. Pero me debes una.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;X=sonrojado@0.5;pp;et:X=NERVIOS 70%#m",
+    "f": "Sus dedos rozaron los tuyos. Setenta por ciento. Y bajando, porque por fin estabas comiendo."
+   },
+   {
+    "v": "musica;S=pensando@0.5;pp",
+    "f": "Juguemos a algo. Preguntas. Pero de verdad, nada de mentir.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;X=pensando@0.5;pp;kw:36 PREGUNTAS",
+    "f": "Y esto es real: en mil novecientos noventa y siete, el psicólogo Arthur Aron juntó a desconocidos para que se hicieran treinta y seis preguntas, cada vez más personales. En unos cuarenta y cinco minutos, terminaron sintiéndose mucho más cercanos que los que solo hablaron del clima."
+   },
+   {
+    "v": "musica;S=picaro@0.5;pp",
+    "f": "¿Qué es lo más vergonzoso que te ha pasado?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;X=sonrojado@0.5;pp;et:X=NERVIOS 95%#m",
+    "f": "Esto. Esto, ahora mismo. Lo de la tuba.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "musica;S=riendo@0.42;X=riendo@0.58;pm;fx:brillo",
+    "f": "Y se rio. Una risa de verdad. Y por un rato se te olvidó que estabas encerrado."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 5,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.205,
+    "ding"
+   ],
+   [
+    0.387,
+    "impacto"
+   ],
+   [
+    0.828,
+    "ding"
+   ],
+   [
+    0.889,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Hora doce. Otra vez la cara de Mateo en la ventana. El profe dice que la llave la tiene el conserje. Y el conserje está en su casa. Viendo fútbol. ¿Y tú qué haces aquí todavía? Les traje esto. Una flauta. Les pasó una flauta por debajo de la puerta. Y se fue. Y entonces se fue la luz. Oscuridad total. Un trueno afuera. Xeno… ¿sigues ahí? Aquí estoy. No me voy a ningún lado. Literal, no puedo. Esto también es real: en mil novecientos setenta y cuatro, unos psicólogos pusieron a hombres a cruzar un puente colgante que daba miedo. Los que cruzaron ese puente se sintieron más atraídos por la chica que los esperaba al otro lado que los que cruzaron uno firme. El cerebro confundía el susto con algo más. Y tú, en la oscuridad, ya no sabías si el corazón te latía por el trueno… o por ella.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "musica;MT=picaro@0.5;pp;kw:HORA 12",
+    "f": "Hora doce. Otra vez la cara de Mateo en la ventana."
+   },
+   {
+    "v": "musica;MT=riendo@0.5;pp",
+    "f": "El profe dice que la llave la tiene el conserje. Y el conserje está en su casa. Viendo fútbol.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "musica;X=enojado@0.5;pp",
+    "f": "¿Y tú qué haces aquí todavía?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "musica;MT=picaro@0.5;pp",
+    "f": "Les traje esto.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "musica;X=sorprendido@0.5;pp;kw:¿UNA FLAUTA?",
+    "f": "Una flauta. Les pasó una flauta por debajo de la puerta. Y se fue."
+   },
+   {
+    "v": "musica;X=asustado@0.42;S=asustado@0.58;pm;sil;kw:APAGÓN",
+    "f": "Y entonces se fue la luz. Oscuridad total. Un trueno afuera."
+   },
+   {
+    "v": "musica;S=asustado@0.5;pp",
+    "f": "Xeno… ¿sigues ahí?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;X=asustado@0.5;pp;et:X=NERVIOS 99%#m",
+    "f": "Aquí estoy. No me voy a ningún lado. Literal, no puedo.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "musica;X=pensando@0.5;pm;kw:EL PUENTE",
+    "f": "Esto también es real: en mil novecientos setenta y cuatro, unos psicólogos pusieron a hombres a cruzar un puente colgante que daba miedo. Los que cruzaron ese puente se sintieron más atraídos por la chica que los esperaba al otro lado que los que cruzaron uno firme. El cerebro confundía el susto con algo más."
+   },
+   {
+    "v": "musica;X=sonrojado@0.5;pp;th:¿es el susto o es ella?",
+    "f": "Y tú, en la oscuridad, ya no sabías si el corazón te latía por el trueno… o por ella."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 6,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.267,
+    "impacto"
+   ],
+   [
+    0.359,
+    "impacto"
+   ],
+   [
+    0.461,
+    "ding"
+   ],
+   [
+    0.523,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Hora dieciocho. Volvió la luz. Y Sofía estaba callada, abrazando la guitarra. ¿Sabes por qué estaba aquí sola un sábado? Porque en mi casa nadie se da cuenta si no estoy. Treinta por ciento. Por primera vez en todo el día, los nervios bajaron. Porque ya no se trataba de ti. Yo sí me daría cuenta. Me doy cuenta siempre. Desde primero. ¿Desde primero? Cien por ciento. Lo habías dicho en voz alta.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "musica;S=triste@0.5;pp;kw:HORA 18",
+    "f": "Hora dieciocho. Volvió la luz. Y Sofía estaba callada, abrazando la guitarra."
+   },
+   {
+    "v": "musica;S=triste@0.5;pp",
+    "f": "¿Sabes por qué estaba aquí sola un sábado? Porque en mi casa nadie se da cuenta si no estoy.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;X=preocupado@0.5;pp;et:X=NERVIOS 30%#m",
+    "f": "Treinta por ciento. Por primera vez en todo el día, los nervios bajaron. Porque ya no se trataba de ti."
+   },
+   {
+    "v": "musica;X=decidido@0.42;S=triste@0.58;pm",
+    "f": "Yo sí me daría cuenta. Me doy cuenta siempre. Desde primero.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "musica;S=sorprendido@0.5;pp",
+    "f": "¿Desde primero?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;X=asustado@0.5;pp;et:X=NERVIOS 100%#m;kw:¡100%!",
+    "f": "Cien por ciento. Lo habías dicho en voz alta."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 7,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.445,
+    "ding"
+   ],
+   [
+    0.887,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Y así llegaste a la hora veintitrés. Ella a punto de decir algo. Y la puerta se abrió. Era Bruno, con la llave del conserje y el celular grabando. ¡Miren nada más! ¡Los tortolitos de la sala de música! Esto va directo al grupo del salón. Sube eso, Bruno, y le cuento a todos quién lloró en la excursión del año pasado. Bruno borró el video en tres segundos.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "musica;X=sonrojado@0.42;S=sonrojado@0.58;pm;kw:HORA 23",
+    "f": "Y así llegaste a la hora veintitrés. Ella a punto de decir algo."
+   },
+   {
+    "v": "musica;K=picaro@0.5;pp;sh",
+    "f": "Y la puerta se abrió. Era Bruno, con la llave del conserje y el celular grabando."
+   },
+   {
+    "v": "musica;K=riendo@0.5;pp",
+    "f": "¡Miren nada más! ¡Los tortolitos de la sala de música! Esto va directo al grupo del salón.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "musica;S=enojado@0.5;pp",
+    "f": "Sube eso, Bruno, y le cuento a todos quién lloró en la excursión del año pasado.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "musica;K=asustado@0.5;pp;kw:BORRADO",
+    "f": "Bruno borró el video en tres segundos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 8,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.198,
+    "impacto"
+   ],
+   [
+    0.909,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Afuera, mientras caminaban al bus, Sofía se detuvo. Lo que te iba a decir… La ventana de atrás no tenía seguro. Me di cuenta en la hora tres. ¿Pudiste salir hace veinte horas? ¿Y por qué no saliste? Porque me estaba divirtiendo. Y porque tú también eres el que yo veo desde primero. Nervios: novecientos noventa y nueve por ciento. El contador explotó.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;X=pensando@0.42;S=sonrisa@0.58;pm",
+    "f": "Afuera, mientras caminaban al bus, Sofía se detuvo."
+   },
+   {
+    "v": "pasillo;S=picaro@0.5;pp",
+    "f": "Lo que te iba a decir… La ventana de atrás no tenía seguro. Me di cuenta en la hora tres.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=sorprendido@0.5;pp;kw:¿HORA 3?",
+    "f": "¿Pudiste salir hace veinte horas? ¿Y por qué no saliste?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;S=sonrojado@0.5;pp",
+    "f": "Porque me estaba divirtiendo. Y porque tú también eres el que yo veo desde primero.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.5;pp;et:X=NERVIOS 999%#m;fx:confeti",
+    "f": "Nervios: novecientos noventa y nueve por ciento. El contador explotó."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 9,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.454,
+    "impacto"
+   ],
+   [
+    0.861,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ah, y Mateo. Mateo seguía en la ventana de la sala de música. ¡Ya volví! ¿Chicos? ¿Hola? Y tú: ¿aguantarías veinticuatro horas encerrado con tu crush? ¿Y qué es lo primero que le preguntarías? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;MT=riendo@0.5;pp",
+    "f": "Ah, y Mateo. Mateo seguía en la ventana de la sala de música."
+   },
+   {
+    "v": "pasillo;MT=picaro@0.5;pp",
+    "f": "¡Ya volví! ¿Chicos? ¿Hola?",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "musica;X=riendo@0.36;S=sonrisa@0.64;pm;ui:¿Y TÚ?",
+    "f": "Y tú: ¿aguantarías veinticuatro horas encerrado con tu crush? ¿Y qué es lo primero que le preguntarías? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.456,
+    "pop"
+   ]
+  ]
+ }
+]
