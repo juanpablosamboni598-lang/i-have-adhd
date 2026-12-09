@@ -1,4 +1,5 @@
 #!/bin/bash
+# OBSOLETO: con --concurrency>1 salen cuadros rotos (mosaicos). Usar render_limpio.sh.
 # Renderiza una escena en partes cortas (cada llamada < 10 min) para que no muera si el contenedor se pausa.
 # Uso: ./render_partes.sh ESCENA [CONC] [MAXSEG]   -> sigue desde la última parte hecha; corta al pasar MAXSEG segundos.
 set -u
