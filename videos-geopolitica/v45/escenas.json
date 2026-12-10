@@ -1,0 +1,554 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Imagina que puedes ver los celos de todos encima de su cabeza… y la chica que te gusta acaba de llegar al noventa y siete por ciento. Por tu culpa. Porque estás al lado de la alumna nueva. Y ella no para de reírse contigo. No me importa. En serio. Para nada. Y hay algo peor: desde el lunes, Bruno tiene cien por ciento de celos de ti. Todo el tiempo. Y no tienes ni idea de por qué.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;S=enojado@0.5;pp;et:S=CELOS 97%#r;kw:¿CELOSA?;sh",
+    "f": "Imagina que puedes ver los celos de todos encima de su cabeza… y la chica que te gusta acaba de llegar al noventa y siete por ciento. Por tu culpa."
+   },
+   {
+    "v": "pasillo;X=asustado@0.42;C=riendo@0.58;pm",
+    "f": "Porque estás al lado de la alumna nueva. Y ella no para de reírse contigo."
+   },
+   {
+    "v": "pasillo;S=enojado@0.5;pp;et:S=CELOS 97%#r",
+    "f": "No me importa. En serio. Para nada.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=preocupado@0.5;pp;kw:¿100%?",
+    "f": "Y hay algo peor: desde el lunes, Bruno tiene cien por ciento de celos de ti. Todo el tiempo. Y no tienes ni idea de por qué."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.59,
+    "ding"
+   ],
+   [
+    0.668,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Todo empezó el lunes en el desayuno. Tu mamá, cero por ciento. Hasta que dijiste que la arepa de la abuela era la mejor del mundo. Sesenta. Y lo entendiste: el número sube cuando alguien siente que le quitan algo que quiere. En el colegio, Mateo estaba en cero. Mateo nunca tiene celos de nada. Hasta que alguien le pidió una papa de su paquete. Cien. Y entonces pasó Bruno. Te miró. Cien por ciento. Directo a ti. ¿Y yo qué le hice?",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "cocina;M=sonrisa@0.5;pp;et:M=CELOS 0%#v",
+    "f": "Todo empezó el lunes en el desayuno. Tu mamá, cero por ciento."
+   },
+   {
+    "v": "cocina;M=sorprendido@0.5;pp;et:M=CELOS 60%#d",
+    "f": "Hasta que dijiste que la arepa de la abuela era la mejor del mundo. Sesenta."
+   },
+   {
+    "v": "cocina;X=riendo@0.5;pp",
+    "f": "Y lo entendiste: el número sube cuando alguien siente que le quitan algo que quiere."
+   },
+   {
+    "v": "pasillo;MT=riendo@0.5;gente;pm;et:MT=CELOS 0%#v",
+    "f": "En el colegio, Mateo estaba en cero. Mateo nunca tiene celos de nada."
+   },
+   {
+    "v": "pasillo;MT=enojado@0.5;pp;et:MT=CELOS 100%#r;kw:+100",
+    "f": "Hasta que alguien le pidió una papa de su paquete. Cien."
+   },
+   {
+    "v": "pasillo;K=enojado@0.5;pp;et:K=CELOS 100%#r;sh",
+    "f": "Y entonces pasó Bruno. Te miró. Cien por ciento. Directo a ti."
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pp;th:¿yo qué hice?",
+    "f": "¿Y yo qué le hice?",
+    "dice": "X",
+    "mente": "X"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.165,
+    "ding"
+   ],
+   [
+    0.526,
+    "ding"
+   ],
+   [
+    0.673,
+    "impacto"
+   ],
+   [
+    0.805,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esa mañana llegó una alumna nueva. Valeria. Y se sentó justo a tu lado. Hola. ¿Me ayudas con matemáticas? No entiendo nada de lo que dice el profe. Claro. Bueno, yo tampoco entiendo mucho. Pero claro. Valeria se rio. Fuerte. Y al otro lado del salón, encima de Sofía, apareció un número. Doce. No me importa. Que se siente donde quiera. Veinticinco. Xeno, ¿algo que quieras compartir con la clase? Que los celos son una ecuación, profe. Mientras más se ríe una, más sube la otra. Todo el salón se rio. Menos Sofía. Cuarenta.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;C=sonrisa@0.5;pm;sh",
+    "f": "Esa mañana llegó una alumna nueva. Valeria. Y se sentó justo a tu lado."
+   },
+   {
+    "v": "salon;C=sonrisa@0.5;pp",
+    "f": "Hola. ¿Me ayudas con matemáticas? No entiendo nada de lo que dice el profe.",
+    "dice": "C",
+    "mente": "C"
+   },
+   {
+    "v": "salon;X=sonrojado@0.5;pp",
+    "f": "Claro. Bueno, yo tampoco entiendo mucho. Pero claro.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "salon;C=riendo@0.5;pp",
+    "f": "Valeria se rio. Fuerte."
+   },
+   {
+    "v": "salon;S=normal@0.5;pp;et:S=CELOS 12%#v",
+    "f": "Y al otro lado del salón, encima de Sofía, apareció un número. Doce."
+   },
+   {
+    "v": "salon;S=enojado@0.5;pp;et:S=CELOS 25%#d",
+    "f": "No me importa. Que se siente donde quiera.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;X=sorprendido@0.5;pp;kw:25%",
+    "f": "Veinticinco."
+   },
+   {
+    "v": "salon;T=normal@0.5;pp",
+    "f": "Xeno, ¿algo que quieras compartir con la clase?",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;X=asustado@0.5;pp",
+    "f": "Que los celos son una ecuación, profe. Mientras más se ríe una, más sube la otra.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "salon;S=enojado@0.5;pp;et:S=CELOS 40%#d;kw:40%",
+    "f": "Todo el salón se rio. Menos Sofía. Cuarenta."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.446,
+    "ding"
+   ],
+   [
+    0.584,
+    "ding"
+   ],
+   [
+    0.659,
+    "impacto"
+   ],
+   [
+    0.925,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el recreo, Bruno seguía en cien. Cada vez que te veía. Oye, nerd. Te crees mucho, ¿no? Bruno tenía todo. Era el más popular. Y tenía celos de ti. No tenía sentido. Y esto es real: en dos mil dos, unas investigadoras vieron que bebés de seis meses se alteraban más cuando su mamá le prestaba atención a un muñeco con forma de bebé que cuando leía un libro. Los celos aparecen antes que las palabras. Eso explica por qué mi hermanito llora cuando abrazo al perro.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;K=enojado@0.5;gente;pm;et:K=CELOS 100%#r",
+    "f": "En el recreo, Bruno seguía en cien. Cada vez que te veía."
+   },
+   {
+    "v": "patio;K=picaro@0.5;pp;et:K=CELOS 100%#r",
+    "f": "Oye, nerd. Te crees mucho, ¿no?",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "patio;X=pensando@0.5;pp;th:¿celos de MÍ?",
+    "f": "Bruno tenía todo. Era el más popular. Y tenía celos de ti. No tenía sentido."
+   },
+   {
+    "v": "patio;X=sorprendido@0.5;pm;kw:6 MESES",
+    "f": "Y esto es real: en dos mil dos, unas investigadoras vieron que bebés de seis meses se alteraban más cuando su mamá le prestaba atención a un muñeco con forma de bebé que cuando leía un libro. Los celos aparecen antes que las palabras."
+   },
+   {
+    "v": "patio;MT=riendo@0.5;pp;et:MT=CELOS 0%#v",
+    "f": "Eso explica por qué mi hermanito llora cuando abrazo al perro.",
+    "dice": "MT",
+    "mente": "MT"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 4,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.156,
+    "ding"
+   ],
+   [
+    0.385,
+    "impacto"
+   ],
+   [
+    0.895,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El martes, estudiaste con Valeria en la biblioteca. Ella se reía de todo. Hasta de los chistes malos. Sofía entró a devolver un libro. Setenta. No me importa. Solo vine por un libro. Este libro. Que es muy interesante. Tenía el libro al revés. Y Mateo, en la mesa de al lado, también en cien. Porque Valeria le estaba comiendo sus galletas. Esas galletas tenían nombre. Se llamaban Mateo. Querías explicarle a Sofía que solo era una tarea. Pero ¿cómo le dices a alguien que viste su número sin sonar loco?",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "biblio;C=riendo@0.42;X=sonrojado@0.58;pm",
+    "f": "El martes, estudiaste con Valeria en la biblioteca. Ella se reía de todo. Hasta de los chistes malos."
+   },
+   {
+    "v": "biblio;S=enojado@0.5;pp;et:S=CELOS 70%#r;kw:70%",
+    "f": "Sofía entró a devolver un libro. Setenta."
+   },
+   {
+    "v": "biblio;S=enojado@0.5;pp;et:S=CELOS 75%#r",
+    "f": "No me importa. Solo vine por un libro. Este libro. Que es muy interesante.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "biblio;X=preocupado@0.5;pp;th:lo tiene al revés",
+    "f": "Tenía el libro al revés."
+   },
+   {
+    "v": "biblio;MT=picaro@0.5;pp;et:MT=CELOS 100%#r",
+    "f": "Y Mateo, en la mesa de al lado, también en cien. Porque Valeria le estaba comiendo sus galletas."
+   },
+   {
+    "v": "biblio;MT=enojado@0.5;pp",
+    "f": "Esas galletas tenían nombre. Se llamaban Mateo.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "biblio;X=pensando@0.5;pm;th:tengo que hablar con ella",
+    "f": "Querías explicarle a Sofía que solo era una tarea. Pero ¿cómo le dices a alguien que viste su número sin sonar loco?"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 5,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.208,
+    "impacto"
+   ],
+   [
+    0.295,
+    "ding"
+   ],
+   [
+    0.504,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "El miércoles, viste a Sofía riéndose. Con Bruno. Y en el vidrio de la ventana, encima de tu propia cabeza, viste un número. Ochenta y cinco. No me importa. Noventa. Ahora entendías a Sofía. Los celos no se sienten como enojo. Se sienten como si te quitaran el aire, y encima tienes que fingir que todo está bien. Esto también es real: en dos mil catorce, unas psicólogas pusieron a perros a mirar mientras su dueño acariciaba un perro de peluche que se movía. Los perros empujaban y se metían en el medio. Mucho más que con cualquier otro objeto. O sea que tú y el perro de mi abuela son iguales.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;S=riendo@0.42;K=sonrisa@0.58;pm",
+    "f": "El miércoles, viste a Sofía riéndose. Con Bruno."
+   },
+   {
+    "v": "patio;X=enojado@0.5;pp;fx:espejo;et:X=CELOS 85%#r;kw:¡85%!",
+    "f": "Y en el vidrio de la ventana, encima de tu propia cabeza, viste un número. Ochenta y cinco."
+   },
+   {
+    "v": "patio;X=enojado@0.5;pp",
+    "f": "No me importa.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "patio;X=sorprendido@0.5;pp;et:X=CELOS 90%#r",
+    "f": "Noventa. Ahora entendías a Sofía. Los celos no se sienten como enojo. Se sienten como si te quitaran el aire, y encima tienes que fingir que todo está bien."
+   },
+   {
+    "v": "patio;X=pensando@0.5;pm;kw:PERROS",
+    "f": "Esto también es real: en dos mil catorce, unas psicólogas pusieron a perros a mirar mientras su dueño acariciaba un perro de peluche que se movía. Los perros empujaban y se metían en el medio. Mucho más que con cualquier otro objeto."
+   },
+   {
+    "v": "patio;MT=riendo@0.5;pp",
+    "f": "O sea que tú y el perro de mi abuela son iguales.",
+    "dice": "MT",
+    "mente": "MT"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 6,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.081,
+    "impacto"
+   ],
+   [
+    0.279,
+    "ding"
+   ],
+   [
+    0.528,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Y así llegó el jueves. Valeria se rio en el pasillo y te abrazó para darte las gracias por la tarea. Noventa y siete. No me importa. Ya no me importa nada. Pero esta vez no sonó enojada. Sonó triste. Y se fue sin mirarte. Y en ese momento entendiste que podías perderla. No por algo que hiciste. Por algo que nunca le dijiste.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "pasillo;X=asustado@0.42;C=riendo@0.58;pm",
+    "f": "Y así llegó el jueves. Valeria se rio en el pasillo y te abrazó para darte las gracias por la tarea."
+   },
+   {
+    "v": "pasillo;S=triste@0.5;pp;et:S=CELOS 97%#r;kw:97%",
+    "f": "Noventa y siete."
+   },
+   {
+    "v": "pasillo;S=triste@0.5;pp",
+    "f": "No me importa. Ya no me importa nada.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=asustado@0.5;ojos",
+    "f": "Pero esta vez no sonó enojada. Sonó triste. Y se fue sin mirarte."
+   },
+   {
+    "v": "pasillo;X=preocupado@0.5;pp;th:la estoy perdiendo",
+    "f": "Y en ese momento entendiste que podías perderla. No por algo que hiciste. Por algo que nunca le dijiste."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 7,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.338,
+    "impacto"
+   ],
+   [
+    0.5,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "¿Hice algo malo? Te quería pedir un favor. Es sobre Bruno. Me gusta. Y como tú eres amigo de todos, pensé que me podías ayudar a hablar con él. Bruno. Por eso Bruno estaba en cien. No tenía celos de ti por Sofía. Tenía celos de ti por Valeria. Pensaba que ella te gustaba a ti. Esa tarde los presentaste. El número de Bruno bajó a cero. Por primera vez en la semana.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;C=preocupado@0.5;pp",
+    "f": "¿Hice algo malo? Te quería pedir un favor. Es sobre Bruno.",
+    "dice": "C",
+    "mente": "C"
+   },
+   {
+    "v": "pasillo;C=sonrojado@0.5;pp",
+    "f": "Me gusta. Y como tú eres amigo de todos, pensé que me podías ayudar a hablar con él.",
+    "dice": "C",
+    "mente": "C"
+   },
+   {
+    "v": "pasillo;X=sorprendido@0.5;pp;kw:¡BRUNO!",
+    "f": "Bruno. Por eso Bruno estaba en cien. No tenía celos de ti por Sofía. Tenía celos de ti por Valeria. Pensaba que ella te gustaba a ti."
+   },
+   {
+    "v": "patio;K=sonrojado@0.42;C=sonrisa@0.58;pm;et:K=CELOS 0%#v;fx:brillo",
+    "f": "Esa tarde los presentaste. El número de Bruno bajó a cero. Por primera vez en la semana."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 8,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.407,
+    "impacto"
+   ],
+   [
+    0.787,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "La encontraste en las gradas. Valeria me pidió ayuda para hablar con Bruno. No es nada. Y yo también vi tu número cuando hablabas con él. Noventa. ¿Noventa? ¿Por mí? Y su número cayó a cero. Los dos se rieron. Ninguno dijo \"no me importa\". Al día siguiente, Mateo llegó con su número en cien. Y esta vez no era por una papa. Miraba a alguien. Pero eso es otra historia. Y tú: ¿qué número tendrías encima ahora mismo? ¿Y de quién te daría más celos? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;X=decidido@0.42;S=triste@0.58;pm",
+    "f": "La encontraste en las gradas."
+   },
+   {
+    "v": "patio;X=sonrojado@0.5;pp;et:X=CELOS 90%#r",
+    "f": "Valeria me pidió ayuda para hablar con Bruno. No es nada. Y yo también vi tu número cuando hablabas con él. Noventa.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "patio;S=sorprendido@0.5;pp;et:S=CELOS 97%#r",
+    "f": "¿Noventa? ¿Por mí?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "patio;S=riendo@0.42;X=riendo@0.58;pm;et:S=CELOS 0%#v;fx:brillo",
+    "f": "Y su número cayó a cero. Los dos se rieron. Ninguno dijo \"no me importa\"."
+   },
+   {
+    "v": "pasillo;MT=enojado@0.5;pp;et:MT=CELOS 100%#r;kw:¿PARTE 2?",
+    "f": "Al día siguiente, Mateo llegó con su número en cien. Y esta vez no era por una papa. Miraba a alguien. Pero eso es otra historia."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿Y TÚ?",
+    "f": "Y tú: ¿qué número tendrías encima ahora mismo? ¿Y de quién te daría más celos? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.075,
+    "ding"
+   ],
+   [
+    0.317,
+    "ding"
+   ],
+   [
+    0.35,
+    "brillo"
+   ],
+   [
+    0.505,
+    "impacto"
+   ],
+   [
+    0.8,
+    "pop"
+   ]
+  ]
+ }
+]

@@ -23,6 +23,7 @@ PERS = {
     'H':  ('es-US-AlonsoNeural', '+4Hz', '+2%'),     # Leo (Shorts s01): serio
     'N':  ('es-PE-AlexNeural', '+10Hz', '+5%'),      # Nico (Sin resolver): protagonista, chico curioso
     'G':  ('es-MX-JorgeNeural', '-14Hz', '-6%'),     # Don Ramiro (Sin resolver): guardia mayor
+    'C':  ('es-MX-DaliaNeural', '+16Hz', '+8%'),     # Valeria (v45): alumna nueva, risueña
 }
 
 def grupos(sc):
