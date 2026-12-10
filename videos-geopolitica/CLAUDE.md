@@ -7,7 +7,7 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 - Introducción dinámica que deje claro de qué va el video.
 
 ## Inicio de los videos largos (OBLIGATORIO desde v45, pedido del dueño el 10 dic 2026)
-Prueba: del 20 nov al 9 dic la gente vio en promedio 64 s (17 %) de los videos largos; 0 vistas desde Inicio. Los virales dicen la premisa en el segundo 1.
+Prueba: del 20 nov al 9 dic la gente vio en promedio 64 s (17 %) de los videos largos; 0 vistas desde Inicio. Los virales dicen la premisa en el segundo 1. Informe completo con curvas de retención y plan de prueba v45–v47: `INFORME_VIRAL.md`.
 - Frase 1 (0–3 s): la premisa del título + su consecuencia más fuerte, en "tú". Ej.: "Imagina que puedes ver los celos de todos… y la chica que te gusta está al noventa y siete por ciento." Nunca empezar con hora, día o fecha ("Martes, nueve de la mañana…").
 - Antes del segundo 15: el problema o peligro grande que se va a resolver (lo que hace quedarse).
 - SIN tarjeta de título ni bloque de adelantos (se quita la escena `tit` y los 3 teasers). El título va como texto (`kw:`) encima de un plano con acción, sin parar la historia.

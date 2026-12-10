@@ -1,0 +1,38 @@
+# Por qué jxseng no se viraliza (informe del 10 dic 2026)
+
+Fuentes: YouTube Analytics por Zernio (retención, vistas diarias, demografía), vidIQ (tráfico 20 nov–9 dic), NexLev (virales comparados).
+
+## Datos clave
+| Video | Duración | Vistas día 1 | Vistas días 2+ | Quedan a los 30 s | Quedan al 1:00 | Al final | Retención vs. videos de igual largo |
+|---|---|---|---|---|---|---|---|
+| v42 batería social | 7:00 | 602 | 0 (hasta el día 3) | 60 % | 39 % | 8 % | peor que el 80 % (0,18–0,20) |
+| v41 IQ | 6:43 | 486 | 20 | 58 % | 28 % | 6 % | peor que el 85 % (0,13–0,15) |
+| v34 medidor de amor | 6:13 | 340 | 191 en 6 días | 43 % | 30 % | 5 % | peor que el 87 % (0,11–0,19) |
+| Short s02 (3 días sin dormir) | 1:30 | 1329 | — | 52 % visto en promedio | | 20 % | cerca de la media (0,44–0,79) |
+| Short E-6X (ganar o ser feliz) | 1:44 | — | — | | | 12 % | cerca de la media (0,33–0,57) |
+
+- Tráfico de los largos: sugeridos 5453 vistas (64 s, 17 %), búsqueda 372, suscriptores 426, Inicio 0.
+- Público (30 días): 25–34 años 35 %, 35–44 26 %, 45+ 24 %, 18–24 11 %, 13–17 4 %. 55 % hombres. México, Perú, España, Argentina, Chile, Colombia.
+- v43 y v44 todavía no tienen curva (YouTube tarda 2–3 días).
+
+## Las 3 causas (con pruebas)
+1. **La gente se va en los primeros 30–50 s y YouTube deja de mostrar el video al día 2.** Cada largo saca casi todas sus vistas el primer día (v42: 602 el día 1 y nada después; v41: 486 y luego 20). Es la prueba que hace YouTube con un grupo pequeño: como la retención queda entre el 13 % y el 20 % peor de los videos de igual duración, no lo empuja a más gente ni a Inicio (0 vistas de Inicio).
+2. **Las caídas más fuertes coinciden con la tarjeta de título y el arranque lento.** v42 pierde 5 puntos de golpe a los 42–46 s, justo cuando entraba la tarjeta de título (39–51 s). v41 baja de 56 % a 35 % entre los 32 y 48 s (tarjeta y teasers). v34 baja de 57 % a 43 % entre los 22 y 30 s. Los virales comparados dicen la premisa en el segundo 1–2 y no paran la historia.
+3. **El público que llega no es el del tema.** El 85 % de quienes ven son adultos de 25 años o más, que llegan desde videos sugeridos muy dispersos (teoría de Peppa Pig, Roblox, vlogs) y no buscaban historias de colegio y crush. Los Shorts sí funcionan (retención en la media, 1300+ vistas): el formato y la animación no son el problema; el problema es el arranque y a quién le llega el video largo.
+
+Lo que NO es la causa (revisado): no está marcado "para niños", sin reclamos de música ni restricciones, el idioma ya está en español en los 19 videos, el ritmo de narración (148–150 palabras por minuto) es igual al de los virales.
+
+## Qué cambiar, por prioridad
+1. Inicio nuevo (ya aplicado desde v45): premisa + consecuencia en la frase 1, problema antes del segundo 15, sin tarjeta de título ni teasers. Meta: más de 70 % a los 30 s.
+2. Títulos y miniaturas más claros para quien no conoce a los personajes: la situación en 5–7 palabras y un número grande en la miniatura.
+3. Usar los Shorts como puerta: un Short por video largo con el mejor momento del inicio y el enlace al largo.
+4. Bajar la duración a 5–6 min mientras la retención sea baja; subirla solo cuando más del 35 % llegue a la mitad.
+
+## Plan de prueba (3 videos, cambiar una cosa a la vez)
+| Video | Cambio | Qué medir a los 3 días |
+|---|---|---|
+| v45 celos | Solo el inicio nuevo | % a los 30 s y al 1:00, vistas del día 2 y 3, retención relativa (meta > 0,30) |
+| v46 | Inicio nuevo + Short del mismo tema el mismo día | Vistas al largo desde Shorts, vistas del día 2 y 3 |
+| v47 | Lo anterior + título/miniatura con número grande y menos personajes | Clics (CTR), vistas de Inicio (meta > 0) |
+
+Si v45 sube a más de 70 % a los 30 s y sigue sacando vistas el día 2, el inicio era la causa principal.
