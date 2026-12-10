@@ -6,6 +6,16 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 - Gancho fuerte en los primeros 3 segundos, basado en videos virales de motion graphics.
 - Introducción dinámica que deje claro de qué va el video.
 
+## Inicio de los videos largos (OBLIGATORIO desde v45, pedido del dueño el 10 dic 2026)
+Prueba: del 20 nov al 9 dic la gente vio en promedio 64 s (17 %) de los videos largos; 0 vistas desde Inicio. Los virales dicen la premisa en el segundo 1.
+- Frase 1 (0–3 s): la premisa del título + su consecuencia más fuerte, en "tú". Ej.: "Imagina que puedes ver los celos de todos… y la chica que te gusta está al noventa y siete por ciento." Nunca empezar con hora, día o fecha ("Martes, nueve de la mañana…").
+- Antes del segundo 15: el problema o peligro grande que se va a resolver (lo que hace quedarse).
+- SIN tarjeta de título ni bloque de adelantos (se quita la escena `tit` y los 3 teasers). El título va como texto (`kw:`) encima de un plano con acción, sin parar la historia.
+- Nada de "para entender esto hay que volver atrás": si se usa salto en el tiempo, que sea de 1 frase.
+- Un misterio abierto desde el inicio que se resuelve al final (y si se puede, un gancho de "parte 2").
+- Ritmo: un cambio (chiste, giro, número que sube) cada 10–15 s; frases cortas.
+- Al publicar: idioma del título y del audio en español (`default_language: es`, `default_audio_language: es` con `posts_update_post_metadata`).
+
 ## Personajes
 - Mejorar el diseño y el detalle en cada video, pero siempre con la misma ropa y el mismo estilo.
 - Movimiento natural: ni tiesos ni exagerados. Respiración, parpadeo, gestos y giros sutiles, con aceleración y frenado suaves.
