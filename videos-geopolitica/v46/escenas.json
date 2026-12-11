@@ -1,0 +1,562 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Imagina que puedes ver cuánto te quiere cada persona… y la chica que te gusta está al noventa y nueve por ciento. Y tú estás seguro de que es un error. Porque tu mejor amigo, el que te conoce desde los seis años, está al tres por ciento. Y bajando. Si llega a cero, lo pierdes. Y no tienes ni idea de qué hiciste.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;S=sonrojado@0.5;pp;et:S=TE QUIERE 99%#m;kw:¿99%?;sh",
+    "f": "Imagina que puedes ver cuánto te quiere cada persona… y la chica que te gusta está al noventa y nueve por ciento."
+   },
+   {
+    "v": "pasillo;X=sorprendido@0.5;pp;th:debe ser un error",
+    "f": "Y tú estás seguro de que es un error."
+   },
+   {
+    "v": "pasillo;MT=enojado@0.5;pp;et:MT=TE QUIERE 3%#v;kw:3%",
+    "f": "Porque tu mejor amigo, el que te conoce desde los seis años, está al tres por ciento. Y bajando."
+   },
+   {
+    "v": "pasillo;X=asustado@0.5;pp;ui:¿Y SI LLEGA A 0?",
+    "f": "Si llega a cero, lo pierdes. Y no tienes ni idea de qué hiciste."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.494,
+    "impacto"
+   ],
+   [
+    0.801,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Todo empezó el lunes. Tu mamá: cien por ciento. Obvio. Hasta que le dijiste que se te olvidó sacar la basura. Noventa y cuatro. Y lo entendiste: el número muestra cuánto te quiere cada persona. En tiempo real. Sube, baja, y no perdona nada. En el colegio, el profe de matemáticas: cero. Le entregaste la tarea. Completa. A tiempo. Con tu nombre escrito bien. ¿La hiciste tú? ¿Solo? ¿Sin ayuda de tu mamá? Uno por ciento. Fue el mejor día de tu vida académica.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "cocina;M=sonrisa@0.5;pp;et:M=TE QUIERE 100%#m",
+    "f": "Todo empezó el lunes. Tu mamá: cien por ciento. Obvio."
+   },
+   {
+    "v": "cocina;M=sorprendido@0.5;pp;et:M=TE QUIERE 94%#m;kw:-6",
+    "f": "Hasta que le dijiste que se te olvidó sacar la basura. Noventa y cuatro."
+   },
+   {
+    "v": "cocina;X=riendo@0.5;pp",
+    "f": "Y lo entendiste: el número muestra cuánto te quiere cada persona. En tiempo real. Sube, baja, y no perdona nada."
+   },
+   {
+    "v": "salon;T=normal@0.5;pp;et:T=TE QUIERE 0%#v;kw:0%",
+    "f": "En el colegio, el profe de matemáticas: cero."
+   },
+   {
+    "v": "salon;X=decidido@0.5;pp",
+    "f": "Le entregaste la tarea. Completa. A tiempo. Con tu nombre escrito bien."
+   },
+   {
+    "v": "salon;T=pensando@0.5;pp",
+    "f": "¿La hiciste tú? ¿Solo? ¿Sin ayuda de tu mamá?",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;T=sorprendido@0.5;pp;et:T=TE QUIERE 1%#v;kw:+1",
+    "f": "Uno por ciento. Fue el mejor día de tu vida académica."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.129,
+    "impacto"
+   ],
+   [
+    0.534,
+    "impacto"
+   ],
+   [
+    0.879,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Y entonces entró Sofía. Noventa y nueve. Encima de su cabeza. Mirándote. No. Imposible. El poder está roto. Hola, Xeno. Te guardé un puesto. Gracias. Digo… hola. Digo… ¿por qué? Porque eres el único que se ríe de los chistes del profe. Alguien tiene que hacerlo. Te sentaste a su lado sin respirar. Y te repetiste mil veces que era un error. Porque si no era un error, era demasiado bueno para ser verdad.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;S=sonrisa@0.5;pm;sh",
+    "f": "Y entonces entró Sofía."
+   },
+   {
+    "v": "salon;S=sonrojado@0.5;pp;et:S=TE QUIERE 99%#m",
+    "f": "Noventa y nueve. Encima de su cabeza. Mirándote."
+   },
+   {
+    "v": "salon;X=pensando@0.5;pp;th:está roto",
+    "f": "No. Imposible. El poder está roto.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "salon;S=sonrisa@0.5;pp",
+    "f": "Hola, Xeno. Te guardé un puesto.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;X=sonrojado@0.5;pp;kw:ROTO",
+    "f": "Gracias. Digo… hola. Digo… ¿por qué?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "salon;S=riendo@0.5;pp;et:S=TE QUIERE 99%#m",
+    "f": "Porque eres el único que se ríe de los chistes del profe. Alguien tiene que hacerlo.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;X=preocupado@0.5;pm",
+    "f": "Te sentaste a su lado sin respirar. Y te repetiste mil veces que era un error. Porque si no era un error, era demasiado bueno para ser verdad."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.074,
+    "ding"
+   ],
+   [
+    0.334,
+    "impacto"
+   ],
+   [
+    0.425,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "En el almuerzo buscaste a Mateo. Se sentó en otra mesa. ¿Estás bravo conmigo? Te guardé la mitad de mi sánduche. Quédatela. Ya no tengo hambre. Mateo. Sin hambre. Eso no había pasado nunca. Ni cuando se cayó del columpio en tercero. No. Estoy perfecto. Perfectamente bien. Dos. Mateo, el que compartía todo contigo menos sus papas, en dos. Y esto es real: en dos mil dieciocho, unos psicólogos pusieron a desconocidos a conversar. Después, casi todos creyeron que le habían caído peor al otro de lo que de verdad le cayeron. Siempre nos queremos más de lo que creemos. O sea… que el noventa y nueve de Sofía a lo mejor no era un error.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;MT=enojado@0.5;gente;pm;et:MT=TE QUIERE 3%#v",
+    "f": "En el almuerzo buscaste a Mateo. Se sentó en otra mesa."
+   },
+   {
+    "v": "comedor;X=preocupado@0.5;pp",
+    "f": "¿Estás bravo conmigo? Te guardé la mitad de mi sánduche.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "comedor;MT=enojado@0.5;pp",
+    "f": "Quédatela. Ya no tengo hambre.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;X=sorprendido@0.5;pp;kw:¿SIN HAMBRE?",
+    "f": "Mateo. Sin hambre. Eso no había pasado nunca. Ni cuando se cayó del columpio en tercero."
+   },
+   {
+    "v": "comedor;MT=enojado@0.5;pp;et:MT=TE QUIERE 2%#v;kw:2%",
+    "f": "No. Estoy perfecto. Perfectamente bien.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;X=asustado@0.5;pp;th:2 %",
+    "f": "Dos. Mateo, el que compartía todo contigo menos sus papas, en dos."
+   },
+   {
+    "v": "comedor;X=pensando@0.5;pm;kw:NOS CAEMOS MEJOR",
+    "f": "Y esto es real: en dos mil dieciocho, unos psicólogos pusieron a desconocidos a conversar. Después, casi todos creyeron que le habían caído peor al otro de lo que de verdad le cayeron. Siempre nos queremos más de lo que creemos."
+   },
+   {
+    "v": "comedor;X=sonrojado@0.5;pp;th:¿entonces el 99?",
+    "f": "O sea… que el noventa y nueve de Sofía a lo mejor no era un error."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 4,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.234,
+    "impacto"
+   ],
+   [
+    0.372,
+    "impacto"
+   ],
+   [
+    0.519,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el pasillo, Bruno. El mismo Bruno que la semana pasada tenía cien por ciento de celos de ti. Ahora: cincuenta. Te odio, nerd. Pero te respeto. Me ayudaste con Valeria. Cincuenta por ciento odio, cincuenta respeto. Es lo más bonito que Bruno le ha dicho a alguien. ¡Xeno! Gracias por lo de la semana pasada. Eres el mejor celestino del colegio. De nada. Creo. No sé qué es un celestino, pero de nada. Bruno y Valeria se fueron juntos. Y en la puerta del salón viste a Mateo mirándolos. Uno por ciento.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;K=picaro@0.5;pp;et:K=TE QUIERE 50%#d;kw:50%",
+    "f": "En el pasillo, Bruno. El mismo Bruno que la semana pasada tenía cien por ciento de celos de ti. Ahora: cincuenta."
+   },
+   {
+    "v": "pasillo;K=picaro@0.5;pp",
+    "f": "Te odio, nerd. Pero te respeto. Me ayudaste con Valeria.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "pasillo;X=riendo@0.5;pp",
+    "f": "Cincuenta por ciento odio, cincuenta respeto. Es lo más bonito que Bruno le ha dicho a alguien."
+   },
+   {
+    "v": "pasillo;C=sonrisa@0.5;pp;et:C=TE QUIERE 80%#m",
+    "f": "¡Xeno! Gracias por lo de la semana pasada. Eres el mejor celestino del colegio.",
+    "dice": "C",
+    "mente": "C"
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.5;pp;th:¿celestino?",
+    "f": "De nada. Creo. No sé qué es un celestino, pero de nada.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;K=riendo@0.42;C=sonrisa@0.58;pm",
+    "f": "Bruno y Valeria se fueron juntos. Y en la puerta del salón viste a Mateo mirándolos."
+   },
+   {
+    "v": "pasillo;MT=triste@0.5;pp;et:MT=TE QUIERE 1%#v;kw:1%;sh",
+    "f": "Uno por ciento."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 5,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.536,
+    "ding"
+   ],
+   [
+    0.978,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Esa tarde, en la biblioteca, juntaste las pistas. Mateo estaba bien el viernes. El lunes, ya no. Y el lunes fue el día en que Bruno empezó a molestar a Mateo con Valeria. Delante de todos. Mateo solo le había contado a una persona que le gustaba Valeria. A ti. Por eso estaba en uno. Creía que lo habías traicionado. Y esto también es real: en dos mil diecinueve, un investigador calculó que se necesitan unas cincuenta horas juntos para ser amigos casuales, noventa para ser amigos y más de doscientas para un amigo cercano. Tú y Mateo llevan más de dos mil. Y estaban a punto de perderlas por un secreto que tú nunca contaste.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "biblio;X=pensando@0.5;pm;th:¿qué pasó el lunes?",
+    "f": "Esa tarde, en la biblioteca, juntaste las pistas. Mateo estaba bien el viernes. El lunes, ya no."
+   },
+   {
+    "v": "biblio;X=sorprendido@0.5;pp;kw:EL LUNES",
+    "f": "Y el lunes fue el día en que Bruno empezó a molestar a Mateo con Valeria. Delante de todos."
+   },
+   {
+    "v": "biblio;X=asustado@0.5;pp;th:cree que fui yo",
+    "f": "Mateo solo le había contado a una persona que le gustaba Valeria. A ti. Por eso estaba en uno. Creía que lo habías traicionado."
+   },
+   {
+    "v": "biblio;X=preocupado@0.5;pm;kw:200 HORAS",
+    "f": "Y esto también es real: en dos mil diecinueve, un investigador calculó que se necesitan unas cincuenta horas juntos para ser amigos casuales, noventa para ser amigos y más de doscientas para un amigo cercano."
+   },
+   {
+    "v": "biblio;X=triste@0.5;pp;th:+2000 horas",
+    "f": "Tú y Mateo llevan más de dos mil. Y estaban a punto de perderlas por un secreto que tú nunca contaste."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 6,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.157,
+    "impacto"
+   ],
+   [
+    0.527,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Lo encontraste en las gradas. Eras el único que sabía. Y al día siguiente, Bruno lo sabía. Yo no le dije nada. Te lo juro por mi gorra. Bruno leyó tu cuaderno. Escribiste su nombre con corazones en la última página. Mateo, en la última página. Silencio. Mateo abrió el cuaderno. Ahí estaba. Valeria, con tres corazones y una flecha. Cien por ciento. De golpe. Perdón. Te debo una papa. Una sola.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;X=decidido@0.42;MT=enojado@0.58;pm;et:MT=TE QUIERE 1%#v",
+    "f": "Lo encontraste en las gradas."
+   },
+   {
+    "v": "patio;MT=enojado@0.5;pp",
+    "f": "Eras el único que sabía. Y al día siguiente, Bruno lo sabía.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=decidido@0.5;pp",
+    "f": "Yo no le dije nada. Te lo juro por mi gorra. Bruno leyó tu cuaderno. Escribiste su nombre con corazones en la última página. Mateo, en la última página.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "patio;MT=sorprendido@0.5;pp;th:¡el cuaderno!",
+    "f": "Silencio. Mateo abrió el cuaderno. Ahí estaba. Valeria, con tres corazones y una flecha."
+   },
+   {
+    "v": "patio;MT=riendo@0.5;pp;et:MT=TE QUIERE 100%#m;fx:brillo;kw:100%",
+    "f": "Cien por ciento. De golpe."
+   },
+   {
+    "v": "patio;MT=riendo@0.42;X=riendo@0.58;pm",
+    "f": "Perdón. Te debo una papa. Una sola.",
+    "dice": "MT",
+    "mente": "MT"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 7,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.843,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Al salir, ibas tan feliz que no la viste venir. Ibas tarareando. Mal. Muy mal. Sofía puso la mano en el casillero, justo al lado de tu cabeza. Llevas toda la semana mirándome la cabeza. ¿Qué tengo? ¿Un piojo? Es que… el poder… digo… tienes un número. Y creo que está roto. ¿Qué número? Noventa y nueve. No está roto. Está desactualizado. Cien. El número parpadeó, se llenó de chispas y se rompió como un vidrio.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "pasillo;X=sonrisa@0.5;pm",
+    "f": "Al salir, ibas tan feliz que no la viste venir. Ibas tarareando. Mal. Muy mal."
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.42;S=picaro@0.56!senala;pm;sh",
+    "f": "Sofía puso la mano en el casillero, justo al lado de tu cabeza."
+   },
+   {
+    "v": "pasillo;S=picaro@0.5;pp",
+    "f": "Llevas toda la semana mirándome la cabeza. ¿Qué tengo? ¿Un piojo?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.5;pp;th:¡dile algo!",
+    "f": "Es que… el poder… digo… tienes un número. Y creo que está roto.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;S=sonrisa@0.5;pp",
+    "f": "¿Qué número?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.5;pp",
+    "f": "Noventa y nueve.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;S=sonrojado@0.5;pp;et:S=TE QUIERE 100%#m;fx:brillo;kw:¿100%?!",
+    "f": "No está roto. Está desactualizado.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=asustado@0.5;ojos",
+    "f": "Cien. El número parpadeó, se llenó de chispas y se rompió como un vidrio."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 8,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.207,
+    "impacto"
+   ],
+   [
+    0.76,
+    "impacto"
+   ],
+   [
+    0.816,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ella se fue riéndose. Tú te quedaste pegado al casillero un buen rato, con la cara del color de un tomate. Desactualizado. O sea que el noventa y nueve era de antes. De antes de que se lo dijeras. Y en el vidrio de la puerta, encima de tu propia cabeza, apareciste tú. Cien. Por ella. Hermano. Tu número se ve desde la cancha. Al día siguiente, alguien te miraba desde el fondo del salón con cero por ciento. Cero exacto. Y no era Bruno. Pero eso es otra historia. Y tú: ¿qué número crees que tienes con tu crush? ¿Y con tu mejor amigo? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;S=riendo@0.42;X=sonrojado@0.58;pm",
+    "f": "Ella se fue riéndose. Tú te quedaste pegado al casillero un buen rato, con la cara del color de un tomate."
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pp;th:desactualizado",
+    "f": "Desactualizado. O sea que el noventa y nueve era de antes. De antes de que se lo dijeras."
+   },
+   {
+    "v": "pasillo;X=sorprendido@0.5;pp;fx:espejo;et:X=TE QUIERE 100%#m",
+    "f": "Y en el vidrio de la puerta, encima de tu propia cabeza, apareciste tú. Cien. Por ella."
+   },
+   {
+    "v": "pasillo;MT=picaro@0.5;pp;et:MT=TE QUIERE 100%#m",
+    "f": "Hermano. Tu número se ve desde la cancha.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;K=enojado@0.5;pp;et:K=TE QUIERE 0%#v;kw:¿PARTE 2?",
+    "f": "Al día siguiente, alguien te miraba desde el fondo del salón con cero por ciento. Cero exacto. Y no era Bruno. Pero eso es otra historia."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿Y TÚ?",
+    "f": "Y tú: ¿qué número crees que tienes con tu crush? ¿Y con tu mejor amigo? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.375,
+    "ding"
+   ],
+   [
+    0.529,
+    "ding"
+   ],
+   [
+    0.592,
+    "impacto"
+   ],
+   [
+    0.838,
+    "pop"
+   ]
+  ]
+ }
+]
