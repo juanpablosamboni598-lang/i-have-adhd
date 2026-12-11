@@ -72,7 +72,7 @@ esc('narr', [
 
 # 4 DÍA 3: el dato de Atlanta y la rutina
 esc('narr', [
-  ('biblio;N=pensando@0.5;pm;nota:Atlanta · enero de 2014 · tormenta de nieve', 'Y esto es real: en enero de dos mil catorce, una tormenta de nieve paralizó la ciudad de Atlanta, en Estados Unidos.'),
+  ('biblio;N=pensando@0.5;pm;nota:Atlanta · enero de 2014', 'Y esto es real: en enero de dos mil catorce, una tormenta de nieve paralizó la ciudad de Atlanta, en Estados Unidos.'),
   ('biblio;N=sorprendido@0.5;ojos;kw:MILES DE ALUMNOS', 'Las calles quedaron bloqueadas y miles de estudiantes tuvieron que pasar la noche dentro de sus colegios.'),
   ('salon;N=decidido@0.5;pm;et:N=78%#v', 'Así que te organizaste como un profesional. De día leías en la biblioteca. De noche hacías tareas que nadie te había pedido.'),
   ('salon;N=riendo@0.5;pp', '@N Manolo, ¿sabías que el que limpia su propio salón nunca se aburre?'),
