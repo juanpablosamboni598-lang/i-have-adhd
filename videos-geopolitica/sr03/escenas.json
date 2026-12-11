@@ -1,0 +1,621 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día siete. Llevas una semana entera viviendo dentro de tu colegio. Duermes en una carpa hecha con mapas de geografía, comes galletas de la cafetería y tu mejor amigo es el maniquí del salón de arte. Tu energía está al once por ciento. Y bajando. Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el celador nocturno. El hombre que lleva siete días buscando al fantasma del colegio. ¿Tú eres el fantasma? ¿Y por qué el maniquí tiene puesto mi gorro? Se llama Manolo. Y tenía frío. Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "biblio;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=11%#r;sh",
+    "f": "Día siete. Llevas una semana entera viviendo dentro de tu colegio. Duermes en una carpa hecha con mapas de geografía, comes galletas de la cafetería y tu mejor amigo es el maniquí del salón de arte."
+   },
+   {
+    "v": "biblio;nite;N=asustado@0.5;pp;et:N=11%#r",
+    "f": "Tu energía está al once por ciento. Y bajando."
+   },
+   {
+    "v": "biblio;nite;G=enojado@0.5;low;et:G=SOSPECHA 100%#r;kw:¡TE TENGO!",
+    "f": "Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el celador nocturno. El hombre que lleva siete días buscando al fantasma del colegio."
+   },
+   {
+    "v": "biblio;nite;G=sorprendido@0.5;pp",
+    "f": "¿Tú eres el fantasma? ¿Y por qué el maniquí tiene puesto mi gorro?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "biblio;nite;N=picaro@0.5;pp",
+    "f": "Se llama Manolo. Y tenía frío.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "biblio;nite;N=asustado@0.5;sil;fx:rebobinar",
+    "f": "Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.37,
+    "ding"
+   ],
+   [
+    0.447,
+    "impacto"
+   ],
+   [
+    0.874,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Todo empezó un viernes. Te dejaron castigado en la biblioteca por dormirte en clase de matemáticas. Y como castigo, era perfecto: silencio, sillones blandos y nadie vigilando. Así que hiciste lo obvio. Te volviste a dormir. Cuando abriste los ojos, era de noche. Afuera caía la tormenta más fuerte que habías visto en tu vida. Corriste a la entrada. Rejas cerradas con candado. Calles inundadas. Y tu celular, sin señal. En la radio del portero dijeron que el colegio cerraba una semana por la emergencia. Una semana entera. Bueno… por fin no tengo examen el lunes.",
+  "amb": "tormenta",
+  "planos": [
+   {
+    "v": "pasillo;N=normal@0.5;gente;gp;et:N=100%#v",
+    "f": "Todo empezó un viernes. Te dejaron castigado en la biblioteca por dormirte en clase de matemáticas."
+   },
+   {
+    "v": "biblio;N=sonrisa@0.5;pm",
+    "f": "Y como castigo, era perfecto: silencio, sillones blandos y nadie vigilando. Así que hiciste lo obvio. Te volviste a dormir."
+   },
+   {
+    "v": "biblio;nite;N=sorprendido@0.5;pp;kw:¿Y TODOS?",
+    "f": "Cuando abriste los ojos, era de noche. Afuera caía la tormenta más fuerte que habías visto en tu vida."
+   },
+   {
+    "v": "entrada;nite;N=preocupado@0.5;gp;obj:puerta;fx:rayo",
+    "f": "Corriste a la entrada. Rejas cerradas con candado. Calles inundadas. Y tu celular, sin señal."
+   },
+   {
+    "v": "entrada;nite;N=pensando@0.5;pp;th:¿y si me quedo?",
+    "f": "En la radio del portero dijeron que el colegio cerraba una semana por la emergencia. Una semana entera."
+   },
+   {
+    "v": "entrada;nite;N=picaro@0.5;pp",
+    "f": "Bueno… por fin no tengo examen el lunes.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 7"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.385,
+    "impacto"
+   ],
+   [
+    0.593,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "La primera noche fue la mejor de tu vida. Corriste por los pasillos en medias. Gritaste en el gimnasio solo para oír el eco. Encestaste cuarenta veces seguidas. Bueno, cuatro. Pero nadie estaba mirando, así que fueron cuarenta. En el salón de arte te topaste con el maniquí que usan para dibujar. Beige, elegante y con una peluca plateada horrible. Tienes cara de Manolo. Desde hoy te llamas Manolo. Manolo no dijo nada. Pero tú sentiste que ya se conocían de antes. Para comer tenías la cafetería: galletas, jugos de caja y una máquina de dulces que, con un buen golpe, soltaba premios.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "pasillo;nite;N=riendo@0.5;gp;fx:confeti",
+    "f": "La primera noche fue la mejor de tu vida. Corriste por los pasillos en medias. Gritaste en el gimnasio solo para oír el eco."
+   },
+   {
+    "v": "gimnasio;nite;N=sonrisa@0.5;pm;et:N=97%#v",
+    "f": "Encestaste cuarenta veces seguidas. Bueno, cuatro. Pero nadie estaba mirando, así que fueron cuarenta."
+   },
+   {
+    "v": "salon;nite;N=sorprendido@0.4;MQ=normal@0.7;pm",
+    "f": "En el salón de arte te topaste con el maniquí que usan para dibujar. Beige, elegante y con una peluca plateada horrible."
+   },
+   {
+    "v": "salon;nite;N=riendo@0.5;pp",
+    "f": "Tienes cara de Manolo. Desde hoy te llamas Manolo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "salon;nite;MQ=normal@0.5;pp;th:…",
+    "f": "Manolo no dijo nada. Pero tú sentiste que ya se conocían de antes."
+   },
+   {
+    "v": "comedor;nite;N=decidido@0.5;pm;obj:maquina",
+    "f": "Para comer tenías la cafetería: galletas, jugos de caja y una máquina de dulces que, con un buen golpe, soltaba premios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 7"
+   ],
+   "seed": 4,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.253,
+    "ding"
+   ],
+   [
+    0.816,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Pero había un problema. Don Ramiro, el celador nocturno. Treinta años cuidando el colegio. Y la tormenta también lo dejó encerrado. Qué raro. Alguien se está comiendo las galletas de la cafetería. Y encima de su cabeza viste un número. Su sospecha. Diez por ciento. Esa noche dormiste en el cuarto de limpieza, entre trapeadores y cubetas, escuchando sus pasos ir y venir. Manolo, si me encuentra, dile que yo no me comí las galletas. Bueno, solo las de chocolate.",
+  "amb": "tormenta",
+  "planos": [
+   {
+    "v": "pasillo;nite;G=enojado@0.5;low;et:G=SOSPECHA 10%#r;sh",
+    "f": "Pero había un problema. Don Ramiro, el celador nocturno. Treinta años cuidando el colegio. Y la tormenta también lo dejó encerrado."
+   },
+   {
+    "v": "pasillo;nite;G=pensando@0.5;pp;et:G=SOSPECHA 10%#r",
+    "f": "Qué raro. Alguien se está comiendo las galletas de la cafetería.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.5;pp;et:N=90%#v",
+    "f": "Y encima de su cabeza viste un número. Su sospecha. Diez por ciento."
+   },
+   {
+    "v": "conserje;nite;N=preocupado@0.5;pm",
+    "f": "Esa noche dormiste en el cuarto de limpieza, entre trapeadores y cubetas, escuchando sus pasos ir y venir."
+   },
+   {
+    "v": "conserje;nite;N=triste@0.5;pp",
+    "f": "Manolo, si me encuentra, dile que yo no me comí las galletas. Bueno, solo las de chocolate.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "2",
+    "DE 7"
+   ],
+   "seed": 5,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.283,
+    "ding"
+   ],
+   [
+    0.42,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Y esto es real: en enero de dos mil catorce, una tormenta de nieve paralizó la ciudad de Atlanta, en Estados Unidos. Las calles quedaron bloqueadas y miles de estudiantes tuvieron que pasar la noche dentro de sus colegios. Así que te organizaste como un profesional. De día leías en la biblioteca. De noche hacías tareas que nadie te había pedido. Manolo, ¿sabías que el que limpia su propio salón nunca se aburre? Y no lo decías por decir: en Japón, los estudiantes limpian su propio salón todos los días. Allá se llama o-soji. Así que dejaste el salón de arte brillante. Manolo nunca había estado tan limpio.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "biblio;N=pensando@0.5;pm;nota:Atlanta · enero de 2014 · tormenta de nieve",
+    "f": "Y esto es real: en enero de dos mil catorce, una tormenta de nieve paralizó la ciudad de Atlanta, en Estados Unidos."
+   },
+   {
+    "v": "biblio;N=sorprendido@0.5;ojos;kw:MILES DE ALUMNOS",
+    "f": "Las calles quedaron bloqueadas y miles de estudiantes tuvieron que pasar la noche dentro de sus colegios."
+   },
+   {
+    "v": "salon;N=decidido@0.5;pm;et:N=78%#v",
+    "f": "Así que te organizaste como un profesional. De día leías en la biblioteca. De noche hacías tareas que nadie te había pedido."
+   },
+   {
+    "v": "salon;N=riendo@0.5;pp",
+    "f": "Manolo, ¿sabías que el que limpia su propio salón nunca se aburre?",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "salon;N=pensando@0.5;pm;kw:O-SOJI",
+    "f": "Y no lo decías por decir: en Japón, los estudiantes limpian su propio salón todos los días. Allá se llama o-soji."
+   },
+   {
+    "v": "salon;N=sonrisa@0.5;pp;fx:brillo",
+    "f": "Así que dejaste el salón de arte brillante. Manolo nunca había estado tan limpio."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "3",
+    "DE 7"
+   ],
+   "seed": 6,
+   "mus": "magia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.214,
+    "impacto"
+   ],
+   [
+    0.381,
+    "ding"
+   ],
+   [
+    0.686,
+    "impacto"
+   ],
+   [
+    0.89,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día cuatro, un rayo cortó la luz de todo el colegio. Los pasillos quedaron completamente negros. La nevera de la cafetería se apagó. Los yogures se dañaron. Todos. Lloraste como si se hubiera muerto alguien. Esa noche te quedaste hablando con Manolo hasta las cuatro de la mañana. Le contaste de tu familia, de tus amigos, de tu perro. Y juras que Manolo te contestó algo: no estás solo. ¡Claro que estoy solo, Manolo! ¡Tú no cuentas! ¡Ni siquiera tienes orejas de verdad!",
+  "amb": "tormenta",
+  "planos": [
+   {
+    "v": "pasillo;nite;N=asustado@0.5;gp;fx:rayo;sh",
+    "f": "El día cuatro, un rayo cortó la luz de todo el colegio. Los pasillos quedaron completamente negros."
+   },
+   {
+    "v": "comedor;nite;N=llorando@0.5;pp;et:N=50%#d",
+    "f": "La nevera de la cafetería se apagó. Los yogures se dañaron. Todos. Lloraste como si se hubiera muerto alguien."
+   },
+   {
+    "v": "salon;nite;N=sonrisa@0.4;MQ=normal@0.7;pm;et:N=44%#d",
+    "f": "Esa noche te quedaste hablando con Manolo hasta las cuatro de la mañana. Le contaste de tu familia, de tus amigos, de tu perro."
+   },
+   {
+    "v": "salon;nite;MQ=normal@0.5;ojos;th:no estás solo",
+    "f": "Y juras que Manolo te contestó algo: no estás solo."
+   },
+   {
+    "v": "salon;nite;N=enojado@0.5;pp",
+    "f": "¡Claro que estoy solo, Manolo! ¡Tú no cuentas! ¡Ni siquiera tienes orejas de verdad!",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "4",
+    "DE 7"
+   ],
+   "seed": 7,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.222,
+    "ding"
+   ],
+   [
+    0.449,
+    "ding"
+   ],
+   [
+    0.714,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Para el día cinco, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Había puesto trampas de harina en los pasillos. Y tú, aburrido, estabas haciendo carreras en las sillas con ruedas de la sala de profesores. Una luz te iluminó de golpe. ¡Fuera de aquí, fantasma! ¡Yo no te tengo miedo! ¡Bueno, un poquito! Corriste. Tres pisos, el laboratorio de química, la sala de música. Dejaste huellas de harina por todas partes. Terminaste en la azotea, mojado, mirando las luces de la ciudad. En algún lugar de ahí estaba tu casa. Y ahí, solo, con frío, te diste cuenta de cuánto extrañabas a tu familia.",
+  "amb": "viento",
+  "planos": [
+   {
+    "v": "pasillo;nite;G=decidido@0.5;low;et:G=SOSPECHA 85%#r",
+    "f": "Para el día cinco, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Había puesto trampas de harina en los pasillos."
+   },
+   {
+    "v": "gimnasio;nite;N=riendo@0.5;pm;et:N=35%#d",
+    "f": "Y tú, aburrido, estabas haciendo carreras en las sillas con ruedas de la sala de profesores."
+   },
+   {
+    "v": "gimnasio;nite;G=enojado@0.5;N=asustado@0.3;gp;kw:¡ALTO!;sh",
+    "f": "Una luz te iluminó de golpe."
+   },
+   {
+    "v": "gimnasio;nite;G=asustado@0.5;pp",
+    "f": "¡Fuera de aquí, fantasma! ¡Yo no te tengo miedo! ¡Bueno, un poquito!",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=asustado@0.5;gp;tr:latigo",
+    "f": "Corriste. Tres pisos, el laboratorio de química, la sala de música. Dejaste huellas de harina por todas partes."
+   },
+   {
+    "v": "azotea;nite;N=preocupado@0.5;sil",
+    "f": "Terminaste en la azotea, mojado, mirando las luces de la ciudad. En algún lugar de ahí estaba tu casa."
+   },
+   {
+    "v": "azotea;nite;N=triste@0.5;pp;et:N=20%#r",
+    "f": "Y ahí, solo, con frío, te diste cuenta de cuánto extrañabas a tu familia."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "5",
+    "DE 7"
+   ],
+   "seed": 8,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.24,
+    "ding"
+   ],
+   [
+    0.377,
+    "impacto"
+   ],
+   [
+    0.697,
+    "whoosh_largo"
+   ],
+   [
+    0.892,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día seis paró de llover. Por la reja viste pasar familias con botas de lluvia, ayudándose a limpiar las calles. Y tú, del otro lado de la reja, con el mismo uniforme de hace una semana. Viste a una señora con un paraguas amarillo y pensaste en tu mamá. Se te apretó el pecho. Esa noche le dijiste a Manolo que ya era hora. Que al día siguiente te ibas a entregar. Pero antes, Manolo, una última noche de campamento en la biblioteca.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "entrada;N=triste@0.5;gp;fx:brillo",
+    "f": "El día seis paró de llover. Por la reja viste pasar familias con botas de lluvia, ayudándose a limpiar las calles."
+   },
+   {
+    "v": "entrada;N=llorando@0.5;pp;et:N=12%#r",
+    "f": "Y tú, del otro lado de la reja, con el mismo uniforme de hace una semana."
+   },
+   {
+    "v": "entrada;N=pensando@0.5;pp;th:¿y mi mamá?",
+    "f": "Viste a una señora con un paraguas amarillo y pensaste en tu mamá. Se te apretó el pecho."
+   },
+   {
+    "v": "biblio;nite;N=decidido@0.4;MQ=normal@0.72;pm;et:N=11%#r",
+    "f": "Esa noche le dijiste a Manolo que ya era hora. Que al día siguiente te ibas a entregar."
+   },
+   {
+    "v": "biblio;nite;N=riendo@0.5;pp",
+    "f": "Pero antes, Manolo, una última noche de campamento en la biblioteca.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "6",
+    "DE 7"
+   ],
+   "seed": 9,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.27,
+    "ding"
+   ],
+   [
+    0.675,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Y así llegamos al principio. La carpa de mapas. Las galletas. Y la linterna de Don Ramiro en tu cara. ¿Entonces no eres un fantasma? Muchacho, llevo una semana sin dormir por tu culpa. Te quedaste helado. Don Ramiro no te estaba cazando. Te tenía miedo. Cada noche escuchaba risas en el salón de arte. Pensé que era el maniquí. Por eso le dejaba galletas en la puerta. Las galletas que encontrabas cada mañana. No eran de la cafetería. Eran ofrendas para Manolo. Esa mañana, cuando abrieron el colegio, saliste por la puerta principal con Don Ramiro a tu lado. Y tu energía empezó a cargar.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "biblio;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=11%#r",
+    "f": "Y así llegamos al principio. La carpa de mapas. Las galletas. Y la linterna de Don Ramiro en tu cara."
+   },
+   {
+    "v": "biblio;nite;G=asustado@0.5;pp;et:G=MIEDO 100%#d",
+    "f": "¿Entonces no eres un fantasma? Muchacho, llevo una semana sin dormir por tu culpa.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "biblio;nite;N=sorprendido@0.5;ojos;kw:¿MIEDO?",
+    "f": "Te quedaste helado. Don Ramiro no te estaba cazando. Te tenía miedo."
+   },
+   {
+    "v": "biblio;nite;G=triste@0.5;pp",
+    "f": "Cada noche escuchaba risas en el salón de arte. Pensé que era el maniquí. Por eso le dejaba galletas en la puerta.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "biblio;nite;N=riendo@0.5;pp;kw:¡LAS GALLETAS!",
+    "f": "Las galletas que encontrabas cada mañana. No eran de la cafetería. Eran ofrendas para Manolo."
+   },
+   {
+    "v": "entrada;N=sonrisa@0.4;G=sonrisa@0.62;gente;gp;fx:brillo;et:N=60%+#d",
+    "f": "Esa mañana, cuando abrieron el colegio, saliste por la puerta principal con Don Ramiro a tu lado. Y tu energía empezó a cargar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "7",
+    "DE 7"
+   ],
+   "seed": 10,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.209,
+    "ding"
+   ],
+   [
+    0.331,
+    "impacto"
+   ],
+   [
+    0.652,
+    "impacto"
+   ],
+   [
+    0.803,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ah, y Don Ramiro todavía le deja galletas a Manolo cada viernes. Por si acaso. Ahora dime tú: ¿dónde dormirías primero en tu colegio? ¿Y cuántos días aguantarías sin que te descubran? Déjalo en los comentarios. Manolo los va a leer todos.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "calle;N=riendo@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Ah, y Don Ramiro todavía le deja galletas a Manolo cada viernes. Por si acaso."
+   },
+   {
+    "v": "calle;N=pensando@0.5;pp;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿dónde dormirías primero en tu colegio? ¿Y cuántos días aguantarías sin que te descubran?"
+   },
+   {
+    "v": "calle;N=picaro@0.5;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 11,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.377,
+    "pop"
+   ],
+   [
+    0.772,
+    "impacto"
+   ]
+  ]
+ }
+]
