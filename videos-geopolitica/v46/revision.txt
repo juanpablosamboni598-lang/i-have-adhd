@@ -1,0 +1,5 @@
+v46/quieren_v46.mp4: 324.8 s analizados
+movimiento en la franja central: mediana 10.19, mínimo por segundo 3.36 (umbral 0.6)
+detalle del fondo: mediana 6.07 (umbral 2.2)
+tramos con personajes quietos: 0 
+tramos con fondo vacío: 6 [0:47.0–0:49.0] [0:52.0–0:53.0] [3:40.0–3:42.0] [3:45.0–3:47.0] [3:49.0–3:52.0] [3:53.0–3:56.0]
