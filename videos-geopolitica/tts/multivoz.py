@@ -149,6 +149,7 @@ if modo == 'narr':
             else:
                 partes = [(txt, sc.get('voz', 'narr'))]
             for frase, tono in partes:
+                if os.environ.get('VOZUNICA') == '1': tono = 'narr'   # v47: una sola muestra (la prueba que aprobó el dueño)
                 REF, REFTXT = VOCES[f"{VOZPRE}_{tono}"]
                 # XVEC=1 (por defecto desde 5 dic 2026): solo la huella de la voz. El modo con texto de referencia (XVEC=0) salía en jerga
                 # sin sentido con qwen-tts 0.1.1 + transformers 4.57.3 en un entorno nuevo.
