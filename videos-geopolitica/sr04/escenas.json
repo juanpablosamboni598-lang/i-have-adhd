@@ -1,0 +1,625 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día treinta. Llevas un mes entero viviendo dentro de un museo. Duermes detrás de un dinosaurio, comes en la cafetería y tu mejor amigo es un maniquí vestido de caballero. Tu energía está al nueve por ciento. Y bajando. Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el vigilante nocturno. El hombre que lleva un mes buscándote. ¿Tú vives aquí? ¿Y por qué la armadura tiene puesta una gorra? Se llama Manolo. Y escúcheme bien, que no tenemos tiempo: esta noche vienen a robar el museo. Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "museo2;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=9%#r;sh",
+    "f": "Día treinta. Llevas un mes entero viviendo dentro de un museo. Duermes detrás de un dinosaurio, comes en la cafetería y tu mejor amigo es un maniquí vestido de caballero."
+   },
+   {
+    "v": "museo2;nite;N=asustado@0.5;pp;et:N=9%#r",
+    "f": "Tu energía está al nueve por ciento. Y bajando."
+   },
+   {
+    "v": "museo2;nite;G=enojado@0.5;low;et:G=SOSPECHA 100%#r;kw:¡TE TENGO!",
+    "f": "Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el vigilante nocturno. El hombre que lleva un mes buscándote."
+   },
+   {
+    "v": "museo2;nite;G=sorprendido@0.5;pp",
+    "f": "¿Tú vives aquí? ¿Y por qué la armadura tiene puesta una gorra?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "museo2;nite;N=picaro@0.5;pp",
+    "f": "Se llama Manolo. Y escúcheme bien, que no tenemos tiempo: esta noche vienen a robar el museo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "museo2;nite;N=asustado@0.5;sil;fx:rebobinar",
+    "f": "Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.311,
+    "ding"
+   ],
+   [
+    0.389,
+    "impacto"
+   ],
+   [
+    0.874,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Todo empezó en una excursión. Tu curso fue al museo de historia y tú te separaste del grupo para ver los dinosaurios. Te metiste debajo de la cola de un tiranosaurio para tomarte una foto. Y ahí, en la sombra, te quedaste dormido. Cuando abriste los ojos, el museo estaba oscuro. Solo se oía el zumbido de las alarmas. Corriste a la entrada. Puertas de vidrio con candado. Tu celular, muerto. Y tu curso, de vuelta en el colegio. Podías golpear el vidrio y pedir ayuda. Pero entonces se te ocurrió una idea terrible. Un museo entero… y nadie que me diga no toques.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "entrada;N=sonrisa@0.5;gente;gp;et:N=100%#v",
+    "f": "Todo empezó en una excursión. Tu curso fue al museo de historia y tú te separaste del grupo para ver los dinosaurios."
+   },
+   {
+    "v": "museo2;N=sorprendido@0.5;pm",
+    "f": "Te metiste debajo de la cola de un tiranosaurio para tomarte una foto. Y ahí, en la sombra, te quedaste dormido."
+   },
+   {
+    "v": "museo2;nite;N=sorprendido@0.5;pp;kw:¿Y EL BUS?",
+    "f": "Cuando abriste los ojos, el museo estaba oscuro. Solo se oía el zumbido de las alarmas."
+   },
+   {
+    "v": "entrada;nite;N=preocupado@0.5;gp;obj:puerta",
+    "f": "Corriste a la entrada. Puertas de vidrio con candado. Tu celular, muerto. Y tu curso, de vuelta en el colegio."
+   },
+   {
+    "v": "entrada;nite;N=pensando@0.5;pp;th:¿y si me quedo?",
+    "f": "Podías golpear el vidrio y pedir ayuda. Pero entonces se te ocurrió una idea terrible."
+   },
+   {
+    "v": "entrada;nite;N=picaro@0.5;pp",
+    "f": "Un museo entero… y nadie que me diga no toques.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.423,
+    "impacto"
+   ],
+   [
+    0.587,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "La primera noche fue la mejor de tu vida. Le diste la mano a un astronauta de cera. Te sentaste en un trono de verdad. Hasta te pusiste una corona del siglo quince. Te quedaba grande, pero nadie estaba mirando. En la sala de historia te topaste con un maniquí vestido de caballero. Beige, elegante y con una peluca plateada horrible. Tienes cara de Manolo. Desde hoy te llamas Manolo. Manolo no dijo nada. Pero tú sentiste que ya se conocían de antes. Para comer tenías la cafetería del museo: sándwiches, jugos y una máquina de dulces que, con un buen golpe, soltaba premios.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "museo2;nite;N=riendo@0.5;gp;fx:confeti",
+    "f": "La primera noche fue la mejor de tu vida. Le diste la mano a un astronauta de cera. Te sentaste en un trono de verdad."
+   },
+   {
+    "v": "museo2;nite;N=sonrisa@0.5;pm;et:N=96%#v",
+    "f": "Hasta te pusiste una corona del siglo quince. Te quedaba grande, pero nadie estaba mirando."
+   },
+   {
+    "v": "museo2;nite;N=sorprendido@0.4;MQ=normal@0.7;pm",
+    "f": "En la sala de historia te topaste con un maniquí vestido de caballero. Beige, elegante y con una peluca plateada horrible."
+   },
+   {
+    "v": "museo2;nite;N=riendo@0.5;pp",
+    "f": "Tienes cara de Manolo. Desde hoy te llamas Manolo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "museo2;nite;MQ=normal@0.5;pp;th:…",
+    "f": "Manolo no dijo nada. Pero tú sentiste que ya se conocían de antes."
+   },
+   {
+    "v": "comedor;nite;N=decidido@0.5;pm;obj:maquina",
+    "f": "Para comer tenías la cafetería del museo: sándwiches, jugos y una máquina de dulces que, con un buen golpe, soltaba premios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.26,
+    "ding"
+   ],
+   [
+    0.818,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Pero había un problema. Don Ramiro, el vigilante nocturno. Treinta años de servicio. Nunca, jamás, se le había perdido ni una moneda antigua. Qué raro. Ayer el caballero estaba mirando a la izquierda. Hoy mira a la derecha. Y encima de su cabeza viste un número que subía. Su sospecha. Diez por ciento. Así que aprendiste el truco más difícil de todos: de día, entre los turistas, te quedabas quieto como una estatua. Esa noche dormiste en el cuarto de limpieza, abrazado a una brocha de quitar el polvo. Manolo, si me atrapan, diles que no rompí nada. Bueno, solo el florero falso.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "museo2;nite;G=enojado@0.5;low;et:G=SOSPECHA 10%#r;sh",
+    "f": "Pero había un problema. Don Ramiro, el vigilante nocturno. Treinta años de servicio. Nunca, jamás, se le había perdido ni una moneda antigua."
+   },
+   {
+    "v": "museo2;nite;G=pensando@0.5;pp;et:G=SOSPECHA 10%#r",
+    "f": "Qué raro. Ayer el caballero estaba mirando a la izquierda. Hoy mira a la derecha.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "museo2;nite;N=asustado@0.5;pp;et:N=90%#v",
+    "f": "Y encima de su cabeza viste un número que subía. Su sospecha. Diez por ciento."
+   },
+   {
+    "v": "museo2;N=pensando@0.5;gente;pm;th:quieto…",
+    "f": "Así que aprendiste el truco más difícil de todos: de día, entre los turistas, te quedabas quieto como una estatua."
+   },
+   {
+    "v": "conserje;nite;N=preocupado@0.5;pm",
+    "f": "Esa noche dormiste en el cuarto de limpieza, abrazado a una brocha de quitar el polvo."
+   },
+   {
+    "v": "conserje;nite;N=triste@0.5;pp",
+    "f": "Manolo, si me atrapan, diles que no rompí nada. Bueno, solo el florero falso.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "3",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.243,
+    "ding"
+   ],
+   [
+    0.389,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "De noche leías los libros del archivo. Y ahí encontraste algo real: en mil novecientos once, robaron la Mona Lisa del museo del Louvre. Estuvo desaparecida unos dos años. Apareció en Florencia, en Italia, en mil novecientos trece. Hoy el Louvre es el museo más visitado del mundo: cerca de nueve millones de personas al año. Aquí no eran tantos. Pero tú ya te sabías cada sala de memoria. Cada cámara. Cada puerta. Manolo, creo que ya me sé este museo mejor que el guía. Hasta empezaste a corregirlo en voz baja cuando se equivocaba de fecha.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "biblio;N=pensando@0.5;pm;nota:Mona Lisa · 1911",
+    "f": "De noche leías los libros del archivo. Y ahí encontraste algo real: en mil novecientos once, robaron la Mona Lisa del museo del Louvre."
+   },
+   {
+    "v": "biblio;N=sorprendido@0.5;ojos;kw:2 AÑOS",
+    "f": "Estuvo desaparecida unos dos años. Apareció en Florencia, en Italia, en mil novecientos trece."
+   },
+   {
+    "v": "museo2;N=sorprendido@0.5;gente;pm;kw:9 MILLONES",
+    "f": "Hoy el Louvre es el museo más visitado del mundo: cerca de nueve millones de personas al año."
+   },
+   {
+    "v": "museo2;N=decidido@0.5;gente;pm;et:N=80%#v",
+    "f": "Aquí no eran tantos. Pero tú ya te sabías cada sala de memoria. Cada cámara. Cada puerta."
+   },
+   {
+    "v": "museo2;N=riendo@0.5;pp",
+    "f": "Manolo, creo que ya me sé este museo mejor que el guía.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "museo2;N=sonrisa@0.5;pm;fx:brillo",
+    "f": "Hasta empezaste a corregirlo en voz baja cuando se equivocaba de fecha."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "8",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "magia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.257,
+    "impacto"
+   ],
+   [
+    0.402,
+    "impacto"
+   ],
+   [
+    0.597,
+    "ding"
+   ],
+   [
+    0.896,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día quince, una tormenta cortó la luz de todo el museo. Las momias, los dinosaurios y las armaduras quedaron en la oscuridad total. La nevera de la cafetería se apagó. Los yogures se dañaron. Todos. Lloraste como si se hubiera muerto alguien. Esa noche te quedaste hablando con Manolo hasta las cuatro de la mañana. Le contaste de tu familia, de tus amigos, de tu perro. Y juras que Manolo te dijo algo raro: mira la puerta tres. ¡Qué puerta tres, Manolo! ¡Tú ni siquiera tienes ojos de verdad!",
+  "amb": "tormenta",
+  "planos": [
+   {
+    "v": "museo2;nite;N=asustado@0.5;gp;fx:rayo;sh",
+    "f": "El día quince, una tormenta cortó la luz de todo el museo. Las momias, los dinosaurios y las armaduras quedaron en la oscuridad total."
+   },
+   {
+    "v": "comedor;nite;N=llorando@0.5;pp;et:N=50%#d",
+    "f": "La nevera de la cafetería se apagó. Los yogures se dañaron. Todos. Lloraste como si se hubiera muerto alguien."
+   },
+   {
+    "v": "museo2;nite;N=sonrisa@0.4;MQ=normal@0.7;pm;et:N=44%#d",
+    "f": "Esa noche te quedaste hablando con Manolo hasta las cuatro de la mañana. Le contaste de tu familia, de tus amigos, de tu perro."
+   },
+   {
+    "v": "museo2;nite;MQ=normal@0.5;ojos;th:mira la puerta 3",
+    "f": "Y juras que Manolo te dijo algo raro: mira la puerta tres."
+   },
+   {
+    "v": "museo2;nite;N=enojado@0.5;pp",
+    "f": "¡Qué puerta tres, Manolo! ¡Tú ni siquiera tienes ojos de verdad!",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "15",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.287,
+    "ding"
+   ],
+   [
+    0.498,
+    "ding"
+   ],
+   [
+    0.744,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Para el día veintidós, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Había puesto cámaras nuevas en cada sala. Pero tú viste otra cosa. Alguien había dejado abierta la puerta de servicio número tres. Y un plano del museo, con la sala de joyas marcada en rojo. Y justo ahí, una luz te iluminó de golpe. ¡Alto ahí, ladrón de sándwiches! Corriste. La sala egipcia, la de los volcanes, las escaleras de mármol. Casi tumbas a un mamut. Terminaste en la azotea, mirando las luces de la ciudad. Tenías una pista que nadie te iba a creer. Y ahí, solo, con frío, te diste cuenta de cuánto extrañabas a tu familia.",
+  "amb": "viento",
+  "planos": [
+   {
+    "v": "museo2;nite;G=decidido@0.5;low;et:G=SOSPECHA 85%#r",
+    "f": "Para el día veintidós, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Había puesto cámaras nuevas en cada sala."
+   },
+   {
+    "v": "museo2;nite;N=pensando@0.5;pm;et:N=33%#d;obj:plano",
+    "f": "Pero tú viste otra cosa. Alguien había dejado abierta la puerta de servicio número tres. Y un plano del museo, con la sala de joyas marcada en rojo."
+   },
+   {
+    "v": "museo2;nite;G=enojado@0.5;N=asustado@0.3;gp;kw:¡ALTO!;sh",
+    "f": "Y justo ahí, una luz te iluminó de golpe."
+   },
+   {
+    "v": "museo2;nite;G=enojado@0.5;pp",
+    "f": "¡Alto ahí, ladrón de sándwiches!",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=asustado@0.5;gp;tr:latigo",
+    "f": "Corriste. La sala egipcia, la de los volcanes, las escaleras de mármol. Casi tumbas a un mamut."
+   },
+   {
+    "v": "azotea;nite;N=preocupado@0.5;sil",
+    "f": "Terminaste en la azotea, mirando las luces de la ciudad. Tenías una pista que nadie te iba a creer."
+   },
+   {
+    "v": "azotea;nite;N=triste@0.5;pp;et:N=20%#r",
+    "f": "Y ahí, solo, con frío, te diste cuenta de cuánto extrañabas a tu familia."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "22",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.22,
+    "ding"
+   ],
+   [
+    0.453,
+    "impacto"
+   ],
+   [
+    0.713,
+    "whoosh_largo"
+   ],
+   [
+    0.898,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día veintiocho era domingo. El museo se llenó de familias: niños con globos, abuelos con cámaras, papás cargando hijos dormidos. Y tú, quieto como una estatua, con la misma ropa de hace un mes. Una señora le tomó una foto a su hijo justo a tu lado. Pensaste en tu mamá. Se te apretó el pecho. Esa noche le dijiste a Manolo que ya era hora de entregarte. Pero antes, ibas a vigilar la puerta tres. Manolo, prepárate. Esta noche somos los guardias.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "entrada;N=triste@0.5;gente;gp;fx:brillo",
+    "f": "El día veintiocho era domingo. El museo se llenó de familias: niños con globos, abuelos con cámaras, papás cargando hijos dormidos."
+   },
+   {
+    "v": "museo2;N=llorando@0.5;pp;et:N=12%#r",
+    "f": "Y tú, quieto como una estatua, con la misma ropa de hace un mes."
+   },
+   {
+    "v": "museo2;N=pensando@0.5;pp;th:¿y mi mamá?",
+    "f": "Una señora le tomó una foto a su hijo justo a tu lado. Pensaste en tu mamá. Se te apretó el pecho."
+   },
+   {
+    "v": "museo2;nite;N=decidido@0.4;MQ=normal@0.72;pm;et:N=9%#r",
+    "f": "Esa noche le dijiste a Manolo que ya era hora de entregarte. Pero antes, ibas a vigilar la puerta tres."
+   },
+   {
+    "v": "museo2;nite;N=riendo@0.5;pp",
+    "f": "Manolo, prepárate. Esta noche somos los guardias.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "28",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.27,
+    "ding"
+   ],
+   [
+    0.699,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Y así llegamos al principio. El dinosaurio. La armadura con gorra. Y la linterna de Don Ramiro en tu cara. ¿Ladrones? ¿Esta noche? Muchacho, si esto es una broma… En ese momento, la puerta de servicio número tres se abrió. Y entraron dos sombras con bolsas vacías. Tú te sabías cada interruptor de memoria. Prendiste todas las luces de golpe. Y Manolo, con su armadura, les bloqueó el pasillo. Treinta años de servicio… y me salvó un muchacho que vive detrás de un dinosaurio. Esa mañana saliste por la puerta principal, con Don Ramiro a tu lado y la policía aplaudiendo. Y tu energía empezó a cargar.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "museo2;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=9%#r",
+    "f": "Y así llegamos al principio. El dinosaurio. La armadura con gorra. Y la linterna de Don Ramiro en tu cara."
+   },
+   {
+    "v": "museo2;nite;G=pensando@0.5;pp;et:G=SOSPECHA 50%#d",
+    "f": "¿Ladrones? ¿Esta noche? Muchacho, si esto es una broma…",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "museo2;nite;N=sorprendido@0.5;ojos;kw:¡LA PUERTA 3!",
+    "f": "En ese momento, la puerta de servicio número tres se abrió. Y entraron dos sombras con bolsas vacías."
+   },
+   {
+    "v": "museo2;nite;N=decidido@0.5;pp;fx:rayo",
+    "f": "Tú te sabías cada interruptor de memoria. Prendiste todas las luces de golpe. Y Manolo, con su armadura, les bloqueó el pasillo."
+   },
+   {
+    "v": "museo2;nite;G=sorprendido@0.5;pp;et:G=SOSPECHA 0%#v",
+    "f": "Treinta años de servicio… y me salvó un muchacho que vive detrás de un dinosaurio.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "entrada;N=sonrisa@0.4;G=sonrisa@0.62;gente;gp;fx:brillo;et:N=60%+#d",
+    "f": "Esa mañana saliste por la puerta principal, con Don Ramiro a tu lado y la policía aplaudiendo. Y tu energía empezó a cargar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 10,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.207,
+    "ding"
+   ],
+   [
+    0.281,
+    "impacto"
+   ],
+   [
+    0.665,
+    "ding"
+   ],
+   [
+    0.805,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ah, y ahora hay una placa en la sala de historia: caballero Manolo, héroe del museo. Todavía lleva la gorra. Ahora dime tú: ¿en qué sala del museo dormirías primero? ¿Y cuántos días aguantarías sin que te descubran? Déjalo en los comentarios. Manolo los va a leer todos.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "calle;N=riendo@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Ah, y ahora hay una placa en la sala de historia: caballero Manolo, héroe del museo. Todavía lleva la gorra."
+   },
+   {
+    "v": "calle;N=pensando@0.5;pp;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿en qué sala del museo dormirías primero? ¿Y cuántos días aguantarías sin que te descubran?"
+   },
+   {
+    "v": "calle;N=picaro@0.5;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 11,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.437,
+    "pop"
+   ],
+   [
+    0.802,
+    "impacto"
+   ]
+  ]
+ }
+]
