@@ -1,0 +1,530 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Imagina que puedes leer la mente de todos… y la chica que te gusta está pensando en ti ahora mismo. Puedes ver tu nombre en su burbuja. Pero el resto está borroso. Como si alguien lo tapara a propósito. Y el poder se apaga a medianoche. Para siempre. Si no lo lees antes, nunca vas a saber qué pensaba de ti. Mientras tanto, tu mejor amigo solo piensa en pizza. Como siempre.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;S=sonrisa@0.5;pp;th:XENO… ???;kw:¿ME PIENSA?;sh",
+    "f": "Imagina que puedes leer la mente de todos… y la chica que te gusta está pensando en ti ahora mismo."
+   },
+   {
+    "v": "pasillo;X=sorprendido@0.5;pp;th:¿¿yo??",
+    "f": "Puedes ver tu nombre en su burbuja. Pero el resto está borroso. Como si alguien lo tapara a propósito."
+   },
+   {
+    "v": "pasillo;X=asustado@0.5;pp;ui:SE APAGA A MEDIANOCHE",
+    "f": "Y el poder se apaga a medianoche. Para siempre. Si no lo lees antes, nunca vas a saber qué pensaba de ti."
+   },
+   {
+    "v": "pasillo;MT=riendo@0.5;pp;th:pizza",
+    "f": "Mientras tanto, tu mejor amigo solo piensa en pizza. Como siempre."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.562,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Todo empezó esta mañana. Bajaste a desayunar y encima de tu mamá apareció una burbuja. Decía: ¿se lavó los dientes? Y no, no te los habías lavado. ¿Te lavaste los dientes, mi amor? Sí, ma. Dos veces. Mentiroso, pensó ella. Y lo leíste clarito. Ahí entendiste que no estabas soñando. Podías leer mentes. Todas. En el colegio, el profe de matemáticas explicaba ecuaciones con mucha energía. Y en su burbuja: quiero dormir. Quiero dormir. Quiero dormir. Fue la clase más honesta de toda tu vida. ¿De qué se ríe, joven? ¿Quiere pasar al tablero? Pasaste al tablero. Y mientras resolvías la ecuación, el profe pensaba: ojalá se equivoque rápido para irme a almorzar.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "cocina;M=sonrisa@0.5;pp;th:¿se lavó los dientes?",
+    "f": "Todo empezó esta mañana. Bajaste a desayunar y encima de tu mamá apareció una burbuja."
+   },
+   {
+    "v": "cocina;X=sorprendido@0.5;pp;kw:¿QUÉ?",
+    "f": "Decía: ¿se lavó los dientes? Y no, no te los habías lavado."
+   },
+   {
+    "v": "cocina;M=pensando@0.5;pp;th:no, no se los lavó",
+    "f": "¿Te lavaste los dientes, mi amor?",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cocina;X=riendo@0.5;pp",
+    "f": "Sí, ma. Dos veces.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "cocina;M=enojado@0.5;pp;th:mentiroso",
+    "f": "Mentiroso, pensó ella. Y lo leíste clarito. Ahí entendiste que no estabas soñando. Podías leer mentes. Todas."
+   },
+   {
+    "v": "salon;T=normal@0.5;pp;th:quiero dormir;kw:ZZZ",
+    "f": "En el colegio, el profe de matemáticas explicaba ecuaciones con mucha energía. Y en su burbuja: quiero dormir. Quiero dormir. Quiero dormir."
+   },
+   {
+    "v": "salon;X=riendo@0.5;pp",
+    "f": "Fue la clase más honesta de toda tu vida."
+   },
+   {
+    "v": "salon;T=sorprendido@0.5;pp;th:¿quién se rió?",
+    "f": "¿De qué se ríe, joven? ¿Quiere pasar al tablero?",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;X=asustado@0.5;pp",
+    "f": "Pasaste al tablero. Y mientras resolvías la ecuación, el profe pensaba: ojalá se equivoque rápido para irme a almorzar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.143,
+    "impacto"
+   ],
+   [
+    0.488,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Y entonces entró Sofía. Su burbuja decía tu nombre. Con tres puntos suspensivos. Y después, nada. Una mancha borrosa. Xeno qué. ¿Xeno qué? ¿Xeno es lindo? ¿Xeno huele raro? Hola, Xeno. ¿Hiciste la tarea? Sí. No. Digo… ¿cuál tarea? Ella se rió. Y la mancha se puso más borrosa todavía. Como si el poder supiera que eso era lo único que de verdad te importaba. Quedaban doce horas. Y la única mente que no podías leer era la que más querías leer.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;S=sonrisa@0.5;pm;sh",
+    "f": "Y entonces entró Sofía."
+   },
+   {
+    "v": "salon;S=sonrojado@0.5;pp;th:XENO… ???",
+    "f": "Su burbuja decía tu nombre. Con tres puntos suspensivos. Y después, nada. Una mancha borrosa."
+   },
+   {
+    "v": "salon;X=pensando@0.5;pp;th:¿xeno qué?",
+    "f": "Xeno qué. ¿Xeno qué? ¿Xeno es lindo? ¿Xeno huele raro?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "salon;S=sonrisa@0.5;pp",
+    "f": "Hola, Xeno. ¿Hiciste la tarea?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;X=sonrojado@0.5;pp;kw:¿TAREA?",
+    "f": "Sí. No. Digo… ¿cuál tarea?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "salon;S=riendo@0.5;pp;th:XENO… ???",
+    "f": "Ella se rió. Y la mancha se puso más borrosa todavía. Como si el poder supiera que eso era lo único que de verdad te importaba."
+   },
+   {
+    "v": "salon;X=preocupado@0.5;pm;ui:12 HORAS",
+    "f": "Quedaban doce horas. Y la única mente que no podías leer era la que más querías leer."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.425,
+    "impacto"
+   ],
+   [
+    0.813,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el almuerzo le contaste todo a Mateo. Tu secreto más grande. Tu superpoder. Ajá. Increíble. Oye, ¿te vas a comer eso? Su burbuja: pizza. Siempre pizza. Le acababas de decir que lees mentes y él pensaba en pizza con piña. Espera. ¿Cómo sabías lo de la piña? Te lo dije. Leo mentes. Y tú tienes muy poca. Y esto es real: en mil novecientos noventa y ocho, unos psicólogos pidieron a varias personas que mintieran delante de otras. Los mentirosos creyeron que casi la mitad los iba a descubrir. En realidad, los descubrió más o menos uno de cada cuatro. O sea, todos creemos que se nos nota lo que pensamos. Y casi nunca se nota. A lo mejor Sofía tampoco sabía lo que tú pensabas de ella.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;MT=riendo@0.5;gente;pm;th:pizza",
+    "f": "En el almuerzo le contaste todo a Mateo. Tu secreto más grande. Tu superpoder."
+   },
+   {
+    "v": "comedor;MT=pensando@0.5;pp;th:pizza",
+    "f": "Ajá. Increíble. Oye, ¿te vas a comer eso?",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;X=enojado@0.5;pp;kw:PIZZA",
+    "f": "Su burbuja: pizza. Siempre pizza. Le acababas de decir que lees mentes y él pensaba en pizza con piña."
+   },
+   {
+    "v": "comedor;MT=sorprendido@0.5;pp;th:¿sabe lo de la piña?",
+    "f": "Espera. ¿Cómo sabías lo de la piña?",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;X=riendo@0.5;pp",
+    "f": "Te lo dije. Leo mentes. Y tú tienes muy poca.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "comedor;X=pensando@0.5;pm;kw:NADIE TE LEE",
+    "f": "Y esto es real: en mil novecientos noventa y ocho, unos psicólogos pidieron a varias personas que mintieran delante de otras. Los mentirosos creyeron que casi la mitad los iba a descubrir. En realidad, los descubrió más o menos uno de cada cuatro."
+   },
+   {
+    "v": "comedor;X=sorprendido@0.5;pp;th:¿y Sofía?",
+    "f": "O sea, todos creemos que se nos nota lo que pensamos. Y casi nunca se nota. A lo mejor Sofía tampoco sabía lo que tú pensabas de ella."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 4,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.181,
+    "impacto"
+   ],
+   [
+    0.46,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "En el pasillo apareció Bruno. El grandote. El que te esconde la mochila desde primero. ¿Qué me miras, nerd? Pero su burbuja decía otra cosa: que no me vea, que no me vea. Bruno no te miraba a ti. Se escondía de alguien. De Valeria. Que venía por el pasillo pensando: ¿dónde está Bruno? Le traje galletas. Bruno. Está detrás de ti. Le traen galletas. Bruno se puso rojo como un semáforo. Y por primera vez en la historia, no te escondió la mochila. Te debía una. Seis horas para medianoche. Y Sofía seguía siendo una mancha. Una mancha muy bonita, pero una mancha.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;K=enojado@0.5;pp;th:que no me vea",
+    "f": "En el pasillo apareció Bruno. El grandote. El que te esconde la mochila desde primero."
+   },
+   {
+    "v": "pasillo;K=enojado@0.5;pp",
+    "f": "¿Qué me miras, nerd?",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "pasillo;X=sorprendido@0.5;pp;th:que no me vea;kw:¿MIEDO?",
+    "f": "Pero su burbuja decía otra cosa: que no me vea, que no me vea. Bruno no te miraba a ti. Se escondía de alguien."
+   },
+   {
+    "v": "pasillo;C=sonrisa@0.5;pp;th:¿dónde está Bruno?",
+    "f": "De Valeria. Que venía por el pasillo pensando: ¿dónde está Bruno? Le traje galletas."
+   },
+   {
+    "v": "pasillo;X=riendo@0.5;pp",
+    "f": "Bruno. Está detrás de ti. Le traen galletas.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;K=sonrojado@0.5;pp;kw:ROJO",
+    "f": "Bruno se puso rojo como un semáforo. Y por primera vez en la historia, no te escondió la mochila. Te debía una."
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pm;ui:6 HORAS",
+    "f": "Seis horas para medianoche. Y Sofía seguía siendo una mancha. Una mancha muy bonita, pero una mancha."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 5,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.193,
+    "impacto"
+   ],
+   [
+    0.635,
+    "impacto"
+   ],
+   [
+    0.857,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Esa tarde, en la biblioteca, intentaste todo. Mirarla fijo. Mirarla de reojo. Mirarla con los ojos entrecerrados, como un pirata. Nada. La mancha no se movía. Era la única mente del colegio con contraseña. Y esto también es real: en mil novecientos noventa y dos, unos investigadores midieron cuánto aciertan las personas cuando adivinan lo que piensa el otro. Entre desconocidos, alrededor de veinte por ciento. Entre amigos, un poco más de treinta. Sin superpoderes, casi nunca sabemos lo que piensa alguien. Ni siquiera la gente que queremos. Dos horas. Y te diste cuenta de algo terrible: el poder no te iba a decir lo que Sofía pensaba. Ibas a tener que preguntarle.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "biblio;X=pensando@0.5;pm;th:¿cómo la leo?",
+    "f": "Esa tarde, en la biblioteca, intentaste todo. Mirarla fijo. Mirarla de reojo. Mirarla con los ojos entrecerrados, como un pirata."
+   },
+   {
+    "v": "biblio;S=sonrisa@0.5;pp;th:XENO… ???",
+    "f": "Nada. La mancha no se movía. Era la única mente del colegio con contraseña."
+   },
+   {
+    "v": "biblio;X=preocupado@0.5;pm;kw:20 %",
+    "f": "Y esto también es real: en mil novecientos noventa y dos, unos investigadores midieron cuánto aciertan las personas cuando adivinan lo que piensa el otro. Entre desconocidos, alrededor de veinte por ciento. Entre amigos, un poco más de treinta."
+   },
+   {
+    "v": "biblio;X=triste@0.5;pp;th:sin poder: 30 %",
+    "f": "Sin superpoderes, casi nunca sabemos lo que piensa alguien. Ni siquiera la gente que queremos."
+   },
+   {
+    "v": "biblio;X=asustado@0.5;pp;ui:2 HORAS",
+    "f": "Dos horas. Y te diste cuenta de algo terrible: el poder no te iba a decir lo que Sofía pensaba. Ibas a tener que preguntarle."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 6,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.311,
+    "impacto"
+   ],
+   [
+    0.799,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En la feria del colegio, Mateo te encontró temblando al lado del puesto de algodón de azúcar. Hermano. Hasta yo puedo leer tu mente. Y yo solo pienso en pizza. ¿Y si su burbuja dice: Xeno, qué raro es? Hermano, eres raro. Eso ya lo sabe todo el colegio. Y aun así se sienta contigo en clase. ¿Y si dice otra cosa? Nunca lo vas a saber si no le hablas. Ve. Yo me como tu algodón. Treinta minutos para medianoche. Caminaste hacia ella. Las piernas te temblaban como gelatina.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;X=preocupado@0.42;MT=riendo@0.58;pm;th:pizza",
+    "f": "En la feria del colegio, Mateo te encontró temblando al lado del puesto de algodón de azúcar."
+   },
+   {
+    "v": "patio;MT=picaro@0.5;pp;th:pizza… y ve a hablarle",
+    "f": "Hermano. Hasta yo puedo leer tu mente. Y yo solo pienso en pizza.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=asustado@0.5;pp",
+    "f": "¿Y si su burbuja dice: Xeno, qué raro es?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "patio;MT=riendo@0.5;pp;th:pizza",
+    "f": "Hermano, eres raro. Eso ya lo sabe todo el colegio. Y aun así se sienta contigo en clase.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;MT=decidido@0.5;pp;th:ve ya",
+    "f": "¿Y si dice otra cosa? Nunca lo vas a saber si no le hablas. Ve. Yo me como tu algodón.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=decidido@0.5;pp;kw:30 MINUTOS;ui:30 MIN",
+    "f": "Treinta minutos para medianoche. Caminaste hacia ella. Las piernas te temblaban como gelatina."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 7,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.866,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "La encontraste en el pasillo de los casilleros, guardando sus libros morados. Su burbuja seguía igual. Tu nombre y una mancha. Sofía. Te tengo que decir algo. Llevo todo el día queriendo saber qué piensas de mí. ¿Y por qué no me preguntaste? Porque me daba miedo la respuesta. Me gustas. Desde hace mucho. Y la mancha desapareció. Su burbuja decía: Xeno… ojalá me hable primero. Siempre había dicho eso. Todo el día. Yo también te quería decir algo. Pero pensé que se me notaba. Y justo a medianoche, todas las burbujas se apagaron como velas.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "pasillo;S=sonrisa@0.5;pm",
+    "f": "La encontraste en el pasillo de los casilleros, guardando sus libros morados."
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.36;S=sonrisa@0.64;pm;th:XENO… ???;sh",
+    "f": "Su burbuja seguía igual. Tu nombre y una mancha."
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.5;pp;th:¡dile algo!",
+    "f": "Sofía. Te tengo que decir algo. Llevo todo el día queriendo saber qué piensas de mí.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;S=sorprendido@0.5;pp",
+    "f": "¿Y por qué no me preguntaste?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=sonrojado@0.5;pp",
+    "f": "Porque me daba miedo la respuesta. Me gustas. Desde hace mucho.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;S=sonrojado@0.5;pp;th:XENO… ¡POR FIN ME HABLÓ!;fx:brillo;kw:¿ME PIENSA?",
+    "f": "Y la mancha desapareció. Su burbuja decía: Xeno… ojalá me hable primero. Siempre había dicho eso. Todo el día."
+   },
+   {
+    "v": "pasillo;S=riendo@0.5;pp",
+    "f": "Yo también te quería decir algo. Pero pensé que se me notaba.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=asustado@0.5;ojos;ui:00:00",
+    "f": "Y justo a medianoche, todas las burbujas se apagaron como velas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 8,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.135,
+    "impacto"
+   ],
+   [
+    0.573,
+    "impacto"
+   ],
+   [
+    0.905,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "No necesitaste el poder. Solo necesitabas decirlo en voz alta. Ella sonrió, te dio un empujoncito en el hombro y se fue a la feria. Ya no podías leer ninguna mente. Y por primera vez, no te importó. ¿Y? ¿Qué pensaba? Cuéntame. Te guardé la mitad del algodón. Mateo no te guardó nada. Pero por su cara, seguía pensando en pizza. Al día siguiente, alguien te miró desde el fondo del salón y te sonrió raro. Como si supiera exactamente lo que estabas pensando. Pero eso es otra historia. Y tú: ¿qué mente querrías leer primero? ¿Y qué pensamiento tuyo no querrías que nadie leyera nunca? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;S=riendo@0.42;X=sonrojado@0.58;pm",
+    "f": "No necesitaste el poder. Solo necesitabas decirlo en voz alta. Ella sonrió, te dio un empujoncito en el hombro y se fue a la feria."
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pp;th:sin poder",
+    "f": "Ya no podías leer ninguna mente. Y por primera vez, no te importó."
+   },
+   {
+    "v": "pasillo;MT=riendo@0.5;pp;th:pizza",
+    "f": "¿Y? ¿Qué pensaba? Cuéntame. Te guardé la mitad del algodón.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;X=riendo@0.5;pp",
+    "f": "Mateo no te guardó nada. Pero por su cara, seguía pensando en pizza."
+   },
+   {
+    "v": "pasillo;K=picaro@0.5;pp;kw:¿PARTE 2?",
+    "f": "Al día siguiente, alguien te miró desde el fondo del salón y te sonrió raro. Como si supiera exactamente lo que estabas pensando. Pero eso es otra historia."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿Y TÚ?",
+    "f": "Y tú: ¿qué mente querrías leer primero? ¿Y qué pensamiento tuyo no querrías que nadie leyera nunca? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.56,
+    "impacto"
+   ],
+   [
+    0.822,
+    "pop"
+   ]
+  ]
+ }
+]
