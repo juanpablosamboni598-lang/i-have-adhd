@@ -1,0 +1,5 @@
+sr04/museo_sr04.mp4: 376.2 s analizados
+movimiento en la franja central: mediana 6.82, mínimo por segundo 0.56 (umbral 0.6)
+detalle del fondo: mediana 3.62 (umbral 2.2)
+tramos con personajes quietos: 1 [2:52.0–2:53.0]
+tramos con fondo vacío: 11 [0:28.0–0:31.0] [0:33.0–0:36.0] [1:17.0–1:20.0] [1:42.0–1:43.0] [2:31.0–2:39.0] [2:40.0–2:45.0] [3:27.0–3:29.0] [3:52.0–3:53.0] [4:16.0–4:19.0] [4:28.0–4:29.0] [4:30.0–4:38.0]
