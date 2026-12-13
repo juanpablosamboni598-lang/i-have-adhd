@@ -1,0 +1,582 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Imagina que puedes retroceder el tiempo diez segundos… y acabas de tirarle el jugo encima a la chica que te gusta. No pasa nada. Cierras los ojos, aprietas los puños y el jugo vuelve al vaso. Como si nunca hubiera pasado. Pero cada retroceso se gasta. Esta mañana tenías diez. Ahora te quedan tres. Y cuando se acaben, se acaban para siempre. Y lo peor no es eso. Lo peor es que Sofía te mira, levanta una ceja y te dice en voz bajita: ¿otra vez? Para entender esto, hay que volver a esta mañana.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;S=sorprendido@0.5;pp;fx:jugo;kw:¡SPLASH!;sh",
+    "f": "Imagina que puedes retroceder el tiempo diez segundos… y acabas de tirarle el jugo encima a la chica que te gusta."
+   },
+   {
+    "v": "comedor;X=asustado@0.5;pp;fx:rebobinar",
+    "f": "No pasa nada. Cierras los ojos, aprietas los puños y el jugo vuelve al vaso. Como si nunca hubiera pasado."
+   },
+   {
+    "v": "comedor;X=preocupado@0.5;pp;ui:QUEDAN 3",
+    "f": "Pero cada retroceso se gasta. Esta mañana tenías diez. Ahora te quedan tres. Y cuando se acaben, se acaban para siempre."
+   },
+   {
+    "v": "comedor;S=sonrisa@0.5;pp;kw:¿OTRA VEZ?",
+    "f": "Y lo peor no es eso. Lo peor es que Sofía te mira, levanta una ceja y te dice en voz bajita: ¿otra vez?"
+   },
+   {
+    "v": "comedor;MT=riendo@0.5;gente;pm;th:pizza",
+    "f": "Para entender esto, hay que volver a esta mañana."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.452,
+    "pop"
+   ],
+   [
+    0.663,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esta mañana se te cayó la tostada al piso. Con la mermelada para abajo. Como siempre. Pensaste: ojalá pudiera devolver el tiempo. Y el tiempo se devolvió. La tostada volvió a tu mano, entera, brillante, con su mermelada intacta. ¿Por qué miras la tostada como si fuera un milagro? Porque es un milagro, ma. Y en la esquina de tus ojos apareció un número azul: nueve. Lo entendiste al instante. Cada retroceso se gastaba. En el colegio, el profe anunció un examen sorpresa. Retrocediste para estudiar diez segundos más. Diez segundos no sirven para nada. Ocho. ¿Por qué tiene esa cara, joven? ¿Ya terminó? Retrocediste para cambiar una respuesta. Y otra. Y otra. A media mañana te quedaban cinco. Y ni siquiera sabías si las respuestas nuevas eran mejores.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "cocina;X=sorprendido@0.5;pp;fx:tostada;kw:¡PLAF!",
+    "f": "Esta mañana se te cayó la tostada al piso. Con la mermelada para abajo. Como siempre."
+   },
+   {
+    "v": "cocina;X=pensando@0.5;pp;fx:rebobinar",
+    "f": "Pensaste: ojalá pudiera devolver el tiempo. Y el tiempo se devolvió. La tostada volvió a tu mano, entera, brillante, con su mermelada intacta."
+   },
+   {
+    "v": "cocina;M=sonrisa@0.5;pp",
+    "f": "¿Por qué miras la tostada como si fuera un milagro?",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cocina;X=riendo@0.5;pp",
+    "f": "Porque es un milagro, ma.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "cocina;X=decidido@0.5;pm;ui:QUEDAN 9",
+    "f": "Y en la esquina de tus ojos apareció un número azul: nueve. Lo entendiste al instante. Cada retroceso se gastaba."
+   },
+   {
+    "v": "salon;T=enojado@0.5;pp;th:examen sorpresa;kw:¡EXAMEN!",
+    "f": "En el colegio, el profe anunció un examen sorpresa. Retrocediste para estudiar diez segundos más. Diez segundos no sirven para nada. Ocho."
+   },
+   {
+    "v": "salon;T=sorprendido@0.5;pp",
+    "f": "¿Por qué tiene esa cara, joven? ¿Ya terminó?",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;X=asustado@0.5;pp;ui:QUEDAN 5",
+    "f": "Retrocediste para cambiar una respuesta. Y otra. Y otra. A media mañana te quedaban cinco. Y ni siquiera sabías si las respuestas nuevas eran mejores."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.439,
+    "pop"
+   ],
+   [
+    0.584,
+    "impacto"
+   ],
+   [
+    0.826,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "¿Qué le dice una pizza a otra pizza? ¡Qué buena masa tienes! Retrocediste sin querer. Y Mateo, como no sabía nada, lo volvió a contar. ¿Qué le dice una pizza a otra pizza? ¡Qué buena masa tienes! El mismo chiste. La misma risa. Y otro retroceso perdido. Te quedaban cuatro, y ninguno lo habías usado para algo importante. Y esto es real: en el año dos mil, unos psicólogos le pusieron a unos estudiantes una camiseta muy vergonzosa y los mandaron a un salón lleno de gente. Ellos creyeron que casi la mitad del salón la iba a notar. En realidad, la notó más o menos uno de cada cuatro. Le llamaron el efecto foco: creemos que todos nos están mirando. Y casi nadie nos está mirando.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;MT=riendo@0.5;pp;th:chiste buenísimo",
+    "f": "¿Qué le dice una pizza a otra pizza? ¡Qué buena masa tienes!",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=enojado@0.5;pp;fx:rebobinar",
+    "f": "Retrocediste sin querer. Y Mateo, como no sabía nada, lo volvió a contar."
+   },
+   {
+    "v": "patio;MT=riendo@0.5;pp;th:chiste buenísimo;kw:¿OTRA VEZ?",
+    "f": "¿Qué le dice una pizza a otra pizza? ¡Qué buena masa tienes!",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=pensando@0.5;pm;ui:QUEDAN 4",
+    "f": "El mismo chiste. La misma risa. Y otro retroceso perdido. Te quedaban cuatro, y ninguno lo habías usado para algo importante."
+   },
+   {
+    "v": "patio;X=preocupado@0.5;pm;kw:TODOS TE MIRAN",
+    "f": "Y esto es real: en el año dos mil, unos psicólogos le pusieron a unos estudiantes una camiseta muy vergonzosa y los mandaron a un salón lleno de gente."
+   },
+   {
+    "v": "patio;X=sorprendido@0.5;pp;kw:¼",
+    "f": "Ellos creyeron que casi la mitad del salón la iba a notar. En realidad, la notó más o menos uno de cada cuatro. Le llamaron el efecto foco: creemos que todos nos están mirando. Y casi nadie nos está mirando."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.207,
+    "impacto"
+   ],
+   [
+    0.311,
+    "pop"
+   ],
+   [
+    0.467,
+    "impacto"
+   ],
+   [
+    0.695,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Y entonces llegó el almuerzo. Y Sofía se sentó en tu mesa. Sola. Contigo. Hola, Xeno. ¿Me pasas el jugo? Le pasaste el jugo. Directo a su chaqueta morada. Retroceso. El jugo volvió al vaso. Esta vez se lo pasaste con las dos manos, despacito, como si fuera una bomba. ¿Otra vez? ¿Otra vez qué? Nada. Gracias por el jugo. Nadie se acordaba nunca de los retrocesos. Ni tu mamá, ni el profe, ni Mateo con su chiste. Nadie. Entonces, ¿por qué ella sí?",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;X=sonrojado@0.5;pm;gente",
+    "f": "Y entonces llegó el almuerzo. Y Sofía se sentó en tu mesa. Sola. Contigo."
+   },
+   {
+    "v": "comedor;S=sonrisa@0.5;pp",
+    "f": "Hola, Xeno. ¿Me pasas el jugo?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "comedor;S=sorprendido@0.5;pp;fx:jugo;sh",
+    "f": "Le pasaste el jugo. Directo a su chaqueta morada."
+   },
+   {
+    "v": "comedor;X=asustado@0.5;pp;fx:rebobinar;ui:QUEDAN 3",
+    "f": "Retroceso. El jugo volvió al vaso. Esta vez se lo pasaste con las dos manos, despacito, como si fuera una bomba."
+   },
+   {
+    "v": "comedor;S=sonrisa@0.5;pp;kw:¿OTRA VEZ?",
+    "f": "¿Otra vez?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "comedor;X=sorprendido@0.5;pp;th:¿¿se acuerda??",
+    "f": "¿Otra vez qué?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "comedor;S=riendo@0.5;pp",
+    "f": "Nada. Gracias por el jugo.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "comedor;X=preocupado@0.5;pm;ui:QUEDAN 3",
+    "f": "Nadie se acordaba nunca de los retrocesos. Ni tu mamá, ni el profe, ni Mateo con su chiste. Nadie. Entonces, ¿por qué ella sí?"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 4,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.248,
+    "impacto"
+   ],
+   [
+    0.365,
+    "pop"
+   ],
+   [
+    0.605,
+    "impacto"
+   ],
+   [
+    0.734,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el pasillo había un charco enorme. Y Bruno, el grandote que te esconde la mochila desde primero, venía corriendo directo hacia él. Se resbaló. Cayó sentado. Todo el colegio se rió. Y tú, sin saber muy bien por qué, gastaste un retroceso en él. ¡Bruno! Cuidado con el charco. ¿Qué charco? Ah. Ese charco. Bruno lo esquivó. Te miró raro. Y por primera vez en la historia, no te escondió la mochila. Te debía una. Dos retrocesos. Habías gastado ocho en tostadas, exámenes, chistes de pizza y charcos. Y la única cosa que de verdad querías arreglar todavía no había pasado.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;K=enojado@0.5;pp;kw:¡CHARCO!",
+    "f": "En el pasillo había un charco enorme. Y Bruno, el grandote que te esconde la mochila desde primero, venía corriendo directo hacia él."
+   },
+   {
+    "v": "pasillo;K=sorprendido@0.5;pp;kw:¡PLAF!",
+    "f": "Se resbaló. Cayó sentado. Todo el colegio se rió."
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;pp;fx:rebobinar;ui:QUEDAN 2",
+    "f": "Y tú, sin saber muy bien por qué, gastaste un retroceso en él."
+   },
+   {
+    "v": "pasillo;X=decidido@0.5;pp",
+    "f": "¡Bruno! Cuidado con el charco.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "pasillo;K=sorprendido@0.5;pp",
+    "f": "¿Qué charco? Ah. Ese charco.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "pasillo;K=sonrojado@0.5;pp;kw:TE DEBO UNA",
+    "f": "Bruno lo esquivó. Te miró raro. Y por primera vez en la historia, no te escondió la mochila. Te debía una."
+   },
+   {
+    "v": "pasillo;X=preocupado@0.5;pm;ui:QUEDAN 2",
+    "f": "Dos retrocesos. Habías gastado ocho en tostadas, exámenes, chistes de pizza y charcos. Y la única cosa que de verdad querías arreglar todavía no había pasado."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 5,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.235,
+    "impacto"
+   ],
+   [
+    0.334,
+    "pop"
+   ],
+   [
+    0.549,
+    "impacto"
+   ],
+   [
+    0.765,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Esa tarde, en la biblioteca, hiciste cuentas. Dos retrocesos. Dos oportunidades de decirle a Sofía lo que sentías, y arreglarlo si salía mal. Y esto también es real: en mil novecientos noventa y cinco, dos psicólogos estudiaron de qué se arrepiente la gente. A corto plazo, nos arrepentimos más de lo que hicimos. Pero con los años, nos arrepentimos mucho más de lo que no nos atrevimos a hacer. Sofía estaba dos mesas más allá. Te miró. Y otra vez, sin que hicieras nada, movió los labios: ¿otra vez? Esta vez no habías retrocedido. Ni una sola vez. Te dio un escalofrío.",
+  "amb": "cuarto",
+  "planos": [
+   {
+    "v": "biblio;X=pensando@0.5;pm;ui:QUEDAN 2",
+    "f": "Esa tarde, en la biblioteca, hiciste cuentas. Dos retrocesos. Dos oportunidades de decirle a Sofía lo que sentías, y arreglarlo si salía mal."
+   },
+   {
+    "v": "biblio;X=preocupado@0.5;pm;kw:ARREPENTIDO",
+    "f": "Y esto también es real: en mil novecientos noventa y cinco, dos psicólogos estudiaron de qué se arrepiente la gente."
+   },
+   {
+    "v": "biblio;X=triste@0.5;pp",
+    "f": "A corto plazo, nos arrepentimos más de lo que hicimos. Pero con los años, nos arrepentimos mucho más de lo que no nos atrevimos a hacer."
+   },
+   {
+    "v": "biblio;S=sonrisa@0.5;pp;kw:¿OTRA VEZ?",
+    "f": "Sofía estaba dos mesas más allá. Te miró. Y otra vez, sin que hicieras nada, movió los labios: ¿otra vez?"
+   },
+   {
+    "v": "biblio;X=asustado@0.5;pp;th:¿qué sabe?",
+    "f": "Esta vez no habías retrocedido. Ni una sola vez. Te dio un escalofrío."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 6,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.235,
+    "impacto"
+   ],
+   [
+    0.686,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En la feria del colegio, Mateo te encontró escondido detrás del puesto de algodón de azúcar. Hermano. Llevas todo el día raro. ¿Qué te pasa? ¿Y si le digo que me gusta y sale mal? Si sale mal, por lo menos te va a salir mal una sola vez. No como mi chiste de la pizza. Ve. Y no lo arregles. Las cosas bonitas no se ensayan. Dos retrocesos. Caminaste hacia ella. Las piernas te temblaban como gelatina.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;X=preocupado@0.42;MT=riendo@0.58;pm;th:pizza",
+    "f": "En la feria del colegio, Mateo te encontró escondido detrás del puesto de algodón de azúcar."
+   },
+   {
+    "v": "patio;MT=picaro@0.5;pp",
+    "f": "Hermano. Llevas todo el día raro. ¿Qué te pasa?",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=asustado@0.5;pp",
+    "f": "¿Y si le digo que me gusta y sale mal?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "patio;MT=riendo@0.5;pp;th:pizza",
+    "f": "Si sale mal, por lo menos te va a salir mal una sola vez. No como mi chiste de la pizza.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;MT=decidido@0.5;pp",
+    "f": "Ve. Y no lo arregles. Las cosas bonitas no se ensayan.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=decidido@0.5;pp;kw:ÚLTIMOS 2;ui:QUEDAN 2",
+    "f": "Dos retrocesos. Caminaste hacia ella. Las piernas te temblaban como gelatina."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 7,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.869,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "La encontraste en el comedor vacío, con un vaso de jugo en la mano. El mismo jugo. Sofía. Te tengo que decir algo. Me gustas. Desde hace mucho. Y hoy me tiré… digo, te tiré… el jugo… bueno, casi. Te salió fatal. Cerraste los ojos para retroceder. Ibas a gastar el penúltimo. ¡No! No lo retrocedas. Ya me lo dijiste siete veces hoy. Y esta es la mejor. ¿Siete veces? ¿Cómo que siete? Y en sus ojos brillaron unas chispitas azules. Las mismas que tú veías en el espejo. Sofía también podía retroceder el tiempo. Cada vez que te ponías nervioso y te ibas, yo lo devolvía. Para ver si esta vez te quedabas. Ella había gastado todos los suyos. Por ti.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "comedor;S=sonrisa@0.5;pm",
+    "f": "La encontraste en el comedor vacío, con un vaso de jugo en la mano. El mismo jugo."
+   },
+   {
+    "v": "comedor;X=sonrojado@0.36;S=sonrisa@0.64;pm;sh",
+    "f": "Sofía. Te tengo que decir algo. Me gustas. Desde hace mucho. Y hoy me tiré… digo, te tiré… el jugo… bueno, casi.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "comedor;X=asustado@0.5;pp;ui:QUEDAN 2",
+    "f": "Te salió fatal. Cerraste los ojos para retroceder. Ibas a gastar el penúltimo."
+   },
+   {
+    "v": "comedor;S=decidido@0.5;pp;kw:¡NO!",
+    "f": "¡No! No lo retrocedas. Ya me lo dijiste siete veces hoy. Y esta es la mejor.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "comedor;X=sorprendido@0.5;pp;kw:¿SIETE?",
+    "f": "¿Siete veces? ¿Cómo que siete?",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "comedor;S=sonrojado@0.5;pp;fx:brillo;kw:¿OTRA VEZ?",
+    "f": "Y en sus ojos brillaron unas chispitas azules. Las mismas que tú veías en el espejo. Sofía también podía retroceder el tiempo."
+   },
+   {
+    "v": "comedor;S=riendo@0.5;pp",
+    "f": "Cada vez que te ponías nervioso y te ibas, yo lo devolvía. Para ver si esta vez te quedabas.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "comedor;X=sonrojado@0.5;pp;ui:QUEDAN 0",
+    "f": "Ella había gastado todos los suyos. Por ti."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 8,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.149,
+    "impacto"
+   ],
+   [
+    0.34,
+    "pop"
+   ],
+   [
+    0.436,
+    "impacto"
+   ],
+   [
+    0.567,
+    "impacto"
+   ],
+   [
+    0.608,
+    "impacto"
+   ],
+   [
+    0.954,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Esta vez no retrocediste. Te quedaste. Ella te dio un empujoncito en el hombro y te robó un sorbo de jugo. Te sobraron dos retrocesos. Y por primera vez en el día, no quisiste usar ninguno. ¿Y? ¿Qué te dijo? ¿Qué le dice una pizza a otra pizza? Ese chiste, Mateo te lo contó tres veces más. Y no había forma de retrocederlo. Al día siguiente, Bruno te esperó en el pasillo y te dijo: gracias por lo del charco. Él no tenía por qué acordarse. Pero eso es otra historia. Y tú: ¿qué momento de tu vida retrocederías? ¿Y cuál no cambiarías nunca? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;S=riendo@0.42;X=sonrojado@0.58;pm",
+    "f": "Esta vez no retrocediste. Te quedaste. Ella te dio un empujoncito en el hombro y te robó un sorbo de jugo."
+   },
+   {
+    "v": "comedor;X=pensando@0.5;pp;ui:QUEDAN 2",
+    "f": "Te sobraron dos retrocesos. Y por primera vez en el día, no quisiste usar ninguno."
+   },
+   {
+    "v": "patio;MT=riendo@0.5;pp;th:pizza",
+    "f": "¿Y? ¿Qué te dijo? ¿Qué le dice una pizza a otra pizza?",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=riendo@0.5;pp",
+    "f": "Ese chiste, Mateo te lo contó tres veces más. Y no había forma de retrocederlo."
+   },
+   {
+    "v": "pasillo;K=picaro@0.5;pp;kw:¿PARTE 2?",
+    "f": "Al día siguiente, Bruno te esperó en el pasillo y te dijo: gracias por lo del charco. Él no tenía por qué acordarse. Pero eso es otra historia."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿Y TÚ?",
+    "f": "Y tú: ¿qué momento de tu vida retrocederías? ¿Y cuál no cambiarías nunca? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 0,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.213,
+    "pop"
+   ],
+   [
+    0.588,
+    "impacto"
+   ],
+   [
+    0.855,
+    "pop"
+   ]
+  ]
+ }
+]
