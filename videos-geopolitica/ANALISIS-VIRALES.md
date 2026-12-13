@@ -160,6 +160,12 @@ Otros virales del mismo formato, vistos en NexLev pero sin analizar a fondo:
 10. **Respiros:** probar 1 chiste visual de 3 a 8 s sin voz, con música, como V1 entre 0:15 y 0:23. Solo V1 lo hace, así que el efecto está sin confirmar.
 11. **Duración:** 5–6 min mientras la retención a los 30 s esté por debajo de 70 %. Los virales duran 8–14 min, pero alargar con la retención actual no tiene datos a favor.
 12. **Música, efectos y subtítulos:** no cambiar por ahora. No hay datos de los virales para comparar (sin confirmar).
+13. **Dónde buscar virales** (para elegir tema cuando no hay guion listo; máx. 5 consultas):
+    - **NexLev.** Con el plan gratis funcionan (comprobado el 13 dic): `faceless_outliers_videos`, `youtube_search`, `youtube_video_details`, `youtube_video_comments` y `get_video_transcript` (el plan da 5 al día: usar 2 como mucho, para que le alcancen a la otra sesión). No funcionan "ver video" (`watch_youtube_video_and_ask`) ni la extracción de cuadros.
+    - **Qué buscar:** el formato del canal ("qué pasaría si", "what if you could"). Solo videos de 200 mil vistas o más, de los últimos 90 días y de canales con menos de 50 mil suscriptores (como V2 y V4), para que el éxito venga del video y no del tamaño del canal.
+    - **Qué anotar** en las secciones 1 y 2 de este archivo: link, vistas, fecha, suscriptores y, con la transcripción, el segundo exacto del gancho, del pago de la miniatura y de la hoja de ruta. La miniatura se ve gratis con `vidiq_get_images`.
+    - **Lo que no se puede ver gratis:** la animación, la imagen dentro del video, la música y los efectos de los virales. Eso queda "sin confirmar" y siguen mandando `GUIA_ANIMACION.md` y la mezcla de la sección 3. `vidiq_video_watch` sí ve el video, pero cuesta 25 créditos de vidIQ por video: solo con permiso del dueño. Los cuadros automáticos de YouTube (`hq1`–`hq3.jpg`) pedidos por vidIQ devuelven la misma miniatura (probado el 13 dic).
+    - **Copiar solo la mecánica** (gancho, orden, lo que está en juego), nunca personajes, marca, diálogos ni cuadros.
 
 ## 6. Cómo saber si funcionó (3 días después de publicar)
 Zernio: `analytics_get_you_tube_video_retention` y `analytics_get_you_tube_demographics` con la cuenta `6ae95d70993b6de3f0101d16`.

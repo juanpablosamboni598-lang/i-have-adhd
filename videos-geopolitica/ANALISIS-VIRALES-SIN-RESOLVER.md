@@ -155,7 +155,7 @@ Otros virales del formato "N días atrapado", vistos en NexLev pero sin analizar
 | Identidad del canal | — | Nombre "Sin resolver" y descripción "El mejor canal de ia" no dicen que hay historias de supervivencia | Comprobado |
 
 ## 5. Qué cambiar en Sin resolver, por prioridad
-1. **Idioma en cada video nuevo.** Justo al publicar: `posts_update_post_metadata` con `platform: youtube`, `default_language: es` y `default_audio_language: es`, igual que jxseng. Meta: 90 % o más de países hispanohablantes (sr02: 21 %). sr01–sr05 ya están publicados: cambiarlos solo si el dueño lo confirma.
+1. **Idioma en cada video nuevo.** Justo al publicar: `posts_update_post_metadata` con `platform: youtube`, `default_language: es` y `default_audio_language: es`, igual que jxseng. Meta: 90 % o más de países hispanohablantes (sr02: 21 %). sr01–sr05 ya lo tienen (el dueño lo aprobó; puesto el 13 dic).
 2. **Primera frase = la amenaza, en presente.** Prohibido empezar con "Día treinta. Llevas un mes…". Modelos: V3 0:00 y V4 0:00.
 3. **No volver al día uno.** Contar en orden del día 1 al día N, con el contador `DÍA N DE 30` (el `chip`). Llegar al "Día uno" hacia el 0:45, como V4. Hoy se vuelve atrás en 0:35–0:39 (sr02, sr04, sr05).
 4. **Amenaza que mata y cuentas con números**, como V4:
@@ -177,6 +177,12 @@ Otros virales del formato "N días atrapado", vistos en NexLev pero sin analizar
     - la densidad del gancho (39–44 palabras en 15 s, igual);
     - la música, los efectos y los subtítulos (no hay datos de los virales para comparar).
 11. **Duración:** alrededor de 6 min mientras la retención a los 30 s esté por debajo de 70 % (sr02: 29 % a los 31 s).
+12. **Dónde buscar virales** (para elegir tema cuando no hay guion listo):
+    - **NexLev.** Con el plan gratis funcionan (comprobado el 13 dic): `faceless_outliers_videos`, `youtube_search`, `youtube_video_details`, `youtube_video_comments` y `get_video_transcript` (el plan da 5 al día: usar 2 como mucho, para que le alcancen a la otra sesión). No funcionan "ver video" (`watch_youtube_video_and_ask`) ni la extracción de cuadros.
+    - **Qué buscar:** el formato del canal ("días atrapado", "days trapped", "qué pasaría si quedaras atrapado"). Solo videos de 200 mil vistas o más, de los últimos 90 días y de canales con menos de 50 mil suscriptores (como V4), para que el éxito venga del video y no del tamaño del canal. Sin repetir temas de `sr*/publicacion.json`.
+    - **Qué anotar** en las secciones 1 y 2 de este archivo: link, vistas, fecha, suscriptores y, con la transcripción, el segundo exacto de la amenaza, del "Día uno" y del final en suspenso. La miniatura se ve gratis con `vidiq_get_images`.
+    - **Lo que no se puede ver gratis:** la animación, la imagen dentro del video, la música y los efectos de los virales. Eso queda "sin confirmar" y siguen mandando `GUIA_ANIMACION.md` y la mezcla de la sección 3. `vidiq_video_watch` sí ve el video, pero cuesta 25 créditos de vidIQ por video: solo con permiso del dueño. Los cuadros automáticos de YouTube (`hq1`–`hq3.jpg`) pedidos por vidIQ devuelven la misma miniatura (probado el 13 dic).
+    - **Copiar solo la mecánica** (amenaza, orden, cuentas con números), nunca personajes, marca, diálogos ni cuadros.
 
 Aplicado el 13 dic: `sr06/guion.py` (brote zombi, 30 días atrapado en el colegio) sigue los puntos 2 a 5. Falta que esta sesión dibuje los zombis (token `zombi`, descrito en el docstring del guion) y que se ponga el idioma al publicar.
 
