@@ -1,0 +1,5 @@
+v47/mente_v47.mp4: 319.5 s analizados
+movimiento en la franja central: mediana 10.82, mínimo por segundo 3.45 (umbral 0.6)
+detalle del fondo: mediana 6.61 (umbral 2.2)
+tramos con personajes quietos: 0 
+tramos con fondo vacío: 2 [1:18.0–1:20.0] [3:45.0–3:47.0]
