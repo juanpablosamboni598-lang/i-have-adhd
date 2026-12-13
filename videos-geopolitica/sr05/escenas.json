@@ -1,0 +1,613 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día treinta. Llevas un mes entero viviendo en el búnker secreto de un millonario, a veinte metros bajo el mar. Duermes en una cama de agua, comes caviar en lata y tu mejor amigo es un maniquí con bata de seda. Tu energía está al siete por ciento. Y bajando. Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el guardia del búnker. El hombre que lleva un mes contando las latas que faltan. ¿Tú vives aquí abajo? ¿Y por qué el maniquí tiene puesta la bata del jefe? Se llama Manolo. Y la bata le queda mejor a él. Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "bunker;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=7%#r;sh",
+    "f": "Día treinta. Llevas un mes entero viviendo en el búnker secreto de un millonario, a veinte metros bajo el mar. Duermes en una cama de agua, comes caviar en lata y tu mejor amigo es un maniquí con bata de seda."
+   },
+   {
+    "v": "bunker;nite;N=asustado@0.5;pp;et:N=7%#r",
+    "f": "Tu energía está al siete por ciento. Y bajando."
+   },
+   {
+    "v": "bunker;nite;G=enojado@0.5;low;et:G=SOSPECHA 100%#r;kw:¡TE TENGO!",
+    "f": "Y entonces, una linterna te apunta a la cara. Es Don Ramiro, el guardia del búnker. El hombre que lleva un mes contando las latas que faltan."
+   },
+   {
+    "v": "bunker;nite;G=sorprendido@0.5;pp",
+    "f": "¿Tú vives aquí abajo? ¿Y por qué el maniquí tiene puesta la bata del jefe?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "bunker;nite;N=picaro@0.5;pp",
+    "f": "Se llama Manolo. Y la bata le queda mejor a él.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "bunker;nite;N=asustado@0.5;sil;fx:rebobinar",
+    "f": "Pero espera. Para entender cómo llegaste aquí, hay que volver al día uno."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.373,
+    "ding"
+   ],
+   [
+    0.441,
+    "impacto"
+   ],
+   [
+    0.888,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Todo empezó con un concurso de la radio. El premio: un recorrido por la mansión del millonario más misterioso del país. Mientras el grupo miraba los cuadros, tú viste un ascensor de vidrio que bajaba directo al mar. Y nadie lo estaba vigilando. Bajaste. Y cuando se abrieron las puertas, viste peces nadando al otro lado de las ventanas redondas. Entonces sonó una alarma. Tormenta en la superficie. Las compuertas se sellaron solas. Protocolo de seguridad: treinta días. Tu celular no tenía señal. Pero la nevera estaba llena. Y la cama era de agua. Bueno… peores lugares para quedarse encerrado.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "calle;N=sonrisa@0.5;gente;gp;et:N=100%#v",
+    "f": "Todo empezó con un concurso de la radio. El premio: un recorrido por la mansión del millonario más misterioso del país."
+   },
+   {
+    "v": "entrada;N=sorprendido@0.5;pm",
+    "f": "Mientras el grupo miraba los cuadros, tú viste un ascensor de vidrio que bajaba directo al mar. Y nadie lo estaba vigilando."
+   },
+   {
+    "v": "bunker;N=sorprendido@0.5;pp;kw:¡BAJO EL MAR!",
+    "f": "Bajaste. Y cuando se abrieron las puertas, viste peces nadando al otro lado de las ventanas redondas."
+   },
+   {
+    "v": "bunker;nite;N=asustado@0.5;gp;obj:puerta;fx:rayo",
+    "f": "Entonces sonó una alarma. Tormenta en la superficie. Las compuertas se sellaron solas. Protocolo de seguridad: treinta días."
+   },
+   {
+    "v": "bunker;nite;N=pensando@0.5;pp;th:¿y si me quedo?",
+    "f": "Tu celular no tenía señal. Pero la nevera estaba llena. Y la cama era de agua."
+   },
+   {
+    "v": "bunker;nite;N=picaro@0.5;pp",
+    "f": "Bueno… peores lugares para quedarse encerrado.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.44,
+    "impacto"
+   ],
+   [
+    0.62,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "La primera noche fue la mejor de tu vida. Viste una película en una pantalla del tamaño de una pared. Comiste helado de una máquina dorada. Y te quedaste horas mirando por la ventana redonda: un pulpo, una tortuga y un pez que parecía tu profesor de matemáticas. En el vestidor del millonario te topaste con un maniquí. Beige, elegante y con una peluca plateada horrible. Tienes cara de Manolo. Desde hoy te llamas Manolo. Manolo no dijo nada. Pero tú sentiste que ya se conocían de antes. La despensa tenía comida para un año: latas, galletas, agua y una máquina de dulces que, con un buen golpe, soltaba premios.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "bunker;nite;N=riendo@0.5;gp;fx:confeti",
+    "f": "La primera noche fue la mejor de tu vida. Viste una película en una pantalla del tamaño de una pared. Comiste helado de una máquina dorada."
+   },
+   {
+    "v": "bunker;nite;N=sonrisa@0.5;pm;et:N=97%#v",
+    "f": "Y te quedaste horas mirando por la ventana redonda: un pulpo, una tortuga y un pez que parecía tu profesor de matemáticas."
+   },
+   {
+    "v": "bunker;nite;N=sorprendido@0.4;MQ=normal@0.7;pm",
+    "f": "En el vestidor del millonario te topaste con un maniquí. Beige, elegante y con una peluca plateada horrible."
+   },
+   {
+    "v": "bunker;nite;N=riendo@0.5;pp",
+    "f": "Tienes cara de Manolo. Desde hoy te llamas Manolo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "bunker;nite;MQ=normal@0.5;pp;th:…",
+    "f": "Manolo no dijo nada. Pero tú sentiste que ya se conocían de antes."
+   },
+   {
+    "v": "comedor;nite;N=decidido@0.5;pm;obj:maquina",
+    "f": "La despensa tenía comida para un año: latas, galletas, agua y una máquina de dulces que, con un buen golpe, soltaba premios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.256,
+    "ding"
+   ],
+   [
+    0.82,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Pero había un problema. Don Ramiro, el guardia del búnker. Treinta años de servicio. Él también quedó encerrado por la tormenta. Qué raro. Ayer había cuarenta latas de duraznos. Hoy hay treinta y nueve. Y encima de su cabeza viste un número que subía. Su sospecha. Diez por ciento. Esa noche dormiste en el cuarto de máquinas, entre tubos que hacían ruido de ballena. Manolo, si me encuentra, dile que yo no me comí los duraznos. Bueno, solo uno.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "bunker;nite;G=enojado@0.5;low;et:G=SOSPECHA 10%#r;sh",
+    "f": "Pero había un problema. Don Ramiro, el guardia del búnker. Treinta años de servicio. Él también quedó encerrado por la tormenta."
+   },
+   {
+    "v": "bunker;nite;G=pensando@0.5;pp;et:G=SOSPECHA 10%#r",
+    "f": "Qué raro. Ayer había cuarenta latas de duraznos. Hoy hay treinta y nueve.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "bunker;nite;N=asustado@0.5;pp;et:N=90%#v",
+    "f": "Y encima de su cabeza viste un número que subía. Su sospecha. Diez por ciento."
+   },
+   {
+    "v": "conserje;nite;N=preocupado@0.5;pm",
+    "f": "Esa noche dormiste en el cuarto de máquinas, entre tubos que hacían ruido de ballena."
+   },
+   {
+    "v": "conserje;nite;N=triste@0.5;pp",
+    "f": "Manolo, si me encuentra, dile que yo no me comí los duraznos. Bueno, solo uno.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "3",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.286,
+    "ding"
+   ],
+   [
+    0.45,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En la biblioteca del millonario encontraste algo real: frente a Florida existe Aquarius, un laboratorio bajo el mar, a unos diecinueve metros de profundidad. Y en dos mil catorce, el explorador Fabien Cousteau vivió ahí treinta y un días seguidos. Un día más que tú. Así que te organizaste como un científico. Anotabas cada pez que pasaba. Les ponías nombre. Manolo, ese pez globo se llama Don Ramiro. Mira cómo se infla cuando está bravo. Para el día nueve ya tenías un cuaderno con ciento doce peces. Y cero amigos humanos.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "biblio;N=pensando@0.5;pm;nota:Aquarius · 19 m",
+    "f": "En la biblioteca del millonario encontraste algo real: frente a Florida existe Aquarius, un laboratorio bajo el mar, a unos diecinueve metros de profundidad."
+   },
+   {
+    "v": "biblio;N=sorprendido@0.5;ojos;kw:31 DÍAS",
+    "f": "Y en dos mil catorce, el explorador Fabien Cousteau vivió ahí treinta y un días seguidos. Un día más que tú."
+   },
+   {
+    "v": "bunker;N=decidido@0.5;pm;et:N=80%#v",
+    "f": "Así que te organizaste como un científico. Anotabas cada pez que pasaba. Les ponías nombre."
+   },
+   {
+    "v": "bunker;N=riendo@0.5;pp",
+    "f": "Manolo, ese pez globo se llama Don Ramiro. Mira cómo se infla cuando está bravo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "bunker;N=sonrisa@0.5;pm;fx:brillo",
+    "f": "Para el día nueve ya tenías un cuaderno con ciento doce peces. Y cero amigos humanos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "9",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "magia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.274,
+    "impacto"
+   ],
+   [
+    0.515,
+    "ding"
+   ],
+   [
+    0.844,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día quince, la tormenta de arriba cortó la luz principal. El búnker quedó en rojo, con las luces de emergencia. La máquina de helado se apagó. Todo el helado se derritió. Lloraste como si se hubiera muerto alguien. Esa noche te quedaste hablando con Manolo hasta las cuatro de la mañana. Le contaste de tu familia, de tus amigos, de tu perro. Y juras que Manolo te dijo algo raro: mira la placa de la entrada. ¡Qué placa, Manolo! ¡Tú ni siquiera sabes leer!",
+  "amb": "tormenta",
+  "planos": [
+   {
+    "v": "bunker;nite;N=asustado@0.5;gp;fx:rayo;sh",
+    "f": "El día quince, la tormenta de arriba cortó la luz principal. El búnker quedó en rojo, con las luces de emergencia."
+   },
+   {
+    "v": "comedor;nite;N=llorando@0.5;pp;et:N=50%#d",
+    "f": "La máquina de helado se apagó. Todo el helado se derritió. Lloraste como si se hubiera muerto alguien."
+   },
+   {
+    "v": "bunker;nite;N=sonrisa@0.4;MQ=normal@0.7;pm;et:N=44%#d",
+    "f": "Esa noche te quedaste hablando con Manolo hasta las cuatro de la mañana. Le contaste de tu familia, de tus amigos, de tu perro."
+   },
+   {
+    "v": "bunker;nite;MQ=normal@0.5;ojos;th:mira la placa",
+    "f": "Y juras que Manolo te dijo algo raro: mira la placa de la entrada."
+   },
+   {
+    "v": "bunker;nite;N=enojado@0.5;pp",
+    "f": "¡Qué placa, Manolo! ¡Tú ni siquiera sabes leer!",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "15",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.267,
+    "ding"
+   ],
+   [
+    0.479,
+    "ding"
+   ],
+   [
+    0.741,
+    "whoosh_largo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Para el día veintidós, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Había contado cada lata dos veces. Y tú, aburrido, estabas jugando a los bolos en el pasillo con latas de caviar. Una luz te iluminó de golpe. ¡Alto ahí, ladrón de duraznos! Corriste. El cuarto de máquinas, el gimnasio, la piscina interior. Te resbalaste dos veces. Terminaste escondido en el observatorio, mirando la luz de la superficie, allá arriba, muy lejos. Y ahí, solo, con frío, te diste cuenta de cuánto extrañabas a tu familia.",
+  "amb": "viento",
+  "planos": [
+   {
+    "v": "bunker;nite;G=decidido@0.5;low;et:G=SOSPECHA 85%#r",
+    "f": "Para el día veintidós, la sospecha de Don Ramiro iba en ochenta y cinco por ciento. Había contado cada lata dos veces."
+   },
+   {
+    "v": "bunker;nite;N=riendo@0.5;pm;et:N=33%#d",
+    "f": "Y tú, aburrido, estabas jugando a los bolos en el pasillo con latas de caviar."
+   },
+   {
+    "v": "bunker;nite;G=enojado@0.5;N=asustado@0.3;gp;kw:¡ALTO!;sh",
+    "f": "Una luz te iluminó de golpe."
+   },
+   {
+    "v": "bunker;nite;G=enojado@0.5;pp",
+    "f": "¡Alto ahí, ladrón de duraznos!",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=asustado@0.5;gp;tr:latigo",
+    "f": "Corriste. El cuarto de máquinas, el gimnasio, la piscina interior. Te resbalaste dos veces."
+   },
+   {
+    "v": "bunker;nite;N=preocupado@0.5;sil",
+    "f": "Terminaste escondido en el observatorio, mirando la luz de la superficie, allá arriba, muy lejos."
+   },
+   {
+    "v": "bunker;nite;N=triste@0.5;pp;et:N=20%#r",
+    "f": "Y ahí, solo, con frío, te diste cuenta de cuánto extrañabas a tu familia."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "22",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.262,
+    "ding"
+   ],
+   [
+    0.417,
+    "impacto"
+   ],
+   [
+    0.681,
+    "whoosh_largo"
+   ],
+   [
+    0.866,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El día veintiocho viste pasar una ballena con su cría. Iban juntas, despacio, sin soltarse. Y tú, del otro lado del vidrio, con la misma ropa de hace un mes. Pensaste en tu mamá. En que ni siquiera sabía dónde estabas. Se te apretó el pecho. Esa noche le dijiste a Manolo que ya era hora. Que el día treinta te ibas a entregar. Pero antes, Manolo, una última película en la pantalla gigante.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "bunker;N=triste@0.5;gp;fx:brillo",
+    "f": "El día veintiocho viste pasar una ballena con su cría. Iban juntas, despacio, sin soltarse."
+   },
+   {
+    "v": "bunker;N=llorando@0.5;pp;et:N=12%#r",
+    "f": "Y tú, del otro lado del vidrio, con la misma ropa de hace un mes."
+   },
+   {
+    "v": "bunker;N=pensando@0.5;pp;th:¿y mi mamá?",
+    "f": "Pensaste en tu mamá. En que ni siquiera sabía dónde estabas. Se te apretó el pecho."
+   },
+   {
+    "v": "bunker;nite;N=decidido@0.4;MQ=normal@0.72;pm;et:N=7%#r",
+    "f": "Esa noche le dijiste a Manolo que ya era hora. Que el día treinta te ibas a entregar."
+   },
+   {
+    "v": "bunker;nite;N=riendo@0.5;pp",
+    "f": "Pero antes, Manolo, una última película en la pantalla gigante.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "28",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "triste"
+  },
+  "sfx": [
+   [
+    0.02,
+    "brillo"
+   ],
+   [
+    0.223,
+    "ding"
+   ],
+   [
+    0.642,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Y así llegamos al principio. La cama de agua. Las latas de caviar. Y la linterna de Don Ramiro en tu cara. Muchacho, ya sabía que estabas aquí. Desde el día uno. Te quedaste helado. Y entonces recordaste lo que dijo Manolo: la placa de la entrada. La miraste por fin. Decía: búnker construido por Ramiro Fuentes. Treinta años de trabajo. El millonario soy yo, muchacho. Pero me aburre ser rico. Prefiero ser el guardia. Esa mañana subiste en el ascensor de vidrio, con Don Ramiro a tu lado. Y tu energía empezó a cargar.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "bunker;nite;N=decidido@0.5;MQ=normal@0.78;gp;et:N=7%#r",
+    "f": "Y así llegamos al principio. La cama de agua. Las latas de caviar. Y la linterna de Don Ramiro en tu cara."
+   },
+   {
+    "v": "bunker;nite;G=sonrisa@0.5;pp;et:G=SOSPECHA 100%#v",
+    "f": "Muchacho, ya sabía que estabas aquí. Desde el día uno.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "bunker;nite;N=sorprendido@0.5;ojos;kw:¿DESDE EL DÍA UNO?",
+    "f": "Te quedaste helado. Y entonces recordaste lo que dijo Manolo: la placa de la entrada."
+   },
+   {
+    "v": "entrada;nite;N=sorprendido@0.5;pp;obj:plano",
+    "f": "La miraste por fin. Decía: búnker construido por Ramiro Fuentes. Treinta años de trabajo."
+   },
+   {
+    "v": "bunker;nite;G=picaro@0.5;pp",
+    "f": "El millonario soy yo, muchacho. Pero me aburre ser rico. Prefiero ser el guardia.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;N=sonrisa@0.4;G=sonrisa@0.62;gente;gp;fx:brillo;et:N=60%+#d",
+    "f": "Esa mañana subiste en el ascensor de vidrio, con Don Ramiro a tu lado. Y tu energía empezó a cargar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 10,
+   "mus": "romance"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.252,
+    "ding"
+   ],
+   [
+    0.347,
+    "impacto"
+   ],
+   [
+    0.515,
+    "pop"
+   ],
+   [
+    0.809,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ah, y Don Ramiro te dio una llave del búnker. Puedes volver cuando quieras. Manolo todavía usa la bata. Ahora dime tú: ¿qué harías primero en un búnker bajo el mar? ¿Y cuántos días aguantarías sin que te descubran? Déjalo en los comentarios. Manolo los va a leer todos.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "calle;N=riendo@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Ah, y Don Ramiro te dio una llave del búnker. Puedes volver cuando quieras. Manolo todavía usa la bata."
+   },
+   {
+    "v": "calle;N=pensando@0.5;pp;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿qué harías primero en un búnker bajo el mar? ¿Y cuántos días aguantarías sin que te descubran?"
+   },
+   {
+    "v": "calle;N=picaro@0.5;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 11,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.408,
+    "pop"
+   ],
+   [
+    0.806,
+    "impacto"
+   ]
+  ]
+ }
+]
