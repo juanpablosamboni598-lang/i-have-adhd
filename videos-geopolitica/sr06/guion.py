@@ -1,5 +1,5 @@
 """sr06 · Brote zombi: 30 días ATRAPADO en tu colegio 🧟 — motor index48 (= index47 + capa `zombi` + miniatura THUMBSR06).
-Escrito el 13 dic 2026 con el análisis de virales (`ANALISIS_VIRALES_13DIC.md`). Narrador: voz del dueño (VOZPRE=dueno).
+Escrito el 13 dic 2026 con el análisis de virales (`ANALISIS-VIRALES-SIN-RESOLVER.md`). Narrador: voz del dueño (VOZPRE=dueno).
 Fórmula viral del formato "X días atrapado": amenaza que mata + matemática de supervivencia + problema → solución cada día
 ("Zombie Outbreak: 30 Days Trapped inside the Crane Cabin", 680 mil vistas en un canal de 2,1 mil; "How I'd Survive All Of
 Us Are Dead", 587 mil). Historia y personajes propios: Nico (N, eres tú), Don Ramiro (G, el celador, ahora aliado) y Manolo

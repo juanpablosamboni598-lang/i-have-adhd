@@ -1,5 +1,5 @@
 """v49 · ¿Qué pasaría si tu CRUSH pudiera escuchar tu CORAZÓN? 💓 — motor v42 (indexV49 = indexV48 con data49).
-Escrito el 13 dic 2026 con el análisis de virales (`ANALISIS_VIRALES_13DIC.md`). Voz: la misma del v48 (Marco narr sola) -> pipeline49.sh.
+Escrito el 13 dic 2026 con el análisis de virales (`ANALISIS-VIRALES.md`). Voz: la misma del v48 (Marco narr sola) -> pipeline49.sh.
 Lo que cambia contra v45–v48 (reglas del 13 dic en CLAUDE.md):
 - Frase 1 = escena en presente que ya está pasando (examen en silencio + latido), sin "Imagina que…".
 - Pago de la miniatura a los ~7 s ("¿Eso es tu corazón?"), regla + hoja de ruta con plazo antes de 0:40, y sin volver atrás:
