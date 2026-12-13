@@ -8,13 +8,26 @@ Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las resp
 
 ## Inicio de los videos largos (OBLIGATORIO desde v45, pedido del dueño el 10 dic 2026)
 Prueba: del 20 nov al 9 dic la gente vio en promedio 64 s (17 %) de los videos largos; 0 vistas desde Inicio. Los virales dicen la premisa en el segundo 1. Informe completo con curvas de retención y plan de prueba v45–v47: `INFORME_VIRAL.md`.
-- Frase 1 (0–3 s): la premisa del título + su consecuencia más fuerte, en "tú". Ej.: "Imagina que puedes ver los celos de todos… y la chica que te gusta está al noventa y siete por ciento." Nunca empezar con hora, día o fecha ("Martes, nueve de la mañana…").
+- Frase 1 (0–3 s): ver "Cambios del análisis de virales" (13 dic): una escena en presente que ya está pasando, en "tú". Ya no se usa "Imagina que…".
 - Antes del segundo 15: el problema o peligro grande que se va a resolver (lo que hace quedarse).
 - SIN tarjeta de título ni bloque de adelantos (se quita la escena `tit` y los 3 teasers). El título va como texto (`kw:`) encima de un plano con acción, sin parar la historia.
 - Nada de "para entender esto hay que volver atrás": si se usa salto en el tiempo, que sea de 1 frase.
 - Un misterio abierto desde el inicio que se resuelve al final (y si se puede, un gancho de "parte 2").
 - Ritmo: un cambio (chiste, giro, número que sube) cada 10–15 s; frases cortas.
 - Al publicar: idioma del título y del audio en español (`default_language: es`, `default_audio_language: es` con `posts_update_post_metadata`).
+
+## Cambios del análisis de virales (13 dic 2026, OBLIGATORIO desde v49 y sr06, en los dos canales)
+Informe: `ANALISIS_VIRALES_13DIC.md`. Con el inicio nuevo, v45 siguió en 58 % a los 30 s y 37 % al 1:00. sr02 perdió la mitad en 16 s: el 79 % de sus vistas vino de Brasil.
+1. **Idioma (Sin resolver, causa n.º 1):** al publicar, `posts_update_post_metadata` con `default_language: es` y `default_audio_language: es`, igual que jxseng. Sin eso YouTube traduce el título y lo muestra en Brasil y EE. UU.
+2. **Frase 1 = escena en presente que ya está pasando** (qué ves, qué oyes y qué está en juego). Prohibido "Imagina que…" y el resumen "Día treinta. Llevas un mes…".
+3. **Sin volver atrás en el primer minuto** ("Todo empezó…", "hay que volver al día uno"). Historia lineal con un contador visible (días que faltan o DÍA N DE 30).
+4. **Antes de 0:40:** se paga lo que promete la miniatura, se dice la regla y una hoja de ruta con número y plazo ("el viernes lo oye todo el colegio", "comida para 9 días de 30").
+5. **Lo que está en juego, grande:** peligro real, ridículo público o escala masiva (el salón → el colegio → la ciudad). Nunca solo "saber qué piensa alguien".
+6. **Mundo:** 4 decorados o más en el primer minuto y 10 o más en el video (el motor tiene 24); máximo 5 planos seguidos en el mismo decorado; un plano general (`gp`) por escena; un objeto (`obj:`) o nota (`nota:`) por minuto; `gente` en lugares públicos.
+7. **Siembra y paga:** 3 detalles o más antes del minuto 3 que se explican en el clímax.
+8. **Final:** giro + gancho concreto de parte 2. En Sin resolver, suspenso de serie, no cierre redondo.
+9. **Miniatura:** el MISMO dibujo del video (render `THUMB` del motor o un dibujo idéntico a los personajes del video), con contraluz de neón y colores saturados; 2 caras grandes; etiquetas "TÚ / TU CRUSH" o el peligro a escala; 2–3 palabras que se entiendan solas ("¿ME PIENSA?" y "¿0 MENTIRAS?" no se entendían).
+10. **Medir a los 3 días** (Zernio: `analytics_get_you_tube_video_retention` y `analytics_get_you_tube_demographics`): % a los 30 s (meta: más de 70 %), % al 1:00 (meta: más de 50 %), países (90 % o más hispanohablantes) y vistas del día 2. Anotarlo en `INFORME_VIRAL.md`.
 
 ## Personajes
 - Mejorar el diseño y el detalle en cada video, pero siempre con la misma ropa y el mismo estilo.
@@ -134,13 +147,16 @@ Prueba: del 20 nov al 9 dic la gente vio en promedio 64 s (17 %) de los videos l
 - sr03 (Sin resolver): "¿Qué pasaría si quedaras ATRAPADO 7 días en tu colegio? 🏫". Guion `sr03/guion.py`, motor `remotion/src/index45.jsx` (= index44 con datos de sr03 y miniatura `THUMBSR03`), `pipelinesr03.sh` (con SOLOPREP=1 solo hace voz, datos y bundle), render con `render_limpio.sh`. PUBLICADO el 11 dic 2026 a la 1:46 pm Bogotá (Zernio, post 6b1c450570adfdd7bf15dd0b): https://www.youtube.com/watch?v=4yEmuW7S0VQ. QC: 6:01 min, 73 MB, 0 congelados, 0 mosaicos; 1 s "quieto" = la nota del dato (sin personajes, a propósito). Datos: tormenta de Atlanta (enero 2014) y o-soji en Japón. Ojo: las notas (`nota:`) de más de ~22 caracteres se cortan; escribirlas cortas.
 - sr04 (Sin resolver): "¿Qué pasaría si quedaras ATRAPADO 30 días en un museo? 🏛️". Guion `sr04/guion.py`, motor `remotion/src/index46.jsx` (= index45 + set `museo2`: galería con cuadros, dinosaurio, armadura y cordones; miniatura `THUMBSR04`), `pipelinesr04.sh`, render con `render_limpio.sh`. PUBLICADO el 12 dic 2026 a la 1:00 pm Bogotá (Zernio, post 6b1d2e15afd8748dce0afd85): https://www.youtube.com/watch?v=cCOmMANuAN0 QC: 6:16 min, 76 MB, 0 congelados, 0 mosaicos; 1 s "quieto" = la nota de la Mona Lisa. Datos: robo de la Mona Lisa (1911–1913) y visitantes del Louvre (~8,9 M en 2023, estimado).
 - sr05 (Sin resolver): "¿Qué pasaría si quedaras ATRAPADO 30 días en un búnker bajo el mar? 🌊". Guion `sr05/guion.py`, motor `remotion/src/index47.jsx` (= index46 + set `bunker`: paneles, ojos de buey con peces, panel de luces, cama de agua; miniatura `THUMBSR05`), `pipelinesr05.sh`, render con `render_limpio.sh`. Programado en YouTube (Zernio, post 6b1e7c1b67bbe791e2ce9249) el 13 dic 2026 a la 1:00 pm Bogotá. QC: 5:53 min, 71 MB, 0 congelados, 0 quietos, 0 mosaicos. Datos: Aquarius (~19 m) y Misión 31 de Fabien Cousteau (2014).
+- Tema para v49 (13 dic 2026, análisis de virales): "¿Qué pasaría si tu CRUSH pudiera escuchar tu CORAZÓN? 💓". GUION LISTO en `v49/guion.py` (907 palabras, 22 diálogos, 14 decorados; escenas ya generadas en `v49/escenas.json`). La tarea diaria lo usa tal cual (solo corrige errores técnicos): copiar `pipeline48.sh` → `pipeline49.sh` e `indexV48.jsx` → `indexV49.jsx` (data49), misma voz que v48. Usa el efecto `latido` de `sfx.py` (ya con armónicos para que se oiga en celular). Datos a verificar antes de publicar: están en el docstring del guion. Miniatura: la hace el dueño con el mismo dibujo del video (concepto en el docstring); si no llega, render `THUMB` con ese concepto.
+- Tema para sr06 (13 dic 2026, análisis de virales): "Brote zombi: 30 días ATRAPADO en tu colegio 🧟". GUION LISTO en `sr06/guion.py` (858 palabras; escenas ya generadas en `sr06/escenas.json`). La sesión de Sin resolver lo usa tal cual: crea `index48.jsx` (= index47 + token `zombi` + miniatura `THUMBSR06`, descritos en el docstring) y `pipelinesr06.sh`; antes del render completo revisa los zombis en una hoja de cuadros (caricatura, sin sangre). Al publicar: idioma `es`/`es` (regla 1 del 13 dic).
+- sr05: sale a la 1:00 pm del 13 dic sin idioma; se le pone `es`/`es` apenas se publique. sr01–sr04 siguen sin idioma: el dueño decide si se les pone.
 - ⚠️ sr01 publicado tiene cuadros en mosaico desde 1:13 (render con concurrency 4). Pendiente que el dueño decida: re-renderizar limpio y subirlo de nuevo (el original quedaría en privado) o dejarlo.
 - Tarea programada diaria "Video diario Sin resolver (en esta sesión)" (trig_01LjnjwBdzidZwmeyNC6Bjnk, 11 dic 2026): 3:37 am Bogotá, corre en la sesión "Sin resolver" (ahí están las muestras de voz del dueño y los venvs), hace un srNN con los personajes aprobados y lo publica a la 1:00 pm Bogotá. La tarea anterior (trig_0166ehTpiH2Xto2PDHfgtLg7, sesión nueva cada día) quedó DESACTIVADA: en una sesión nueva no hay muestras de voz y se detenía.
 
 ## Patrón de los virales "What If" (investigación del 5 dic 2026, terminada)
 Fuentes: NexLev, 314 videos virales de canales con menos de 50 mil suscriptores (últimos 90 días). Ejemplos: ConChaser "What If You Could See Everyone's IQ?" (3,5 M), Minute Zero (2,5 M), What If Effect (1,9 M), Ifinite (1,9 M), IFNation (1,7 M). También Zetta Data, What If Hero, Then What? y StoryBox Animated.
 - Título: "What If You Could See Everyone's X?". Un superpoder de percepción, con "tú" de protagonista, de 6 a 9 palabras.
-- Gancho en frío: arranca en el clímax ("el más listo tenía 70 de IQ y se reía de mi examen") y retrocede ("déjame explicarte, todo empezó esa mañana").
+- Gancho en frío: arranca en el clímax ("el más listo tenía 70 de IQ y se reía de mi examen") y retrocede ("déjame explicarte, todo empezó esa mañana"). (Reemplazado el 13 dic: en v45 el salto atrás de 0:27 coincide con la caída de 62 % a 50 %; ahora la historia va lineal.)
 - Un número de neón sobre la cabeza de cada personaje durante todo el video. Hay un rival con el número opuesto.
 - Gags que vuelven (el amigo con 94 de IQ) y un chiste cada 10 a 15 s.
 - Duración de 9 a 14 min, con 3 escaladas y una moraleja sin sermón. Termina con una pregunta doble a los comentarios.

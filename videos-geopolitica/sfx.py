@@ -206,7 +206,9 @@ def tension():
 
 
 def latido():
-    one = np.sin(2 * np.pi * 55 * t(0.12)) * np.exp(-np.linspace(0, 6, int(round(SR * 0.12))))
+    # 55 Hz casi no suena en parlantes de celular: se suman armónicos (110 y 220 Hz) para que el "bum" se oiga en el móvil (v49, 13 dic 2026).
+    tt = t(0.12)
+    one = (np.sin(2 * np.pi * 55 * tt) + 0.6 * np.sin(2 * np.pi * 110 * tt) + 0.35 * np.sin(2 * np.pi * 220 * tt)) / 1.3 * np.exp(-np.linspace(0, 6, int(round(SR * 0.12))))
     beat = np.concatenate([one, np.zeros(int(round(SR * 0.1))), 0.7 * one, np.zeros(int(round(SR * 0.5)))])
     return 0.9 * np.tile(beat, 3)
 

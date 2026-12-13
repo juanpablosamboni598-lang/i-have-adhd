@@ -1,0 +1,644 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Examen de matemáticas. Silencio total. Y tu corazón suena como un tambor. Sofía, la chica que te gusta, se voltea. ¿Eso es tu corazón? Desde esta mañana, ella puede escucharlo. Cada latido. Y cada vez que la miras, se acelera. ¿Quién trajo un tambor a mi examen? Y justo cuando el profe camina hacia tu puesto, a Sofía se le cae la cartuchera. Fuerte. Muy fuerte. Y lo peor: cada día suena más fuerte. Hoy lo oye ella. Mañana, tu salón. El miércoles, todo el colegio. Y el viernes es la fiesta. Tienes hasta el viernes para decírselo. O tu corazón se lo va a decir a todo el colegio por ti.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "salon;X=asustado@0.5;gente;gp;fx:examen;et:X=LATIDOS 150#r;kw:¡BUM!;sh",
+    "f": "Examen de matemáticas. Silencio total. Y tu corazón suena como un tambor."
+   },
+   {
+    "v": "salon;S=sorprendido@0.5;pp",
+    "f": "Sofía, la chica que te gusta, se voltea."
+   },
+   {
+    "v": "salon;S=sonrisa@0.5;pp;kw:¿TU CORAZÓN?",
+    "f": "¿Eso es tu corazón?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "neutro;obj:reloj",
+    "f": "Desde esta mañana, ella puede escucharlo. Cada latido. Y cada vez que la miras, se acelera."
+   },
+   {
+    "v": "salon;T=enojado@0.5;pp;kw:¿UN TAMBOR?",
+    "f": "¿Quién trajo un tambor a mi examen?",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;S=picaro@0.5;pm;kw:¡CRASH!",
+    "f": "Y justo cuando el profe camina hacia tu puesto, a Sofía se le cae la cartuchera. Fuerte. Muy fuerte."
+   },
+   {
+    "v": "pasillo;X=preocupado@0.5;gente;gp;ui:FALTAN 4 DÍAS",
+    "f": "Y lo peor: cada día suena más fuerte. Hoy lo oye ella. Mañana, tu salón. El miércoles, todo el colegio. Y el viernes es la fiesta."
+   },
+   {
+    "v": "pasillo;X=asustado@0.5;pp;et:X=LATIDOS 190#r;kw:VIERNES",
+    "f": "Tienes hasta el viernes para decírselo. O tu corazón se lo va a decir a todo el colegio por ti."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "tension",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.0,
+    "latido"
+   ],
+   [
+    0.33,
+    "latido"
+   ],
+   [
+    0.8,
+    "latido"
+   ],
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.189,
+    "impacto"
+   ],
+   [
+    0.234,
+    "pop"
+   ],
+   [
+    0.367,
+    "impacto"
+   ],
+   [
+    0.43,
+    "impacto"
+   ],
+   [
+    0.609,
+    "pop"
+   ],
+   [
+    0.831,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el recreo, Mateo, tu mejor amigo, tenía un plan. Fácil. Cuando la veas, piensa en algo aburrido. Yo pienso en pizza fría. Me calma. Pizza fría. Pizza fría. Funcionó. Setenta y dos latidos. Normalito. Hasta que Sofía se sentó en tu mesa del comedor. Ciento sesenta. La pizza fría no sirvió de nada. Te late como reguetón. Es que corrí. Mucho. Desde mi casa. Vives a una cuadra. Y esto sí es real: un corazón en reposo late unas cien mil veces al día. El tuyo, ese lunes, iba por el doble. Cuando la señora de la cafetería volteó a ver de dónde salía el ruido, Sofía estornudó. Un estornudo enorme. Rarísimo.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;MT=riendo@0.5;gente;gp;th:pizza",
+    "f": "En el recreo, Mateo, tu mejor amigo, tenía un plan."
+   },
+   {
+    "v": "patio;MT=decidido@0.5;pp",
+    "f": "Fácil. Cuando la veas, piensa en algo aburrido. Yo pienso en pizza fría. Me calma.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=pensando@0.5;pp;th:pizza fría;et:X=LATIDOS 72#v",
+    "f": "Pizza fría. Pizza fría. Funcionó. Setenta y dos latidos. Normalito."
+   },
+   {
+    "v": "comedor;S=sonrisa@0.5;gente;pm",
+    "f": "Hasta que Sofía se sentó en tu mesa del comedor."
+   },
+   {
+    "v": "comedor;X=sonrojado@0.5;pp;et:X=LATIDOS 160#r;kw:¡BUM!;sh",
+    "f": "Ciento sesenta. La pizza fría no sirvió de nada."
+   },
+   {
+    "v": "comedor;S=picaro@0.5;pp",
+    "f": "Te late como reguetón.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "comedor;X=asustado@0.5;pp",
+    "f": "Es que corrí. Mucho. Desde mi casa.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "comedor;S=riendo@0.5;pp",
+    "f": "Vives a una cuadra.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "pasillo;X=preocupado@0.5;pm;nota:100.000 latidos al día|un corazón en reposo",
+    "f": "Y esto sí es real: un corazón en reposo late unas cien mil veces al día. El tuyo, ese lunes, iba por el doble."
+   },
+   {
+    "v": "comedor;S=sorprendido@0.5;gente;pm;kw:¡ACHÚ!",
+    "f": "Cuando la señora de la cafetería volteó a ver de dónde salía el ruido, Sofía estornudó. Un estornudo enorme. Rarísimo."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.36,
+    "latido"
+   ],
+   [
+    0.241,
+    "ding"
+   ],
+   [
+    0.408,
+    "impacto"
+   ],
+   [
+    0.631,
+    "pop"
+   ],
+   [
+    0.833,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Martes. Ya no lo oía solo ella. Lo oía todo el salón. ¿Quién tiene un parlante escondido? El que sea, lo voy a encontrar. Bruno, el grandote que te esconde la mochila desde primero, sacó una libreta e hizo una lista de sospechosos. Tu nombre iba primero. Y cuando el profe llamó a lista, cada vez que decía un nombre cerca del de Sofía, tu corazón contestaba antes que tú. Te escondiste en la biblioteca. Ahí nadie hace ruido. Error: ahí se oye todo. Bum, bum, bum. La bibliotecaria levantó la cabeza. Y Bruno entró por la puerta. Y en ese momento, a Sofía se le cayó una torre de diez libros. Al piso. Todos a la vez. Ah. Era el ruido de los libros. Qué desperdicio de lista. La cartuchera. El estornudo. Los libros. Siempre justo a tiempo. Raro, ¿no?",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;X=preocupado@0.5;gente;gp;ui:FALTAN 3 DÍAS;et:X=LATIDOS 140#d",
+    "f": "Martes. Ya no lo oía solo ella. Lo oía todo el salón."
+   },
+   {
+    "v": "salon;K=enojado@0.5;pp;kw:¿QUIÉN ES?",
+    "f": "¿Quién tiene un parlante escondido? El que sea, lo voy a encontrar.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "salon;K=picaro@0.5;pm;ui:SOSPECHOSO 1: XENO",
+    "f": "Bruno, el grandote que te esconde la mochila desde primero, sacó una libreta e hizo una lista de sospechosos. Tu nombre iba primero."
+   },
+   {
+    "v": "salon;T=normal@0.5;pp;kw:¿PRESENTE?",
+    "f": "Y cuando el profe llamó a lista, cada vez que decía un nombre cerca del de Sofía, tu corazón contestaba antes que tú."
+   },
+   {
+    "v": "biblio;X=asustado@0.5;gente;gp",
+    "f": "Te escondiste en la biblioteca. Ahí nadie hace ruido. Error: ahí se oye todo."
+   },
+   {
+    "v": "biblio;X=asustado@0.5;pp;et:X=LATIDOS 150#r;kw:¡BUM!;sh",
+    "f": "Bum, bum, bum. La bibliotecaria levantó la cabeza. Y Bruno entró por la puerta."
+   },
+   {
+    "v": "biblio;S=decidido@0.5;pp;kw:¡PLAF!",
+    "f": "Y en ese momento, a Sofía se le cayó una torre de diez libros. Al piso. Todos a la vez."
+   },
+   {
+    "v": "biblio;K=sorprendido@0.5;pp",
+    "f": "Ah. Era el ruido de los libros. Qué desperdicio de lista.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "escalera;X=pensando@0.5;pm;th:¿otra vez ella?",
+    "f": "La cartuchera. El estornudo. Los libros. Siempre justo a tiempo. Raro, ¿no?"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.42,
+    "latido"
+   ],
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.095,
+    "impacto"
+   ],
+   [
+    0.19,
+    "pop"
+   ],
+   [
+    0.343,
+    "impacto"
+   ],
+   [
+    0.606,
+    "impacto"
+   ],
+   [
+    0.705,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Miércoles. Clase de educación física. Sofía entró al gimnasio con el pelo amarrado. Y tu corazón retumbó en las paredes. ¿Quién puso esa canción? Tiene buen ritmo. Y pasó lo peor: el colegio entero se puso a bailar al ritmo de tu corazón. En una hora, el chat del colegio ya tenía un nombre para ti: el corazón misterioso. Trescientos videos. Cero pistas. Por ahora. Sofía sacó su celular y puso reguetón a todo volumen. Tu corazón quedó tapado. Otra vez justo a tiempo. ¡Todos, la mano en el pecho! ¡El que tenga el corazón loco es el culpable! Revisó a medio colegio. Tachó a casi todos. Quedaban dos nombres: tú… y Mateo. ¡Yo solo pienso en pizza! ¡Revisa mi corazón! ¡Late lentísimo! Es verdad. Late como un caracol. Tú no eres. Quedaba un solo nombre en la lista de Bruno. El tuyo. Y faltaban dos días.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "gimnasio;X=asustado@0.5;gente;gp;ui:FALTAN 2 DÍAS;et:X=LATIDOS 180#r",
+    "f": "Miércoles. Clase de educación física. Sofía entró al gimnasio con el pelo amarrado. Y tu corazón retumbó en las paredes."
+   },
+   {
+    "v": "gimnasio;T=sorprendido@0.5;pp;kw:¿Y ESA CANCIÓN?",
+    "f": "¿Quién puso esa canción? Tiene buen ritmo.",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "gimnasio;MT=riendo@0.42;K=riendo@0.58;gente;pm;fx:confeti",
+    "f": "Y pasó lo peor: el colegio entero se puso a bailar al ritmo de tu corazón."
+   },
+   {
+    "v": "escalera;X=preocupado@0.5;pp;fx:chat;chat:#ElCorazónMisterioso|¿quién es?|300 videos",
+    "f": "En una hora, el chat del colegio ya tenía un nombre para ti: el corazón misterioso. Trescientos videos. Cero pistas. Por ahora."
+   },
+   {
+    "v": "gimnasio;S=picaro@0.5;pp;kw:¡REGUETÓN!",
+    "f": "Sofía sacó su celular y puso reguetón a todo volumen. Tu corazón quedó tapado. Otra vez justo a tiempo."
+   },
+   {
+    "v": "pasillo;K=enojado@0.5;gente;gp;kw:¡MANO AL PECHO!",
+    "f": "¡Todos, la mano en el pecho! ¡El que tenga el corazón loco es el culpable!",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "pasillo;K=decidido@0.5;pp;ui:SOSPECHOSOS: XENO · MATEO",
+    "f": "Revisó a medio colegio. Tachó a casi todos. Quedaban dos nombres: tú… y Mateo."
+   },
+   {
+    "v": "pasillo;MT=asustado@0.5;pp;th:pizza",
+    "f": "¡Yo solo pienso en pizza! ¡Revisa mi corazón! ¡Late lentísimo!",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;K=picaro@0.5;pp;ui:SOSPECHOSO: XENO",
+    "f": "Es verdad. Late como un caracol. Tú no eres.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "escalera;X=asustado@0.5;pm;et:X=LATIDOS 185#r",
+    "f": "Quedaba un solo nombre en la lista de Bruno. El tuyo. Y faltaban dos días."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 4,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.02,
+    "latido"
+   ],
+   [
+    0.5,
+    "latido"
+   ],
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.146,
+    "impacto"
+   ],
+   [
+    0.204,
+    "brillo"
+   ],
+   [
+    0.452,
+    "impacto"
+   ],
+   [
+    0.581,
+    "impacto"
+   ],
+   [
+    0.693,
+    "pop"
+   ],
+   [
+    0.857,
+    "pop"
+   ],
+   [
+    0.918,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Jueves. Subiste a la azotea a pensar. Mañana era la fiesta. Y si seguía subiendo, tu corazón se iba a oír hasta en la calle. Probaste algo que sí funciona: respirar lento. Cuatro segundos adentro, cuatro afuera. El pulso baja. Un poquito. Pero en el cuarto del conserje viste algo peor: los parlantes de la fiesta. Y diez micrófonos nuevos. Muy sensibles. Hermano. Si te acercas a un micrófono, te va a escuchar hasta tu abuela. Entonces mañana me quedo lejos de los micrófonos. Y lejos de Sofía. Lejos de todo. O se lo dices antes. Y ya. Como un valiente. A la salida, Sofía te alcanzó en la escalera. Te miró. Miró tu pecho. Y dijo bajito: Xeno… mañana en la fiesta te quiero decir algo. Y se fue antes de que pudieras contestar. Tu corazón contestó por ti. Fuerte. Esa noche no dormiste. Ensayaste la frase cuarenta veces frente al espejo. Las cuarenta te salieron peor.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "azotea;X=pensando@0.5;gp;ui:FALTA 1 DÍA;et:X=LATIDOS 120#d",
+    "f": "Jueves. Subiste a la azotea a pensar. Mañana era la fiesta. Y si seguía subiendo, tu corazón se iba a oír hasta en la calle."
+   },
+   {
+    "v": "azotea;X=decidido@0.5;pp;nota:Respirar lento|baja el pulso",
+    "f": "Probaste algo que sí funciona: respirar lento. Cuatro segundos adentro, cuatro afuera. El pulso baja. Un poquito."
+   },
+   {
+    "v": "conserje;X=asustado@0.42;MT=sorprendido@0.58;pm;kw:MICRÓFONOS",
+    "f": "Pero en el cuarto del conserje viste algo peor: los parlantes de la fiesta. Y diez micrófonos nuevos. Muy sensibles."
+   },
+   {
+    "v": "conserje;MT=pensando@0.5;pp",
+    "f": "Hermano. Si te acercas a un micrófono, te va a escuchar hasta tu abuela.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "musica;X=decidido@0.5;pp;kw:PLAN",
+    "f": "Entonces mañana me quedo lejos de los micrófonos. Y lejos de Sofía. Lejos de todo.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "musica;MT=enojado@0.5;pp",
+    "f": "O se lo dices antes. Y ya. Como un valiente.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "escalera;S=sonrojado@0.5;pp;kw:¿MAÑANA?",
+    "f": "A la salida, Sofía te alcanzó en la escalera. Te miró. Miró tu pecho. Y dijo bajito:"
+   },
+   {
+    "v": "escalera;S=sonrisa@0.5;pp",
+    "f": "Xeno… mañana en la fiesta te quiero decir algo.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "escalera;X=asustado@0.5;pp;et:X=LATIDOS 175#r",
+    "f": "Y se fue antes de que pudieras contestar. Tu corazón contestó por ti. Fuerte."
+   },
+   {
+    "v": "cuarto;nite;X=preocupado@0.5;pm;fx:espejo;et:X=LATIDOS 95#d",
+    "f": "Esa noche no dormiste. Ensayaste la frase cuarenta veces frente al espejo. Las cuarenta te salieron peor."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 5,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.178,
+    "pop"
+   ],
+   [
+    0.276,
+    "impacto"
+   ],
+   [
+    0.491,
+    "impacto"
+   ],
+   [
+    0.649,
+    "impacto"
+   ],
+   [
+    0.824,
+    "ding"
+   ],
+   [
+    0.912,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Viernes. La fiesta. Luces, música y tú en la esquina más lejana de todos los parlantes. Y entonces Sofía cruzó la pista. Directo hacia ti. Doscientos. Y justo en ese segundo, el DJ apagó la música para anunciar a la reina de la fiesta. Silencio total. Los micrófonos lo agarraron. Bum, bum, bum, por todos los parlantes. Se oyó hasta en la calle. ¡Es él! ¡El corazón misterioso es Xeno! Todo el colegio te miró. Podías correr. Pero agarraste el micrófono. En tu casa, tu mamá veía la transmisión del colegio. Con palomitas. Sí. Soy yo. Late así desde el lunes. Y late así por Sofía. ¿Sabes por qué se me cayó la cartuchera? ¿Y el estornudo? ¿Y los diez libros? ¿Y el reguetón? Te escucho desde el lunes. Y cada vez que alguien iba a descubrirte, hacía ruido para taparte. Yo también, Xeno. Desde primero.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "fiesta;X=preocupado@0.5;gente;gp;fx:reflectores;ui:HOY",
+    "f": "Viernes. La fiesta. Luces, música y tú en la esquina más lejana de todos los parlantes."
+   },
+   {
+    "v": "fiesta;S=sonrisa@0.5;gente;pm",
+    "f": "Y entonces Sofía cruzó la pista. Directo hacia ti."
+   },
+   {
+    "v": "fiesta;X=asustado@0.5;pp;et:X=LATIDOS 200#r;kw:¡BUM!;sh",
+    "f": "Doscientos. Y justo en ese segundo, el DJ apagó la música para anunciar a la reina de la fiesta. Silencio total."
+   },
+   {
+    "v": "calle;gente;gp;kw:BUM BUM BUM",
+    "f": "Los micrófonos lo agarraron. Bum, bum, bum, por todos los parlantes. Se oyó hasta en la calle."
+   },
+   {
+    "v": "fiesta;K=sorprendido@0.5;pp;kw:¡ES XENO!",
+    "f": "¡Es él! ¡El corazón misterioso es Xeno!",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "fiesta;X=decidido@0.5;low;kw:SÍ, SOY YO",
+    "f": "Todo el colegio te miró. Podías correr. Pero agarraste el micrófono."
+   },
+   {
+    "v": "cocina;M=sorprendido@0.5;pp;obj:celu",
+    "f": "En tu casa, tu mamá veía la transmisión del colegio. Con palomitas."
+   },
+   {
+    "v": "fiesta;X=sonrojado@0.5;pp",
+    "f": "Sí. Soy yo. Late así desde el lunes. Y late así por Sofía.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "fiesta;S=sonrojado@0.5;pp;kw:¿SABES POR QUÉ?",
+    "f": "¿Sabes por qué se me cayó la cartuchera? ¿Y el estornudo? ¿Y los diez libros? ¿Y el reguetón?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "fiesta;S=sonrisa@0.5;pp",
+    "f": "Te escucho desde el lunes. Y cada vez que alguien iba a descubrirte, hacía ruido para taparte.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "fiesta;X=sorprendido@0.36;S=sonrojado@0.64;pm;fx:confeti",
+    "f": "Yo también, Xeno. Desde primero.",
+    "dice": "S",
+    "mente": "S"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 6,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.3,
+    "latido"
+   ],
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.181,
+    "impacto"
+   ],
+   [
+    0.325,
+    "impacto"
+   ],
+   [
+    0.442,
+    "impacto"
+   ],
+   [
+    0.489,
+    "impacto"
+   ],
+   [
+    0.575,
+    "pop"
+   ],
+   [
+    0.736,
+    "impacto"
+   ],
+   [
+    0.986,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "¿Ya puedo dejar de pensar en pizza fría? Esa noche tu corazón por fin bajó. Ochenta. Tranquilo. Y Bruno, para que sepas, rompió su lista de sospechosos y la tiró a la basura. El lunes siguiente: examen de matemáticas. Silencio total. Y otra vez: bum, bum, bum. Pero esta vez no era tu corazón. Era el de ella. Y el único que podía escucharlo eras tú. Y tú: si tu crush pudiera escuchar tu corazón, ¿qué le dirías hoy? ¿Y te gustaría escuchar el suyo? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "calle;MT=riendo@0.5;gente;pp;th:pizza",
+    "f": "¿Ya puedo dejar de pensar en pizza fría?",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=riendo@0.42;S=sonrisa@0.58;gente;gp;et:X=LATIDOS 80#v",
+    "f": "Esa noche tu corazón por fin bajó. Ochenta. Tranquilo. Y Bruno, para que sepas, rompió su lista de sospechosos y la tiró a la basura."
+   },
+   {
+    "v": "salon;X=sorprendido@0.5;gente;gp;fx:examen;kw:¡BUM!",
+    "f": "El lunes siguiente: examen de matemáticas. Silencio total. Y otra vez: bum, bum, bum."
+   },
+   {
+    "v": "salon;S=sonrojado@0.5;pp;et:S=LATIDOS 160#r;kw:¿PARTE 2?",
+    "f": "Pero esta vez no era tu corazón. Era el de ella. Y el único que podía escucharlo eras tú."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿Y TÚ?",
+    "f": "Y tú: si tu crush pudiera escuchar tu corazón, ¿qué le dirías hoy? ¿Y te gustaría escuchar el suyo? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 7,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.4,
+    "latido"
+   ],
+   [
+    0.109,
+    "ding"
+   ],
+   [
+    0.377,
+    "impacto"
+   ],
+   [
+    0.532,
+    "impacto"
+   ],
+   [
+    0.753,
+    "pop"
+   ]
+  ]
+ }
+]

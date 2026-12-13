@@ -1,0 +1,620 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Suena el timbre de salida. Pero nadie sale. Afuera, cientos de personas golpean la reja del colegio. Y no son los papás. Don Ramiro, el celador que te persigue desde primero, cierra el candado de la reja con las dos manos. ¡Adentro, muchacho! ¡Ya! Tu celular vibra una sola vez: alerta de brote. Nadie entra ni sale de la ciudad en treinta días. Después, sin señal. Treinta días. Tú, un celador gruñón y Manolo, el maniquí del grupo de teatro. Contra un colegio lleno de puertas. Y una regla, muchacho: aquí adentro mando yo. Nada de ruido, nada de luces y nada de abrir puertas. Y la puerta del gimnasio acaba de crujir.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "entrada;N=asustado@0.5;gente;zombi;gp;fx:alarma;kw:¡NO SON PAPÁS!;sh",
+    "f": "Suena el timbre de salida. Pero nadie sale. Afuera, cientos de personas golpean la reja del colegio. Y no son los papás."
+   },
+   {
+    "v": "entrada;G=enojado@0.5;low;et:G=CONFIANZA 0%#r",
+    "f": "Don Ramiro, el celador que te persigue desde primero, cierra el candado de la reja con las dos manos."
+   },
+   {
+    "v": "entrada;G=asustado@0.5;pp;kw:¡ADENTRO!",
+    "f": "¡Adentro, muchacho! ¡Ya!",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;N=asustado@0.5;pp;obj:celu",
+    "f": "Tu celular vibra una sola vez: alerta de brote. Nadie entra ni sale de la ciudad en treinta días. Después, sin señal."
+   },
+   {
+    "v": "pasillo;N=decidido@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Treinta días. Tú, un celador gruñón y Manolo, el maniquí del grupo de teatro. Contra un colegio lleno de puertas."
+   },
+   {
+    "v": "pasillo;G=enojado@0.5;pp",
+    "f": "Y una regla, muchacho: aquí adentro mando yo. Nada de ruido, nada de luces y nada de abrir puertas.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "gimnasio;N=asustado@0.5;gente;zombi;gp;kw:¡CRAC!;sh",
+    "f": "Y la puerta del gimnasio acaba de crujir."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.215,
+    "ding"
+   ],
+   [
+    0.373,
+    "impacto"
+   ],
+   [
+    0.409,
+    "pop"
+   ],
+   [
+    0.604,
+    "ding"
+   ],
+   [
+    0.939,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día uno. Primero, el agua. En el comedor encuentras cuarenta botellas de medio litro. Veinte litros. Para tomar, una persona necesita unos dos litros al día. Ustedes son dos. Diez días de agua. Y faltan treinta. Y de comida: sesenta paquetes de galletas y una olla de arroz. Si comemos poquito, nos alcanza para nueve días. En el cuarto del conserje: una linterna, cinta, cadenas y un candado gordo. Con eso trancas la puerta del gimnasio. No toques nada sin preguntar. Y menos mi linterna. ¿Y a Manolo sí lo puedo tocar? Porque ya le puse su gorra. Diez días de agua. Nueve de comida. Y veintinueve por delante. El resto hay que conseguirlo allá afuera.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "comedor;N=pensando@0.5;gp;ui:AGUA 20 L",
+    "f": "Día uno. Primero, el agua. En el comedor encuentras cuarenta botellas de medio litro. Veinte litros."
+   },
+   {
+    "v": "comedor;N=preocupado@0.5;pp;nota:2 litros al día|por persona",
+    "f": "Para tomar, una persona necesita unos dos litros al día. Ustedes son dos. Diez días de agua. Y faltan treinta."
+   },
+   {
+    "v": "comedor;G=sorprendido@0.5;pp;ui:COMIDA: 9 DÍAS",
+    "f": "Y de comida: sesenta paquetes de galletas y una olla de arroz. Si comemos poquito, nos alcanza para nueve días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=decidido@0.5;pm;obj:linterna",
+    "f": "En el cuarto del conserje: una linterna, cinta, cadenas y un candado gordo. Con eso trancas la puerta del gimnasio."
+   },
+   {
+    "v": "conserje;G=pensando@0.5;pp;et:G=CONFIANZA 10%#r",
+    "f": "No toques nada sin preguntar. Y menos mi linterna.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=picaro@0.5;MQ=normal@0.72;pp",
+    "f": "¿Y a Manolo sí lo puedo tocar? Porque ya le puse su gorra.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "pasillo;N=preocupado@0.5;gp;ui:FALTAN 29 DÍAS",
+    "f": "Diez días de agua. Nueve de comida. Y veintinueve por delante. El resto hay que conseguirlo allá afuera."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.158,
+    "pop"
+   ],
+   [
+    0.33,
+    "pop"
+   ],
+   [
+    0.503,
+    "pop"
+   ],
+   [
+    0.675,
+    "ding"
+   ],
+   [
+    0.865,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día cuatro. El agua baja más rápido de lo que calculaste. Ocho litros. Y esa noche empieza a llover. Subes a la azotea con todos los baldes del conserje y bolsas de basura abiertas como embudos. Pero el agua del techo puede estar sucia. En el laboratorio de química la hierves un minuto en el mechero. Así se puede tomar. ¿Y eso dónde lo aprendiste? En química. La clase que usted vigilaba dormido. Treinta litros nuevos. El agua, resuelta. Por ahora.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "azotea;nite;N=preocupado@0.5;gp;fx:lluvia;ui:AGUA 8 L",
+    "f": "Día cuatro. El agua baja más rápido de lo que calculaste. Ocho litros. Y esa noche empieza a llover."
+   },
+   {
+    "v": "azotea;nite;N=decidido@0.5;pp;kw:¡BALDES!",
+    "f": "Subes a la azotea con todos los baldes del conserje y bolsas de basura abiertas como embudos."
+   },
+   {
+    "v": "lab;N=pensando@0.5;pp;nota:Hervir el agua|1 minuto",
+    "f": "Pero el agua del techo puede estar sucia. En el laboratorio de química la hierves un minuto en el mechero. Así se puede tomar."
+   },
+   {
+    "v": "lab;G=sorprendido@0.5;pp;et:G=CONFIANZA 40%#d",
+    "f": "¿Y eso dónde lo aprendiste?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "lab;N=picaro@0.5;pp",
+    "f": "En química. La clase que usted vigilaba dormido.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "lab;N=sonrisa@0.5;MQ=normal@0.72;pm;ui:AGUA 30 L",
+    "f": "Treinta litros nuevos. El agua, resuelta. Por ahora."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "4",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.245,
+    "impacto"
+   ],
+   [
+    0.464,
+    "pop"
+   ],
+   [
+    0.761,
+    "ding"
+   ],
+   [
+    0.921,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día nueve. En la noche, la cadena del gimnasio cede. Tres de ellos caminan por el pasillo de primaria. Se esconden en la biblioteca, sin hacer ruido, casi sin respirar. Detrás de la puerta se oyen pasos lentos. Arrastrando los pies. Ya sé. Van detrás de lo que se mueve y hace ruido. Le amarras a Manolo la radio del conserje a todo volumen y lo empujas en una silla con rueditas por el pasillo. Los tres lo siguen hasta el salón de música. Don Ramiro cierra con llave. Atrapados. Ellos, no ustedes. Ese maniquí se merece una medalla. Pero la despensa está vacía. Cero galletas. Y faltan veintiún días.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "pasillo;nite;N=asustado@0.5;gente;zombi;gp;kw:¡ENTRARON!",
+    "f": "Día nueve. En la noche, la cadena del gimnasio cede. Tres de ellos caminan por el pasillo de primaria."
+   },
+   {
+    "v": "biblio;nite;N=asustado@0.42;G=asustado@0.58;pm",
+    "f": "Se esconden en la biblioteca, sin hacer ruido, casi sin respirar. Detrás de la puerta se oyen pasos lentos. Arrastrando los pies."
+   },
+   {
+    "v": "biblio;nite;N=decidido@0.5;MQ=normal@0.72;pp;kw:PLAN MANOLO",
+    "f": "Ya sé. Van detrás de lo que se mueve y hace ruido.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "pasillo;nite;MQ=normal@0.5;gente;zombi;gp;kw:¡VAMOS, MANOLO!",
+    "f": "Le amarras a Manolo la radio del conserje a todo volumen y lo empujas en una silla con rueditas por el pasillo."
+   },
+   {
+    "v": "musica;nite;N=riendo@0.5;pp",
+    "f": "Los tres lo siguen hasta el salón de música. Don Ramiro cierra con llave. Atrapados. Ellos, no ustedes."
+   },
+   {
+    "v": "musica;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 70%#d",
+    "f": "Ese maniquí se merece una medalla.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "comedor;N=preocupado@0.5;pm;ui:COMIDA: 0 DÍAS",
+    "f": "Pero la despensa está vacía. Cero galletas. Y faltan veintiún días."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "9",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.383,
+    "impacto"
+   ],
+   [
+    0.492,
+    "impacto"
+   ],
+   [
+    0.865,
+    "ding"
+   ],
+   [
+    0.92,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día quince. Desde la ventana ves la huerta del colegio: tomates, papas, cilantro. Y diez metros de patio lleno de ellos. Con el plano del colegio encuentras un camino: por el techo de los baños, bajando por el árbol, directo a la huerta. Bajas con una mochila vacía. Don Ramiro te cubre desde arriba con la linterna y un silbato. Vuelves con la mochila llena y el corazón a mil. Doce días de comida. Y un raspón en la rodilla que arde como fuego. En la enfermería, Don Ramiro te pone una curita. Despacio. Como un abuelo. Te perseguía todos los días porque me recordabas a mi nieto. Se escapaba igualito. Y el hombre que te perseguía ahora era el que te cuidaba la espalda.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;N=pensando@0.5;gente;zombi;gp",
+    "f": "Día quince. Desde la ventana ves la huerta del colegio: tomates, papas, cilantro. Y diez metros de patio lleno de ellos."
+   },
+   {
+    "v": "patio;N=decidido@0.5;pp;obj:plano",
+    "f": "Con el plano del colegio encuentras un camino: por el techo de los baños, bajando por el árbol, directo a la huerta."
+   },
+   {
+    "v": "patio;G=asustado@0.5;pp;kw:¡CUIDADO!",
+    "f": "Bajas con una mochila vacía. Don Ramiro te cubre desde arriba con la linterna y un silbato."
+   },
+   {
+    "v": "patio;N=sonrisa@0.5;pm;ui:COMIDA: 12 DÍAS",
+    "f": "Vuelves con la mochila llena y el corazón a mil. Doce días de comida. Y un raspón en la rodilla que arde como fuego."
+   },
+   {
+    "v": "enfermeria;G=preocupado@0.5;pp;et:G=CONFIANZA 90%#v",
+    "f": "En la enfermería, Don Ramiro te pone una curita. Despacio. Como un abuelo."
+   },
+   {
+    "v": "enfermeria;G=triste@0.5;pp",
+    "f": "Te perseguía todos los días porque me recordabas a mi nieto. Se escapaba igualito.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "enfermeria;N=sonrojado@0.5;pp;et:N=80%#v",
+    "f": "Y el hombre que te perseguía ahora era el que te cuidaba la espalda."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "15",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.188,
+    "pop"
+   ],
+   [
+    0.354,
+    "impacto"
+   ],
+   [
+    0.5,
+    "pop"
+   ],
+   [
+    0.692,
+    "ding"
+   ],
+   [
+    0.908,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día dieciocho. En el salón de música, Don Ramiro desarma una radio vieja con un destornillador y mucha paciencia. Una hora después, la radio hace crrr… y una voz entra entre el ruido. Aviso para sobrevivientes. El rescate empieza el día treinta. Marquen S O S en las azoteas. Repetimos: día treinta. Don Ramiro te abraza tan fuerte que se le cae la gorra. Manolo, desde la esquina, parece que aplaude. Doce días. Solo hay que aguantar doce días más.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "musica;N=pensando@0.5;gp;et:N=50%#d",
+    "f": "Día dieciocho. En el salón de música, Don Ramiro desarma una radio vieja con un destornillador y mucha paciencia."
+   },
+   {
+    "v": "musica;G=decidido@0.5;pp;kw:¡SEÑAL!",
+    "f": "Una hora después, la radio hace crrr… y una voz entra entre el ruido."
+   },
+   {
+    "v": "musica;N=sorprendido@0.5;pp;nota:Rescate: día 30|azoteas con S.O.S.",
+    "f": "Aviso para sobrevivientes. El rescate empieza el día treinta. Marquen S O S en las azoteas. Repetimos: día treinta."
+   },
+   {
+    "v": "musica;G=sonrisa@0.42;N=riendo@0.58;pm;et:G=CONFIANZA 95%#v",
+    "f": "Don Ramiro te abraza tan fuerte que se le cae la gorra. Manolo, desde la esquina, parece que aplaude."
+   },
+   {
+    "v": "pasillo;N=decidido@0.5;gp;ui:FALTAN 12 DÍAS",
+    "f": "Doce días. Solo hay que aguantar doce días más."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "18",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.247,
+    "impacto"
+   ],
+   [
+    0.432,
+    "pop"
+   ],
+   [
+    0.67,
+    "ding"
+   ],
+   [
+    0.907,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veintidós. Una tormenta tumba la luz. Y sin las lámparas del patio, ellos se acercan más. Cada noche, más. Arman una barricada con las gradas del gimnasio. Don Ramiro con la linterna. Tú con la tapa de una caneca como escudo. Si pasan la escalera, subes a la azotea y no miras atrás. ¿Entendido? Solo si usted sube conmigo. A las tres de la mañana, la puerta del gimnasio se dobla. Empujan. Y empujan. Y tú empujas del otro lado con todo lo que tienes. Hasta que sale el sol. La tormenta se va. Y ellos se alejan del ruido de los truenos. Aguantaron la peor noche.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "gimnasio;nite;N=asustado@0.5;gente;zombi;gp;fx:rayo;kw:¡SIN LUZ!",
+    "f": "Día veintidós. Una tormenta tumba la luz. Y sin las lámparas del patio, ellos se acercan más. Cada noche, más."
+   },
+   {
+    "v": "escalera;nite;N=decidido@0.42;G=decidido@0.58;pm;obj:linterna",
+    "f": "Arman una barricada con las gradas del gimnasio. Don Ramiro con la linterna. Tú con la tapa de una caneca como escudo."
+   },
+   {
+    "v": "escalera;nite;G=enojado@0.5;low",
+    "f": "Si pasan la escalera, subes a la azotea y no miras atrás. ¿Entendido?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=preocupado@0.5;pp;et:N=30%#r",
+    "f": "Solo si usted sube conmigo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "gimnasio;nite;N=asustado@0.5;gente;zombi;pm;kw:¡LA PUERTA!",
+    "f": "A las tres de la mañana, la puerta del gimnasio se dobla. Empujan. Y empujan. Y tú empujas del otro lado con todo lo que tienes."
+   },
+   {
+    "v": "escalera;N=sonrisa@0.5;G=sonrisa@0.62;pm;fx:brillo",
+    "f": "Hasta que sale el sol. La tormenta se va. Y ellos se alejan del ruido de los truenos. Aguantaron la peor noche."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "22",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.205,
+    "pop"
+   ],
+   [
+    0.529,
+    "ding"
+   ],
+   [
+    0.566,
+    "impacto"
+   ],
+   [
+    0.816,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día treinta. Al amanecer se oye un motor. Un helicóptero de rescate da vueltas sobre el colegio. Justo como dijo la radio. Escribes S O S con las sillas del salón en el piso de la azotea. Manolo agita la bandera del colegio. Lo logramos, muchacho. Treinta días. Pero cuando el helicóptero baja la escalera, ves algo en el edificio de enfrente: una niña en la ventana, con un cartel que dice: día treinta y uno. Y en el helicóptero queda un solo puesto.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=sorprendido@0.5;gp;fx:reflectores;kw:¡AQUÍ!",
+    "f": "Día treinta. Al amanecer se oye un motor. Un helicóptero de rescate da vueltas sobre el colegio. Justo como dijo la radio."
+   },
+   {
+    "v": "azotea;N=decidido@0.5;MQ=normal@0.72;pm;kw:S.O.S.",
+    "f": "Escribes S O S con las sillas del salón en el piso de la azotea. Manolo agita la bandera del colegio."
+   },
+   {
+    "v": "azotea;G=sonrisa@0.5;pp;et:G=CONFIANZA 100%#v",
+    "f": "Lo logramos, muchacho. Treinta días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;N=asustado@0.5;gente;zombi;gp;kw:¿DÍA 31?",
+    "f": "Pero cuando el helicóptero baja la escalera, ves algo en el edificio de enfrente: una niña en la ventana, con un cartel que dice: día treinta y uno."
+   },
+   {
+    "v": "azotea;N=pensando@0.5;pp;kw:¿PARTE 2?",
+    "f": "Y en el helicóptero queda un solo puesto."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.272,
+    "impacto"
+   ],
+   [
+    0.532,
+    "ding"
+   ],
+   [
+    0.581,
+    "impacto"
+   ],
+   [
+    0.915,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ahora dime tú: ¿te subes al helicóptero o vas por la niña del edificio de enfrente? ¿Y cuántos días habrías aguantado tú? Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=pensando@0.36;G=sonrisa@0.64;pm;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿te subes al helicóptero o vas por la niña del edificio de enfrente? ¿Y cuántos días habrías aguantado tú?"
+   },
+   {
+    "v": "azotea;N=picaro@0.5;MQ=normal@0.72;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.547,
+    "impacto"
+   ]
+  ]
+ }
+]
