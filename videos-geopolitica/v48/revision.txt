@@ -1,0 +1,5 @@
+v48/rebobinar_v48.mp4: 320.2 s analizados
+movimiento en la franja central: mediana 8.91, mínimo por segundo 3.65 (umbral 0.6)
+detalle del fondo: mediana 4.82 (umbral 2.2)
+tramos con personajes quietos: 0 
+tramos con fondo vacío: 5 [1:32.0–1:40.0] [1:46.0–1:48.0] [3:38.0–3:44.0] [3:50.0–3:52.0] [5:02.0–5:06.0]
