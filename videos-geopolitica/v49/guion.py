@@ -103,7 +103,7 @@ esc('tension', [
   ('escalera;S=sonrojado@0.5;pp;kw:¿MAÑANA?', 'A la salida, Sofía te alcanzó en la escalera. Te miró. Miró tu pecho. Y dijo bajito:'),
   ('escalera;S=sonrisa@0.5;pp', '@S Xeno… mañana en la fiesta te quiero decir algo.'),
   ('escalera;X=asustado@0.5;pp;et:X=LATIDOS 175#r', 'Y se fue antes de que pudieras contestar. Tu corazón contestó por ti. Fuerte.'),
-  ('cuarto;nite;X=preocupado@0.5;pm;fx:espejo;et:X=LATIDOS 95#d', 'Esa noche no dormiste. Ensayaste la frase cuarenta veces frente al espejo. Las cuarenta te salieron peor.'),
+  ('cuarto;nite;X=preocupado@0.5;pm;th:hola Sofía… no;ui:INTENTO 40;et:X=LATIDOS 95#d', 'Esa noche no dormiste. Ensayaste la frase cuarenta veces frente al espejo. Las cuarenta te salieron peor.'),
 ], mus='tension', amb='noche', seed=5)
 
 # 5 VIERNES: la fiesta, el micrófono, la confesión y el pago de los 4 ruidos
