@@ -1,0 +1,5 @@
+sr06/zombis_sr06.mp4: 346.0 s analizados
+movimiento en la franja central: mediana 7.77, mínimo por segundo 1.46 (umbral 0.6)
+detalle del fondo: mediana 4.42 (umbral 2.2)
+tramos con personajes quietos: 0 
+tramos con fondo vacío: 13 [1:15.0–1:16.0] [1:19.0–1:20.0] [1:45.0–1:47.0] [1:49.0–1:51.0] [2:38.0–2:42.0] [2:44.0–2:45.0] [3:10.0–3:16.0] [5:08.0–5:09.0] [5:12.0–5:14.0] [5:29.0–5:31.0] [5:40.0–5:41.0] [5:43.0–5:44.0] [5:45.0–5:46.0]
