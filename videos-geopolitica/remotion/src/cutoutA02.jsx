@@ -221,20 +221,20 @@ const casaBaja = (t) => mix(YCIELO + 760, SUELO - 20, EIO(clamp((t - A(28)) / (0
 const vuelo = (t) => { const u = EIO(clamp((t - A(29)) / (L[29].fin - L[29].ini + 0.2))); return { x: mix(XE.arbol - 160, XE.casa + 600, u), y: SUELO - 520 - Math.sin(u * Math.PI) * 300 + Math.sin(t * 2.2) * 20 }; };
 const panY = (t) => SUELO - 380 - tw(t, A(3, 0.2), A(4, 1), 0, 1, EIN) * 2200;
 // Plano por plano (anclados a la voz)
-k(0, XE.casa - 120, 1.7, 'corte', SUELO - 80); k(A(0, 0.25), XE.casa - 60, 0.95, 'grua', 700);
+k(0, XE.casa - 220, 2.5, 'corte', SUELO - 330); k(A(0, 0.5), XE.casa - 90, 0.95, 'grua', 700);
 k(A(1), XE.casa - 60, 1.9, 'latigo', SUELO - 120); k(A(1, 0.55), XE.casa - 20, 1.3, 'suave', 900);
 k(A(2), XE.elias, 1.25, 'latigo'); k(A(2, 0.6), XE.elias + 40, 1.5, 'suave');
 k(A(3), XE.pan, 1.0, 'corte', 800); k(A(3, 0.4), XE.pan, 1.0, 'grua', 250);
 CAM.push({ t: A(4), x: XE.pan + 60, z: 1.0, k: 'corte', fy: (t) => panY(t) - 160 }); CAM.push({ t: A(4, 0.62), x: XE.pan + 60, z: 0.75, k: 'suave', fy: (t) => panY(t) - 60 });
 k(A(5), XE.casa - 60, 2.1, 'latigo', SUELO - 110); k(A(5, 0.5), XE.casa - 60, 1.6, 'suave', SUELO - 160);
-k(A(6), XE.casa - 30, 1.05, 'corte', 760); k(A(6, 0.55), XE.casa + 40, 1.45, 'suave', 900);
+k(A(6), XE.casa - 30, 1.05, 'corte', 760); k(A(6, 0.55), XE.casa + 40, 1.85, 'suave');
 k(A(7), XE.casa - 150, 1.6, 'latigo'); k(A(7, 0.65), XE.casa - 120, 1.95, 'suave', 1010);
-k(A(8), XE.carpa, 1.1, 'latigo'); k(A(9), XE.carpa - 60, 1.4, 'suave'); k(A(10), XE.carpa - 280, 1.05, 'suave'); k(A(10, 0.7), XE.casa - 60, 1.8, 'latigo', SUELO - 110);
+k(A(8), XE.carpa - 60, 1.5, 'latigo'); k(A(9), XE.carpa - 160, 1.8, 'suave'); k(A(10), XE.carpa - 240, 1.5, 'suave'); k(A(10, 0.7), XE.casa - 60, 1.8, 'latigo', SUELO - 110);
 k(A(11), XE.casa - 100, 0.9, 'corte', 750); k(A(11, 0.5), XE.casa - 60, 0.8, 'grua', 300);
-k(A(12), XE.carpa - 120, 1.35, 'corte'); k(A(12, 0.45), XE.casa - 40, 1.1, 'suave', 980);
-k(A(13), XE.casa, 1.2, 'corte', -600); k(A(13, 0.6), XE.casa, 1.0, 'grua', -760);
-k(A(14), XE.elias, 1.45, 'latigo'); k(A(15), XE.casa + 200, 1.0, 'latigo'); k(A(15, 0.8), 2700, 1.15, 'suave');
-k(A(16), XE.cerro, 1.0, 'latigo', 820); k(A(17), XE.cerro + 100, 1.0, 'corte', 760);
+k(A(12), XE.carpa - 30, 1.9, 'corte'); k(A(12, 0.45), XE.casa - 40, 1.1, 'suave', 980);
+k(A(13), XE.casa, 1.35, 'corte', -560); k(A(13, 0.5), XE.casa, 1.25, 'grua', -660);
+k(A(14), XE.elias, 1.9, 'latigo', SUELO - 340); k(A(15), XE.casa + 200, 1.0, 'latigo'); k(A(15, 0.8), 2700, 1.15, 'suave');
+k(A(16), XE.cerro, 1.0, 'latigo', 820); k(A(16, 0.6), XE.cerro, 1.6, 'suave', SUELO - 520); k(A(17), XE.cerro + 100, 1.0, 'corte', 760);
 k(A(18), XE.puente, 1.05, 'latigo'); k(A(18, 0.33), XE.maiz, 1.05, 'latigo'); k(A(18, 0.66), XE.bosque, 1.05, 'latigo');
 k(A(19), XE.conejo - 140, 1.3, 'latigo'); k(A(19, 0.55), XE.conejo, 2.0, 'suave', SUELO - 120);
 k(A(20), XE.claro, 0.9, 'corte', 900); k(A(20, 0.25), XE.claro + 100, 0.62, 'grua', YCIELO + 500);
@@ -244,7 +244,7 @@ k(A(24), XE.arbol - 360, 1.6, 'corte', SUELO - 200); k(A(24, 0.5), XE.arbol - 25
 k(A(25), XE.claro + 150, 1.1, 'latigo', 760); k(A(26), XE.arbol - 80, 1.1, 'latigo', 700); k(A(26, 0.6), XE.arbol - 40, 1.6, 'suave', SUELO - 160);
 k(A(27), XE.arbol - 60, 0.6, 'corte', 60); k(A(27, 0.62), XE.arbol - 180, 1.7, 'latigo', SUELO - 210); CAM.push({ t: A(28), x: XE.arbol - 200, z: 0.85, k: 'latigo', fy: (t) => Math.min(casaBaja(t) - 150, 700) });
 CAM.push({ t: A(29), x: 0, z: 0.8, k: 'suave', fx: (t) => vuelo(t).x, fy: (t) => vuelo(t).y - 260 });
-k(A(30), XE.casa - 40, 1.2, 'corte', 900); k(A(31), XE.casa - 60, 1.9, 'corte', SUELO - 120); k(A(32), XE.casa - 60, 1.05, 'suave', 700); k(A(32, 0.4), XE.casa - 30, 0.72, 'grua', 520);
+k(A(30), XE.casa - 40, 1.6, 'corte'); k(A(31), XE.casa - 60, 1.9, 'corte', SUELO - 120); k(A(32), XE.casa - 60, 1.05, 'suave', 700); k(A(32, 0.4), XE.casa - 30, 0.72, 'grua', 520);
 const SACU = [[A(11, 0.1), 16], [A(25, 0.2), 22], [A(25, 0.6), 20], [WS(12, 'no', 0.4), 6], [A(19, 0.5), 6], [WS(26, 'nudo', 0.75), 10]];
 
 // ---------- personajes: claves {t, x, y?, p, f?, face, talk?, move?} ----------
@@ -263,6 +263,7 @@ function estado(keys, t, o = 0) {
 }
 const F = (eyes, mouth, extra = {}) => ({ eyes, mouth, ...extra });
 const TOMAS = [
+  { t: 0, x: XE.casa - 220, p: 'idle', face: F('wide', 'O'), look: [0.6, -1] }, { t: A(0, 0.45), x: XE.casa - 220, p: 'point', face: F('wide', 'smile'), look: [1, -1] },
   { t: A(1, 0.3), x: XE.casa - 220, p: 'idle', face: F('open', 'smile') }, { t: A(1, 0.55), x: XE.casa - 120, move: 1, p: 'tie', face: F('happy', 'smile') }, { t: A(2), hide: 1 },
   { t: A(5), x: XE.casa - 120, p: 'tie', face: F('open', 'flat') }, { t: A(5, 0.5), x: XE.casa - 120, p: 'thumb', face: F('happy', 'grin') }, { t: A(6), hide: 1 },
   { t: A(6), x: XE.casa - 260, p: 'idle', face: F('open', 'smile'), f: 1, look: [1, -1] },
@@ -488,8 +489,8 @@ function Mundo({ t, c }) {
     {/* globos de diálogo */}
     {[[A(14, 0.3), A(15), XE.elias + 40, SUELO - 520, '¡ESA YA NO VUELVE!'], [WS(6, 'tomás', 0.65), A(7), XE.casa + 150, SUELO - 640, '¡TOMÁS, EL NUDO!'], [WS(7, 'ya', 0.2), A(8), XE.casa - 150, SUELO - 560, '¡YA LO AMARRÉ!'],
       [WS(9, 'carpa', 0.8), A(10), XE.carpa - 80, SUELO - 560, 'CARPA DE GRANDES'], [A(30, 0.05), A(30, 0.6), XE.casa - 120, SUELO - 640, '¡NUNCA DORMÍ TAN BIEN!']].map(([t0, t1, x0, y, txt], i) => { let x = x0;
-      if (t < t0 - 0.05 || t > t1) return null; const kk = sp(t, t0, { damping: 9, stiffness: 220 }); const w = txt.length * 24 + 50; x = clamp(x, c.x - 430 / c.z + w / 2, c.x + 430 / c.z - w / 2);
-      return <g key={i} transform={`translate(${x} ${y}) scale(${kk})`}><path d={`M${-w / 2},-50 h${w} a20,20 0 0 1 20,20 v60 a20,20 0 0 1 -20,20 h${-w / 2 + 40} l-30,40 l0,-40 h${-w / 2 + 30 - 40 + 30 - 30 + 30 - 30} h${-30} a20,20 0 0 1 -20,-20 v-60 a20,20 0 0 1 20,-20 z`} fill="#FFFFFF" stroke={K} strokeWidth={7} strokeLinejoin="round" />
+      if (t < t0 - 0.05 || t > t1) return null; const kk = sp(t, t0, { damping: 9, stiffness: 220 }); const w = txt.length * 24 + 50; const bs = clamp(1 / c.z, 0.8, 1.9); x = clamp(x, c.x - (440 - w * bs / 2) / c.z, c.x + (440 - w * bs / 2) / c.z);
+      return <g key={i} transform={`translate(${x} ${y}) scale(${kk * bs})`}><path d={`M${-w / 2},-50 h${w} a20,20 0 0 1 20,20 v60 a20,20 0 0 1 -20,20 h${-w / 2 + 40} l-30,40 l0,-40 h${-w / 2 + 30 - 40 + 30 - 30 + 30 - 30} h${-30} a20,20 0 0 1 -20,-20 v-60 a20,20 0 0 1 20,-20 z`} fill="#FFFFFF" stroke={K} strokeWidth={7} strokeLinejoin="round" />
         <text y={12} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={34} fill={K}>{txt}</text></g>; })}
     {/* textos integrados */}
     {DENTRO(t, 2) && <g transform={`translate(${XE.elias + 190} ${SUELO - 540}) scale(${sp(t, A(2, 0.15), { damping: 9, stiffness: 200 })}) rotate(-6)`}><rect x={-110} y={-44} width={220} height={70} rx={10} fill="#FFF3D6" stroke={K} strokeWidth={6} /><text y={6} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={34} fill="#C94F4F">HACE 10 AÑOS</text></g>}
@@ -523,7 +524,7 @@ function Video() {
   const vx = (c.x - cp.x) * c.z, vy = (c.y - cp.y) * c.z;
   let sh = 0; for (const [ts, a] of SACU) sh += a * pulso(t, ts, 0.5);
   const sx = nz(t * 12, 2) * sh + nz(t, 0.4) * 2.5, sy = nz(t * 12, 2, 4) * sh + nz(t, 0.35, 2) * 2.5;
-  const fb = DENTRO(t, 29) ? 0.18 : 0.5; const bX = Math.min(Math.abs(vx) * fb, 44), bY = Math.min(Math.abs(vy) * fb, 40);
+  const fb = DENTRO(t, 29) ? 0.18 : 0.5; const bX = Math.min(Math.abs(vx) * fb, 44), bY = Math.min(Math.abs(vy) * fb * 0.4, 16);
   const recuerdo = DENTRO(t, 3) ? 1 : 0; // flashback de la panadería en sepia
   const vientoOp = DENTRO(t, 11) ? 1 : 0;
   const silencio = DENTRO(t, 27) ? 1 : 0;
@@ -562,7 +563,7 @@ function Video() {
       <rect width={W} height={H} filter="url(#grano)" opacity={0.5} />
       {recuerdo > 0 && <g><rect x={40} y={40} width={W - 80} height={H - 80} fill="none" stroke="#F4E3C0" strokeWidth={6} strokeDasharray="30 18" opacity={0.6} /><text x={540} y={250} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={46} fill="#F4E3C0" stroke={K} strokeWidth={8} paintOrder="stroke">HACE TIEMPO…</text></g>}
       {(DENTRO(t, 5) || DENTRO(t, 31)) && (() => { const t0 = DENTRO(t, 5) ? WS(5, 'doble', 0.3) : A(31, 0.55); if (t < t0 - 0.05) return null; const kk = sp(t, t0, { damping: 7, stiffness: 240 });
-        return <g transform={`translate(560 660) rotate(-9) scale(${2 - kk})`} opacity={clamp(kk * 2)}><rect x={-250} y={-74} width={500} height={130} rx={16} fill="rgba(255,255,255,0.12)" stroke="#E84A5F" strokeWidth={12} />
+        return <g transform={`translate(470 460) rotate(-9) scale(${(2 - kk) * 0.85})`} opacity={clamp(kk * 2)}><rect x={-250} y={-74} width={500} height={130} rx={16} fill="rgba(255,255,255,0.12)" stroke="#E84A5F" strokeWidth={12} />
           <text y={26} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={78} fill="#E84A5F" stroke="#FFF" strokeWidth={6} paintOrder="stroke">NUDO DOBLE</text></g>; })()}
       <Tarjeta t={t} />
       <Subs t={t} />

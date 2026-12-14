@@ -13,6 +13,8 @@ def score(f, t):
     segs, _ = wm.transcribe(a16, language='es'); oido = ' '.join(s.text for s in segs)
     return difflib.SequenceMatcher(None, norm(t), norm(oido)).ratio(), oido
 def gemini(i, l, fa, fb):
+    if os.environ.get('REGLA'):   # sin cuota de Gemini: ICL para emociones fuertes, xvec para narración
+        return ('B' if l.get('emo', 'narr') in ('susp', 'tension', 'emo', 'burla') else 'A'), 'regla por emoción'
     a, sr = sf.read(fa, dtype='float32'); b, _ = sf.read(fb, dtype='float32')
     tmp = f'/tmp/elige_{os.getpid()}_{i}.wav'; sf.write(tmp, np.concatenate([a, np.zeros(int(sr * 1.5), np.float32), b]), sr)
     q = (f'Hay dos tomas de la misma frase separadas por 1,5 s de silencio: TOMA A (primera) y TOMA B (segunda). Frase: "{l["t"]}". '
