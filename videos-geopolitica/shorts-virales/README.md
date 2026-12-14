@@ -26,3 +26,10 @@ El dueño rechazó el estilo de a01 v1 ("parece PowerPoint"). Nuevo proceso:
   `datos.py` acepta `pausa` y `tempo` por línea y `FPS=60`.
 - Música propia `musica_synth.py` (synthwave de suspenso 132 BPM, como la referencia). SFX en capas `sfx_neon.py` con los mismos anclajes que el motor.
 - `mezclar.py`: normaliza la voz en un paso aparte (dentro del grafo, `loudnorm` cortaba los últimos segundos) y masteriza a −14 LUFS.
+
+## a03 (estilo Zost copiado al 100 %, dibujado a mano)
+- Motor `remotion/src/zostA03.jsx`, sin IA de imágenes por decisión del dueño. Ficha en `estilos/FICHA_ESTILO_CUTOUT_ZOST.md`.
+- Música `musica_zost.py` (electrónica suave a 112 BPM) y SFX `sfx_zost.py`, con los mismos anclajes que el motor.
+- **Render solo con `--concurrency=1`.**
+  - Con 3 procesos, Chromium rompió ~1/3 de los cuadros (imagen repetida en mosaico) en los planos con desenfoques grandes. Las fotos sueltas salían bien.
+  - Para revisar, pasar `detecta.py` y mirar los cuadros marcados antes de entregar.

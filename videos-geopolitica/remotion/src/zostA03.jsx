@@ -264,10 +264,10 @@ function MesaCentro({ y = 1640 }) {
     <rect x={900} y={y - 40} width={120} height={160} rx={16} fill="#F2C45A" stroke={K} strokeWidth={sw} /></g>;
 }
 function Sala({ t, cielo = 'cieloNoche', sofa = 1 }) {
-  return <g filter="url(#dof2)">
-    <rect x={-200} y={-200} width={1480} height={2400} fill="#3A2458" />
+  return <g>
+    <g filter="url(#dof2)"><rect x={-200} y={-200} width={1480} height={2400} fill="#3A2458" />
     <Ventanal cielo={cielo} t={t} />
-    {sofa ? <Sofa /> : null}
+    {sofa ? <Sofa /> : null}</g>
     <g filter="url(#dof)"><Lampara x={-40} y={760} t={t} s={1.2} /><Planta x={1060} y={1500} s={1.3} /></g>
   </g>;
 }
@@ -297,14 +297,14 @@ function Cocina({ t }) {
   </g>;
 }
 function Cuarto({ t, luz = 1 }) {
-  return <g filter="url(#dof2)" stroke={K} strokeWidth={sw} strokeLinejoin="round">
+  return <g><g filter="url(#dof2)" stroke={K} strokeWidth={sw} strokeLinejoin="round">
     <rect x={-200} y={-200} width={1480} height={2400} fill="#1E2452" stroke="none" />
     <rect x={560} y={120} width={460} height={560} fill="url(#cieloAlba)" /><circle cx={880} cy={260} r={50} fill="#F7F1D2" /><path d="M790,120 L790,680 M560,400 L1020,400" stroke="#C9C3E6" strokeWidth={22} /><rect x={560} y={120} width={460} height={560} fill="none" />
     {[90, 260, 400].map((x, i) => <rect key={i} x={x} y={160 + i * 40} width={110} height={140} rx={8} fill={['#7A5AA6', '#5A6AB8', '#3E8A8A'][i]} />)}
     <rect x={-160} y={820} width={1400} height={260} rx={40} fill="#3A3F86" />
     <rect x={-200} y={1120} width={1480} height={900} rx={50} fill="#2E9AA0" /><path d="M-200,1250 Q540,1180 1280,1250" fill="none" stroke="#1F7176" strokeWidth={14} />
     {Array.from({ length: 8 }, (_, i) => <circle key={i} cx={-80 + i * 170} cy={1450 + (i % 2) * 120} r={26} fill="#53C0C4" stroke="none" />)}
-    <g transform="translate(980 1060)" filter="url(#dof)"><rect x={-200} y={-80} width={360} height={260} rx={20} fill="#6B4A70" /><rect x={-150} y={-210} width={250} height={130} rx={24} fill="#2A2236" />
+    </g><g transform="translate(980 1060)" filter="url(#dof)"><rect x={-200} y={-80} width={360} height={260} rx={20} fill="#6B4A70" /><rect x={-150} y={-210} width={250} height={130} rx={24} fill="#2A2236" />
       <text x={-25} y={-118} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={84} fill="#FF4A4A" stroke="none">5:00</text></g>
     <circle cx={950} cy={870} r={220} fill="#FF4A4A" opacity={0.25} filter="url(#bloom)" stroke="none" />
   </g>;
