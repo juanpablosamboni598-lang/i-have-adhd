@@ -1,0 +1,2478 @@
+{
+ "frames": 7504,
+ "dur": 125.06441666666667,
+ "lineas": [
+  {
+   "plano": "ciudad",
+   "p": "reglas",
+   "ini": 0.25,
+   "fin": 2.408,
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.25,
+     "fin": 0.39,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.39,
+     "fin": 0.55,
+     "kw": false
+    },
+    {
+     "w": "ciudad,",
+     "ini": 0.55,
+     "fin": 0.85,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 1.13,
+     "fin": 1.55,
+     "kw": false
+    },
+    {
+     "w": "casas",
+     "ini": 1.55,
+     "fin": 1.89,
+     "kw": false
+    },
+    {
+     "w": "flotan.",
+     "ini": 1.89,
+     "fin": 2.29,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "En mi ciudad, las casas flotan.",
+   "oido": "En mi ciudad, las casas flotan."
+  },
+  {
+   "plano": "cuerdas",
+   "p": "reglas",
+   "ini": 2.608,
+   "fin": 4.968,
+   "palabras": [
+    {
+     "w": "Cada",
+     "ini": 2.608,
+     "fin": 2.808,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 2.808,
+     "fin": 3.068,
+     "kw": false
+    },
+    {
+     "w": "está",
+     "ini": 3.068,
+     "fin": 3.328,
+     "kw": false
+    },
+    {
+     "w": "atada",
+     "ini": 3.328,
+     "fin": 3.688,
+     "kw": false
+    },
+    {
+     "w": "al",
+     "ini": 3.688,
+     "fin": 3.828,
+     "kw": false
+    },
+    {
+     "w": "suelo",
+     "ini": 3.828,
+     "fin": 4.128,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 4.128,
+     "fin": 4.328,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 4.328,
+     "fin": 4.528,
+     "kw": false
+    },
+    {
+     "w": "cuerda.",
+     "ini": 4.528,
+     "fin": 4.928,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Cada una está atada al suelo con una cuerda.",
+   "oido": "Cada una está atada al suelo con una cuerda."
+  },
+  {
+   "plano": "tonho",
+   "p": "reglas",
+   "ini": 5.168,
+   "fin": 10.352,
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 5.168,
+     "fin": 5.388,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 5.388,
+     "fin": 5.548,
+     "kw": false
+    },
+    {
+     "w": "don",
+     "ini": 5.548,
+     "fin": 5.708,
+     "kw": false
+    },
+    {
+     "w": "Elías",
+     "ini": 5.708,
+     "fin": 6.188,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 6.188,
+     "fin": 6.548,
+     "kw": false
+    },
+    {
+     "w": "soltó",
+     "ini": 6.548,
+     "fin": 6.928,
+     "kw": false
+    },
+    {
+     "w": "hace",
+     "ini": 6.928,
+     "fin": 7.188,
+     "kw": false
+    },
+    {
+     "w": "diez",
+     "ini": 7.188,
+     "fin": 7.368,
+     "kw": false
+    },
+    {
+     "w": "años.",
+     "ini": 7.368,
+     "fin": 7.788,
+     "kw": false
+    },
+    {
+     "w": "Él",
+     "ini": 8.148,
+     "fin": 8.728,
+     "kw": false
+    },
+    {
+     "w": "todavía",
+     "ini": 8.728,
+     "fin": 9.108,
+     "kw": false
+    },
+    {
+     "w": "duerme",
+     "ini": 9.108,
+     "fin": 9.528,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 9.528,
+     "fin": 9.648,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 9.648,
+     "fin": 9.788,
+     "kw": false
+    },
+    {
+     "w": "hamaca.",
+     "ini": 9.788,
+     "fin": 10.148,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "La de don Elías se soltó hace diez años. Él todavía duerme en una hamaca.",
+   "oido": "La de don Elías se soltó hace diez años. Él todavía duerme en una hamaca."
+  },
+  {
+   "plano": "panaderia",
+   "p": "reglas",
+   "ini": 10.552,
+   "fin": 13.312,
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 10.552,
+     "fin": 10.712,
+     "kw": false
+    },
+    {
+     "w": "panadería",
+     "ini": 10.712,
+     "fin": 11.272,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 11.272,
+     "fin": 11.472,
+     "kw": false
+    },
+    {
+     "w": "fue",
+     "ini": 11.472,
+     "fin": 11.612,
+     "kw": false
+    },
+    {
+     "w": "volando",
+     "ini": 11.612,
+     "fin": 12.012,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 12.012,
+     "fin": 12.232,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 12.232,
+     "fin": 12.372,
+     "kw": false
+    },
+    {
+     "w": "pan",
+     "ini": 12.372,
+     "fin": 12.612,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 12.612,
+     "fin": 12.752,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 12.752,
+     "fin": 12.872,
+     "kw": false
+    },
+    {
+     "w": "horno.",
+     "ini": 12.872,
+     "fin": 13.172,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "La panadería se fue volando con el pan en el horno.",
+   "oido": "La panadería se fue volando con el pan en el horno."
+  },
+  {
+   "plano": "cielo",
+   "p": "reglas",
+   "ini": 13.512,
+   "fin": 18.019,
+   "palabras": [
+    {
+     "w": "¿A",
+     "ini": 13.512,
+     "fin": 13.652,
+     "kw": false
+    },
+    {
+     "w": "dónde",
+     "ini": 13.652,
+     "fin": 13.872,
+     "kw": false
+    },
+    {
+     "w": "van?",
+     "ini": 13.872,
+     "fin": 14.172,
+     "kw": false
+    },
+    {
+     "w": "Nadie",
+     "ini": 14.412,
+     "fin": 14.992,
+     "kw": false
+    },
+    {
+     "w": "sabe.",
+     "ini": 14.992,
+     "fin": 15.292,
+     "kw": false
+    },
+    {
+     "w": "Casa",
+     "ini": 15.692,
+     "fin": 16.192,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 16.192,
+     "fin": 16.332,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 16.332,
+     "fin": 16.512,
+     "kw": false
+    },
+    {
+     "w": "suelta,",
+     "ini": 16.512,
+     "fin": 16.912,
+     "kw": false
+    },
+    {
+     "w": "nunca",
+     "ini": 17.052,
+     "fin": 17.472,
+     "kw": true
+    },
+    {
+     "w": "vuelve.",
+     "ini": 17.472,
+     "fin": 17.892,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "¿A dónde van? Nadie sabe. Casa que se suelta, nunca vuelve.",
+   "oido": "¿A dónde van? Nadie sabe. Casa que se suelta, nunca vuelve."
+  },
+  {
+   "plano": "nudo",
+   "p": "reglas",
+   "ini": 18.219,
+   "fin": 22.531,
+   "palabras": [
+    {
+     "w": "Por",
+     "ini": 18.219,
+     "fin": 18.359,
+     "kw": false
+    },
+    {
+     "w": "eso,",
+     "ini": 18.359,
+     "fin": 18.659,
+     "kw": false
+    },
+    {
+     "w": "cada",
+     "ini": 18.918,
+     "fin": 19.059,
+     "kw": false
+    },
+    {
+     "w": "noche,",
+     "ini": 19.059,
+     "fin": 19.379,
+     "kw": false
+    },
+    {
+     "w": "nudo",
+     "ini": 19.739,
+     "fin": 20.019,
+     "kw": true
+    },
+    {
+     "w": "doble.",
+     "ini": 20.019,
+     "fin": 20.359,
+     "kw": false
+    },
+    {
+     "w": "Nudo",
+     "ini": 20.578,
+     "fin": 21.138,
+     "kw": true
+    },
+    {
+     "w": "doble,",
+     "ini": 21.138,
+     "fin": 21.479,
+     "kw": false
+    },
+    {
+     "w": "casa",
+     "ini": 21.799,
+     "fin": 22.019,
+     "kw": false
+    },
+    {
+     "w": "quieta.",
+     "ini": 22.019,
+     "fin": 22.458,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Por eso, cada noche: nudo doble. Nudo doble, casa quieta.",
+   "oido": "Por eso, cada noche, nudo doble. Nudo doble, casa quieta."
+  },
+  {
+   "plano": "mama",
+   "p": "mentira",
+   "ini": 22.731,
+   "fin": 26.296,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 22.731,
+     "fin": 22.871,
+     "kw": false
+    },
+    {
+     "w": "mamá",
+     "ini": 22.871,
+     "fin": 23.211,
+     "kw": false
+    },
+    {
+     "w": "solo",
+     "ini": 23.211,
+     "fin": 23.371,
+     "kw": false
+    },
+    {
+     "w": "pedía",
+     "ini": 23.371,
+     "fin": 23.751,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 23.751,
+     "fin": 23.951,
+     "kw": false
+    },
+    {
+     "w": "cosa,",
+     "ini": 23.951,
+     "fin": 24.291,
+     "kw": false
+    },
+    {
+     "w": "Tomás,",
+     "ini": 24.771,
+     "fin": 25.271,
+     "kw": false
+    },
+    {
+     "w": "¡el",
+     "ini": 25.551,
+     "fin": 25.871,
+     "kw": false
+    },
+    {
+     "w": "nudo",
+     "ini": 25.871,
+     "fin": 26.151,
+     "kw": true
+    },
+    {
+     "w": "!",
+     "ini": 26.151,
+     "fin": 26.271,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Mi mamá solo pedía una cosa: «Tomás, ¡el nudo!»",
+   "oido": "Mi mamá solo pedía una cosa, Tomás, ¡el nudo !"
+  },
+  {
+   "plano": "guino",
+   "p": "mentira",
+   "ini": 26.496,
+   "fin": 29.867,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 26.496,
+     "fin": 26.636,
+     "kw": false
+    },
+    {
+     "w": "yo",
+     "ini": 26.636,
+     "fin": 26.796,
+     "kw": false
+    },
+    {
+     "w": "siempre",
+     "ini": 26.796,
+     "fin": 27.176,
+     "kw": false
+    },
+    {
+     "w": "decía",
+     "ini": 27.176,
+     "fin": 27.596,
+     "kw": false
+    },
+    {
+     "w": "¡Ya",
+     "ini": 27.596,
+     "fin": 28.096,
+     "kw": true
+    },
+    {
+     "w": "lo",
+     "ini": 28.096,
+     "fin": 28.236,
+     "kw": false
+    },
+    {
+     "w": "amarré",
+     "ini": 28.236,
+     "fin": 28.736,
+     "kw": true
+    },
+    {
+     "w": "!…",
+     "ini": 28.736,
+     "fin": 28.976,
+     "kw": false
+    },
+    {
+     "w": "sin",
+     "ini": 28.976,
+     "fin": 29.116,
+     "kw": false
+    },
+    {
+     "w": "amarrarlo.",
+     "ini": 29.116,
+     "fin": 29.716,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y yo siempre decía: «¡Ya lo amarré!»… sin amarrarlo.",
+   "oido": "Y yo siempre decía ¡Ya lo amarré !… sin amarrarlo."
+  },
+  {
+   "plano": "carpa",
+   "p": "mentira",
+   "ini": 30.067,
+   "fin": 31.899,
+   "palabras": [
+    {
+     "w": "Ese",
+     "ini": 30.067,
+     "fin": 30.347,
+     "kw": false
+    },
+    {
+     "w": "viernes",
+     "ini": 30.347,
+     "fin": 30.727,
+     "kw": false
+    },
+    {
+     "w": "acampé",
+     "ini": 30.727,
+     "fin": 31.207,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 31.207,
+     "fin": 31.347,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 31.347,
+     "fin": 31.467,
+     "kw": false
+    },
+    {
+     "w": "patio.",
+     "ini": 31.467,
+     "fin": 31.707,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Ese viernes acampé en el patio.",
+   "oido": "Ese viernes acampé en el patio."
+  },
+  {
+   "plano": "lu",
+   "p": "mentira",
+   "ini": 32.099,
+   "fin": 36.918,
+   "palabras": [
+    {
+     "w": "Lu",
+     "ini": 32.099,
+     "fin": 32.319,
+     "kw": false
+    },
+    {
+     "w": "quiso",
+     "ini": 32.319,
+     "fin": 32.639,
+     "kw": false
+    },
+    {
+     "w": "dormir",
+     "ini": 32.639,
+     "fin": 32.939,
+     "kw": false
+    },
+    {
+     "w": "conmigo,",
+     "ini": 32.939,
+     "fin": 33.439,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 33.559,
+     "fin": 33.639,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 33.639,
+     "fin": 33.839,
+     "kw": false
+    },
+    {
+     "w": "conejo",
+     "ini": 33.839,
+     "fin": 34.179,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 34.179,
+     "fin": 34.299,
+     "kw": false
+    },
+    {
+     "w": "todo.",
+     "ini": 34.299,
+     "fin": 34.539,
+     "kw": false
+    },
+    {
+     "w": "Le",
+     "ini": 34.799,
+     "fin": 34.999,
+     "kw": false
+    },
+    {
+     "w": "dije,",
+     "ini": 34.999,
+     "fin": 35.279,
+     "kw": false
+    },
+    {
+     "w": "Carpa",
+     "ini": 35.579,
+     "fin": 36.139,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 36.139,
+     "fin": 36.259,
+     "kw": false
+    },
+    {
+     "w": "grandes.",
+     "ini": 36.259,
+     "fin": 36.879,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Lu quiso dormir conmigo, con su conejo y todo. Le dije: «Carpa de grandes».",
+   "oido": "Lu quiso dormir conmigo, con su conejo y todo. Le dije, Carpa de grandes."
+  },
+  {
+   "plano": "lu_llora",
+   "p": "mentira",
+   "ini": 37.118,
+   "fin": 40.184,
+   "palabras": [
+    {
+     "w": "Se",
+     "ini": 37.118,
+     "fin": 37.278,
+     "kw": false
+    },
+    {
+     "w": "fue",
+     "ini": 37.278,
+     "fin": 37.438,
+     "kw": false
+    },
+    {
+     "w": "llorando",
+     "ini": 37.438,
+     "fin": 37.798,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 37.798,
+     "fin": 37.898,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 37.898,
+     "fin": 38.018,
+     "kw": false
+    },
+    {
+     "w": "cama…",
+     "ini": 38.018,
+     "fin": 38.458,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 38.458,
+     "fin": 38.938,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 38.938,
+     "fin": 39.058,
+     "kw": false
+    },
+    {
+     "w": "cuerda",
+     "ini": 39.058,
+     "fin": 39.378,
+     "kw": true
+    },
+    {
+     "w": "quedó",
+     "ini": 39.378,
+     "fin": 39.658,
+     "kw": false
+    },
+    {
+     "w": "suelta.",
+     "ini": 39.658,
+     "fin": 40.058,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Se fue llorando a su cama… y la cuerda quedó suelta.",
+   "oido": "Se fue llorando a su cama… y la cuerda quedó suelta."
+  },
+  {
+   "plano": "viento",
+   "p": "seva",
+   "ini": 40.384,
+   "fin": 42.342,
+   "palabras": [
+    {
+     "w": "A",
+     "ini": 40.384,
+     "fin": 40.524,
+     "kw": false
+    },
+    {
+     "w": "medianoche,",
+     "ini": 40.524,
+     "fin": 41.084,
+     "kw": false
+    },
+    {
+     "w": "sopló",
+     "ini": 41.264,
+     "fin": 41.804,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 41.804,
+     "fin": 41.884,
+     "kw": false
+    },
+    {
+     "w": "viento.",
+     "ini": 41.884,
+     "fin": 42.184,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "A medianoche, sopló el viento.",
+   "oido": "A medianoche, sopló el viento."
+  },
+  {
+   "plano": "vacio",
+   "p": "seva",
+   "ini": 42.542,
+   "fin": 46.896,
+   "palabras": [
+    {
+     "w": "Abrí",
+     "ini": 42.542,
+     "fin": 43.182,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 43.182,
+     "fin": 43.302,
+     "kw": false
+    },
+    {
+     "w": "carpa…",
+     "ini": 43.302,
+     "fin": 43.802,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 43.802,
+     "fin": 44.122,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 44.122,
+     "fin": 44.282,
+     "kw": false
+    },
+    {
+     "w": "había",
+     "ini": 44.282,
+     "fin": 44.522,
+     "kw": false
+    },
+    {
+     "w": "casa.",
+     "ini": 44.522,
+     "fin": 44.882,
+     "kw": false
+    },
+    {
+     "w": "Solo",
+     "ini": 45.282,
+     "fin": 45.722,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 45.722,
+     "fin": 45.862,
+     "kw": false
+    },
+    {
+     "w": "tapete",
+     "ini": 45.862,
+     "fin": 46.182,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 46.182,
+     "fin": 46.302,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 46.302,
+     "fin": 46.382,
+     "kw": false
+    },
+    {
+     "w": "entrada.",
+     "ini": 46.382,
+     "fin": 46.662,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Abrí la carpa… y no había casa. Solo el tapete de la entrada.",
+   "oido": "Abrí la carpa… y no había casa. Solo el tapete de la entrada."
+  },
+  {
+   "plano": "dentro",
+   "p": "seva",
+   "ini": 47.096,
+   "fin": 52.845,
+   "palabras": [
+    {
+     "w": "Adentro,",
+     "ini": 47.096,
+     "fin": 47.656,
+     "kw": false
+    },
+    {
+     "w": "dormidos,",
+     "ini": 47.796,
+     "fin": 48.696,
+     "kw": false
+    },
+    {
+     "w": "iban",
+     "ini": 49.256,
+     "fin": 49.456,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 49.456,
+     "fin": 49.596,
+     "kw": false
+    },
+    {
+     "w": "mamá,",
+     "ini": 49.596,
+     "fin": 49.956,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 50.216,
+     "fin": 50.516,
+     "kw": false
+    },
+    {
+     "w": "papá,",
+     "ini": 50.516,
+     "fin": 50.896,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 51.396,
+     "fin": 51.556,
+     "kw": false
+    },
+    {
+     "w": "abuela…",
+     "ini": 51.556,
+     "fin": 52.136,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 52.136,
+     "fin": 52.576,
+     "kw": false
+    },
+    {
+     "w": "Lu.",
+     "ini": 52.576,
+     "fin": 52.716,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Adentro, dormidos, iban mi mamá, mi papá, la abuela… y Lu.",
+   "oido": "Adentro, dormidos, iban mi mamá, mi papá, la abuela… y Lu."
+  },
+  {
+   "plano": "elias",
+   "p": "seva",
+   "ini": 53.045,
+   "fin": 56.102,
+   "palabras": [
+    {
+     "w": "Don",
+     "ini": 53.045,
+     "fin": 53.305,
+     "kw": false
+    },
+    {
+     "w": "Elías",
+     "ini": 53.305,
+     "fin": 53.665,
+     "kw": false
+    },
+    {
+     "w": "gritó",
+     "ini": 53.665,
+     "fin": 54.025,
+     "kw": false
+    },
+    {
+     "w": "desde",
+     "ini": 54.025,
+     "fin": 54.185,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 54.185,
+     "fin": 54.425,
+     "kw": false
+    },
+    {
+     "w": "hamaca,",
+     "ini": 54.425,
+     "fin": 54.765,
+     "kw": false
+    },
+    {
+     "w": "¡Esa",
+     "ini": 54.905,
+     "fin": 55.265,
+     "kw": false
+    },
+    {
+     "w": "ya",
+     "ini": 55.265,
+     "fin": 55.405,
+     "kw": true
+    },
+    {
+     "w": "no",
+     "ini": 55.405,
+     "fin": 55.545,
+     "kw": false
+    },
+    {
+     "w": "vuelve",
+     "ini": 55.545,
+     "fin": 55.945,
+     "kw": true
+    },
+    {
+     "w": "!",
+     "ini": 55.945,
+     "fin": 56.065,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Don Elías gritó desde su hamaca: «¡Esa ya no vuelve!»",
+   "oido": "Don Elías gritó desde su hamaca, ¡Esa ya no vuelve !"
+  },
+  {
+   "plano": "bici",
+   "p": "busca",
+   "ini": 56.302,
+   "fin": 59.539,
+   "palabras": [
+    {
+     "w": "Agarré",
+     "ini": 56.302,
+     "fin": 56.822,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 56.822,
+     "fin": 56.902,
+     "kw": false
+    },
+    {
+     "w": "bici",
+     "ini": 56.902,
+     "fin": 57.222,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 57.222,
+     "fin": 57.442,
+     "kw": false
+    },
+    {
+     "w": "pedaleé",
+     "ini": 57.442,
+     "fin": 57.882,
+     "kw": false
+    },
+    {
+     "w": "por",
+     "ini": 57.882,
+     "fin": 58.042,
+     "kw": false
+    },
+    {
+     "w": "toda",
+     "ini": 58.042,
+     "fin": 58.202,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 58.202,
+     "fin": 58.342,
+     "kw": false
+    },
+    {
+     "w": "ciudad.",
+     "ini": 58.342,
+     "fin": 58.622,
+     "kw": false
+    },
+    {
+     "w": "Nada.",
+     "ini": 58.942,
+     "fin": 59.282,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Agarré la bici y pedaleé por toda la ciudad. Nada.",
+   "oido": "Agarré la bici y pedaleé por toda la ciudad. Nada."
+  },
+  {
+   "plano": "cerro",
+   "p": "busca",
+   "ini": 59.739,
+   "fin": 61.977,
+   "palabras": [
+    {
+     "w": "Subí",
+     "ini": 59.739,
+     "fin": 60.059,
+     "kw": false
+    },
+    {
+     "w": "al",
+     "ini": 60.059,
+     "fin": 60.139,
+     "kw": false
+    },
+    {
+     "w": "cerro",
+     "ini": 60.139,
+     "fin": 60.459,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 60.459,
+     "fin": 60.639,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 60.639,
+     "fin": 60.759,
+     "kw": false
+    },
+    {
+     "w": "catalejo",
+     "ini": 60.759,
+     "fin": 61.319,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 61.319,
+     "fin": 61.439,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 61.439,
+     "fin": 61.559,
+     "kw": false
+    },
+    {
+     "w": "papá.",
+     "ini": 61.559,
+     "fin": 61.879,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Subí al cerro con el catalejo de mi papá.",
+   "oido": "Subí al cerro con el catalejo de mi papá."
+  },
+  {
+   "plano": "catalejo",
+   "p": "busca",
+   "ini": 62.177,
+   "fin": 64.848,
+   "palabras": [
+    {
+     "w": "Allá",
+     "ini": 62.177,
+     "fin": 62.437,
+     "kw": false
+    },
+    {
+     "w": "lejos,",
+     "ini": 62.437,
+     "fin": 62.817,
+     "kw": false
+    },
+    {
+     "w": "junto",
+     "ini": 62.997,
+     "fin": 63.257,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 63.257,
+     "fin": 63.377,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 63.377,
+     "fin": 63.497,
+     "kw": false
+    },
+    {
+     "w": "luna,",
+     "ini": 63.497,
+     "fin": 63.737,
+     "kw": true
+    },
+    {
+     "w": "había",
+     "ini": 63.917,
+     "fin": 64.217,
+     "kw": false
+    },
+    {
+     "w": "luces.",
+     "ini": 64.217,
+     "fin": 64.677,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Allá lejos, junto a la luna, había luces.",
+   "oido": "Allá lejos, junto a la luna, había luces."
+  },
+  {
+   "plano": "ruta",
+   "p": "busca",
+   "ini": 65.048,
+   "fin": 68.712,
+   "palabras": [
+    {
+     "w": "Pedaleé",
+     "ini": 65.048,
+     "fin": 65.768,
+     "kw": false
+    },
+    {
+     "w": "por",
+     "ini": 65.768,
+     "fin": 65.908,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 65.908,
+     "fin": 66.028,
+     "kw": false
+    },
+    {
+     "w": "puente,",
+     "ini": 66.028,
+     "fin": 66.408,
+     "kw": false
+    },
+    {
+     "w": "por",
+     "ini": 66.548,
+     "fin": 66.788,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 66.788,
+     "fin": 66.908,
+     "kw": false
+    },
+    {
+     "w": "maizal,",
+     "ini": 66.908,
+     "fin": 67.368,
+     "kw": false
+    },
+    {
+     "w": "por",
+     "ini": 67.488,
+     "fin": 67.728,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 67.728,
+     "fin": 67.848,
+     "kw": false
+    },
+    {
+     "w": "bosque",
+     "ini": 67.848,
+     "fin": 68.148,
+     "kw": false
+    },
+    {
+     "w": "oscuro…",
+     "ini": 68.148,
+     "fin": 68.688,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Pedaleé por el puente, por el maizal, por el bosque oscuro…",
+   "oido": "Pedaleé por el puente, por el maizal, por el bosque oscuro…"
+  },
+  {
+   "plano": "conejo",
+   "p": "busca",
+   "ini": 68.912,
+   "fin": 71.334,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 68.912,
+     "fin": 69.072,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 69.072,
+     "fin": 69.212,
+     "kw": false
+    },
+    {
+     "w": "medio",
+     "ini": 69.212,
+     "fin": 69.472,
+     "kw": false
+    },
+    {
+     "w": "del",
+     "ini": 69.472,
+     "fin": 69.632,
+     "kw": false
+    },
+    {
+     "w": "camino,",
+     "ini": 69.632,
+     "fin": 69.972,
+     "kw": false
+    },
+    {
+     "w": "¡el",
+     "ini": 70.192,
+     "fin": 70.492,
+     "kw": false
+    },
+    {
+     "w": "conejo",
+     "ini": 70.492,
+     "fin": 70.972,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 70.972,
+     "fin": 71.092,
+     "kw": false
+    },
+    {
+     "w": "Lu!",
+     "ini": 71.092,
+     "fin": 71.192,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y en medio del camino: ¡el conejo de Lu!",
+   "oido": "Y en medio del camino, ¡el conejo de Lu!"
+  },
+  {
+   "plano": "pueblo_cielo",
+   "p": "revela",
+   "ini": 71.534,
+   "fin": 74.933,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 71.534,
+     "fin": 71.654,
+     "kw": false
+    },
+    {
+     "w": "ahí",
+     "ini": 71.654,
+     "fin": 71.794,
+     "kw": false
+    },
+    {
+     "w": "estaba,",
+     "ini": 71.794,
+     "fin": 72.154,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 72.374,
+     "fin": 72.694,
+     "kw": false
+    },
+    {
+     "w": "pueblo",
+     "ini": 72.694,
+     "fin": 72.974,
+     "kw": false
+    },
+    {
+     "w": "entero",
+     "ini": 72.974,
+     "fin": 73.314,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 73.314,
+     "fin": 73.454,
+     "kw": false
+    },
+    {
+     "w": "casas",
+     "ini": 73.454,
+     "fin": 73.834,
+     "kw": false
+    },
+    {
+     "w": "flotando",
+     "ini": 73.834,
+     "fin": 74.334,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 74.334,
+     "fin": 74.454,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 74.454,
+     "fin": 74.574,
+     "kw": false
+    },
+    {
+     "w": "cielo.",
+     "ini": 74.574,
+     "fin": 74.794,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y ahí estaba: un pueblo entero de casas flotando en el cielo.",
+   "oido": "Y ahí estaba, un pueblo entero de casas flotando en el cielo."
+  },
+  {
+   "plano": "fiesta",
+   "p": "revela",
+   "ini": 75.133,
+   "fin": 79.383,
+   "palabras": [
+    {
+     "w": "Unas",
+     "ini": 75.133,
+     "fin": 75.393,
+     "kw": false
+    },
+    {
+     "w": "bailaban",
+     "ini": 75.393,
+     "fin": 75.773,
+     "kw": false
+    },
+    {
+     "w": "alrededor",
+     "ini": 75.773,
+     "fin": 76.173,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 76.173,
+     "fin": 76.433,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 76.433,
+     "fin": 76.573,
+     "kw": false
+    },
+    {
+     "w": "fogata.",
+     "ini": 76.573,
+     "fin": 77.053,
+     "kw": false
+    },
+    {
+     "w": "Otras",
+     "ini": 77.493,
+     "fin": 78.013,
+     "kw": false
+    },
+    {
+     "w": "jugaban",
+     "ini": 78.013,
+     "fin": 78.453,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 78.453,
+     "fin": 78.653,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 78.653,
+     "fin": 78.833,
+     "kw": false
+    },
+    {
+     "w": "cometa.",
+     "ini": 78.833,
+     "fin": 79.233,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Unas bailaban alrededor de una fogata. Otras jugaban con una cometa.",
+   "oido": "Unas bailaban alrededor de una fogata. Otras jugaban con una cometa."
+  },
+  {
+   "plano": "panaderia2",
+   "p": "revela",
+   "ini": 79.583,
+   "fin": 81.827,
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 79.583,
+     "fin": 79.743,
+     "kw": false
+    },
+    {
+     "w": "panadería",
+     "ini": 79.743,
+     "fin": 80.323,
+     "kw": false
+    },
+    {
+     "w": "repartía",
+     "ini": 80.323,
+     "fin": 80.883,
+     "kw": false
+    },
+    {
+     "w": "pan",
+     "ini": 80.883,
+     "fin": 81.163,
+     "kw": false
+    },
+    {
+     "w": "para",
+     "ini": 81.163,
+     "fin": 81.363,
+     "kw": false
+    },
+    {
+     "w": "todas.",
+     "ini": 81.363,
+     "fin": 81.603,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "La panadería repartía pan para todas.",
+   "oido": "La panadería repartía pan para todas."
+  },
+  {
+   "plano": "mi_casa",
+   "p": "revela",
+   "ini": 82.027,
+   "fin": 86.323,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 82.027,
+     "fin": 82.147,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 82.147,
+     "fin": 82.247,
+     "kw": false
+    },
+    {
+     "w": "medio,",
+     "ini": 82.247,
+     "fin": 82.547,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 82.767,
+     "fin": 82.907,
+     "kw": false
+    },
+    {
+     "w": "mía.",
+     "ini": 82.907,
+     "fin": 83.227,
+     "kw": false
+    },
+    {
+     "w": "Con",
+     "ini": 83.447,
+     "fin": 83.767,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 83.767,
+     "fin": 83.907,
+     "kw": false
+    },
+    {
+     "w": "cuerda",
+     "ini": 83.907,
+     "fin": 84.247,
+     "kw": true
+    },
+    {
+     "w": "colgando.",
+     "ini": 84.247,
+     "fin": 84.807,
+     "kw": false
+    },
+    {
+     "w": "Y",
+     "ini": 85.007,
+     "fin": 85.347,
+     "kw": false
+    },
+    {
+     "w": "Lu",
+     "ini": 85.347,
+     "fin": 85.467,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 85.467,
+     "fin": 85.647,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 85.647,
+     "fin": 85.727,
+     "kw": false
+    },
+    {
+     "w": "ventana.",
+     "ini": 85.727,
+     "fin": 86.147,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Y en medio, la mía. Con la cuerda colgando. Y Lu en la ventana.",
+   "oido": "Y en medio, la mía. Con la cuerda colgando. Y Lu en la ventana."
+  },
+  {
+   "plano": "decide",
+   "p": "climax",
+   "ini": 86.523,
+   "fin": 88.774,
+   "palabras": [
+    {
+     "w": "Para",
+     "ini": 86.523,
+     "fin": 86.683,
+     "kw": false
+    },
+    {
+     "w": "traerla,",
+     "ini": 86.683,
+     "fin": 87.163,
+     "kw": false
+    },
+    {
+     "w": "tenía",
+     "ini": 87.263,
+     "fin": 87.583,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 87.583,
+     "fin": 87.763,
+     "kw": false
+    },
+    {
+     "w": "amarrar",
+     "ini": 87.763,
+     "fin": 88.123,
+     "kw": false
+    },
+    {
+     "w": "esa",
+     "ini": 88.123,
+     "fin": 88.303,
+     "kw": false
+    },
+    {
+     "w": "cuerda.",
+     "ini": 88.303,
+     "fin": 88.663,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Para traerla, tenía que amarrar esa cuerda.",
+   "oido": "Para traerla, tenía que amarrar esa cuerda."
+  },
+  {
+   "plano": "corre",
+   "p": "climax",
+   "ini": 88.974,
+   "fin": 93.937,
+   "palabras": [
+    {
+     "w": "Solté",
+     "ini": 88.974,
+     "fin": 89.374,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 89.374,
+     "fin": 89.474,
+     "kw": false
+    },
+    {
+     "w": "bici",
+     "ini": 89.474,
+     "fin": 89.734,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 89.734,
+     "fin": 89.854,
+     "kw": false
+    },
+    {
+     "w": "salté.",
+     "ini": 89.854,
+     "fin": 90.194,
+     "kw": false
+    },
+    {
+     "w": "Una",
+     "ini": 90.514,
+     "fin": 90.894,
+     "kw": false
+    },
+    {
+     "w": "casa",
+     "ini": 90.894,
+     "fin": 91.174,
+     "kw": false
+    },
+    {
+     "w": "casi",
+     "ini": 91.174,
+     "fin": 91.454,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 91.454,
+     "fin": 91.574,
+     "kw": false
+    },
+    {
+     "w": "aplasta.",
+     "ini": 91.574,
+     "fin": 92.034,
+     "kw": false
+    },
+    {
+     "w": "Otra",
+     "ini": 92.274,
+     "fin": 92.654,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 92.654,
+     "fin": 92.774,
+     "kw": false
+    },
+    {
+     "w": "empujó",
+     "ini": 92.774,
+     "fin": 93.194,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 93.194,
+     "fin": 93.374,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 93.374,
+     "fin": 93.474,
+     "kw": false
+    },
+    {
+     "w": "techo.",
+     "ini": 93.474,
+     "fin": 93.834,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Solté la bici y salté. Una casa casi me aplasta. Otra me empujó con el techo.",
+   "oido": "Solté la bici y salté. Una casa casi me aplasta. Otra me empujó con el techo."
+  },
+  {
+   "plano": "trepa",
+   "p": "climax",
+   "ini": 94.137,
+   "fin": 98.671,
+   "palabras": [
+    {
+     "w": "Me",
+     "ini": 94.137,
+     "fin": 94.777,
+     "kw": false
+    },
+    {
+     "w": "agarré",
+     "ini": 94.777,
+     "fin": 95.097,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 95.097,
+     "fin": 95.177,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 95.177,
+     "fin": 95.277,
+     "kw": false
+    },
+    {
+     "w": "cuerda,",
+     "ini": 95.277,
+     "fin": 95.637,
+     "kw": true
+    },
+    {
+     "w": "trepé",
+     "ini": 95.817,
+     "fin": 96.277,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 96.277,
+     "fin": 96.677,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 96.677,
+     "fin": 96.797,
+     "kw": false
+    },
+    {
+     "w": "hice",
+     "ini": 96.797,
+     "fin": 97.017,
+     "kw": false
+    },
+    {
+     "w": "nudo",
+     "ini": 97.017,
+     "fin": 97.277,
+     "kw": true
+    },
+    {
+     "w": "doble",
+     "ini": 97.277,
+     "fin": 97.577,
+     "kw": false
+    },
+    {
+     "w": "al",
+     "ini": 97.577,
+     "fin": 97.737,
+     "kw": false
+    },
+    {
+     "w": "árbol",
+     "ini": 97.737,
+     "fin": 98.017,
+     "kw": false
+    },
+    {
+     "w": "más",
+     "ini": 98.017,
+     "fin": 98.197,
+     "kw": false
+    },
+    {
+     "w": "grande.",
+     "ini": 98.197,
+     "fin": 98.497,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Me agarré de la cuerda, trepé… y le hice nudo doble al árbol más grande.",
+   "oido": "Me agarré de la cuerda, trepé y le hice nudo doble al árbol más grande."
+  },
+  {
+   "plano": "silencio",
+   "p": "climax",
+   "ini": 98.871,
+   "fin": 103.455,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 98.871,
+     "fin": 99.051,
+     "kw": false
+    },
+    {
+     "w": "casa",
+     "ini": 99.051,
+     "fin": 99.291,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 99.291,
+     "fin": 99.491,
+     "kw": false
+    },
+    {
+     "w": "quedó",
+     "ini": 99.491,
+     "fin": 99.731,
+     "kw": false
+    },
+    {
+     "w": "quieta.",
+     "ini": 99.731,
+     "fin": 100.191,
+     "kw": false
+    },
+    {
+     "w": "Todas",
+     "ini": 100.471,
+     "fin": 100.951,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 100.951,
+     "fin": 101.211,
+     "kw": false
+    },
+    {
+     "w": "quedaron",
+     "ini": 101.211,
+     "fin": 101.591,
+     "kw": false
+    },
+    {
+     "w": "quietas.",
+     "ini": 101.591,
+     "fin": 102.111,
+     "kw": false
+    },
+    {
+     "w": "Y",
+     "ini": 102.291,
+     "fin": 102.751,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 102.751,
+     "fin": 102.891,
+     "kw": false
+    },
+    {
+     "w": "miraron.",
+     "ini": 102.891,
+     "fin": 103.291,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Mi casa se quedó quieta. Todas se quedaron quietas. Y me miraron.",
+   "oido": "Mi casa se quedó quieta. Todas se quedaron quietas. Y me miraron."
+  },
+  {
+   "plano": "baja",
+   "p": "resuelve",
+   "ini": 103.655,
+   "fin": 107.32,
+   "palabras": [
+    {
+     "w": "Entonces",
+     "ini": 103.655,
+     "fin": 104.015,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 104.015,
+     "fin": 104.335,
+     "kw": false
+    },
+    {
+     "w": "casa",
+     "ini": 104.335,
+     "fin": 104.615,
+     "kw": false
+    },
+    {
+     "w": "bajó",
+     "ini": 104.615,
+     "fin": 104.975,
+     "kw": false
+    },
+    {
+     "w": "despacito…",
+     "ini": 104.975,
+     "fin": 105.775,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 105.775,
+     "fin": 106.255,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 106.255,
+     "fin": 106.415,
+     "kw": false
+    },
+    {
+     "w": "abrió",
+     "ini": 106.415,
+     "fin": 106.695,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 106.695,
+     "fin": 106.835,
+     "kw": false
+    },
+    {
+     "w": "puerta.",
+     "ini": 106.835,
+     "fin": 107.095,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Entonces mi casa bajó despacito… y me abrió la puerta.",
+   "oido": "Entonces mi casa bajó despacito… y me abrió la puerta."
+  },
+  {
+   "plano": "vuelve",
+   "p": "resuelve",
+   "ini": 107.52,
+   "fin": 110.886,
+   "palabras": [
+    {
+     "w": "Volvió",
+     "ini": 107.52,
+     "fin": 107.96,
+     "kw": false
+    },
+    {
+     "w": "flotando,",
+     "ini": 107.96,
+     "fin": 108.54,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 108.66,
+     "fin": 109.04,
+     "kw": false
+    },
+    {
+     "w": "cuidado,",
+     "ini": 109.04,
+     "fin": 109.48,
+     "kw": false
+    },
+    {
+     "w": "todo",
+     "ini": 109.92,
+     "fin": 110.1,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 110.1,
+     "fin": 110.3,
+     "kw": false
+    },
+    {
+     "w": "camino.",
+     "ini": 110.3,
+     "fin": 110.68,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Volvió flotando, con cuidado, todo el camino.",
+   "oido": "Volvió flotando, con cuidado, todo el camino."
+  },
+  {
+   "plano": "manana",
+   "p": "resuelve",
+   "ini": 111.086,
+   "fin": 116.078,
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 111.086,
+     "fin": 111.226,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 111.226,
+     "fin": 111.326,
+     "kw": false
+    },
+    {
+     "w": "mañana,",
+     "ini": 111.326,
+     "fin": 111.686,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 111.906,
+     "fin": 112.146,
+     "kw": false
+    },
+    {
+     "w": "papá",
+     "ini": 112.146,
+     "fin": 112.386,
+     "kw": false
+    },
+    {
+     "w": "dijo,",
+     "ini": 112.386,
+     "fin": 112.646,
+     "kw": false
+    },
+    {
+     "w": "¡Nunca",
+     "ini": 112.946,
+     "fin": 113.426,
+     "kw": true
+    },
+    {
+     "w": "dormí",
+     "ini": 113.426,
+     "fin": 113.786,
+     "kw": false
+    },
+    {
+     "w": "tan",
+     "ini": 113.786,
+     "fin": 113.926,
+     "kw": false
+    },
+    {
+     "w": "bien",
+     "ini": 113.926,
+     "fin": 114.106,
+     "kw": false
+    },
+    {
+     "w": "!.",
+     "ini": 114.106,
+     "fin": 114.746,
+     "kw": false
+    },
+    {
+     "w": "Lu",
+     "ini": 114.746,
+     "fin": 114.926,
+     "kw": false
+    },
+    {
+     "w": "solo",
+     "ini": 114.926,
+     "fin": 115.166,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 115.166,
+     "fin": 115.346,
+     "kw": false
+    },
+    {
+     "w": "quitó",
+     "ini": 115.346,
+     "fin": 115.566,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 115.566,
+     "fin": 115.646,
+     "kw": false
+    },
+    {
+     "w": "conejo.",
+     "ini": 115.646,
+     "fin": 116.046,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "En la mañana, mi papá dijo: «¡Nunca dormí tan bien!». Lu solo me quitó el conejo.",
+   "oido": "En la mañana, mi papá dijo, ¡Nunca dormí tan bien !. Lu solo me quitó el conejo."
+  },
+  {
+   "plano": "ahora",
+   "p": "poetico",
+   "ini": 116.278,
+   "fin": 119.165,
+   "palabras": [
+    {
+     "w": "Ahora,",
+     "ini": 116.278,
+     "fin": 116.658,
+     "kw": false
+    },
+    {
+     "w": "cada",
+     "ini": 117.038,
+     "fin": 117.378,
+     "kw": false
+    },
+    {
+     "w": "noche,",
+     "ini": 117.378,
+     "fin": 117.718,
+     "kw": false
+    },
+    {
+     "w": "hago",
+     "ini": 117.998,
+     "fin": 118.438,
+     "kw": false
+    },
+    {
+     "w": "nudo",
+     "ini": 118.438,
+     "fin": 118.718,
+     "kw": true
+    },
+    {
+     "w": "doble.",
+     "ini": 118.718,
+     "fin": 119.058,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Ahora, cada noche, hago nudo doble.",
+   "oido": "Ahora, cada noche, hago nudo doble."
+  },
+  {
+   "plano": "mira",
+   "p": "poetico",
+   "ini": 119.365,
+   "fin": 123.964,
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 119.365,
+     "fin": 119.565,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 119.565,
+     "fin": 119.705,
+     "kw": false
+    },
+    {
+     "w": "veces,",
+     "ini": 119.705,
+     "fin": 120.045,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 120.325,
+     "fin": 120.565,
+     "kw": false
+    },
+    {
+     "w": "casa",
+     "ini": 120.565,
+     "fin": 120.845,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 120.845,
+     "fin": 121.045,
+     "kw": false
+    },
+    {
+     "w": "queda",
+     "ini": 121.045,
+     "fin": 121.285,
+     "kw": false
+    },
+    {
+     "w": "mirando",
+     "ini": 121.285,
+     "fin": 121.705,
+     "kw": false
+    },
+    {
+     "w": "hacia",
+     "ini": 121.705,
+     "fin": 121.905,
+     "kw": false
+    },
+    {
+     "w": "arriba…",
+     "ini": 121.905,
+     "fin": 122.585,
+     "kw": false
+    },
+    {
+     "w": "hacia",
+     "ini": 122.585,
+     "fin": 123.225,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 123.225,
+     "fin": 123.425,
+     "kw": false
+    },
+    {
+     "w": "luces…",
+     "ini": 123.425,
+     "fin": 123.925,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Pero a veces, mi casa se queda mirando hacia arriba… hacia las luces.",
+   "oido": "Pero a veces, mi casa se queda mirando hacia arriba… hacia las luces…"
+  }
+ ]
+}

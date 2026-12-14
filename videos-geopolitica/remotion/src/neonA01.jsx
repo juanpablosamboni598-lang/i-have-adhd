@@ -27,7 +27,7 @@ const A = (i, fr = 0) => L[i].ini + fr * (L[i].fin - L[i].ini);
 const WS = (i, s, fb = 0.5) => { const p = L[i].palabras.find((w) => w.w.toLowerCase().replace(/[^a-záéíóúñü]/g, '').startsWith(s)); return p ? p.ini : A(i, fb); };
 const pulso = (t, t0, d = 0.35) => (t < t0 || t > t0 + d ? 0 : Math.pow(1 - (t - t0) / d, 2));
 
-const C = { bg: '#141319', bg2: '#1C1B23', pared: '#211F29', borde: '#2E2B38', heroe: '#46F5B4', p1: '#FFA42B', p2: '#4CB8FF', reina: '#FF4FA8',
+const C = { bg: '#141319', bg2: '#1C1B23', pared: '#121117', borde: '#2E2B38', heroe: '#46F5B4', p1: '#FFA42B', p2: '#4CB8FF', reina: '#FF4FA8',
   corte: '#8A8FA0', luz: '#FFE066', rojo: '#FF3B4E', verde: '#3DFF8A', hielo: '#9EE7FF', blanco: '#F4F6FF' };
 
 // ---------- esqueleto ----------
@@ -91,13 +91,13 @@ function Stick({ x, y, s = 1, f = 1, pose, color, face = 'normal', t, crown, lam
   const body = (
     <g>
       {limbs.map((p, i) => <path key={i} d={p} stroke={color} strokeWidth={15} fill="none" strokeLinecap="round" strokeLinejoin="round" />)}
-      {limbs.map((p, i) => <path key={'c' + i} d={p} stroke={core} strokeOpacity={0.75} strokeWidth={5} fill="none" strokeLinecap="round" strokeLinejoin="round" />)}
+      {limbs.map((p, i) => <path key={'c' + i} d={p} stroke={core} strokeOpacity={0.92} strokeWidth={5.5} fill="none" strokeLinecap="round" strokeLinejoin="round" />)}
       <circle cx={head[0]} cy={head[1]} r={HR} fill={C.blanco} stroke={color} strokeWidth={8} />
       {crown && <path d={`M${head[0] - 30},${head[1] - 28} L${head[0] - 34},${head[1] - 70} L${head[0] - 16},${head[1] - 48} L${head[0]},${head[1] - 78} L${head[0] + 16},${head[1] - 48} L${head[0] + 34},${head[1] - 70} L${head[0] + 30},${head[1] - 28} Z`} fill="none" stroke={C.luz} strokeWidth={7} strokeLinejoin="round" />}
     </g>);
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} opacity={ghost ? ghost : 1}>
-      <ellipse cx={0} cy={6} rx={70} ry={12} fill={color} opacity={0.22} filter="url(#blurS)" />
+      <ellipse cx={0} cy={8} rx={110} ry={20} fill={color} opacity={0.42} filter="url(#blurS)" />
       <g filter="url(#glow)">{body}</g>
       {!ghost && <g>{eyes}{brows}{mouth}</g>}
       {lamp && <g transform={`translate(${hF[0] + f * 4} ${hF[1] - 30})`}><Bombilla estado="tibia" t={t} r={26} /></g>}
@@ -370,7 +370,7 @@ function Fondo({ t, c }) {
   return (
     <g transform={`translate(${W / 2} ${900}) scale(${Math.pow(c.z, 0.6)}) translate(${-x0} ${-c.y + 30})`}>
       <rect x={-1200} y={CEIL - 40} width={5200} height={FLOOR - CEIL + 40} fill={C.pared} />
-      {Array.from({ length: 34 }).map((_, i) => { const px = -900 + i * 150; return <g key={i}><rect x={px} y={CEIL + 30} width={136} height={FLOOR - CEIL - 70} fill="#1D1B24" stroke="#2A2733" strokeWidth={3} />
+      {Array.from({ length: 34 }).map((_, i) => { const px = -900 + i * 150; return <g key={i}><rect x={px} y={CEIL + 30} width={136} height={FLOOR - CEIL - 70} fill="#15141B" stroke="#1F1D27" strokeWidth={3} />
         <rect x={px + 18} y={CEIL + 90} width={100} height={6} fill="#2E2B38" /><circle cx={px + 68} cy={CEIL + 60} r={5} fill={i % 4 === 0 ? C.rojo : '#3B3848'} opacity={i % 4 === 0 ? 0.5 + 0.5 * Math.sin(t * 3 + i) : 1} /></g>; })}
       <path d={`M-1200,${CEIL + 160} H4000`} stroke="#2F2C3A" strokeWidth={16} /><path d={`M-1200,${CEIL + 190} H4000`} stroke="#28252F" strokeWidth={8} />
       {/* ventanas con barrotes en el salón (luz de luna) */}
@@ -397,6 +397,10 @@ function Mundo({ t, c }) {
       <rect x={-600} y={CEIL - 34} width={5800} height={34} fill="url(#franja)" />
       <rect x={-600} y={FLOOR} width={5800} height={900} fill="url(#suelo)" />
       <line x1={-600} y1={FLOOR} x2={5200} y2={FLOOR} stroke="#4A4658" strokeWidth={5} />
+      {/* focos cenitales */}
+      {[[X.trono, 0], [430, 1], [X.pal, 2], [X.puerta, 3], [1680, 4]].map(([fx, i]) => <g key={'f' + i}>
+        <rect x={fx - 40} y={CEIL - 4} width={80} height={14} rx={4} fill="#2A2833" /><ellipse cx={fx} cy={CEIL + 12} rx={30} ry={6} fill="#FFF3C4" filter="url(#glowS)" opacity={0.9} />
+        <Cono x={fx} y={CEIL + 12} len={FLOOR - CEIL - 12} ancho={620} t={t} op={(hab ? 0 : 0.42) * (0.94 + 0.06 * nz(t * 2, 3, i))} /></g>)}
       {/* SALÓN */}
       <Puerta x={X.libertad} abierta={tw(t, A(19, 0.55), A(19, 0.7), 0, 1)} t={t} luz={t >= A(0, 0.62) ? 0.6 + 0.4 * tw(t, A(19, 0.55), A(19, 0.9), 0, 1) : 0} />
       <Puerta x={X.torre} abierta={0} t={t} />
@@ -505,7 +509,7 @@ function Video() {
   let shake = 0; for (const [ts, a] of SACU) shake += a * pulso(t, ts, 0.45);
   const sx = nz(t * 13, 2) * shake + nz(t, 0.5) * 3, sy = nz(t * 13, 2, 5) * shake + nz(t, 0.4, 2) * 3, rot = c.r + nz(t, 0.3, 7) * 0.35 + nz(t * 9, 3, 1) * shake * 0.03;
   const blurX = Math.min(Math.abs(vx) * 0.55, 46), blurY = Math.min(Math.abs(vz) * 0.4, 10);
-  const flashB = Math.max(pulso(t, tSh, 0.35) * 0.85, pulso(t, WS(15, 'tocó', 0.6) + 0.15, 0.3) * 0.5);
+  const flashB = Math.max(pulso(t, tSh, 0.22) * 0.45, pulso(t, WS(15, 'tocó', 0.6) + 0.15, 0.3) * 0.5);
   const flashR = Math.max(pulso(t, A(7, 0.22), 0.4), pulso(t, WS(9, 'mal', 0.6), 0.4)) * 0.5;
   const negro = Math.max(...[A(6, 0.58), A(8, 0.46), A(15), A(10)].map((tc) => (t >= tc - 0.07 && t < tc + 0.1 ? 1 - Math.abs(t - tc - 0.015) / 0.1 : 0)));
   const salida = t >= A(19, 0.55) ? tw(t, A(19, 0.75), A(19, 0.9), 0, 0.75) : 0;
@@ -513,7 +517,7 @@ function Video() {
   return (
     <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ background: C.bg }}>
       <defs>
-        <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="6" result="a" /><feGaussianBlur in="SourceGraphic" stdDeviation="18" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="a" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+        <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="a" /><feGaussianBlur in="SourceGraphic" stdDeviation="16" result="b" /><feGaussianBlur in="SourceGraphic" stdDeviation="34" result="c" /><feMerge><feMergeNode in="c" /><feMergeNode in="b" /><feMergeNode in="b" /><feMergeNode in="a" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
         <filter id="glowS" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="5" result="a" /><feMerge><feMergeNode in="a" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
         <filter id="glowT" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="a" /><feMerge><feMergeNode in="a" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
         <filter id="blurS"><feGaussianBlur stdDeviation="8" /></filter>
@@ -527,7 +531,7 @@ function Video() {
         <linearGradient id="pozo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#000" /><stop offset="0.6" stopColor="#1A0408" /><stop offset="1" stopColor={C.rojo} stopOpacity="0.35" /></linearGradient>
         <linearGradient id="hudG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0E0D12" /><stop offset="0.8" stopColor="#0E0D12" stopOpacity="0.92" /><stop offset="1" stopColor="#0E0D12" stopOpacity="0" /></linearGradient>
         <pattern id="franja" width="56" height="34" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="56" height="34" fill="#16151B" /><rect width="28" height="34" fill="#E8B923" /></pattern>
-        <radialGradient id="vin" cx="0.5" cy="0.5" r="0.75"><stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.75" /></radialGradient>
+        <radialGradient id="vin" cx="0.5" cy="0.5" r="0.72"><stop offset="0.42" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.9" /></radialGradient>
         <marker id="flecha" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF" /></marker>
       </defs>
       <g transform={`translate(${sx} ${sy}) rotate(${rot} 540 900)`}>
