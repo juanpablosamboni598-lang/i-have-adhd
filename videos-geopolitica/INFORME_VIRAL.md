@@ -36,3 +36,6 @@ Lo que NO es la causa (revisado): no está marcado "para niños", sin reclamos d
 | v47 | Lo anterior + título/miniatura con número grande y menos personajes | Clics (CTR), vistas de Inicio (meta > 0) |
 
 Si v45 sube a más de 70 % a los 30 s y sigue sacando vistas el día 2, el inicio era la causa principal.
+
+## Mediciones a los 3 días
+- **v46** (cuánto te quieren, 5:25, inicio "Imagina que…"; medido el 14 dic con Zernio, rango que devolvió la API: 11 dic): 30 s **65 %** (meta > 70 %), 1:00 **46 %** (meta > 50 %), mitad 14 %, final 7 %. Retención relativa en el primer minuto 0,15–0,31 (meta > 0,5). Países: MX 90, CO 53, VE 53, AR 50, BO 20, EC 17, CL 15, PE 15, DO 14, ES 12, US 12 (≈97 % hispanohablantes). Comparado con v45 (58 % / 37 %): mejor a los 30 s y al 1:00, pero sin llegar a las metas. Vistas del día 2: no las da este endpoint.
