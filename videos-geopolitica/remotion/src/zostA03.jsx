@@ -1,0 +1,635 @@
+// Short a03 "La abuela y los audios": copia del estilo cutout de la referencia (ver shorts-virales/estilos/FICHA_ESTILO_CUTOUT_ZOST.md).
+// Todo dibujado a mano en SVG (sin IA): cabezas enormes lila con degradado, contorno ciruela, pelo en festón, cuerpo cápsula con logo,
+// fondos detallados con luz cálida, desenfoque de primer plano, viñeta, grano y bloom. Personajes animados a 12 fps aparentes, cámara a 60.
+import React from 'react';
+import { registerRoot, Composition, useCurrentFrame, Easing, spring, staticFile, delayRender, continueRender } from 'remotion';
+import D from './dataA03.json';
+
+const FPS = 60, W = 1080, H = 1920;
+if (typeof document !== 'undefined' && !window.__fuentesA03) {
+  window.__fuentesA03 = true;
+  const h = delayRender('fuentes');
+  Promise.all([['Montserrat', 'fonts/montserrat900.woff2', '900'], ['Montserrat', 'fonts/montserrat800.woff2', '800']].map(([n, f, w]) =>
+    new FontFace(n, `url(${staticFile(f)})`, { weight: w }).load().then((ff) => document.fonts.add(ff)))).then(() => continueRender(h));
+}
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const EIO = Easing.bezier(0.65, 0, 0.35, 1), EOUT = Easing.bezier(0.16, 1, 0.3, 1), EIN = Easing.bezier(0.7, 0, 0.84, 0);
+const tw = (t, t0, t1, a, b, e = EIO) => a + (b - a) * e(clamp((t - t0) / Math.max(1e-6, t1 - t0)));
+const sp = (t, t0, config = { damping: 10, stiffness: 180, mass: 1 }) => (t < t0 ? 0 : spring({ frame: (t - t0) * FPS, fps: FPS, config }));
+const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const mix = (a, b, k) => a + (b - a) * k;
+const q12 = (t) => Math.floor(t * 12) / 12; // animación de personajes a 12 fps aparentes, como la referencia
+const L = D.lineas;
+const A = (i, fr = 0) => L[i].ini + fr * (L[i].fin - L[i].ini);
+const WS = (i, s, fb = 0.5) => { const p = L[i].palabras.find((w) => w.w.toLowerCase().replace(/[^a-záéíóúñü0-9]/g, '').startsWith(s)); return p ? p.ini : A(i, fb); };
+const hablando = (t) => L.some((l) => l.palabras.some((p) => t >= p.ini && t < p.fin));
+
+const K = '#1B1020'; // contorno ciruela casi negro
+const SW = 11;       // grosor de contorno a escala 1
+const AM = '#F6C531';
+
+// ---------- definiciones globales (degradados, filtros) ----------
+const Defs = () => <defs>
+  <radialGradient id="piel" cx="0.4" cy="0.36" r="0.72"><stop offset="0" stopColor="#EFEEFB" /><stop offset="0.42" stopColor="#D5D3EE" /><stop offset="0.76" stopColor="#B1ADDC" /><stop offset="1" stopColor="#8A85C2" /></radialGradient>
+  <radialGradient id="vin" cx="0.5" cy="0.47" r="0.75"><stop offset="0.42" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#0A0414" stopOpacity="0.78" /></radialGradient>
+  <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor="#FFE2A0" stopOpacity="0.85" /><stop offset="1" stopColor="#FFB040" stopOpacity="0" /></radialGradient>
+  <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor="#A8D4FF" stopOpacity="0.8" /><stop offset="1" stopColor="#5A8CFF" stopOpacity="0" /></radialGradient>
+  <radialGradient id="sombraSuelo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor="#000" stopOpacity="0.35" /><stop offset="1" stopColor="#000" stopOpacity="0" /></radialGradient>
+  <radialGradient id="luzCalida" cx="0.25" cy="0.3" r="0.8"><stop offset="0" stopColor="#FF9A50" stopOpacity="0.14" /><stop offset="1" stopColor="#FF9A50" stopOpacity="0" /></radialGradient>
+  <linearGradient id="cieloNoche" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#24184E" /><stop offset="1" stopColor="#4A2E86" /></linearGradient>
+  <linearGradient id="cieloTarde" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5B3C8E" /><stop offset="0.6" stopColor="#E0705A" /><stop offset="1" stopColor="#F6B15A" /></linearGradient>
+  <linearGradient id="cieloAlba" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2B2D6E" /><stop offset="0.65" stopColor="#B4628A" /><stop offset="1" stopColor="#F3A66B" /></linearGradient>
+  <linearGradient id="cieloDia" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5DB5F0" /><stop offset="1" stopColor="#BFE6FA" /></linearGradient>
+  <filter id="dof" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14" /></filter>
+  <filter id="dof2" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.3" /></filter>
+  <filter id="dofFondo" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="16" /></filter>
+  <filter id="bloom" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22" /></filter>
+  <filter id="sombra" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" floodColor="#000" floodOpacity="0.35" /></filter>
+  <filter id="sombraTxt" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="5" floodColor="#000" floodOpacity="0.55" /></filter>
+  <filter id="whip" x="-20%" y="-5%" width="140%" height="110%"><feGaussianBlur stdDeviation="46 0" /></filter>
+  <filter id="zoomB" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="9" /></filter>
+</defs>;
+
+// colores de ropa con su sombra
+const ROPA = {
+  mateo: { c: '#2F7BE0', d: '#163F8C', logo: 'estrella' },
+  rosa: { c: '#7A3F9E', d: '#42195F', logo: 'flor' },
+  s1: { c: '#2E9E62', d: '#1D6B42', logo: 'corazon' },
+  s2: { c: '#E3862B', d: '#A85A14', logo: 'flor' },
+  s3: { c: '#D9362B', d: '#9C1F18', logo: 'corazon' },
+};
+const PELO = { mateo: ['#5A3420', '#3E2214'], rosa: ['#D3D0E2', '#A7A2C0'], s1: ['#B8482E', '#7E2C18'], s2: ['#2B2236', '#16111D'], s3: ['#E8C36A', '#B8923E'] };
+function GradRopa({ id, c, d }) {
+  return <radialGradient id={id} cx="0.42" cy="0.32" r="0.8"><stop offset="0" stopColor={c} /><stop offset="0.45" stopColor={c} /><stop offset="1" stopColor={d} /></radialGradient>;
+}
+function GradPelo({ id, c, d }) {
+  return <linearGradient id={id} x1="0.2" y1="0" x2="0.8" y2="1"><stop offset="0" stopColor={c} /><stop offset="1" stopColor={d} /></linearGradient>;
+}
+const DefsRopa = () => <defs>{Object.entries(ROPA).map(([k, v]) => <GradRopa key={k} id={'r_' + k} c={v.c} d={v.d} />)}
+  {Object.entries(PELO).map(([k, v]) => <GradPelo key={k} id={'p_' + k} c={v[0]} d={v[1]} />)}</defs>;
+
+// ---------- piezas del personaje (coordenadas locales: cabeza r=330 centrada en 0,0) ----------
+const R = 330;
+const festón = (y0, n, x0 = -R - 30, x1 = R + 30, amp = 46) => {
+  const w = (x1 - x0) / n; let d = `M${x0},${y0}`;
+  for (let i = 0; i < n; i++) d += ` Q${x0 + w * (i + 0.5)},${y0 + amp} ${x0 + w * (i + 1)},${y0}`;
+  return d;
+};
+function Pelo({ tipo }) {
+  const f = `url(#p_${tipo})`;
+  if (tipo === 'mateo') {
+    const borde = festón(-150, 5, -300, 330, 50);
+    return <g>
+      <g clipPath="url(#cabezaClip)">
+        <path d={`${borde} L360,-420 L-360,-420 L-360,60 L-300,60 L-300,-150 Z`} fill={f} />
+        <path d={`M-360,-150 L-300,-150 L-300,40 Q-320,60 -360,60 Z`} fill={f} />
+        <path d={borde} fill="none" stroke={K} strokeWidth={SW} strokeLinejoin="round" />
+        <path d="M-300,-150 L-300,40" stroke={K} strokeWidth={SW} strokeLinecap="round" />
+        <path d="M-200,-260 Q-60,-320 120,-290" fill="none" stroke="#7A4A30" strokeWidth={16} strokeLinecap="round" opacity={0.6} />
+      </g>
+      {/* remolino propio de Mateo */}
+      <path d="M40,-322 Q70,-410 150,-400 Q100,-380 110,-330" fill={f} stroke={K} strokeWidth={SW} strokeLinejoin="round" />
+    </g>;
+  }
+  // señoras y abuela: casco con festón + moño
+  const borde = festón(-120, 6, -340, 340, 42);
+  return <g>
+    {tipo !== 's1' && <circle cx={tipo === 's3' ? 150 : 0} cy={tipo === 's3' ? -330 : -360} r={tipo === 'rosa' ? 118 : 95} fill={f} stroke={K} strokeWidth={SW} />}
+    {tipo === 's1' && [-220, -80, 80, 220].map((x, i) => <circle key={i} cx={x} cy={-300 + Math.abs(x) * 0.25} r={95} fill={f} stroke={K} strokeWidth={SW} />)}
+    <g clipPath="url(#cabezaClip)">
+      <path d={`${borde} L360,-420 L-360,-420 Z`} fill={f} />
+      <path d={`M-360,-130 L-312,-120 Q-330,60 -290,150 L-360,150 Z`} fill={f} />
+      <path d={`M360,-130 L312,-120 Q330,60 290,150 L360,150 Z`} fill={f} />
+      <path d={borde} fill="none" stroke={K} strokeWidth={SW} strokeLinejoin="round" />
+      <path d="M-312,-120 Q-330,60 -290,150 M312,-120 Q330,60 290,150" fill="none" stroke={K} strokeWidth={SW} />
+      <path d="M-180,-250 Q0,-310 170,-260" fill="none" stroke="#FFFFFF" strokeWidth={14} strokeLinecap="round" opacity={0.35} />
+    </g>
+  </g>;
+}
+const EX = 98; // separación de ojos
+function Ojos({ e, look = [0, 0], blink }) {
+  const [lx, ly] = look; const xs = [-EX + lx, EX + lx + 8], y = 18 + ly;
+  if (blink || e === 'closed') return <g>{xs.map((x, i) => <path key={i} d={`M${x - 44},${y + 4} Q${x},${y + 30} ${x + 44},${y + 4}`} fill="none" stroke={K} strokeWidth={15} strokeLinecap="round" />)}</g>;
+  if (e === 'happy') return <g>{xs.map((x, i) => <path key={i} d={`M${x - 44},${y + 18} Q${x},${y - 40} ${x + 44},${y + 18}`} fill="none" stroke={K} strokeWidth={15} strokeLinecap="round" />)}</g>;
+  if (e === 'half') return <g>{xs.map((x, i) => <g key={i}><ellipse cx={x} cy={y + 18} rx={42} ry={36} fill={K} /><path d={`M${x - 56},${y + 2} L${x + 56},${y + 2}`} stroke={K} strokeWidth={14} strokeLinecap="round" /></g>)}</g>;
+  const big = e === 'wide' ? 1.14 : 1;
+  const ojos = xs.map((x, i) => <ellipse key={i} cx={x} cy={y} rx={42 * big} ry={62 * big} fill={K} />);
+  let cejas = null;
+  if (e === 'wide') cejas = xs.map((x, i) => <path key={i} d={`M${x - 46},${y - 112} Q${x},${y - 138} ${x + 46},${y - 112}`} fill="none" stroke={K} strokeWidth={14} strokeLinecap="round" />);
+  if (e === 'angry') cejas = xs.map((x, i) => <path key={i} d={i ? `M${x - 50},${y - 70} L${x + 46},${y - 100}` : `M${x - 46},${y - 100} L${x + 50},${y - 70}`} stroke={K} strokeWidth={16} strokeLinecap="round" />);
+  if (e === 'worried') cejas = xs.map((x, i) => <path key={i} d={i ? `M${x - 46},${y - 104} L${x + 46},${y - 84}` : `M${x - 46},${y - 84} L${x + 46},${y - 104}`} stroke={K} strokeWidth={14} strokeLinecap="round" />);
+  if (e === 'confused') cejas = xs.map((x, i) => <path key={i} d={i ? `M${x - 46},${y - 112} Q${x},${y - 130} ${x + 46},${y - 106}` : `M${x - 46},${y - 86} L${x + 46},${y - 92}`} fill="none" stroke={K} strokeWidth={14} strokeLinecap="round" />);
+  return <g>{ojos}{cejas}</g>;
+}
+const BOCA_Y = 158;
+function Boca({ m, x = 12 }) {
+  const y = BOCA_Y;
+  if (m === 'closed') return <path d={`M${x - 26},${y} Q${x},${y + 10} ${x + 26},${y}`} fill="none" stroke={K} strokeWidth={10} strokeLinecap="round" />;
+  if (m === 'flat') return <path d={`M${x - 34},${y} L${x + 34},${y}`} stroke={K} strokeWidth={10} strokeLinecap="round" />;
+  if (m === 'smile') return <path d={`M${x - 58},${y - 10} Q${x},${y + 46} ${x + 58},${y - 10}`} fill="none" stroke={K} strokeWidth={11} strokeLinecap="round" />;
+  if (m === 'smug') return <path d={`M${x - 50},${y + 6} Q${x + 10},${y + 26} ${x + 58},${y - 20}`} fill="none" stroke={K} strokeWidth={11} strokeLinecap="round" />;
+  if (m === 'o') return <ellipse cx={x} cy={y + 6} rx={34} ry={44} fill="#5A0A14" stroke={K} strokeWidth={9} />;
+  if (m === 'small') return <ellipse cx={x} cy={y + 4} rx={22} ry={26} fill="#5A0A14" stroke={K} strokeWidth={9} />;
+  if (m === 'teeth') return <g><rect x={x - 70} y={y - 22} width={140} height={58} rx={22} fill="#FFFFFF" stroke={K} strokeWidth={10} />
+    <path d={`M${x - 66},${y + 7} L${x + 66},${y + 7} M${x - 35},${y - 22} L${x - 35},${y + 36} M${x},${y - 22} L${x},${y + 36} M${x + 35},${y - 22} L${x + 35},${y + 36}`} stroke={K} strokeWidth={5} /></g>;
+  if (m === 'sad') return <path d={`M${x - 46},${y + 22} Q${x},${y - 20} ${x + 46},${y + 22}`} fill="none" stroke={K} strokeWidth={11} strokeLinecap="round" />;
+  // open: sonrisa abierta
+  return <g><path d={`M${x - 62},${y - 14} Q${x},${y - 6} ${x + 62},${y - 14} Q${x + 50},${y + 70} ${x},${y + 72} Q${x - 50},${y + 70} ${x - 62},${y - 14} Z`} fill="#5A0A14" stroke={K} strokeWidth={10} strokeLinejoin="round" />
+    <path d={`M${x - 30},${y + 52} Q${x},${y + 30} ${x + 30},${y + 52} Q${x},${y + 70} ${x - 30},${y + 52}`} fill="#C8455A" /></g>;
+}
+function Logo({ tipo, x = 40, y = 520 }) {
+  if (tipo === 'estrella') { const p = []; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 50 : 112; p.push(`${x + Math.cos(a) * r},${y + Math.sin(a) * r}`); }
+    return <g><circle cx={x} cy={y} r={128} fill="#F2C230" stroke={K} strokeWidth={9} /><polygon points={p.join(' ')} fill="#FFFFFF" stroke={K} strokeWidth={8} strokeLinejoin="round" transform={`translate(${x} ${y}) scale(0.72) translate(${-x} ${-y})`} /></g>; }
+  if (tipo === 'corazon') return <path d={`M${x},${y + 70} C${x - 150},${y - 20} ${x - 70},${y - 120} ${x},${y - 40} C${x + 70},${y - 120} ${x + 150},${y - 20} ${x},${y + 70} Z`} fill="#FFD6E2" stroke={K} strokeWidth={9} strokeLinejoin="round" />;
+  return <g>{[0, 1, 2, 3, 4].map((i) => { const a = i * 1.2566; return <circle key={i} cx={x + Math.cos(a) * 52} cy={y + Math.sin(a) * 52} r={46} fill="#FFE07A" stroke={K} strokeWidth={8} />; })}<circle cx={x} cy={y} r={36} fill="#E5533D" stroke={K} strokeWidth={8} /></g>;
+}
+// brazo: tubo del hombro a la mano, codo con curva; mano = bolita oscura
+const BR = {
+  down: [-310, 760], downR: [310, 760], cel: [70, 500], oreja: [-250, 90], boca: [-10, 330], señala: [-470, 160], cadera: [-330, 640],
+  arriba: [-360, -260], celR: [190, 520], pecho: [-60, 560], puntero: [-520, -60],
+};
+function Brazo({ lado, mano, col, colD, t, prop, s }) {
+  const sx = lado * 228, sy = 400; const [hx, hy] = mano;
+  const ex = (sx + hx) / 2 + lado * 60, ey = (sy + hy) / 2 + 60;
+  const d = `M${sx},${sy} Q${ex},${ey} ${hx},${hy}`;
+  return <g>
+    <path d={d} fill="none" stroke={K} strokeWidth={66} strokeLinecap="round" />
+    <path d={d} fill="none" stroke={colD} strokeWidth={44} strokeLinecap="round" />
+    <path d={d} fill="none" stroke={col} strokeWidth={22} strokeLinecap="round" opacity={0.55} transform="translate(-6 -6)" />
+    {prop === 'cel' && <Cel x={hx + 18} y={hy - 70} rot={-12} t={t} />}
+    {prop === 'puntero' && <path d={`M${hx},${hy} L${hx + 260},${hy - 200}`} stroke="#8A5A3C" strokeWidth={22} strokeLinecap="round" />}
+    <circle cx={hx} cy={hy} r={54} fill={K} />
+    <circle cx={hx - 14} cy={hy - 16} r={16} fill="#4A3555" opacity={0.6} />
+  </g>;
+}
+function Cel({ x, y, rot = 0, t, s = 1, luz }) {
+  return <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+    {luz && <circle r={260} fill="url(#glowB)" opacity={0.7} filter="url(#bloom)" />}
+    <rect x={-72} y={-130} width={144} height={260} rx={26} fill="#262236" stroke={K} strokeWidth={10} />
+    <rect x={-58} y={-112} width={116} height={224} rx={14} fill={luz ? '#BFE3FF' : '#6FA8E8'} />
+    <path d="M-58,-60 L40,-112 L58,-112 L-58,-20 Z" fill="#FFFFFF" opacity={0.28} />
+  </g>;
+}
+// personaje completo
+function Muneco({ tipo, x, y, s = 1, ojos = 'open', boca = 'closed', talk = 0, t, tilt = 0, look, brazos = ['down', 'downR'], prop = [null, null], gafas, piernas = 1, corre = 0, sombraCel, cuerpoRot = 0 }) {
+  const tq = q12(t); const ropa = ROPA[tipo];
+  const blink = (tq + rnd(tipo.length) * 3) % 3.6 < 0.17;
+  const fr = Math.floor(t * 12);
+  let m = boca; if (talk && hablando(t)) m = ['open', 'o', 'small', 'open', 'closed', 'o'][Math.floor(rnd(fr + tipo.length * 7) * 6)];
+  const bob = Math.sin(tq * 2.4) * 6 + (corre ? Math.abs(Math.sin(tq * 14)) * -30 : 0);
+  const tl = tilt + Math.sin(tq * 1.7 + tipo.length) * 2.2 + (talk && hablando(t) ? Math.sin(fr * 1.9) * 1.6 : 0);
+  const pierna = (lado) => { const a = corre ? Math.sin(tq * 14 + (lado > 0 ? Math.PI : 0)) * 32 : 0;
+    return <g transform={`rotate(${a} ${lado * 80} 920)`}><path d={`M${lado * 80},920 L${lado * 80},1330`} stroke={K} strokeWidth={42} strokeLinecap="round" /><path d={`M${lado * 80},920 L${lado * 80},1330`} stroke="#2C3266" strokeWidth={22} strokeLinecap="round" />
+      <ellipse cx={lado * 80 + lado * 30} cy={1340} rx={62} ry={32} fill={K} /></g>; };
+  return <g transform={`translate(${x} ${y + bob * s}) scale(${s}) rotate(${cuerpoRot} 0 900)`}>
+    {piernas ? <g>{pierna(-1)}{pierna(1)}</g> : null}
+    {/* cuerpo cápsula */}
+    <g>
+      <clipPath id={`cuerpo_${tipo}`}><path d="M0,185 C-235,185 -290,420 -290,620 C-290,860 -205,955 0,955 C205,955 290,860 290,620 C290,420 235,185 0,185 Z" /></clipPath>
+      <path d="M0,185 C-235,185 -290,420 -290,620 C-290,860 -205,955 0,955 C205,955 290,860 290,620 C290,420 235,185 0,185 Z" fill={`url(#r_${tipo})`} />
+      <g clipPath={`url(#cuerpo_${tipo})`}>
+        <path d="M-320,790 Q0,830 320,790 L320,1000 L-320,1000 Z" fill="#2C3266" />
+        <path d="M-320,790 Q0,830 320,790" fill="none" stroke={K} strokeWidth={9} />
+        <path d="M-230,870 Q0,905 230,870" fill="none" stroke="#4B54A0" strokeWidth={10} />
+        <ellipse cx={20} cy={250} rx={300} ry={120} fill="#000" opacity={0.3} />
+        <path d="M-290,560 C-290,760 -240,900 -120,955" fill="none" stroke="#000" strokeWidth={70} opacity={0.14} />
+        <Logo tipo={ropa.logo} />
+      </g>
+      <path d="M0,185 C-235,185 -290,420 -290,620 C-290,860 -205,955 0,955 C205,955 290,860 290,620 C290,420 235,185 0,185 Z" fill="none" stroke={K} strokeWidth={SW} />
+    </g>
+    {/* cabeza */}
+    <g transform={`rotate(${tl} 0 260)`}>
+      <clipPath id="cabezaClip"><circle r={R} /></clipPath>
+      <circle r={R} fill="url(#piel)" />
+      {sombraCel && <circle cx={60} cy={140} r={R} fill="#9FD2FF" opacity={0.32 * sombraCel} clipPath="url(#cabezaClip)" />}
+      <Pelo tipo={tipo} />
+      <circle r={R} fill="none" stroke={K} strokeWidth={SW + 1} />
+      <Ojos e={ojos} look={look} blink={blink && ojos !== 'closed' && ojos !== 'happy'} />
+      {gafas && <g fill="none" stroke={K} strokeWidth={8}>{[-EX, EX + 8].map((xx, i) => <circle key={i} cx={xx + (look ? look[0] : 0)} cy={18} r={78} fill="#FFFFFF" fillOpacity={0.12} />)}
+        <path d="M-20,10 Q4,-6 28,10" /><path d="M-176,10 L-320,-10 M184,10 L322,-10" /></g>}
+      <Boca m={m} />
+      {tipo === 'rosa' && <g><circle cx={-322} cy={120} r={22} fill="#FFFFFF" stroke={K} strokeWidth={7} /><circle cx={322} cy={120} r={22} fill="#FFFFFF" stroke={K} strokeWidth={7} /></g>}
+    </g>
+    <Brazo lado={-1} mano={BR[brazos[0]] || brazos[0]} col={ropa.c} colD={ropa.d} t={t} prop={prop[0]} />
+    <Brazo lado={1} mano={BR[brazos[1]] || brazos[1]} col={ropa.c} colD={ropa.d} t={t} prop={prop[1]} />
+  </g>;
+}
+
+// ---------- fondos (dibujados con el mismo contorno, luz cálida) ----------
+const sw = 7;
+function Ciudad({ cielo = 'cieloNoche', t }) {
+  const ed = [[-60, 520, 260], [180, 600, 180], [340, 470, 240], [560, 560, 200], [740, 440, 260], [980, 540, 220]];
+  return <g>
+    <rect x={-200} y={0} width={1480} height={1100} fill={`url(#${cielo})`} />
+    {cielo !== 'cieloDia' && Array.from({ length: 40 }, (_, i) => <circle key={i} cx={-150 + rnd(i) * 1400} cy={40 + rnd(i + 50) * 380} r={2 + rnd(i + 9) * 3} fill="#FFFFFF" opacity={0.4 + 0.5 * Math.abs(Math.sin(q12(t) * 1.3 + i))} />)}
+    {ed.map(([x, y, w], i) => <g key={i}><rect x={x} y={y} width={w} height={700} fill={i % 2 ? '#2A2150' : '#332862'} stroke={K} strokeWidth={5} />
+      {Array.from({ length: 24 }, (_, j) => { const cx = x + 24 + (j % 4) * (w / 4.4), cy = y + 30 + Math.floor(j / 4) * 70; const on = rnd(i * 31 + j) > 0.35;
+        return <rect key={j} x={cx} y={cy} width={26} height={34} fill={on ? (rnd(j + i) > 0.75 ? '#8EC5F0' : '#F2C14E') : '#1F1840'} />; })}</g>)}
+  </g>;
+}
+function Ventanal({ cielo, t, x = -60, y = -40, w = 1200, h = 1020 }) {
+  return <g>
+    <clipPath id="vent"><rect x={x} y={y} width={w} height={h} /></clipPath>
+    <g clipPath="url(#vent)"><Ciudad cielo={cielo} t={t} /></g>
+    <g fill="none" stroke="#E9D9B6" strokeWidth={34}><rect x={x} y={y} width={w} height={h} /><path d={`M${x + w * 0.52},${y} L${x + w * 0.52},${y + h} M${x},${y + h * 0.3} L${x + w},${y + h * 0.3}`} /></g>
+    <g fill="none" stroke={K} strokeWidth={sw}><rect x={x - 17} y={y - 17} width={w + 34} height={h + 34} /><rect x={x + 17} y={y + 17} width={w - 34} height={h - 34} /></g>
+  </g>;
+}
+function Sofa({ col = '#E0442A', colD = '#A82A18' }) {
+  return <g stroke={K} strokeWidth={sw} strokeLinejoin="round">
+    <rect x={-160} y={900} width={1400} height={420} rx={50} fill={col} />
+    <rect x={-160} y={900} width={1400} height={420} rx={50} fill="url(#sombraSuelo)" opacity={0.4} stroke="none" />
+    {[[-140, 520], [400, 520]].map(([x, w], i) => <rect key={i} x={x} y={960} width={w} height={330} rx={40} fill={i ? '#E8513A' : '#E24A33'} />)}
+    <rect x={-200} y={1290} width={1480} height={330} rx={40} fill={colD} />
+    <rect x={-160} y={1260} width={1400} height={110} rx={30} fill="#E85A40" />
+  </g>;
+}
+function Lampara({ x, y, t, s = 1 }) {
+  return <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <circle cx={0} cy={0} r={300} fill="url(#glowC)" opacity={0.9} />
+    <path d="M-110,40 L-70,-120 L70,-120 L110,40 Z" fill="#F7D58A" stroke={K} strokeWidth={sw} strokeLinejoin="round" />
+    <path d="M0,40 L0,700" stroke={K} strokeWidth={16} /><path d="M0,40 L0,700" stroke="#8A6A50" strokeWidth={6} />
+  </g>;
+}
+function Planta({ x, y, s = 1 }) {
+  return <g transform={`translate(${x} ${y}) scale(${s})`} stroke={K} strokeWidth={sw} strokeLinejoin="round">
+    {[-70, -30, 10, 50, 85].map((a, i) => <path key={i} d={`M0,0 Q${a * 2.4},${-200 - i * 20} ${a * 3.4},${-340 + (i % 2) * 60} Q${a * 1.2},${-180} 0,0`} fill={i % 2 ? '#2F8F5B' : '#3FAA6C'} />)}
+    <path d="M-110,0 L110,0 L80,190 L-80,190 Z" fill="#C8643A" />
+  </g>;
+}
+function MesaCentro({ y = 1640 }) {
+  return <g filter="url(#dof)"><ellipse cx={540} cy={y + 120} rx={700} ry={180} fill="#C98B4E" stroke={K} strokeWidth={sw} />
+    <ellipse cx={330} cy={y + 90} rx={220} ry={70} fill="#2C6FB0" stroke={K} strokeWidth={sw} />
+    {[[260, 70], [340, 60], [400, 85], [300, 110], [380, 115]].map(([x, yy], i) => <ellipse key={i} cx={x} cy={y + yy} rx={48} ry={22} fill="#F0B24A" stroke={K} strokeWidth={5} />)}
+    <rect x={900} y={y - 40} width={120} height={160} rx={16} fill="#F2C45A" stroke={K} strokeWidth={sw} /></g>;
+}
+function Sala({ t, cielo = 'cieloNoche', sofa = 1 }) {
+  return <g filter="url(#dof2)">
+    <rect x={-200} y={-200} width={1480} height={2400} fill="#3A2458" />
+    <Ventanal cielo={cielo} t={t} />
+    {sofa ? <Sofa /> : null}
+    <g filter="url(#dof)"><Lampara x={-40} y={760} t={t} s={1.2} /><Planta x={1060} y={1500} s={1.3} /></g>
+  </g>;
+}
+function Cocina({ t }) {
+  const novela = Math.floor(q12(t) * 2) % 2;
+  return <g filter="url(#dof2)" stroke={K} strokeWidth={sw} strokeLinejoin="round">
+    <rect x={-200} y={-200} width={1480} height={2400} fill="#F0B04A" stroke="none" />
+    <rect x={-200} y={-200} width={1480} height={2400} fill="url(#vin)" opacity={0.35} stroke="none" />
+    {/* alacenas */}
+    {[-150, 170, 490, 810].map((x, i) => <g key={i}><rect x={x} y={-40} width={300} height={380} rx={14} fill="#C8463A" /><rect x={x + 26} y={-14} width={248} height={328} rx={10} fill="#D8574A" /><circle cx={x + 150} cy={290} r={12} fill="#F4D28A" /></g>)}
+    {/* azulejos */}
+    <g>{Array.from({ length: 9 }, (_, r) => Array.from({ length: 10 }, (_, c) => <rect key={r + '_' + c} x={-150 + c * 140} y={420 + r * 110} width={140} height={110} fill={(r + c) % 2 ? '#FFF4DC' : '#F7E6BE'} strokeWidth={4} />))}</g>
+    {/* ventana con luz */}
+    <rect x={330} y={430} width={420} height={330} fill="url(#cieloTarde)" /><path d="M540,430 L540,760 M330,595 L750,595" stroke="#FFF4DC" strokeWidth={22} /><rect x={330} y={430} width={420} height={330} fill="none" />
+    <circle cx={540} cy={600} r={340} fill="url(#glowC)" opacity={0.55} stroke="none" />
+    {/* nevera */}
+    <rect x={850} y={380} width={330} height={1150} rx={40} fill="#E6E2F0" /><path d="M850,760 L1180,760" /><rect x={880} y={560} width={24} height={150} rx={10} fill="#A9A6C2" />
+    {/* encimera, licuadora y tele */}
+    <rect x={-200} y={1240} width={1480} height={80} fill="#7A4A30" />
+    <rect x={-200} y={1320} width={1480} height={700} fill="#A8583A" />
+    {[-150, 170, 490].map((x, i) => <rect key={i} x={x} y={1360} width={300} height={500} rx={12} fill="#B8654A" />)}
+    <g transform="translate(-20 1240)"><rect x={-90} y={-330} width={180} height={250} rx={30} fill="#BFE7F0" opacity={0.9} /><rect x={-110} y={-80} width={220} height={80} rx={16} fill="#E0442A" />
+      <path d="M-60,-200 L60,-260 M-60,-140 L60,-200" stroke="#FFFFFF" strokeWidth={8} opacity={0.6} /></g>
+    <g transform="translate(730 1240)"><rect x={-170} y={-250} width={300} height={250} rx={30} fill="#7A5A44" /><rect x={-145} y={-225} width={210} height={190} rx={22} fill={novela ? '#F07AA0' : '#F59AB8'} />
+      <circle cx={-80} cy={-150} r={34} fill="#FFFFFF" opacity={0.7} /><circle cx={0} cy={-150} r={34} fill="#FFFFFF" opacity={0.7} />
+      <path d="M-40,-90 C-70,-110 -60,-140 -40,-120 C-20,-140 -10,-110 -40,-90" fill="#D61F4A" /><circle cx={100} cy={-170} r={12} fill="#E9D9B6" /><circle cx={100} cy={-120} r={12} fill="#E9D9B6" /></g>
+  </g>;
+}
+function Cuarto({ t, luz = 1 }) {
+  return <g filter="url(#dof2)" stroke={K} strokeWidth={sw} strokeLinejoin="round">
+    <rect x={-200} y={-200} width={1480} height={2400} fill="#1E2452" stroke="none" />
+    <rect x={560} y={120} width={460} height={560} fill="url(#cieloAlba)" /><circle cx={880} cy={260} r={50} fill="#F7F1D2" /><path d="M790,120 L790,680 M560,400 L1020,400" stroke="#C9C3E6" strokeWidth={22} /><rect x={560} y={120} width={460} height={560} fill="none" />
+    {[90, 260, 400].map((x, i) => <rect key={i} x={x} y={160 + i * 40} width={110} height={140} rx={8} fill={['#7A5AA6', '#5A6AB8', '#3E8A8A'][i]} />)}
+    <rect x={-160} y={820} width={1400} height={260} rx={40} fill="#3A3F86" />
+    <rect x={-200} y={1120} width={1480} height={900} rx={50} fill="#2E9AA0" /><path d="M-200,1250 Q540,1180 1280,1250" fill="none" stroke="#1F7176" strokeWidth={14} />
+    {Array.from({ length: 8 }, (_, i) => <circle key={i} cx={-80 + i * 170} cy={1450 + (i % 2) * 120} r={26} fill="#53C0C4" stroke="none" />)}
+    <g transform="translate(980 1060)" filter="url(#dof)"><rect x={-200} y={-80} width={360} height={260} rx={20} fill="#6B4A70" /><rect x={-150} y={-210} width={250} height={130} rx={24} fill="#2A2236" />
+      <text x={-25} y={-118} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={84} fill="#FF4A4A" stroke="none">5:00</text></g>
+    <circle cx={950} cy={870} r={220} fill="#FF4A4A" opacity={0.25} filter="url(#bloom)" stroke="none" />
+  </g>;
+}
+function SalaRosa({ t, alba }) {
+  return <g filter="url(#dof2)" stroke={K} strokeWidth={sw} strokeLinejoin="round">
+    <rect x={-200} y={-200} width={1480} height={2400} fill="#7B4A8E" stroke="none" />
+    {Array.from({ length: 12 }, (_, i) => <path key={i} d={`M${-180 + i * 120},-200 L${-180 + i * 120},1300`} stroke="#8C5AA0" strokeWidth={36} />)}
+    <rect x={-200} y={1150} width={1480} height={60} fill="#5A3070" />
+    <rect x={620} y={160} width={420} height={520} fill={alba ? 'url(#cieloAlba)' : 'url(#cieloDia)'} />{alba ? <circle cx={830} cy={600} r={90} fill="#FFD27A" stroke="none" /> : null}
+    <path d="M830,160 L830,680 M620,420 L1040,420" stroke="#F3E3C4" strokeWidth={22} /><rect x={620} y={160} width={420} height={520} fill="none" />
+    <path d="M580,120 Q600,420 560,760 L640,760 Q660,420 640,120 Z" fill="#E08A4A" /><path d="M1080,120 Q1060,420 1100,760 L1020,760 Q1000,420 1020,120 Z" fill="#E08A4A" />
+    {[[60, 200, '#F2C45A'], [260, 320, '#EAA0B8'], [80, 460, '#8FD0C8']].map(([x, y, c], i) => <g key={i}><rect x={x} y={y} width={150} height={120} rx={6} fill="#D9A55A" /><rect x={x + 18} y={y + 18} width={114} height={84} fill={c} /><circle cx={x + 75} cy={y + 55} r={20} fill="#FFFFFF" opacity={0.6} /></g>)}
+    <circle cx={830} cy={420} r={420} fill="url(#glowC)" opacity={0.45} stroke="none" />
+  </g>;
+}
+function Comedor({ t }) {
+  return <g filter="url(#dof2)" stroke={K} strokeWidth={sw} strokeLinejoin="round">
+    <rect x={-200} y={-200} width={1480} height={2400} fill="#B9604A" stroke="none" />
+    {Array.from({ length: 14 }, (_, i) => <path key={i} d={`M${-180 + i * 100},-200 L${-180 + i * 100},1300`} stroke="#C8705A" strokeWidth={30} />)}
+    <rect x={380} y={200} width={330} height={260} rx={8} fill="#D9A55A" /><rect x={402} y={222} width={286} height={216} fill="#7FB3D9" /><path d="M402,380 L500,300 L580,360 L640,320 L688,380 L688,438 L402,438 Z" fill="#4E9A5A" />
+    <path d="M540,-200 L540,140" stroke={K} strokeWidth={10} />
+    <circle cx={540} cy={240} r={420} fill="url(#glowC)" opacity={0.75} stroke="none" />
+    <path d="M400,180 Q540,60 680,180 Z" fill="#F7D58A" />
+    <rect x={-200} y={1180} width={1480} height={900} fill="#8A5A3C" />
+    <path d="M-200,1180 L1280,1180 L1280,1300 Q1100,1360 900,1300 Q700,1360 540,1300 Q380,1360 180,1300 Q0,1360 -200,1300 Z" fill="#F4EBDD" />
+    {Array.from({ length: 8 }, (_, i) => <path key={i} d={`M${-150 + i * 190},1180 L${-150 + i * 190},1310`} stroke="#E5533D" strokeWidth={10} />)}
+  </g>;
+}
+function Calle({ t, dx = 0 }) {
+  const casas = [[-260, '#E86A8A'], [80, '#F2C14E'], [400, '#3FB3A8'], [720, '#E0703A'], [1040, '#8A6AC8'], [1360, '#E86A8A']];
+  return <g filter="url(#dof2)" stroke={K} strokeWidth={sw} strokeLinejoin="round">
+    <rect x={-400} y={-200} width={2000} height={1200} fill="url(#cieloDia)" stroke="none" />
+    {[[100, 160], [620, 260], [900, 120]].map(([x, y], i) => <g key={i} fill="#FFFFFF"><circle cx={x} cy={y} r={60} /><circle cx={x + 70} cy={y - 20} r={70} /><circle cx={x + 140} cy={y + 5} r={55} /></g>)}
+    <g transform={`translate(${dx} 0)`}>{casas.map(([x, c], i) => <g key={i}>
+      <rect x={x} y={360} width={320} height={900} fill={c} />
+      <path d={`M${x - 20},360 L${x + 340},360 L${x + 320},300 L${x},300 Z`} fill="#8A4A3A" />
+      {[0, 1].map((r) => [0, 1].map((cc) => <g key={r + '' + cc}><rect x={x + 40 + cc * 150} y={430 + r * 280} width={90} height={150} rx={40} fill="#5A9AD0" /><path d={`M${x + 85 + cc * 150},430 L${x + 85 + cc * 150},${580 + r * 280}`} stroke="#FFFFFF" strokeWidth={8} opacity={0.5} />
+        <rect x={x + 25 + cc * 150} y={575 + r * 280} width={120} height={18} fill="#2A2236" /></g>))}
+      <rect x={x + 110} y={1060} width={100} height={200} rx={50} fill="#6B4430" /></g>)}</g>
+    <rect x={-400} y={1260} width={2000} height={120} fill="#C9C3D6" />
+    <rect x={-400} y={1380} width={2000} height={800} fill="#5A5470" />
+    {Array.from({ length: 8 }, (_, i) => <rect key={i} x={-300 + i * 300 + dx * 1.3} y={1620} width={160} height={26} rx={10} fill="#F2E6B8" stroke="none" />)}
+  </g>;
+}
+function Clase({ t }) {
+  return <g stroke={K} strokeWidth={sw} strokeLinejoin="round">
+    <SalaRosa t={t} />
+    <rect x={-20} y={120} width={600} height={440} rx={14} fill="#F7F7F2" /><rect x={-20} y={120} width={600} height={440} rx={14} fill="none" stroke="#C9A06A" strokeWidth={22} />
+    <text x={280} y={250} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={78} fill="#2C3266" stroke="none">AUDIOS 101</text>
+    <text x={280} y={340} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={40} fill="#E5533D" stroke="none">1. MANTÉN APRETADO</text>
+    <text x={280} y={400} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={40} fill="#E5533D" stroke="none">2. HABLA</text>
+    <text x={280} y={460} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={40} fill="#E5533D" stroke="none">3. NO SUELTES NUNCA</text>
+    <g transform="translate(500 500)"><rect x={-26} y={-60} width={52} height={90} rx={26} fill="#E5533D" /><path d="M-44,0 Q0,70 44,0" fill="none" strokeWidth={8} /></g>
+  </g>;
+}
+
+// ---------- pantalla del celular (chat genérico) ----------
+const HDR = '#26685E', CHAT = '#EAE2D6', BUR = '#FFFFFF', BURY = '#D8F5C6';
+function Onda({ x, y, w, t0, t, n = 26, col = '#4A6A64' }) {
+  return <g>{Array.from({ length: n }, (_, i) => { const h = 10 + rnd(i * 3.3 + w) * 40; return <rect key={i} x={x + i * (w / n)} y={y - h / 2} width={w / n * 0.55} height={h} rx={3} fill={col} />; })}</g>;
+}
+function Audio({ x, y, w = 560, dur, t, t0, mio, avatar = 'rosa', resalta = 0, etiqueta }) {
+  const k = sp(t, t0, { damping: 11, stiffness: 260 }); if (t < t0) return null;
+  return <g transform={`translate(${x} ${y}) scale(${0.6 + 0.4 * k})`} opacity={clamp(k * 2)}>
+    <rect x={0} y={-62} width={w} height={124} rx={30} fill={mio ? BURY : BUR} stroke={K} strokeWidth={6} />
+    {resalta ? <rect x={-10} y={-72} width={w + 20} height={144} rx={36} fill="none" stroke={AM} strokeWidth={12} /> : null}
+    <circle cx={60} cy={0} r={40} fill="#CFE6E0" stroke={K} strokeWidth={5} /><path d="M48,-20 L78,0 L48,20 Z" fill={HDR} />
+    <Onda x={120} y={-6} w={w - 260} t={t} t0={t0} />
+    <text x={120} y={46} fontFamily="Montserrat" fontWeight={800} fontSize={28} fill="#5A6A6A">{dur}</text>
+    {etiqueta && <text x={w - 190} y={46} fontFamily="Montserrat" fontWeight={800} fontSize={26} fill="#E5533D">{etiqueta}</text>}
+    <g transform={`translate(${w - 64} 0) scale(0.13)`}><circle r={R} fill="url(#piel)" stroke={K} strokeWidth={40} /><Pelo tipo={avatar} /><circle r={R} fill="none" stroke={K} strokeWidth={40} /><Ojos e="open" /></g>
+  </g>;
+}
+function Pildora({ y, txt, t, t0, col = '#FFF6D8' }) {
+  const k = sp(t, t0, { damping: 10, stiffness: 240 }); if (t < t0) return null;
+  const w = txt.length * 21 + 60;
+  return <g transform={`translate(540 ${y}) scale(${k})`}><rect x={-w / 2} y={-34} width={w} height={68} rx={34} fill={col} stroke={K} strokeWidth={6} />
+    <text y={12} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={34} fill="#3A3A3A">{txt}</text></g>;
+}
+function Celular({ t, children, titulo, sub, avatar = 'rosa', fondo }) {
+  return <g>
+    {fondo}
+    <g filter="url(#sombra)">
+      <rect x={95} y={150} width={890} height={1680} rx={96} fill="#22202E" stroke={K} strokeWidth={14} />
+      <clipPath id="pant"><rect x={125} y={180} width={830} height={1620} rx={70} /></clipPath>
+      <g clipPath="url(#pant)">
+        <rect x={125} y={180} width={830} height={1620} fill={CHAT} />
+        {Array.from({ length: 30 }, (_, i) => <circle key={i} cx={140 + rnd(i) * 800} cy={360 + rnd(i + 7) * 1400} r={10 + rnd(i + 3) * 14} fill="#DCD2C2" />)}
+        {children}
+        <rect x={125} y={180} width={830} height={190} fill={HDR} />
+        <path d="M170,300 L150,280 L170,260" fill="none" stroke="#FFFFFF" strokeWidth={8} strokeLinecap="round" />
+        <g transform="translate(250 280) scale(0.2)"><circle r={R} fill="url(#piel)" stroke={K} strokeWidth={30} /><Pelo tipo={avatar} /><circle r={R} fill="none" stroke={K} strokeWidth={30} /><Ojos e="open" /></g>
+        <text x={330} y={276} fontFamily="Montserrat" fontWeight={900} fontSize={42} fill="#FFFFFF">{titulo}</text>
+        <text x={330} y={324} fontFamily="Montserrat" fontWeight={800} fontSize={28} fill="#CFE6E0">{sub}</text>
+        <path d="M150,180 L930,180" stroke="none" />
+      </g>
+      <rect x={440} y={196} width={200} height={34} rx={17} fill="#22202E" />
+      <path d="M200,230 L360,540" stroke="#FFFFFF" strokeWidth={40} opacity={0.06} />
+    </g>
+    {/* mano: bolitas oscuras sujetando */}
+    <circle cx={92} cy={1280} r={70} fill={K} /><circle cx={985} cy={1180} r={66} fill={K} /><circle cx={990} cy={1330} r={60} fill={K} />
+  </g>;
+}
+
+// ---------- calendario "DÍA N" ----------
+const DIAS = []; L.forEach((l, i) => { if (!DIAS.length || DIAS[DIAS.length - 1][1] !== l.dia) DIAS.push([i ? A(i) - 0.15 : 0.0, l.dia]); });
+function Calendario({ t, fin }) {
+  let cur = null, t0 = 0; for (const [tt, d] of DIAS) if (t >= tt) { cur = d; t0 = tt; }
+  if (cur == null || t > fin) return null;
+  const k = sp(t, t0, { damping: 7, stiffness: 230 }); const sc = 0.5 + 0.5 * k;
+  return <g transform={`translate(785 352) rotate(${4 + (1 - clamp(k)) * 10}) scale(${sc})`} filter="url(#sombra)">
+    <rect x={-165} y={-105} width={330} height={210} rx={22} fill="#FBF3E6" stroke={K} strokeWidth={7} />
+    <path d="M-165,-60 L-165,-83 Q-165,-105 -143,-105 L143,-105 Q165,-105 165,-83 L165,-60 Z" fill="#E5533D" stroke={K} strokeWidth={7} strokeLinejoin="round" />
+    {[-82, 82].map((x) => <rect key={x} x={x - 9} y={-130} width={18} height={50} rx={9} fill="#FFFFFF" stroke={K} strokeWidth={5} />)}
+    <text y={50} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={88} fill="#2A1E2E">DÍA {cur}</text>
+  </g>;
+}
+
+// ---------- subtítulos: 1–3 palabras, blancos, palabra clave amarilla, pop elástico ----------
+const BLOQ = []; L.forEach((l, li) => { let cur = []; const push = () => { if (cur.length) BLOQ.push({ li, w: cur }); cur = []; };
+  l.palabras.forEach((p) => { const len = cur.reduce((s, q) => s + q.w.length + 1, 0); if (cur.length >= 3 || len + p.w.length > 15) push(); cur.push(p); if (/[.,;:?!…]$/.test(p.w)) push(); }); push(); });
+const SY = 1430;
+function Subs({ t }) {
+  let b = null; for (let i = 0; i < BLOQ.length; i++) { const nx = BLOQ[i + 1]; const fin = nx && nx.li === BLOQ[i].li ? nx.w[0].ini : L[BLOQ[i].li].fin + 0.15; if (t >= BLOQ[i].w[0].ini - 0.04 && t < fin) b = BLOQ[i]; }
+  if (!b) return null;
+  const words = b.w.map((p) => p.w.replace(/[.,;:…]+$/, '')); const tot = words.join(' ').length; const fs = tot > 12 ? 88 : 100;
+  const lines = [[]]; let acc = 0; words.forEach((w, i) => { if (acc + w.length > 15 && lines[lines.length - 1].length) { lines.push([]); acc = 0; } lines[lines.length - 1].push(i); acc += w.length + 1; });
+  const k0 = sp(t, b.w[0].ini - 0.05, { damping: 9, stiffness: 320 });
+  return <g filter="url(#sombraTxt)" transform={`translate(540 ${SY}) scale(${0.55 + 0.45 * k0}) translate(-540 ${-SY})`}>{lines.map((ln, li) => { const y = SY + 34 + li * (fs + 8) - (lines.length - 1) * (fs + 8) / 2;
+    return <text key={li} x={540} y={y} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={fs} stroke="#000" strokeWidth={14} paintOrder="stroke" strokeLinejoin="round">
+      {ln.map((i, n) => <tspan key={i} fill={b.w[i].kw ? AM : '#FFFFFF'}>{(n ? ' ' : '') + words[i]}</tspan>)}</text>; })}</g>;
+}
+
+// ---------- planos (como la referencia: cortes, zooms de 0,2 s al celular, whip, fundidos) ----------
+const SH = [
+  { li: 0, esc: 'sofa1', tr: 'none', foco: [560, 640] },
+  { li: 1, esc: 'cel7', tr: 'punch' },
+  { li: 2, esc: 'oye1', tr: 'corte' },
+  { li: 3, esc: 'cocina', tr: 'whip' },
+  { li: 4, esc: 'oye2', tr: 'corte' },
+  { li: 5, esc: 'cama', tr: 'fundido' },
+  { li: 6, esc: 'locutora', tr: 'corte' },
+  { li: 7, esc: 'sofa12', tr: 'corte' },
+  { li: 8, esc: 'celGrupo', tr: 'punch' },
+  { li: 9, esc: 'rosaGrupo', tr: 'corte' },
+  { li: 10, esc: 'mesa', tr: 'fundido' },
+  { li: 11, esc: 'celLetras', tr: 'punch' },
+  { li: 12, esc: 'sofa30', tr: 'corte' },
+  { li: 12, fr: 0.42, esc: 'celVacio', tr: 'punch' },
+  { li: 13, esc: 'calle', tr: 'whip' },
+  { li: 14, esc: 'clase', tr: 'tilt' },
+  { li: 15, esc: 'cierre', tr: 'corte' },
+];
+SH.forEach((s, i) => { s.t0 = i === 0 ? 0 : (s.fr ? A(s.li, s.fr) : L[s.li].ini - 0.12); });
+SH.forEach((s, i) => { s.t1 = i + 1 < SH.length ? SH[i + 1].t0 : D.dur + 1; });
+const PUNTO_CEL = { sofa1: [610, 1010], sofa12: [610, 1010], sofa30: [610, 1010], oye1: [300, 700], oye2: [300, 700] };
+
+function Escena({ esc, t, lt, s }) {
+  const tl = t - s.t0; const dur = s.t1 - s.t0;
+  const MAT = (o) => <Muneco tipo="mateo" t={t} talk={1} {...o} />;
+  switch (esc) {
+    case 'sofa1': case 'sofa12': case 'sofa30': {
+      const cielo = esc === 'sofa30' ? 'cieloTarde' : 'cieloNoche';
+      const ojos = esc === 'sofa1' ? (t < A(0, 0.5) ? 'wide' : 'open') : esc === 'sofa12' ? 'confused' : 'worried';
+      const boca = esc === 'sofa30' ? 'sad' : 'o';
+      return <g><Sala t={t} cielo={cielo} />{MAT({ x: 545, y: 660, s: 1, ojos, boca, talk: esc !== 'sofa30', brazos: ['pecho', 'cel'], prop: [null, 'cel'], sombraCel: 0.6, look: [12, 6] })}<MesaCentro /></g>;
+    }
+    case 'oye1': case 'oye2': {
+      const ojos = esc === 'oye1' ? 'half' : 'wide';
+      const items = esc === 'oye1' ? [['¿YA?', 0.15], ['¿YA ESTÁ GRABANDO?', 0.4], ['¿MIJO?', 0.7]] : [['📺', 0]];
+      return <g><Sala t={t} />{MAT({ x: 560, y: 680, s: 1, ojos, boca: esc === 'oye1' ? 'flat' : 'teeth', talk: 0, brazos: ['oreja', 'downR'], prop: [null, null], tilt: -4 })}
+        <g transform="translate(260 760)"><Cel x={0} y={0} rot={-20} t={t} /></g>
+        {esc === 'oye1' ? [['¿ya?', 0.12, 230, 330], ['¿ya está grabando?', 0.38, 330, 200], ['¿mijo?', 0.68, 200, 460]].map(([txt, fr, x, y], i) => <Globo key={i} x={x} y={y} txt={txt} t={t} t0={A(2, fr)} />)
+          : [[WS(4, 'novela', 0.2), 'tele'], [WS(4, 'licuadora', 0.45), 'licua'], [WS(4, 'tía', 0.75), 'tia']].map(([t0, ic], i) => <Sticker key={i} ic={ic} x={[170, 420, 930][i]} y={[430, 190, 660][i]} t={t} t0={t0} />)}
+        <MesaCentro /></g>;
+    }
+    case 'cel7': return <Celular t={t} titulo="Abuela Rosa" sub="grabando audio…" fondo={<g filter="url(#dofFondo)"><Sala t={t} /></g>}>
+      <Pildora y={470} txt="HOY" t={t} t0={s.t0} />
+      <Audio x={170} y={640} w={640} dur={t > WS(1, 'siete', 0.5) ? '7:02' : '0:00'} t={t} t0={s.t0 + 0.1} resalta={t > WS(1, 'siete', 0.5)} />
+      {t > WS(1, 'siete', 0.5) && <g transform={`translate(760 560) scale(${sp(t, WS(1, 'siete', 0.5), { damping: 6, stiffness: 300 })})`}><circle r={46} fill="#E5333D" stroke={K} strokeWidth={6} /><text y={16} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={44} fill="#FFF">1</text></g>}
+    </Celular>;
+    case 'celGrupo': {
+      const n = Math.min(40, Math.floor(clamp((t - s.t0) / (WS(8, 'uno', 0.5) - s.t0)) * 40));
+      const off = Math.max(0, n - 7) * 150; const resp = t > WS(8, 'uno', 0.55);
+      return <Celular t={t} titulo="Familia" sub="Rosa está grabando…" fondo={<g filter="url(#dofFondo)"><Sala t={t} /></g>}>
+        <g transform={`translate(0 ${-off})`}>{Array.from({ length: 41 }, (_, i) => i <= n ? <Audio key={i} x={150} y={480 + i * 150} w={600} dur={i === 40 ? '0:48' : `${1 + Math.floor(rnd(i) * 8)}:${String(Math.floor(rnd(i + 2) * 59)).padStart(2, '0')}`} t={t} t0={s.t0 + i * 0.04} resalta={i === 40 && resp} etiqueta={i === 40 && resp ? '(respira)' : null} /> : null)}</g>
+        <g transform={`translate(560 470) scale(${1 + 0.2 * Math.sin(n)})`}><circle r={56} fill="#E5333D" stroke={K} strokeWidth={6} /><text y={18} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={50} fill="#FFF">{n}</text></g>
+      </Celular>;
+    }
+    case 'celLetras': {
+      const tA = WS(11, 'audio', 0.3);
+      return <Celular t={t} titulo="Abuela Rosa" sub="en línea" fondo={<g filter="url(#dofFondo)"><Comedor t={t} /></g>}>
+        <g transform="translate(260 560)"><rect x={0} y={-60} width={560} height={120} rx={30} fill={BURY} stroke={K} strokeWidth={6} /><text x={280} y={14} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={36} fill="#2A2A2A">Abue, ¡escríbeme! ✍</text></g>
+        <Audio x={150} y={780} w={620} dur="3:41" t={t} t0={tA} resalta={t > tA + 0.6} />
+        <rect x={125} y={1330} width={830} height={470} fill="#D6D2DE" />
+        {Array.from({ length: 30 }, (_, i) => <g key={i}><rect x={160 + (i % 10) * 78} y={1370 + Math.floor(i / 10) * 92} width={64} height={74} rx={10} fill="#FFFFFF" stroke={K} strokeWidth={3} />
+          <text x={192 + (i % 10) * 78} y={1412 + Math.floor(i / 10) * 92} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={14} fill="#333">{'QWERTYUIOPASDFGHJKLÑZXCVBNM.,?'[i]}</text></g>)}
+      </Celular>;
+    }
+    case 'celVacio': return <Celular t={t} titulo="Abuela Rosa" sub="últ. vez hace 9 h" fondo={<g filter="url(#dofFondo)"><Sala t={t} cielo="cieloTarde" /></g>}>
+      <Pildora y={470} txt="AYER" t={t} t0={s.t0} />
+      <g opacity={0.5}><Audio x={170} y={620} w={600} dur="5:12" t={t} t0={s.t0} /></g>
+      <Pildora y={800} txt="HOY" t={t} t0={s.t0 + 0.15} />
+      <g transform={`translate(540 1100) scale(${sp(t, s.t0 + 0.4, { damping: 8, stiffness: 200 })})`}><circle r={130} fill="#FFFFFF" stroke={K} strokeWidth={8} />
+        <path d="M-50,40 L-50,-10 Q-50,-70 0,-74 Q50,-70 50,-10 L50,40 L70,60 L-70,60 Z" fill="#9A9AA6" stroke={K} strokeWidth={7} /><path d="M-90,-90 L90,90" stroke="#E5333D" strokeWidth={16} strokeLinecap="round" /></g>
+    </Celular>;
+    case 'cocina': return <g><Cocina t={t} /><Muneco tipo="rosa" x={520} y={720} s={0.95} t={t} talk={1} gafas ojos="closed" boca="o" brazos={['boca', 'downR']} prop={[null, null]} />
+      <g transform={`translate(500 1040)`}><Cel x={0} y={0} rot={8} t={t} /></g>
+      <g transform="translate(500 1040)"><circle cx={0} cy={60} r={54} fill={K} /></g>
+      <g transform={`translate(760 1010) scale(${0.9 + 0.1 * Math.sin(q12(t) * 9)})`}><circle r={44} fill="#E5333D" stroke={K} strokeWidth={6} /><rect x={-14} y={-26} width={28} height={40} rx={14} fill="#FFF" /></g>
+      <g filter="url(#dof)"><rect x={-100} y={1600} width={500} height={300} rx={30} fill="#E8D5B8" stroke={K} strokeWidth={sw} /></g></g>;
+    case 'cama': return <g><Cuarto t={t} />
+      <Muneco tipo="mateo" x={470} y={700} s={0.95} t={t} talk={1} ojos={t < A(5, 0.55) ? 'half' : 'wide'} boca="o" brazos={['cel', 'downR']} prop={['cel', null]} sombraCel={1} piernas={0} />
+      <rect x={-200} y={1240} width={1480} height={900} rx={50} fill="#2E9AA0" stroke={K} strokeWidth={sw} />
+      <circle cx={420} cy={880} r={420} fill="url(#glowB)" opacity={0.35} /></g>;
+    case 'locutora': return <g><SalaRosa t={t} alba />
+      <g transform="translate(200 470) rotate(-6)" filter="url(#sombra)"><rect x={-150} y={-55} width={300} height={110} rx={20} fill="#E5333D" stroke={K} strokeWidth={7} /><text y={20} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={50} fill="#FFF">AL AIRE</text>
+        <circle r={190} fill="#FF3A3A" opacity={0.25 + 0.15 * Math.sin(q12(t) * 8)} filter="url(#bloom)" /></g>
+      <Muneco tipo="rosa" x={560} y={740} s={0.95} t={t} talk={1} gafas ojos="closed" boca="smile" brazos={['boca', 'cadera']} tilt={6} />
+      <g transform="translate(550 1070)"><Cel x={0} y={0} rot={0} t={t} /></g>
+      {[0, 1, 2].map((i) => { const u = ((t - s.t0) * 0.8 + i / 3) % 1; return <text key={i} x={760 + u * 120} y={1000 - u * 380} fontFamily="Montserrat" fontWeight={900} fontSize={70} fill="#FFE07A" stroke={K} strokeWidth={6} paintOrder="stroke" opacity={1 - u}>♪</text>; })}</g>;
+    case 'rosaGrupo': {
+      const tS = A(9, 0.05), tM = WS(9, 'volvió', 0.55);
+      return <g><SalaRosa t={t} /><Muneco tipo="rosa" x={540} y={740} s={0.95} t={t} talk={1} gafas ojos={t < tM ? 'angry' : 'happy'} boca="smug" brazos={['boca', 'cadera']} />
+        <g transform="translate(530 1070)"><Cel x={0} y={0} rot={0} t={t} /></g>
+        <Pildora y={250} txt="Tío Beto salió del grupo" t={t} t0={tS} />
+        <Pildora y={250} txt="Rosa añadió a Tío Beto" t={t} t0={tM} col="#D8F5C6" /></g>;
+    }
+    case 'mesa': return <g><Comedor t={t} />
+      <Muneco tipo="mateo" x={300} y={900} s={0.62} t={t} talk={1} ojos="open" boca="smile" brazos={[[-420, 520], 'celR']} prop={[null, 'cel']} look={[30, 0]} piernas={0} />
+      <Muneco tipo="rosa" x={790} y={880} s={0.62} t={t} gafas ojos="confused" boca="flat" brazos={['downR', [120, 420]]} look={[-30, 0]} piernas={0} />
+      <rect x={-200} y={1290} width={1480} height={800} fill="#8A5A3C" stroke={K} strokeWidth={sw} />
+      <path d="M-200,1290 L1280,1290 L1280,1400 Q1100,1450 900,1400 Q700,1450 540,1400 Q380,1450 180,1400 Q0,1450 -200,1400 Z" fill="#F4EBDD" stroke={K} strokeWidth={sw} /></g>;
+    case 'calle': {
+      const u = clamp(tl / dur); const x = mix(-150, 1250, u);
+      return <g><Calle t={t} dx={-u * 300} />
+        {Array.from({ length: 6 }, (_, i) => <path key={i} d={`M${x - 360 - i * 40},${760 + i * 90} L${x - 600 - i * 40},${760 + i * 90}`} stroke="#FFFFFF" strokeWidth={12} strokeLinecap="round" opacity={0.7} />)}
+        <Muneco tipo="mateo" x={x} y={780} s={0.42} t={t} ojos="wide" boca="o" brazos={[[-380, 300], [380, 600]]} corre={1} cuerpoRot={8} /></g>;
+    }
+    case 'clase': return <g><Clase t={t} />
+      <Muneco tipo="rosa" x={760} y={600} s={0.55} t={t} talk={1} gafas ojos="happy" boca="open" brazos={['puntero', 'cadera']} prop={['puntero', null]} />
+      {[['s1', 200], ['s2', 540], ['s3', 880]].map(([tp, x], i) => <g key={tp}><Muneco tipo={tp} x={x} y={1260 + (i % 2) * 30} s={0.4} t={t + i * 0.3} ojos={i === 1 ? 'closed' : 'open'} boca="o" brazos={['boca', 'downR']} gafas={i === 0} piernas={0} />
+        <g transform={`translate(${x - 5} ${1390 + (i % 2) * 30}) scale(0.45)`}><Cel x={0} y={0} t={t} /></g></g>)}
+      <rect x={-200} y={1680} width={1480} height={400} fill="#6B3A5A" stroke={K} strokeWidth={sw} /></g>;
+    case 'cierre': {
+      const tc = Math.max(A(15, 0.55), D.dur - 2.4);
+      return <g><Sala t={t} cielo="cieloTarde" />{MAT({ x: 545, y: 660, s: 1, ojos: t > tc ? 'happy' : 'open', boca: 'smile', brazos: ['pecho', 'cel'], prop: [null, 'cel'] })}<MesaCentro />
+        <Tarjeta t={t} t0={tc} /></g>;
+    }
+    default: return null;
+  }
+}
+function Globo({ x, y, txt, t, t0 }) {
+  const k = sp(t, t0, { damping: 8, stiffness: 260 }); if (t < t0) return null; const w = txt.length * 30 + 70;
+  return <g transform={`translate(${x} ${y}) scale(${k}) rotate(${-3 + rnd(x) * 6})`} filter="url(#sombra)"><rect x={-w / 2} y={-55} width={w} height={110} rx={50} fill="#FFFFFF" stroke={K} strokeWidth={8} />
+    <path d="M-30,50 L-60,95 L10,52" fill="#FFFFFF" stroke={K} strokeWidth={8} strokeLinejoin="round" />
+    <text y={18} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={50} fill="#2A1E2E">{txt}</text></g>;
+}
+function Sticker({ ic, x, y, t, t0 }) {
+  const k = sp(t, t0, { damping: 7, stiffness: 260 }); if (t < t0) return null;
+  const w = Math.sin(q12(t) * 10) * 4;
+  return <g transform={`translate(${x} ${y}) scale(${k}) rotate(${w})`} filter="url(#sombra)"><circle r={115} fill="#FFFFFF" stroke={K} strokeWidth={9} />
+    {ic === 'tele' && <g><rect x={-70} y={-52} width={140} height={104} rx={16} fill="#7A5A44" stroke={K} strokeWidth={7} /><rect x={-54} y={-38} width={90} height={76} rx={10} fill="#F59AB8" /><path d="M-10,22 C-36,4 -26,-20 -10,-6 C6,-20 16,4 -10,22" fill="#D61F4A" /></g>}
+    {ic === 'licua' && <g><rect x={-40} y={-70} width={80} height={100} rx={18} fill="#BFE7F0" stroke={K} strokeWidth={7} /><rect x={-52} y={30} width={104} height={44} rx={10} fill="#E0442A" stroke={K} strokeWidth={7} /><path d="M-60,-80 L-80,-100 M60,-80 L80,-100 M0,-90 L0,-112" stroke={K} strokeWidth={7} strokeLinecap="round" /></g>}
+    {ic === 'tia' && <g transform="scale(0.25)"><circle r={R} fill="url(#piel)" /><Pelo tipo="s2" /><circle r={R} fill="none" stroke={K} strokeWidth={40} /><Ojos e="angry" /><Boca m="teeth" /></g>}
+  </g>;
+}
+function Tarjeta({ t, t0 }) {
+  if (t < t0) return null; const k = sp(t, t0, { damping: 10, stiffness: 160 }); const y = mix(-300, 330, clamp(k));
+  const clic = t0 + 0.9; const pc = t > clic && t < clic + 0.25; const kc = sp(t, clic, { damping: 8, stiffness: 300 });
+  const tc = t - t0;
+  return <g transform={`translate(540 ${y})`} filter="url(#sombra)">
+    <rect x={-330} y={-90} width={660} height={180} rx={50} fill={t > clic ? '#E5533D' : '#FFFFFF'} stroke={K} strokeWidth={9} />
+    <text y={30} textAnchor="middle" fontFamily="Montserrat" fontWeight={900} fontSize={74} fill={t > clic ? '#FFFFFF' : '#2A1E2E'}>{t > clic ? '¡COMPARTIDO!' : 'COMPÁRTELO ➜'}</text>
+    <g transform={`translate(${mix(260, 120, clamp(tc / 0.8))} ${mix(160, 50, clamp(tc / 0.8))}) scale(${pc ? 0.85 : 1})`}>
+      <path d="M0,0 L0,90 L22,70 L40,110 L58,102 L42,64 L72,62 Z" fill="#FFFFFF" stroke={K} strokeWidth={7} strokeLinejoin="round" />
+      {t > clic && <circle r={20 + 60 * clamp(kc)} fill="none" stroke="#FFFFFF" strokeWidth={6} opacity={1 - clamp((t - clic) / 0.5)} />}</g>
+  </g>;
+}
+
+// ---------- cámara por plano: deriva lenta, zoom punch al celular, whip, fundido, tilt, sacudida ----------
+const SACU = [[WS(5, 'cinco', 0.6), 18], [WS(8, 'cuarenta', 0.1), 14], [WS(9, 'volvió', 0.55), 10], [WS(14, 'clases', 0.3), 16], [WS(0, 'uno', 0.2), 8]];
+function camara(t) {
+  let i = 0; for (let j = 0; j < SH.length; j++) if (t >= SH[j].t0) i = j;
+  const s = SH[i]; const lt = t - s.t0; const dur = s.t1 - s.t0;
+  let z = 1 + 0.05 * EIO(clamp(lt / dur)), x = 540, y = 960, blur = null, op = 1, whipX = 0;
+  if (s.esc === 'clase') { const u = tw(t, s.t0 + 0.6, s.t0 + 1.3, 0, 1, EOUT); z = mix(2.0, 1.02, u) + 0.03 * clamp(lt / dur); x = mix(760, 540, u); y = mix(600, 960, u); }
+  if (s.esc === 'sofa1') { const u = tw(t, 0, 0.9, 0, 1, EOUT); z = mix(1.5, 1.0, u) + 0.05 * clamp(lt / dur); y = mix(720, 960, u); }
+  // entrada
+  const tr = s.tr; const din = lt;
+  if (tr === 'punch' && din < 0.25) { z *= 1 + 0.12 * (1 - EOUT(clamp(din / 0.25))); }
+  if (tr === 'whip' && din < 0.16) { whipX = (1 - EOUT(clamp(din / 0.16))) * 520; blur = 'whip'; }
+  if (tr === 'fundido' && din < 0.3) op = clamp(din / 0.3);
+  // salida hacia el siguiente
+  const nx = SH[i + 1]; const rest = s.t1 - t;
+  if (nx && nx.tr === 'punch' && rest < 0.2) { const u = EIN(clamp(1 - rest / 0.2)); const [px, py] = PUNTO_CEL[s.esc] || [540, 960]; z *= mix(1, 3.2, u); x = mix(x, px, u); y = mix(y, py, u); if (u > 0.3) blur = 'zoomB'; }
+  if (nx && nx.tr === 'whip' && rest < 0.14) { whipX = -EIN(clamp(1 - rest / 0.14)) * 620; blur = 'whip'; }
+  if (nx && nx.tr === 'fundido' && rest < 0.15) op = Math.min(op, clamp(rest / 0.15));
+  let sx = 0, sy = 0; for (const [t0, a] of SACU) { if (t > t0 && t < t0 + 0.4) { const d = Math.pow(1 - (t - t0) / 0.4, 2) * a; sx += Math.sin(t * 90) * d; sy += Math.cos(t * 77) * d; } }
+  return { i, s, z, x: x - whipX / z, y, blur, op, sx, sy };
+}
+
+function Video() {
+  const frame = useCurrentFrame(); const t = frame / FPS;
+  const c = camara(t); const s = c.s;
+  const finCal = SH[SH.length - 1].t0 + 0.2;
+  return <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ background: '#000' }}>
+    <Defs /><DefsRopa />
+    <g opacity={c.op}>
+      <g filter={c.blur ? `url(#${c.blur})` : undefined}>
+        <g transform={`translate(${540 + c.sx} ${960 + c.sy}) scale(${c.z}) translate(${-c.x} ${-c.y})`}>
+          <Escena esc={s.esc} t={t} s={s} />
+        </g>
+      </g>
+    </g>
+    {/* post: viñeta, grano, tinte cálido */}
+    <rect width={W} height={H} fill="#2A1050" opacity={0.17} style={{ mixBlendMode: 'multiply' }} />
+    <rect width={W} height={H} fill="url(#luzCalida)" style={{ mixBlendMode: 'screen' }} />
+    <rect width={W} height={H} fill="url(#vin)" />
+    <filter id="grano"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed={Math.floor(frame / 2) % 50} /><feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0.09 0" /></filter>
+    <rect width={W} height={H} filter="url(#grano)" />
+    <Calendario t={t} fin={finCal} />
+    <Subs t={t} />
+  </svg>;
+}
+
+registerRoot(() => <Composition id="ZA03" component={Video} durationInFrames={Math.ceil(D.dur * FPS)} fps={FPS} width={W} height={H} />);

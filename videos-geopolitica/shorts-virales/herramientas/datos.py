@@ -28,7 +28,7 @@ for i, l in enumerate(G['lineas']):
             pal.append(dict(w=re.sub(r'[«»"]', '', txt), ini=round(t + w.start, 3), fin=round(t + w.end, 3),
                             kw=bool(re.search(r'\d', txt)) or limpio.strip('¿?¡!') in KW))
     oido = ' '.join(p['w'] for p in pal)
-    lineas.append(dict(plano=l['plano'], p=l['p'], ini=round(t, 3), fin=round(t + d, 3), palabras=pal,
+    lineas.append(dict(plano=l['plano'], p=l['p'], dia=l.get('dia'), emo=l.get('emo'), ini=round(t, 3), fin=round(t + d, 3), palabras=pal,
                        trans=l.get('trans', 'barrido' if i % 3 == 0 else 'corte'), punch=l.get('punch', d > 4.2), texto=l['t'], oido=oido))
     print(i, round(d, 2), '|', l['t'][:50], '\n   ->', oido[:80], flush=True)
     gp = float(l.get('pausa', GAP)); total += [a, np.zeros(int(SR * gp), np.float32)]

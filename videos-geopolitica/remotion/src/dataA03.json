@@ -1,0 +1,1202 @@
+{
+ "frames": 3298,
+ "dur": 54.953041666666664,
+ "lineas": [
+  {
+   "plano": "mateo_cel",
+   "p": "gancho",
+   "dia": 1,
+   "emo": "burla",
+   "ini": 0.25,
+   "fin": 2.81,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 0.25,
+     "fin": 0.57,
+     "kw": false
+    },
+    {
+     "w": "uno",
+     "ini": 0.57,
+     "fin": 0.75,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 0.75,
+     "fin": 0.85,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.85,
+     "fin": 0.97,
+     "kw": false
+    },
+    {
+     "w": "abuela",
+     "ini": 0.97,
+     "fin": 1.25,
+     "kw": false
+    },
+    {
+     "w": "descubriendo",
+     "ini": 1.25,
+     "fin": 1.85,
+     "kw": false
+    },
+    {
+     "w": "los",
+     "ini": 1.85,
+     "fin": 2.03,
+     "kw": false
+    },
+    {
+     "w": "audios",
+     "ini": 2.03,
+     "fin": 2.29,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 2.29,
+     "fin": 2.39,
+     "kw": false
+    },
+    {
+     "w": "WhatsApp.",
+     "ini": 2.39,
+     "fin": 2.59,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día uno de mi abuela descubriendo los audios de WhatsApp.",
+   "oido": "Día uno de mi abuela descubriendo los audios de WhatsApp."
+  },
+  {
+   "plano": "cel_audio7",
+   "p": "d1",
+   "dia": 1,
+   "emo": "narr",
+   "ini": 2.96,
+   "fin": 4.599,
+   "palabras": [
+    {
+     "w": "Me",
+     "ini": 2.96,
+     "fin": 3.1,
+     "kw": false
+    },
+    {
+     "w": "mandó",
+     "ini": 3.1,
+     "fin": 3.44,
+     "kw": false
+    },
+    {
+     "w": "uno",
+     "ini": 3.44,
+     "fin": 3.6,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 3.6,
+     "fin": 3.76,
+     "kw": false
+    },
+    {
+     "w": "siete",
+     "ini": 3.76,
+     "fin": 3.96,
+     "kw": true
+    },
+    {
+     "w": "minutos.",
+     "ini": 3.96,
+     "fin": 4.3,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Me mandó uno de siete minutos.",
+   "oido": "Me mandó uno de siete minutos."
+  },
+  {
+   "plano": "mateo_oye",
+   "p": "d1",
+   "dia": 1,
+   "emo": "burla",
+   "ini": 4.749,
+   "fin": 8.123,
+   "palabras": [
+    {
+     "w": "Seis",
+     "ini": 4.749,
+     "fin": 5.069,
+     "kw": false
+    },
+    {
+     "w": "minutos",
+     "ini": 5.069,
+     "fin": 5.369,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 5.369,
+     "fin": 5.589,
+     "kw": false
+    },
+    {
+     "w": "medio",
+     "ini": 5.589,
+     "fin": 5.789,
+     "kw": false
+    },
+    {
+     "w": "eran",
+     "ini": 5.789,
+     "fin": 6.049,
+     "kw": false
+    },
+    {
+     "w": "ella",
+     "ini": 6.049,
+     "fin": 6.289,
+     "kw": false
+    },
+    {
+     "w": "preguntando",
+     "ini": 6.289,
+     "fin": 6.909,
+     "kw": false
+    },
+    {
+     "w": "si",
+     "ini": 6.909,
+     "fin": 7.069,
+     "kw": false
+    },
+    {
+     "w": "ya",
+     "ini": 7.069,
+     "fin": 7.229,
+     "kw": false
+    },
+    {
+     "w": "estaba",
+     "ini": 7.229,
+     "fin": 7.509,
+     "kw": false
+    },
+    {
+     "w": "grabando.",
+     "ini": 7.509,
+     "fin": 7.989,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Seis minutos y medio eran ella preguntando si ya estaba grabando.",
+   "oido": "Seis minutos y medio eran ella preguntando si ya estaba grabando."
+  },
+  {
+   "plano": "cocina",
+   "p": "d3",
+   "dia": 3,
+   "emo": "narr",
+   "ini": 8.273,
+   "fin": 12.291,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 8.273,
+     "fin": 8.613,
+     "kw": false
+    },
+    {
+     "w": "tres.",
+     "ini": 8.613,
+     "fin": 8.933,
+     "kw": true
+    },
+    {
+     "w": "Ya",
+     "ini": 9.293,
+     "fin": 9.793,
+     "kw": false
+    },
+    {
+     "w": "sabe",
+     "ini": 9.793,
+     "fin": 10.033,
+     "kw": false
+    },
+    {
+     "w": "mandarlos,",
+     "ini": 10.033,
+     "fin": 10.553,
+     "kw": false
+    },
+    {
+     "w": "pero",
+     "ini": 10.713,
+     "fin": 11.013,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 11.013,
+     "fin": 11.173,
+     "kw": false
+    },
+    {
+     "w": "sabe",
+     "ini": 11.173,
+     "fin": 11.393,
+     "kw": false
+    },
+    {
+     "w": "soltar",
+     "ini": 11.393,
+     "fin": 11.773,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 11.773,
+     "fin": 11.873,
+     "kw": false
+    },
+    {
+     "w": "botón.",
+     "ini": 11.873,
+     "fin": 12.173,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día tres. Ya sabe mandarlos, pero no sabe soltar el botón.",
+   "oido": "Día tres. Ya sabe mandarlos, pero no sabe soltar el botón."
+  },
+  {
+   "plano": "mateo_oye",
+   "p": "d3",
+   "dia": 3,
+   "emo": "burla",
+   "ini": 12.441,
+   "fin": 15.345,
+   "palabras": [
+    {
+     "w": "Se",
+     "ini": 12.441,
+     "fin": 12.621,
+     "kw": false
+    },
+    {
+     "w": "oye",
+     "ini": 12.621,
+     "fin": 12.801,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 12.801,
+     "fin": 12.901,
+     "kw": false
+    },
+    {
+     "w": "novela,",
+     "ini": 12.901,
+     "fin": 13.321,
+     "kw": true
+    },
+    {
+     "w": "la",
+     "ini": 13.401,
+     "fin": 13.621,
+     "kw": false
+    },
+    {
+     "w": "licuadora",
+     "ini": 13.621,
+     "fin": 14.081,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 14.081,
+     "fin": 14.281,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 14.281,
+     "fin": 14.361,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 14.361,
+     "fin": 14.481,
+     "kw": false
+    },
+    {
+     "w": "tía",
+     "ini": 14.481,
+     "fin": 14.681,
+     "kw": false
+    },
+    {
+     "w": "peleando.",
+     "ini": 14.681,
+     "fin": 15.201,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Se oye la novela, la licuadora y a mi tía peleando.",
+   "oido": "Se oye la novela, la licuadora y a mi tía peleando."
+  },
+  {
+   "plano": "cama",
+   "p": "d7",
+   "dia": 7,
+   "emo": "intriga",
+   "ini": 15.495,
+   "fin": 18.926,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 15.495,
+     "fin": 15.855,
+     "kw": false
+    },
+    {
+     "w": "siete.",
+     "ini": 15.855,
+     "fin": 16.235,
+     "kw": true
+    },
+    {
+     "w": "Me",
+     "ini": 16.695,
+     "fin": 17.215,
+     "kw": false
+    },
+    {
+     "w": "despertó",
+     "ini": 17.215,
+     "fin": 17.655,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 17.655,
+     "fin": 17.775,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 17.775,
+     "fin": 17.915,
+     "kw": false
+    },
+    {
+     "w": "cinco",
+     "ini": 17.915,
+     "fin": 18.215,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 18.215,
+     "fin": 18.355,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 18.355,
+     "fin": 18.455,
+     "kw": false
+    },
+    {
+     "w": "mañana.",
+     "ini": 18.455,
+     "fin": 18.735,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día siete. Me despertó a las cinco de la mañana…",
+   "oido": "Día siete. Me despertó a las cinco de la mañana."
+  },
+  {
+   "plano": "abuela_locutora",
+   "p": "d7",
+   "dia": 7,
+   "emo": "burla",
+   "ini": 19.076,
+   "fin": 21.437,
+   "palabras": [
+    {
+     "w": "Para",
+     "ini": 19.076,
+     "fin": 19.216,
+     "kw": false
+    },
+    {
+     "w": "decirme",
+     "ini": 19.216,
+     "fin": 19.656,
+     "kw": false
+    },
+    {
+     "w": "buenos",
+     "ini": 19.656,
+     "fin": 19.896,
+     "kw": false
+    },
+    {
+     "w": "días",
+     "ini": 19.896,
+     "fin": 20.216,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 20.216,
+     "fin": 20.496,
+     "kw": false
+    },
+    {
+     "w": "voz",
+     "ini": 20.496,
+     "fin": 20.696,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 20.696,
+     "fin": 20.796,
+     "kw": false
+    },
+    {
+     "w": "locutora.",
+     "ini": 20.796,
+     "fin": 21.296,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "para decirme buenos días con voz de locutora.",
+   "oido": "Para decirme buenos días con voz de locutora."
+  },
+  {
+   "plano": "sofa",
+   "p": "d12",
+   "dia": 12,
+   "emo": "susp",
+   "ini": 21.587,
+   "fin": 24.021,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 21.587,
+     "fin": 21.847,
+     "kw": false
+    },
+    {
+     "w": "doce.",
+     "ini": 21.847,
+     "fin": 22.127,
+     "kw": true
+    },
+    {
+     "w": "Descubrió",
+     "ini": 22.607,
+     "fin": 23.027,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 23.027,
+     "fin": 23.147,
+     "kw": false
+    },
+    {
+     "w": "grupo",
+     "ini": 23.147,
+     "fin": 23.367,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 23.367,
+     "fin": 23.487,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 23.487,
+     "fin": 23.567,
+     "kw": false
+    },
+    {
+     "w": "familia.",
+     "ini": 23.567,
+     "fin": 23.867,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día doce. Descubrió el grupo de la familia.",
+   "oido": "Día doce. Descubrió el grupo de la familia."
+  },
+  {
+   "plano": "cel_grupo",
+   "p": "d12",
+   "dia": 12,
+   "emo": "tension",
+   "ini": 24.171,
+   "fin": 27.506,
+   "palabras": [
+    {
+     "w": "Cuarenta",
+     "ini": 24.171,
+     "fin": 24.671,
+     "kw": true
+    },
+    {
+     "w": "audios.",
+     "ini": 24.671,
+     "fin": 24.971,
+     "kw": true
+    },
+    {
+     "w": "Cuarenta.",
+     "ini": 25.131,
+     "fin": 25.691,
+     "kw": true
+    },
+    {
+     "w": "Uno",
+     "ini": 26.011,
+     "fin": 26.311,
+     "kw": true
+    },
+    {
+     "w": "era",
+     "ini": 26.311,
+     "fin": 26.491,
+     "kw": false
+    },
+    {
+     "w": "solo",
+     "ini": 26.491,
+     "fin": 26.731,
+     "kw": false
+    },
+    {
+     "w": "ella",
+     "ini": 26.731,
+     "fin": 26.931,
+     "kw": false
+    },
+    {
+     "w": "respirando.",
+     "ini": 26.931,
+     "fin": 27.391,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Cuarenta audios. Cuarenta. Uno era solo ella respirando.",
+   "oido": "Cuarenta audios. Cuarenta. Uno era solo ella respirando."
+  },
+  {
+   "plano": "abuela_graba",
+   "p": "d12",
+   "dia": 12,
+   "emo": "burla",
+   "ini": 27.656,
+   "fin": 31.377,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 27.656,
+     "fin": 27.856,
+     "kw": false
+    },
+    {
+     "w": "tío",
+     "ini": 27.856,
+     "fin": 28.036,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 28.036,
+     "fin": 28.216,
+     "kw": false
+    },
+    {
+     "w": "salió",
+     "ini": 28.216,
+     "fin": 28.456,
+     "kw": false
+    },
+    {
+     "w": "del",
+     "ini": 28.456,
+     "fin": 28.596,
+     "kw": false
+    },
+    {
+     "w": "grupo.",
+     "ini": 28.596,
+     "fin": 28.876,
+     "kw": true
+    },
+    {
+     "w": "Ella",
+     "ini": 29.116,
+     "fin": 29.456,
+     "kw": false
+    },
+    {
+     "w": "lo",
+     "ini": 29.456,
+     "fin": 29.616,
+     "kw": false
+    },
+    {
+     "w": "volvió",
+     "ini": 29.616,
+     "fin": 29.896,
+     "kw": true
+    },
+    {
+     "w": "a",
+     "ini": 29.896,
+     "fin": 29.936,
+     "kw": false
+    },
+    {
+     "w": "meter…",
+     "ini": 29.936,
+     "fin": 30.396,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 30.396,
+     "fin": 30.676,
+     "kw": false
+    },
+    {
+     "w": "otro",
+     "ini": 30.676,
+     "fin": 30.896,
+     "kw": false
+    },
+    {
+     "w": "audio.",
+     "ini": 30.896,
+     "fin": 31.156,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Mi tío se salió del grupo. Ella lo volvió a meter… con otro audio.",
+   "oido": "Mi tío se salió del grupo. Ella lo volvió a meter… con otro audio."
+  },
+  {
+   "plano": "mesa",
+   "p": "d20",
+   "dia": 20,
+   "emo": "narr",
+   "ini": 31.527,
+   "fin": 34.914,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 31.527,
+     "fin": 31.867,
+     "kw": false
+    },
+    {
+     "w": "veinte.",
+     "ini": 31.867,
+     "fin": 32.267,
+     "kw": true
+    },
+    {
+     "w": "Le",
+     "ini": 32.567,
+     "fin": 33.107,
+     "kw": false
+    },
+    {
+     "w": "enseñé",
+     "ini": 33.107,
+     "fin": 33.487,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 33.487,
+     "fin": 33.567,
+     "kw": false
+    },
+    {
+     "w": "escribir",
+     "ini": 33.567,
+     "fin": 33.927,
+     "kw": false
+    },
+    {
+     "w": "para",
+     "ini": 33.927,
+     "fin": 34.127,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 34.127,
+     "fin": 34.247,
+     "kw": false
+    },
+    {
+     "w": "descansara.",
+     "ini": 34.247,
+     "fin": 34.787,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día veinte. Le enseñé a escribir para que descansara.",
+   "oido": "Día veinte. Le enseñé a escribir para que descansara."
+  },
+  {
+   "plano": "cel_chiquitas",
+   "p": "d20",
+   "dia": 20,
+   "emo": "burla",
+   "ini": 35.064,
+   "fin": 39.518,
+   "palabras": [
+    {
+     "w": "Me",
+     "ini": 35.064,
+     "fin": 35.224,
+     "kw": false
+    },
+    {
+     "w": "contestó",
+     "ini": 35.224,
+     "fin": 35.744,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 35.744,
+     "fin": 35.904,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 35.904,
+     "fin": 36.044,
+     "kw": false
+    },
+    {
+     "w": "audio,",
+     "ini": 36.044,
+     "fin": 36.324,
+     "kw": false
+    },
+    {
+     "w": "mijo,",
+     "ini": 36.864,
+     "fin": 37.344,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 37.644,
+     "fin": 37.924,
+     "kw": false
+    },
+    {
+     "w": "letras",
+     "ini": 37.924,
+     "fin": 38.264,
+     "kw": false
+    },
+    {
+     "w": "son",
+     "ini": 38.264,
+     "fin": 38.524,
+     "kw": false
+    },
+    {
+     "w": "muy",
+     "ini": 38.524,
+     "fin": 38.804,
+     "kw": false
+    },
+    {
+     "w": "chiquitas.",
+     "ini": 38.804,
+     "fin": 39.244,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Me contestó con un audio: mijo, las letras son muy chiquitas.",
+   "oido": "Me contestó con un audio, mijo, las letras son muy chiquitas."
+  },
+  {
+   "plano": "cel_vacio",
+   "p": "d30",
+   "dia": 30,
+   "emo": "emo",
+   "ini": 39.668,
+   "fin": 43.941,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 39.668,
+     "fin": 39.908,
+     "kw": false
+    },
+    {
+     "w": "treinta.",
+     "ini": 39.908,
+     "fin": 40.288,
+     "kw": true
+    },
+    {
+     "w": "Mi",
+     "ini": 40.588,
+     "fin": 40.908,
+     "kw": false
+    },
+    {
+     "w": "celular,",
+     "ini": 40.908,
+     "fin": 41.308,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 41.668,
+     "fin": 41.748,
+     "kw": false
+    },
+    {
+     "w": "silencio.",
+     "ini": 41.748,
+     "fin": 42.308,
+     "kw": true
+    },
+    {
+     "w": "Ni",
+     "ini": 42.448,
+     "fin": 42.768,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 42.768,
+     "fin": 42.908,
+     "kw": false
+    },
+    {
+     "w": "audio",
+     "ini": 42.908,
+     "fin": 43.128,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 43.128,
+     "fin": 43.308,
+     "kw": false
+    },
+    {
+     "w": "todo",
+     "ini": 43.308,
+     "fin": 43.488,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 43.488,
+     "fin": 43.648,
+     "kw": false
+    },
+    {
+     "w": "día.",
+     "ini": 43.648,
+     "fin": 43.768,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Día treinta. Mi celular, en silencio. Ni un audio en todo el día.",
+   "oido": "Día treinta. Mi celular, en silencio. Ni un audio en todo el día."
+  },
+  {
+   "plano": "calle",
+   "p": "d30",
+   "dia": 30,
+   "emo": "susp",
+   "ini": 44.091,
+   "fin": 46.134,
+   "palabras": [
+    {
+     "w": "Me",
+     "ini": 44.091,
+     "fin": 44.231,
+     "kw": false
+    },
+    {
+     "w": "preocupé",
+     "ini": 44.231,
+     "fin": 44.671,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 44.671,
+     "fin": 45.011,
+     "kw": false
+    },
+    {
+     "w": "fui",
+     "ini": 45.011,
+     "fin": 45.191,
+     "kw": false
+    },
+    {
+     "w": "corriendo",
+     "ini": 45.191,
+     "fin": 45.591,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 45.591,
+     "fin": 45.671,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 45.671,
+     "fin": 45.771,
+     "kw": false
+    },
+    {
+     "w": "casa.",
+     "ini": 45.771,
+     "fin": 45.991,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Me preocupé y fui corriendo a su casa…",
+   "oido": "Me preocupé y fui corriendo a su casa."
+  },
+  {
+   "plano": "clase",
+   "p": "giro",
+   "dia": 30,
+   "emo": "burla",
+   "ini": 46.284,
+   "fin": 50.18,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 46.284,
+     "fin": 46.404,
+     "kw": false
+    },
+    {
+     "w": "estaba",
+     "ini": 46.404,
+     "fin": 46.684,
+     "kw": false
+    },
+    {
+     "w": "dando",
+     "ini": 46.684,
+     "fin": 46.924,
+     "kw": false
+    },
+    {
+     "w": "clases.",
+     "ini": 46.924,
+     "fin": 47.404,
+     "kw": true
+    },
+    {
+     "w": "A",
+     "ini": 47.584,
+     "fin": 47.704,
+     "kw": false
+    },
+    {
+     "w": "todas",
+     "ini": 47.704,
+     "fin": 47.924,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 47.924,
+     "fin": 48.164,
+     "kw": false
+    },
+    {
+     "w": "señoras",
+     "ini": 48.164,
+     "fin": 48.544,
+     "kw": false
+    },
+    {
+     "w": "del",
+     "ini": 48.544,
+     "fin": 48.664,
+     "kw": false
+    },
+    {
+     "w": "barrio.",
+     "ini": 48.664,
+     "fin": 49.064,
+     "kw": false
+    },
+    {
+     "w": "De",
+     "ini": 49.224,
+     "fin": 49.504,
+     "kw": false
+    },
+    {
+     "w": "audios.",
+     "ini": 49.504,
+     "fin": 50.044,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "y estaba dando clases. A todas las señoras del barrio. De audios.",
+   "oido": "Y estaba dando clases. A todas las señoras del barrio. De audios."
+  },
+  {
+   "plano": "mateo_cierre",
+   "p": "cta",
+   "dia": 30,
+   "emo": "narr",
+   "ini": 50.33,
+   "fin": 53.903,
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 50.33,
+     "fin": 50.95,
+     "kw": false
+    },
+    {
+     "w": "al",
+     "ini": 50.95,
+     "fin": 51.07,
+     "kw": false
+    },
+    {
+     "w": "grupo",
+     "ini": 51.07,
+     "fin": 51.27,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 51.27,
+     "fin": 51.41,
+     "kw": false
+    },
+    {
+     "w": "tu",
+     "ini": 51.41,
+     "fin": 51.51,
+     "kw": false
+    },
+    {
+     "w": "familia,",
+     "ini": 51.51,
+     "fin": 51.87,
+     "kw": true
+    },
+    {
+     "w": "a",
+     "ini": 52.15,
+     "fin": 52.47,
+     "kw": false
+    },
+    {
+     "w": "ver",
+     "ini": 52.47,
+     "fin": 52.65,
+     "kw": false
+    },
+    {
+     "w": "quién",
+     "ini": 52.65,
+     "fin": 52.87,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 52.87,
+     "fin": 53.07,
+     "kw": false
+    },
+    {
+     "w": "siente",
+     "ini": 53.07,
+     "fin": 53.35,
+     "kw": false
+    },
+    {
+     "w": "aludido.",
+     "ini": 53.35,
+     "fin": 53.77,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Mándaselo al grupo de tu familia, a ver quién se siente aludido.",
+   "oido": "Mándaselo al grupo de tu familia, a ver quién se siente aludido."
+  }
+ ]
+}

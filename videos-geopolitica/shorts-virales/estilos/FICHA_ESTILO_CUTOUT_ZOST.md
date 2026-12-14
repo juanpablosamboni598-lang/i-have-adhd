@@ -89,9 +89,12 @@ Fuentes de esta ficha (14 dic 2026):
 - Pendiente: confirmar tiempos exactos con Gemini a 5 fps.
 
 ## 10. Cómo producirlo (obligatorio desde el próximo video)
-1. Las ilustraciones (personajes por partes y fondos) se generan con un modelo de imagen usando la portada y los fotogramas de la referencia como guía de estilo. Nada de formas planas de código.
+1. **Decisión del dueño, 14 dic 2026: sin IA de imágenes.**
+   - Las ilustraciones se dibujan a mano en SVG, copiando todo lo de esta ficha: degradado de piel, contorno, festón, cuerpo huevo, fondos con contorno, desenfoque, viñeta, grano, bloom y gradación morada.
+   - Motor de referencia: `remotion/src/zostA03.jsx`.
+   - Nada de formas planas sin degradado ni sombra.
 2. Se anima por capas: cabeza, ojos, boca, brazos, cuerpo y fondo con desenfoque, en Remotion.
-3. Antes de generar, decirle al dueño el costo.
+3. Si algún día se usa un modelo de imagen, antes decirle al dueño el costo.
 4. Hacer 3 fotogramas de prueba y compararlos lado a lado con la referencia. Si el estilo no es prácticamente igual, se corrige antes de seguir.
 5. Al terminar, comparar fotogramas en los mismos segundos (`comparar.py`) y entregar solo si el estilo es igual.
 
