@@ -6,7 +6,7 @@ from qwen_tts import Qwen3TTSModel
 F = sys.argv[1]; G = json.load(open(os.path.join(F, 'guion.json')))
 VD = os.environ.get('VOZDIR', '/home/user/voz'); R = json.load(open(os.path.join(VD, 'refs.json')))
 C = os.path.join(F, 'voz', 'cand'); os.makedirs(C, exist_ok=True)
-torch.set_num_threads(4)
+torch.set_num_threads(int(os.environ.get('HILOS', '4')))
 m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map='cpu', dtype=torch.float32, attn_implementation='eager')
 def recorta(a, sr, thr=0.012):
     idx = np.where(np.abs(a) > thr)[0]
