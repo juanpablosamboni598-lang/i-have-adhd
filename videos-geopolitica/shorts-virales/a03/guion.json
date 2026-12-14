@@ -1,0 +1,140 @@
+{
+ "titulo": "Día 1 de mi abuela descubriendo los audios",
+ "referencia": "Zost 'Día N' (ceuHCv9OVQs, 879 mil vistas). Fórmula copiada: gancho 'Día uno de…' en el primer segundo, días que avanzan con calendario, cada día un chiste que escala, giro final y llamada a compartir. Estilo copiado al 100 % según estilos/FICHA_ESTILO_CUTOUT_ZOST.md. Guion y personajes propios (Mateo y su abuela Rosa).",
+ "kw": [
+  "uno",
+  "siete",
+  "grabando",
+  "tres",
+  "soltarlos",
+  "novela",
+  "siete",
+  "cinco",
+  "doce",
+  "familia",
+  "cuarenta",
+  "respirando",
+  "volvió",
+  "veinte",
+  "chiquitas",
+  "treinta",
+  "silencio",
+  "clases",
+  "audios",
+  "grupo"
+ ],
+ "lineas": [
+  {
+   "p": "gancho",
+   "plano": "mateo_cel",
+   "dia": 1,
+   "t": "Día uno de mi abuela descubriendo los audios de WhatsApp.",
+   "emo": "burla"
+  },
+  {
+   "p": "d1",
+   "plano": "cel_audio7",
+   "dia": 1,
+   "t": "Me mandó uno de siete minutos.",
+   "emo": "narr"
+  },
+  {
+   "p": "d1",
+   "plano": "mateo_oye",
+   "dia": 1,
+   "t": "Seis minutos y medio eran ella preguntando si ya estaba grabando.",
+   "emo": "burla"
+  },
+  {
+   "p": "d3",
+   "plano": "cocina",
+   "dia": 3,
+   "t": "Día tres. Ya sabe mandarlos, pero no sabe soltar el botón.",
+   "emo": "narr"
+  },
+  {
+   "p": "d3",
+   "plano": "mateo_oye",
+   "dia": 3,
+   "t": "Se oye la novela, la licuadora y a mi tía peleando.",
+   "emo": "burla"
+  },
+  {
+   "p": "d7",
+   "plano": "cama",
+   "dia": 7,
+   "t": "Día siete. Me despertó a las cinco de la mañana…",
+   "emo": "intriga"
+  },
+  {
+   "p": "d7",
+   "plano": "abuela_locutora",
+   "dia": 7,
+   "t": "para decirme buenos días con voz de locutora.",
+   "emo": "burla"
+  },
+  {
+   "p": "d12",
+   "plano": "sofa",
+   "dia": 12,
+   "t": "Día doce. Descubrió el grupo de la familia.",
+   "emo": "susp"
+  },
+  {
+   "p": "d12",
+   "plano": "cel_grupo",
+   "dia": 12,
+   "t": "Cuarenta audios. Cuarenta. Uno era solo ella respirando.",
+   "emo": "tension"
+  },
+  {
+   "p": "d12",
+   "plano": "abuela_graba",
+   "dia": 12,
+   "t": "Mi tío se salió del grupo. Ella lo volvió a meter… con otro audio.",
+   "emo": "burla"
+  },
+  {
+   "p": "d20",
+   "plano": "mesa",
+   "dia": 20,
+   "t": "Día veinte. Le enseñé a escribir para que descansara.",
+   "emo": "narr"
+  },
+  {
+   "p": "d20",
+   "plano": "cel_chiquitas",
+   "dia": 20,
+   "t": "Me contestó con un audio: mijo, las letras son muy chiquitas.",
+   "emo": "burla"
+  },
+  {
+   "p": "d30",
+   "plano": "cel_vacio",
+   "dia": 30,
+   "t": "Día treinta. Mi celular, en silencio. Ni un audio en todo el día.",
+   "emo": "emo"
+  },
+  {
+   "p": "d30",
+   "plano": "calle",
+   "dia": 30,
+   "t": "Me preocupé y fui corriendo a su casa…",
+   "emo": "susp"
+  },
+  {
+   "p": "giro",
+   "plano": "clase",
+   "dia": 30,
+   "t": "y estaba dando clases. A todas las señoras del barrio. De audios.",
+   "emo": "burla"
+  },
+  {
+   "p": "cta",
+   "plano": "mateo_cierre",
+   "dia": 30,
+   "t": "Mándaselo al grupo de tu familia, a ver quién se siente aludido.",
+   "emo": "narr"
+  }
+ ]
+}

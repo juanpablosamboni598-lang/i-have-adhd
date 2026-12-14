@@ -7,8 +7,7 @@ Prohibido copiar su marca de agua (@Zost_AI), sus personajes, su historia o subi
 Fuentes de esta ficha (14 dic 2026):
 - La portada pública (1080x1920) y los 3 fotogramas automáticos públicos de YouTube (480x360, ~25/50/75 %), vistos a mano.
 - El análisis de Gemini del video (13 dic).
-- Pendiente: los fotogramas cada 0,2 s en las transiciones. Las reglas del proyecto prohíben descargar videos de YouTube, y Gemini daba 503 al pedir el análisis a 5 fps.
-  Se completa con `vk gemini --fps 5 <url>` cuando Gemini responda, o con una copia del video que el dueño suba.
+- El análisis a 5 fps (cada 0,2 s) de Gemini, 14 dic 2026: ver la sección 12.
 
 ## 1. Personajes
 - **Proporción:**
@@ -107,3 +106,57 @@ Fuentes de esta ficha (14 dic 2026):
 8. Subtítulos blancos con la palabra clave amarilla al 74 % del alto, 1–3 palabras.
 9. Calendario "DÍA N" arriba a la derecha, inclinado y con rebote.
 10. Un corte cada ~3 s, con zoom punch o whip pan, y SFX de caricatura bajitos.
+
+## 12. Análisis a 5 fps (Gemini 3.5 Flash, 14 dic 2026)
+**Cortes y transiciones (16 planos en 55 s):**
+
+| Tiempo | Transición | Dura | De → a | Cámara |
+| --- | --- | --- | --- | --- |
+| 1,8 | zoom punch | 0,2 | plano medio → pantalla del móvil | zoom in lineal |
+| 2,4 | corte seco | 0 | móvil → plano medio (sofá, DÍA 1) | quieta |
+| 3,4 | zoom a pantalla | 0,2 | plano medio → móvil | ease in-out |
+| 6,4 | corte seco | 0 | móvil → personaje | quieta |
+| 7,8 | zoom a pantalla | 0,2 | personaje → móvil (DÍA 2) | ease in-out |
+| 10,8 | corte seco | 0 | móvil → cocina con otro personaje | paneo corto ease-out |
+| 13,0 | corte seco | 0 | cocina → sofá (DÍA 3) | quieta |
+| 14,8 | zoom punch | 0,2 | personaje → móvil | lineal |
+| 18,0 | fundido rápido | 0,3 | móvil → plano general absurdo (escalada) | zoom out lento |
+| 24,6 | desplazamiento | 0,3 | general → gráfico | paneo a la derecha |
+| 30,6 | fundido a negro | 0,3 | gráfico → detalle (póster) | quieta |
+| 34,6 | corte seco | 0 | póster → sofá (DÍA 12) | quieta |
+| 39,0 | tilt arriba | 0,4 | personaje → general (estatua) | ease-out |
+| 43,0 | fundido rápido | 0,2 | placa → medidor | quieta |
+| 50,0 | corte seco | 0 | medidor → personaje final (llamada a seguir) | quieta |
+
+**Fórmula:**
+- Cada día sigue el mismo patrón: plano medio del personaje con el móvil, zoom de 0,2 s a la pantalla del chat, reacción.
+- La escalada pasa a planos generales absurdos y largos (4–7 s).
+- Planos de 0,6–3 s al principio y de 4–7 s en la escalada.
+
+**Animación:**
+- Cutout a 12–15 fps aparentes, con brazos y cabeza girando sobre pivotes fijos.
+- Lip-sync de 2–3 bocas (cerrada, abierta, óvalo) y un parpadeo de 2 cuadros cada 3–4 s.
+- Poses: sorpresa, confusión (cejas inclinadas), enojo (cejas en V) y solemne (ojos cerrados).
+
+**Subtítulos:**
+- 1–3 palabras, con un pop rápido que escala un poco al aparecer y contorno negro con sombra.
+- La palabra en amarillo es la del énfasis de la voz: el número del día, el dato o la palabra del remate.
+
+**Stickers:**
+- El calendario entra con un pop elástico al empezar cada día.
+- Las insignias rojas sobre las burbujas rebotan.
+- Los titulares bajan deslizando desde arriba.
+- Al final, una tarjeta "Seguir" baja desde arriba con un cursor de mano que hace clic.
+
+**SFX:**
+- whoosh en cada zoom al móvil (medio);
+- pop o notificación en cada mensaje (es el más fuerte; en el nuestro, bajito igual);
+- campanita celestial en un gesto religioso;
+- ambiente de asamblea;
+- "ta-dum" de documental;
+- tick y aguja de medidor;
+- clic final.
+
+**Voz y música:**
+- Voz de 3,5–4 palabras por segundo, cómica y con intensidad que sube.
+- Música electrónica suave de pulso constante, muy baja.
