@@ -5,102 +5,133 @@
   {
    "p": "gancho",
    "plano": "farol",
-   "t": "Rompió el farol de la reina, y ella le ofreció la libertad… o la torre."
+   "t": "Rompió el farol de la reina, y ella le ofreció la libertad… o la torre.",
+   "emo": "susp",
+   "pausa": 0.3
   },
   {
    "p": "reglas",
    "plano": "reina",
-   "t": "La reina tenía un juego para condenados."
+   "t": "La reina tenía un juego para condenados.",
+   "emo": "intriga"
   },
   {
    "p": "reglas",
    "plano": "palancas",
-   "t": "Afuera de un cuarto cerrado, tres palancas."
+   "t": "Afuera de un cuarto cerrado, tres palancas.",
+   "emo": "narr"
   },
   {
    "p": "reglas",
    "plano": "lampara",
-   "t": "Solo una encendía la lámpara de adentro."
+   "t": "Solo una encendía la lámpara de adentro.",
+   "emo": "narr"
   },
   {
    "p": "reglas",
    "plano": "palancas2",
-   "t": "Podías moverlas cuanto quisieras."
+   "t": "Podías moverlas cuanto quisieras.",
+   "emo": "narr"
   },
   {
    "p": "reglas",
    "plano": "puerta",
-   "t": "Pero entrabas una sola vez. Y la puerta no dejaba pasar ni un rayo de luz."
+   "t": "Pero entrabas una sola vez. Y la puerta no dejaba pasar ni un rayo de luz.",
+   "emo": "susp",
+   "pausa": 0.25
   },
   {
    "p": "fallos",
    "plano": "preso1",
-   "t": "El primero bajó una palanca y entró corriendo. La lámpara, apagada."
+   "t": "El primero bajó una palanca y entró corriendo. La lámpara, apagada.",
+   "emo": "tension",
+   "tempo": 1.05
   },
   {
    "p": "fallos",
    "plano": "caida1",
-   "t": "Ese no volvió a ver el sol."
+   "t": "Ese no volvió a ver el sol.",
+   "emo": "susp",
+   "pausa": 0.45
   },
   {
    "p": "fallos",
    "plano": "preso2",
-   "t": "El segundo bajó dos, entró, y la vio encendida… pero, ¿cuál de las dos?"
+   "t": "El segundo bajó dos, entró, y la vio encendida… pero, ¿cuál de las dos?",
+   "emo": "intriga"
   },
   {
    "p": "fallos",
    "plano": "caida2",
-   "t": "Adivinó. Mal."
+   "t": "Adivinó. Mal.",
+   "emo": "tension",
+   "pausa": 0.5,
+   "tempo": 1.0
   },
   {
    "p": "giro",
    "plano": "heroe",
-   "t": "El tercero: el que rompió el farol."
+   "t": "El tercero: el que rompió el farol.",
+   "emo": "intriga"
   },
   {
    "p": "giro",
    "plano": "reina_rie",
-   "t": "La reina se rio: «Una sola entrada, rompefaroles. Nadie lo ha logrado»."
+   "t": "La reina se rio: «Una sola entrada, rompefaroles. Nadie lo ha logrado».",
+   "emo": "burla",
+   "pausa": 0.25
   },
   {
    "p": "giro",
    "plano": "palanca1",
-   "t": "Él bajó la primera palanca… y se sentó."
+   "t": "Él bajó la primera palanca… y se sentó.",
+   "emo": "susp"
   },
   {
    "p": "giro",
    "plano": "corte",
-   "t": "Pasaron diez minutos. La corte se burlaba."
+   "t": "Pasaron diez minutos. La corte se burlaba.",
+   "emo": "burla",
+   "pausa": 0.2
   },
   {
    "p": "giro",
    "plano": "cambio",
-   "t": "Entonces subió la primera, bajó la segunda y entró."
+   "t": "Entonces subió la primera, bajó la segunda y entró.",
+   "emo": "tension",
+   "tempo": 1.06
   },
   {
    "p": "giro",
    "plano": "toca",
-   "t": "La lámpara estaba apagada. La tocó… y estaba caliente."
+   "t": "La lámpara estaba apagada. La tocó… y estaba caliente.",
+   "emo": "susp",
+   "pausa": 0.4
   },
   {
    "p": "explica",
    "plano": "diag1",
-   "t": "¿Cómo lo supo? Si la lámpara está encendida, es la segunda."
+   "t": "¿Cómo lo supo? Si la lámpara está encendida, es la segunda.",
+   "emo": "pregunta"
   },
   {
    "p": "explica",
    "plano": "diag2",
-   "t": "Si está apagada pero caliente, es la primera: estuvo prendida diez minutos."
+   "t": "Si está apagada pero caliente, es la primera: estuvo prendida diez minutos.",
+   "emo": "narr"
   },
   {
    "p": "explica",
    "plano": "diag3",
-   "t": "Y si está fría, es la tercera."
+   "t": "Y si está fría, es la tercera.",
+   "emo": "narr",
+   "pausa": 0.35
   },
   {
    "p": "cierre",
    "plano": "final",
-   "t": "Salió libre, con la lámpara de la reina bajo el brazo. ¿Tú habrías salido?"
+   "t": "Salió libre, con la lámpara de la reina bajo el brazo. ¿Tú habrías salido?",
+   "emo": "pregunta"
   }
  ],
  "kw": [

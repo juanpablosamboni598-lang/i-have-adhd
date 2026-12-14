@@ -14,3 +14,15 @@ Búsqueda: yt-dlp en los resultados de YouTube con filtro "esta semana" (sin baj
 - `datos.py`: une voces (TEMPO=1.06), Whisper por palabra, escribe remotion/src/data<ID>.json.
 - `musica_fabula.py`: música propia.  `mezclar.py`: voz + música con ducking + SFX CC0 de sfx_lib (bajos).
 - Render: `npx remotion render src/acertijoA01.jsx A01 salida.mp4 --concurrency=1`.
+
+## v2 (estilo rechazado → rehecho)
+El dueño rechazó el estilo de a01 v1 ("parece PowerPoint"). Nuevo proceso:
+- Referencias: 13 Shorts virales de estilos distintos analizados con `vk gemini` (lista y notas fuera del repo). a01 copia el estilo
+  "stickmen de neón en cuarto oscuro + HUD + franja de peligro" de un Short de acertijos (711 k vistas, canal de 5,5 k); a02 irá en cutout 2D con fondos detallados.
+- Motor `remotion/src/neonA01.jsx` (60 fps): esqueleto articulado con poses fundidas por resorte y ciclo de paso/carrera ligado a la distancia,
+  cámara con resorte (latigazos con desenfoque de movimiento, cortes a negro, sacudidas), parallax de 3 capas, conos de luz con polvo,
+  esquirlas, calor, flashes, texto cinético por palabra y textos integrados (letreros de neón, globos, tableros). Fuentes Anton y Oswald (OFL) en `remotion/public/fonts`.
+- Voz expresiva: `voz2.py` genera 2 tomas por línea (xvec neutra + ICL con una muestra de la misma emoción), `elegir_voz.py` filtra con Whisper y elige con Gemini;
+  `datos.py` acepta `pausa` y `tempo` por línea y `FPS=60`.
+- Música propia `musica_synth.py` (synthwave de suspenso 132 BPM, como la referencia). SFX en capas `sfx_neon.py` con los mismos anclajes que el motor.
+- `mezclar.py`: normaliza la voz en un paso aparte (dentro del grafo, `loudnorm` cortaba los últimos segundos) y masteriza a −14 LUFS.
