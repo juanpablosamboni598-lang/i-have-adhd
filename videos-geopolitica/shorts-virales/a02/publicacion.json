@@ -1,7 +1,24 @@
 {
- "youtube": {"canal": "jxseng", "post_id_zernio": "6b202bd101c46f6a7392eee7", "publicado": "2026-12-14",
+ "youtube": {
+  "canal": "jxseng",
+  "post_id_zernio": "6b202bd101c46f6a7392eee7",
+  "publicado": "2026-12-14",
   "titulo": "Mi casa se fue volando porque no hice el nudo 🎈 #historia",
-  "tags": ["historias animadas", "cuento animado", "casas flotantes", "cuentos cortos", "animación", "fantasía", "shorts en español"], "contiene_ia": true},
- "facebook": {"pagina": "Quatoom", "estado": "pendiente: Buffer pide reconectar el conector",
-  "texto": "En mi ciudad las casas flotan… y una noche no amarré la mía 🎈\nSe fue volando con toda mi familia dentro. La seguí en bici hasta un pueblo entero de casas en el cielo.\n\n¿Tú habrías ido a buscarla? 👇\n\n#reels #historiasanimadas #cuento #animacion #fantasia"}
+  "tags": [
+   "historias animadas",
+   "cuento animado",
+   "casas flotantes",
+   "cuentos cortos",
+   "animación",
+   "fantasía",
+   "shorts en español"
+  ],
+  "contiene_ia": true
+ },
+ "facebook": {
+  "pagina": "Quatoom",
+  "estado": "publicado 2026-12-14 19:38 UTC vía Buffer",
+  "texto": "En mi ciudad las casas flotan… y una noche no amarré la mía 🎈\nSe fue volando con toda mi familia dentro. La seguí en bici hasta un pueblo entero de casas en el cielo.\n\n¿Tú habrías ido a buscarla? 👇\n\n#reels #historiasanimadas #cuento #animacion #fantasia",
+  "post_id_buffer": "6b2045bc85138083bfc71023"
+ }
 }
