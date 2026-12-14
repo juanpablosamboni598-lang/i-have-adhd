@@ -31,6 +31,17 @@ done
 # 4) Herramientas de video del sistema
 command -v ffmpeg >/dev/null 2>&1 || { apt-get update -qq && apt-get install -y -qq ffmpeg; }
 
+# 5) Remotion del canal (rama videos-geopolitica): npm install solo si cambió package.json o package-lock.json
+R=videos-geopolitica/remotion
+if [ -f "$R/package.json" ]; then
+  h="$R/node_modules/.session-start.sha256"
+  if ! sha256sum --check --status "$h" 2>/dev/null; then
+    rm -f "$h"
+    (cd "$R" && npm install --no-audit --no-fund --silent)
+    sha256sum "$R/package.json" "$R/package-lock.json" > "$h" 2>/dev/null || rm -f "$h"
+  fi
+fi
+
 if [ -n "${CLAUDE_ENV_FILE:-}" ]; then
   echo "export RTK_SUPPRESS_HOOK_WARNING=1 RTK_TELEMETRY_DISABLED=1" >> "$CLAUDE_ENV_FILE"
   echo "export PATH=\"$BIN:\$PATH\"" >> "$CLAUDE_ENV_FILE"
