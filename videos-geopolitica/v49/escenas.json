@@ -428,7 +428,7 @@
     "f": "Y se fue antes de que pudieras contestar. Tu corazón contestó por ti. Fuerte."
    },
    {
-    "v": "cuarto;nite;X=preocupado@0.5;pm;fx:espejo;et:X=LATIDOS 95#d",
+    "v": "cuarto;nite;X=preocupado@0.5;pm;th:hola Sofía… no;ui:INTENTO 40;et:X=LATIDOS 95#d",
     "f": "Esa noche no dormiste. Ensayaste la frase cuarenta veces frente al espejo. Las cuarenta te salieron peor."
    }
   ],
