@@ -82,6 +82,15 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
 - Ganchos honestos, nunca inventar datos. Lo incierto se marca como "estimado".
 - Miniaturas: nada voyeurista ni sexualizado. El romance siempre con buen gusto.
 
+## Shorts virales: copiar el estilo de la referencia al 100 % (pedido del dueño, 14 dic 2026)
+- Desde el próximo Short, el estilo de animación debe ser idéntico al de su referencia: personajes (proporciones, contorno, ojos, boca, pelo, ropa, sombras), encuadre, fondos (detalle, luz, color, desenfoque, viñeta), movimientos, cámara, transiciones, subtítulos, stickers, ritmo, voz y SFX. Solo cambian la historia, el guion y los personajes, que son propios pero dibujados en ese estilo.
+- Ficha de estilo: `shorts-virales/estilos/FICHA_ESTILO_CUTOUT_ZOST.md` (una ficha por referencia en esa carpeta).
+- Proceso:
+  1. Sacar fotogramas de la referencia (cada 0,2 s en las transiciones) y escribir la ficha.
+  2. Generar las ilustraciones con un modelo de imagen usando la referencia como guía de estilo (no formas planas de código) y animarlas por capas, diciendo antes el costo.
+  3. Hacer 3 fotogramas de prueba y compararlos lado a lado con la referencia, corrigiendo hasta que sean prácticamente iguales.
+  4. Al final, comparar en los mismos segundos y entregar solo si el estilo es igual.
+
 ## Seguridad y repo
 - Nunca pedir ni guardar claves en el chat. Las credenciales van por el formulario seguro.
 - No compartir datos personales del dueño.

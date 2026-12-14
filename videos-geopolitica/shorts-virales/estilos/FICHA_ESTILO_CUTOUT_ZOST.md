@@ -1,0 +1,109 @@
+# Ficha de estilo: caricatura "cutout" (referencia ceuHCv9OVQs, Zost, 879 k vistas, 55 s)
+
+Objetivo: que un fotograma nuestro, puesto al lado de uno de la referencia en el mismo segundo, no se distinga en estilo.
+Solo cambian la historia, el guion y los personajes (propios, dibujados exactamente así).
+Prohibido copiar su marca de agua (@Zost_AI), sus personajes, su historia o subir sus fotogramas al repo.
+
+Fuentes de esta ficha (14 dic 2026):
+- La portada pública (1080x1920) y los 3 fotogramas automáticos públicos de YouTube (480x360, ~25/50/75 %), vistos a mano.
+- El análisis de Gemini del video (13 dic).
+- Pendiente: los fotogramas cada 0,2 s en las transiciones. Las reglas del proyecto prohíben descargar videos de YouTube, y Gemini daba 503 al pedir el análisis a 5 fps.
+  Se completa con `vk gemini --fps 5 <url>` cuando Gemini responda, o con una copia del video que el dueño suba.
+
+## 1. Personajes
+- **Proporción:**
+  - la cabeza es un círculo enorme: en primer plano ocupa el 60–70 % del ancho del cuadro;
+  - el cuerpo es una "judía" o cápsula alta, del 55 % del ancho de la cabeza;
+  - cabeza : cuerpo (sin piernas) ≈ 1 : 1,1;
+  - las piernas son dos palos finos (≈ 3 % del ancho del cuadro), sin rodillas visibles;
+  - los brazos son tubos finos con la mano como bolita oscura.
+- **Contorno:** grueso y uniforme, ≈ 10–12 px a 1080 de ancho, color ciruela casi negro `#1B1020` (no negro puro). Las esquinas son redondeadas y no hay líneas internas finas.
+- **Piel:** lila muy pálido `#D9D7EF`, con degradado suave tipo aerógrafo: más claro arriba a la izquierda y sombra azul lavanda `#A9A6D6` abajo a la derecha. No es color plano.
+- **Ojos:**
+  - dos óvalos verticales negros, sólidos, sin brillo; cada uno mide ≈ 7 % del ancho del cuadro de ancho y 12 % de alto;
+  - separados entre sí por ≈ 1 ancho de ojo y algo debajo del centro de la cabeza;
+  - expresiones: se cierran como arcos (risa), cerrados con dientes (mueca) y con gafas redondas finas.
+- **Boca:**
+  - pequeña, ovalada, rojo vino `#5A0A14` con contorno;
+  - variantes: "o" de sorpresa, línea, sonrisa de arco y mueca con dientes blancos rectangulares.
+- **Sin** nariz ni orejas; las cejas solo aparecen en expresiones fuertes.
+- **Pelo:**
+  - bloque sólido marrón `#5A3420` que cubre el 35–45 % superior de la cabeza;
+  - borde inferior ondulado en festón (3–5 ondas); el moño va como círculo encima.
+- **Ropa:** colores saturados (rojo `#D9362B`, morado `#6A3C8F`, verde, marrón cuero), con un logo grande en el pecho. Cinturón o pantalón como banda azul marino `#2C3266` al final de la cápsula.
+- **Sombreado de ropa:**
+  - degradado suave oscureciendo los bordes de la cápsula (efecto volumen);
+  - sombra proyectada blanda del brazo sobre el pecho.
+
+## 2. Encuadre
+- La mayoría son planos medios o primeros planos: la parte alta de la cabeza al 17–20 % del alto y la cabeza ocupando hasta el 50 % del alto.
+- El cuerpo baja hasta el borde inferior, sin piernas completas.
+- Los planos generales son raros (estatua, calle) y aun así el personaje ocupa ≥ 35 % del alto.
+- Cámara a la altura de los ojos, personaje centrado o ligeramente desplazado.
+
+## 3. Fondos
+- **Ilustración:** vectorial detallada, con el mismo contorno grueso que los personajes (≈ 6–8 px) y objetos reconocibles (ventanal con ciudad nocturna, sofá, cocina con azulejos, nevera, calle con balcones).
+- **Luz:** cálida y direccional, con degradados suaves, brillo de ventanas y luz de atardecer naranja `#F0A040` o noche morada `#3B2A6E`.
+- **Paleta:** saturada y cálida; los rojos y naranjas dominan los interiores.
+- **Profundidad:**
+  - desenfoque de profundidad: los elementos de primer plano a los lados se desenfocan fuerte;
+  - el fondo va nítido o con un leve desenfoque detrás del personaje.
+- **Viñeta oscura** suave en bordes (≈ 35–45 %), **grano** leve uniforme y un ligero brillo o bloom en luces.
+
+## 4. Movimiento de personajes
+- Rig de marioneta 2D: giro sutil de cabeza, brazos, boca (2–3 formas de lip-sync), parpadeo y cejas.
+- Animación a ~12–24 fps aparentes, con poses clave exageradas en los chistes. El cuerpo respira poco y casi no camina.
+
+## 5. Cámara y transiciones (con tiempos del análisis de Gemini)
+- **00:00–00:01:** zoom rápido de entrada.
+- **00:02:** zoom punch o corte.
+- **00:06–00:07:** sacudida ligera de asombro.
+- **00:10:** whip pan.
+- **00:13 y 00:18–00:22:** corte, y luego paneo rápido con zoom punch.
+- **00:30:** fundido corto.
+- **00:40–00:42:** tilt hacia arriba lento.
+- **Entre transiciones:** deriva lenta (push in) dentro de cada plano.
+- Líneas de velocidad en cortes de énfasis.
+
+## 6. Subtítulos
+- **Letra:** Montserrat Black/ExtraBold redondeada, ≈ 90–100 px de alto de mayúscula a 1080 de ancho.
+- **Color:** blanco `#FFFFFF`; la palabra clave va en amarillo `#F6C531`.
+- **Contorno:** negro ≈ 6 px, más sombra suave.
+- **Bloques:** 1–3 palabras por bloque y 1–2 líneas, centrado en x; el centro del bloque queda al 73–75 % del alto (≈ y 1420), encima del cuerpo del personaje.
+- **Entrada:** pop elástico por palabra.
+
+## 7. Sticker de calendario "DÍA N"
+- **Forma:** rectángulo redondeado crema `#FBF3E6` con cabecera roja anaranjada `#E5533D`, dos anillas blancas arriba y contorno oscuro.
+- **Texto:** "DÍA 12" en `#2A1E2E` Montserrat Black.
+- **Tamaño:** ≈ 330x210 px en primer plano.
+- **Posición:** arriba a la derecha (x ≈ 620–950, y ≈ 250–460), pegado a la cabeza del personaje, inclinado +4°, con sombra.
+- **Animación:** rebota (bounce) al cambiar de día y en los planos generales se reduce.
+
+## 8. Ritmo
+- 55 s con ~16 planos (≈ 2,5–3,5 s por plano).
+- Micro-sketch: gancho de pregunta, días que avanzan y un remate con llamada a compartir.
+
+## 9. Voz, música y SFX
+- **Voz:** narrador joven masculino en español, cercano y con humor, ritmo rápido (≈ 170–190 palabras por minuto), con emoción en cada línea.
+- **Música:** base ligera de fondo, baja.
+- **SFX:** caricaturescos (pop, whoosh, boing, golpe) en cada transición o gesto, siempre bajitos.
+- Pendiente: confirmar tiempos exactos con Gemini a 5 fps.
+
+## 10. Cómo producirlo (obligatorio desde el próximo video)
+1. Las ilustraciones (personajes por partes y fondos) se generan con un modelo de imagen usando la portada y los fotogramas de la referencia como guía de estilo. Nada de formas planas de código.
+2. Se anima por capas: cabeza, ojos, boca, brazos, cuerpo y fondo con desenfoque, en Remotion.
+3. Antes de generar, decirle al dueño el costo.
+4. Hacer 3 fotogramas de prueba y compararlos lado a lado con la referencia. Si el estilo no es prácticamente igual, se corrige antes de seguir.
+5. Al terminar, comparar fotogramas en los mismos segundos (`comparar.py`) y entregar solo si el estilo es igual.
+
+## 11. Reglas imprescindibles para que no se note la diferencia
+1. La cabeza enorme pálida lila con degradado y contorno ciruela de 10–12 px.
+2. Los ojos son óvalos negros verticales sin brillo y no hay nariz.
+3. El pelo es un bloque con borde en festón.
+4. El cuerpo es una cápsula con un logo grande y las piernas son palos.
+5. Encuadre de primer plano: la cabeza llena el cuadro.
+6. Fondos detallados con contorno, luz cálida y desenfoque de primer plano a los lados.
+7. Viñeta, grano y bloom.
+8. Subtítulos blancos con la palabra clave amarilla al 74 % del alto, 1–3 palabras.
+9. Calendario "DÍA N" arriba a la derecha, inclinado y con rebote.
+10. Un corte cada ~3 s, con zoom punch o whip pan, y SFX de caricatura bajitos.
