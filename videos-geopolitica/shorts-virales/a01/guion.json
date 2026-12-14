@@ -1,0 +1,127 @@
+{
+ "titulo": "Rompió el farol de la reina y salvó su vida con 10 minutos",
+ "referencia": "Rayo Clips, 'El ladrón de pan que venció el juego mortal del rey' (YouTube Short, 369 mil vistas con 1.000 suscriptores, dic 2026). Se copia la fórmula: gancho-dilema 3,5 s, reglas 16 s, dos fallan 13,5 s, el protagonista gana 20 s, explicación 11 s, cierre 4,5 s. Guion propio (acertijo de los tres interruptores).",
+ "lineas": [
+  {
+   "p": "gancho",
+   "plano": "farol",
+   "t": "Rompió el farol de la reina, y ella le ofreció la libertad… o la torre."
+  },
+  {
+   "p": "reglas",
+   "plano": "reina",
+   "t": "La reina tenía un juego para condenados."
+  },
+  {
+   "p": "reglas",
+   "plano": "palancas",
+   "t": "Afuera de un cuarto cerrado, tres palancas."
+  },
+  {
+   "p": "reglas",
+   "plano": "lampara",
+   "t": "Solo una encendía la lámpara de adentro."
+  },
+  {
+   "p": "reglas",
+   "plano": "palancas2",
+   "t": "Podías moverlas cuanto quisieras."
+  },
+  {
+   "p": "reglas",
+   "plano": "puerta",
+   "t": "Pero entrabas una sola vez. Y la puerta no dejaba pasar ni un rayo de luz."
+  },
+  {
+   "p": "fallos",
+   "plano": "preso1",
+   "t": "El primero bajó una palanca y entró corriendo. La lámpara, apagada."
+  },
+  {
+   "p": "fallos",
+   "plano": "caida1",
+   "t": "Ese no volvió a ver el sol."
+  },
+  {
+   "p": "fallos",
+   "plano": "preso2",
+   "t": "El segundo bajó dos, entró, y la vio encendida… pero, ¿cuál de las dos?"
+  },
+  {
+   "p": "fallos",
+   "plano": "caida2",
+   "t": "Adivinó. Mal."
+  },
+  {
+   "p": "giro",
+   "plano": "heroe",
+   "t": "El tercero: el que rompió el farol."
+  },
+  {
+   "p": "giro",
+   "plano": "reina_rie",
+   "t": "La reina se rio: «Una sola entrada, rompefaroles. Nadie lo ha logrado»."
+  },
+  {
+   "p": "giro",
+   "plano": "palanca1",
+   "t": "Él bajó la primera palanca… y se sentó."
+  },
+  {
+   "p": "giro",
+   "plano": "corte",
+   "t": "Pasaron diez minutos. La corte se burlaba."
+  },
+  {
+   "p": "giro",
+   "plano": "cambio",
+   "t": "Entonces subió la primera, bajó la segunda y entró."
+  },
+  {
+   "p": "giro",
+   "plano": "toca",
+   "t": "La lámpara estaba apagada. La tocó… y estaba caliente."
+  },
+  {
+   "p": "explica",
+   "plano": "diag1",
+   "t": "¿Cómo lo supo? Si la lámpara está encendida, es la segunda."
+  },
+  {
+   "p": "explica",
+   "plano": "diag2",
+   "t": "Si está apagada pero caliente, es la primera: estuvo prendida diez minutos."
+  },
+  {
+   "p": "explica",
+   "plano": "diag3",
+   "t": "Y si está fría, es la tercera."
+  },
+  {
+   "p": "cierre",
+   "plano": "final",
+   "t": "Salió libre, con la lámpara de la reina bajo el brazo. ¿Tú habrías salido?"
+  }
+ ],
+ "kw": [
+  "libertad",
+  "torre",
+  "tres",
+  "palancas",
+  "una",
+  "sola",
+  "vez",
+  "apagada",
+  "encendida",
+  "caliente",
+  "fría",
+  "diez",
+  "minutos",
+  "primera",
+  "segunda",
+  "tercera",
+  "mal",
+  "lámpara",
+  "salido"
+ ]
+}

@@ -1,0 +1,1362 @@
+{
+ "frames": 2062,
+ "dur": 68.723125,
+ "lineas": [
+  {
+   "plano": "farol",
+   "p": "gancho",
+   "ini": 0.25,
+   "fin": 4.636,
+   "palabras": [
+    {
+     "w": "Rompió",
+     "ini": 0.25,
+     "fin": 0.67,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 0.67,
+     "fin": 0.77,
+     "kw": false
+    },
+    {
+     "w": "farol",
+     "ini": 0.77,
+     "fin": 1.09,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 1.09,
+     "fin": 1.19,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 1.19,
+     "fin": 1.29,
+     "kw": false
+    },
+    {
+     "w": "reina,",
+     "ini": 1.29,
+     "fin": 1.63,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 1.81,
+     "fin": 2.07,
+     "kw": false
+    },
+    {
+     "w": "ella",
+     "ini": 2.07,
+     "fin": 2.23,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 2.23,
+     "fin": 2.37,
+     "kw": false
+    },
+    {
+     "w": "ofreció",
+     "ini": 2.37,
+     "fin": 2.75,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 2.75,
+     "fin": 2.85,
+     "kw": false
+    },
+    {
+     "w": "libertad…",
+     "ini": 2.85,
+     "fin": 3.57,
+     "kw": true
+    },
+    {
+     "w": "o",
+     "ini": 3.57,
+     "fin": 4.13,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 4.13,
+     "fin": 4.27,
+     "kw": false
+    },
+    {
+     "w": "torre.",
+     "ini": 4.27,
+     "fin": 4.61,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Rompió el farol de la reina, y ella le ofreció la libertad… o la torre.",
+   "oido": "Rompió el farol de la reina, y ella le ofreció la libertad… o la torre."
+  },
+  {
+   "plano": "reina",
+   "p": "reglas",
+   "ini": 4.796,
+   "fin": 7.118,
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 4.796,
+     "fin": 4.996,
+     "kw": false
+    },
+    {
+     "w": "reina",
+     "ini": 4.996,
+     "fin": 5.316,
+     "kw": false
+    },
+    {
+     "w": "tenía",
+     "ini": 5.316,
+     "fin": 5.596,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 5.596,
+     "fin": 5.796,
+     "kw": false
+    },
+    {
+     "w": "juego",
+     "ini": 5.796,
+     "fin": 6.076,
+     "kw": false
+    },
+    {
+     "w": "para",
+     "ini": 6.076,
+     "fin": 6.316,
+     "kw": false
+    },
+    {
+     "w": "condenados.",
+     "ini": 6.316,
+     "fin": 6.956,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "La reina tenía un juego para condenados.",
+   "oido": "La reina tenía un juego para condenados."
+  },
+  {
+   "plano": "palancas",
+   "p": "reglas",
+   "ini": 7.278,
+   "fin": 10.098,
+   "palabras": [
+    {
+     "w": "Afuera",
+     "ini": 7.278,
+     "fin": 7.658,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 7.658,
+     "fin": 7.798,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 7.798,
+     "fin": 7.918,
+     "kw": false
+    },
+    {
+     "w": "cuarto",
+     "ini": 7.918,
+     "fin": 8.218,
+     "kw": false
+    },
+    {
+     "w": "cerrado,",
+     "ini": 8.218,
+     "fin": 8.678,
+     "kw": false
+    },
+    {
+     "w": "tres",
+     "ini": 9.158,
+     "fin": 9.358,
+     "kw": true
+    },
+    {
+     "w": "palancas.",
+     "ini": 9.358,
+     "fin": 9.998,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Afuera de un cuarto cerrado, tres palancas.",
+   "oido": "Afuera de un cuarto cerrado, tres palancas."
+  },
+  {
+   "plano": "lampara",
+   "p": "reglas",
+   "ini": 10.258,
+   "fin": 12.372,
+   "palabras": [
+    {
+     "w": "Solo",
+     "ini": 10.258,
+     "fin": 10.598,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 10.598,
+     "fin": 10.798,
+     "kw": true
+    },
+    {
+     "w": "encendía",
+     "ini": 10.798,
+     "fin": 11.258,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 11.258,
+     "fin": 11.418,
+     "kw": false
+    },
+    {
+     "w": "lámpara",
+     "ini": 11.418,
+     "fin": 11.758,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 11.758,
+     "fin": 11.878,
+     "kw": false
+    },
+    {
+     "w": "adentro.",
+     "ini": 11.878,
+     "fin": 12.278,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Solo una encendía la lámpara de adentro.",
+   "oido": "Solo una encendía la lámpara de adentro."
+  },
+  {
+   "plano": "palancas2",
+   "p": "reglas",
+   "ini": 12.532,
+   "fin": 14.306,
+   "palabras": [
+    {
+     "w": "Podías",
+     "ini": 12.532,
+     "fin": 12.892,
+     "kw": false
+    },
+    {
+     "w": "moverlas",
+     "ini": 12.892,
+     "fin": 13.432,
+     "kw": false
+    },
+    {
+     "w": "cuanto",
+     "ini": 13.432,
+     "fin": 13.692,
+     "kw": false
+    },
+    {
+     "w": "quisieras.",
+     "ini": 13.692,
+     "fin": 14.272,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Podías moverlas cuanto quisieras.",
+   "oido": "Podías moverlas cuanto quisieras."
+  },
+  {
+   "plano": "puerta",
+   "p": "reglas",
+   "ini": 14.466,
+   "fin": 18.807,
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 14.466,
+     "fin": 14.686,
+     "kw": false
+    },
+    {
+     "w": "entrabas",
+     "ini": 14.686,
+     "fin": 15.286,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 15.286,
+     "fin": 15.426,
+     "kw": true
+    },
+    {
+     "w": "sola",
+     "ini": 15.426,
+     "fin": 15.646,
+     "kw": true
+    },
+    {
+     "w": "vez.",
+     "ini": 15.646,
+     "fin": 15.906,
+     "kw": true
+    },
+    {
+     "w": "Y",
+     "ini": 16.126,
+     "fin": 16.566,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 16.566,
+     "fin": 16.666,
+     "kw": false
+    },
+    {
+     "w": "puerta",
+     "ini": 16.666,
+     "fin": 16.926,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 16.926,
+     "fin": 17.146,
+     "kw": false
+    },
+    {
+     "w": "dejaba",
+     "ini": 17.146,
+     "fin": 17.486,
+     "kw": false
+    },
+    {
+     "w": "pasar",
+     "ini": 17.486,
+     "fin": 17.786,
+     "kw": false
+    },
+    {
+     "w": "ni",
+     "ini": 17.786,
+     "fin": 18.006,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 18.006,
+     "fin": 18.166,
+     "kw": false
+    },
+    {
+     "w": "rayo",
+     "ini": 18.166,
+     "fin": 18.466,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 18.466,
+     "fin": 18.526,
+     "kw": false
+    },
+    {
+     "w": "luz.",
+     "ini": 18.526,
+     "fin": 18.686,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Pero entrabas una sola vez. Y la puerta no dejaba pasar ni un rayo de luz.",
+   "oido": "Pero entrabas una sola vez. Y la puerta no dejaba pasar ni un rayo de luz."
+  },
+  {
+   "plano": "preso1",
+   "p": "fallos",
+   "ini": 18.967,
+   "fin": 23.486,
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 18.967,
+     "fin": 19.127,
+     "kw": false
+    },
+    {
+     "w": "primero",
+     "ini": 19.127,
+     "fin": 19.427,
+     "kw": false
+    },
+    {
+     "w": "bajó",
+     "ini": 19.427,
+     "fin": 19.727,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 19.727,
+     "fin": 19.867,
+     "kw": true
+    },
+    {
+     "w": "palanca",
+     "ini": 19.867,
+     "fin": 20.267,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 20.267,
+     "fin": 20.587,
+     "kw": false
+    },
+    {
+     "w": "entró",
+     "ini": 20.587,
+     "fin": 20.947,
+     "kw": false
+    },
+    {
+     "w": "corriendo.",
+     "ini": 20.947,
+     "fin": 21.407,
+     "kw": false
+    },
+    {
+     "w": "La",
+     "ini": 21.707,
+     "fin": 22.247,
+     "kw": false
+    },
+    {
+     "w": "lámpara,",
+     "ini": 22.247,
+     "fin": 22.627,
+     "kw": true
+    },
+    {
+     "w": "apagada.",
+     "ini": 22.767,
+     "fin": 23.367,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "El primero bajó una palanca y entró corriendo. La lámpara, apagada.",
+   "oido": "El primero bajó una palanca y entró corriendo. La lámpara, apagada."
+  },
+  {
+   "plano": "caida1",
+   "p": "fallos",
+   "ini": 23.646,
+   "fin": 25.038,
+   "palabras": [
+    {
+     "w": "Ese",
+     "ini": 23.646,
+     "fin": 23.886,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 23.886,
+     "fin": 24.006,
+     "kw": false
+    },
+    {
+     "w": "volvió",
+     "ini": 24.006,
+     "fin": 24.366,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 24.366,
+     "fin": 24.406,
+     "kw": false
+    },
+    {
+     "w": "ver",
+     "ini": 24.406,
+     "fin": 24.546,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 24.546,
+     "fin": 24.706,
+     "kw": false
+    },
+    {
+     "w": "sol.",
+     "ini": 24.706,
+     "fin": 24.906,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Ese no volvió a ver el sol.",
+   "oido": "Ese no volvió a ver el sol."
+  },
+  {
+   "plano": "preso2",
+   "p": "fallos",
+   "ini": 25.198,
+   "fin": 30.171,
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 25.198,
+     "fin": 25.378,
+     "kw": false
+    },
+    {
+     "w": "segundo",
+     "ini": 25.378,
+     "fin": 25.718,
+     "kw": false
+    },
+    {
+     "w": "bajó",
+     "ini": 25.718,
+     "fin": 26.078,
+     "kw": false
+    },
+    {
+     "w": "dos,",
+     "ini": 26.078,
+     "fin": 26.338,
+     "kw": false
+    },
+    {
+     "w": "entró,",
+     "ini": 26.638,
+     "fin": 27.018,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 27.118,
+     "fin": 27.358,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 27.358,
+     "fin": 27.498,
+     "kw": false
+    },
+    {
+     "w": "vio",
+     "ini": 27.498,
+     "fin": 27.678,
+     "kw": false
+    },
+    {
+     "w": "encendida…",
+     "ini": 27.678,
+     "fin": 28.398,
+     "kw": true
+    },
+    {
+     "w": "pero,",
+     "ini": 28.398,
+     "fin": 28.878,
+     "kw": false
+    },
+    {
+     "w": "¿cuál",
+     "ini": 29.138,
+     "fin": 29.618,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 29.618,
+     "fin": 29.718,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 29.718,
+     "fin": 29.878,
+     "kw": false
+    },
+    {
+     "w": "dos?",
+     "ini": 29.878,
+     "fin": 30.038,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "El segundo bajó dos, entró, y la vio encendida… pero, ¿cuál de las dos?",
+   "oido": "El segundo bajó dos, entró, y la vio encendida… pero, ¿cuál de las dos?"
+  },
+  {
+   "plano": "caida2",
+   "p": "fallos",
+   "ini": 30.331,
+   "fin": 31.893,
+   "palabras": [
+    {
+     "w": "Adivinó.",
+     "ini": 30.331,
+     "fin": 30.911,
+     "kw": false
+    },
+    {
+     "w": "Mal.",
+     "ini": 31.111,
+     "fin": 31.711,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Adivinó. Mal.",
+   "oido": "Adivinó. Mal."
+  },
+  {
+   "plano": "heroe",
+   "p": "giro",
+   "ini": 32.053,
+   "fin": 34.129,
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 32.053,
+     "fin": 32.193,
+     "kw": false
+    },
+    {
+     "w": "tercero,",
+     "ini": 32.193,
+     "fin": 32.713,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 32.813,
+     "fin": 33.173,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 33.173,
+     "fin": 33.293,
+     "kw": false
+    },
+    {
+     "w": "rompió",
+     "ini": 33.293,
+     "fin": 33.633,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 33.633,
+     "fin": 33.713,
+     "kw": false
+    },
+    {
+     "w": "farol.",
+     "ini": 33.713,
+     "fin": 34.033,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "El tercero: el que rompió el farol.",
+   "oido": "El tercero, el que rompió el farol."
+  },
+  {
+   "plano": "reina_rie",
+   "p": "giro",
+   "ini": 34.289,
+   "fin": 39.326,
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 34.289,
+     "fin": 34.449,
+     "kw": false
+    },
+    {
+     "w": "reina",
+     "ini": 34.449,
+     "fin": 34.749,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 34.749,
+     "fin": 34.949,
+     "kw": false
+    },
+    {
+     "w": "rio.",
+     "ini": 34.949,
+     "fin": 35.149,
+     "kw": false
+    },
+    {
+     "w": "Una",
+     "ini": 35.549,
+     "fin": 36.109,
+     "kw": true
+    },
+    {
+     "w": "sola",
+     "ini": 36.109,
+     "fin": 36.309,
+     "kw": true
+    },
+    {
+     "w": "entrada,",
+     "ini": 36.309,
+     "fin": 36.649,
+     "kw": false
+    },
+    {
+     "w": "rompefaroles.",
+     "ini": 37.009,
+     "fin": 37.769,
+     "kw": false
+    },
+    {
+     "w": "Nadie",
+     "ini": 38.089,
+     "fin": 38.589,
+     "kw": false
+    },
+    {
+     "w": "lo",
+     "ini": 38.589,
+     "fin": 38.729,
+     "kw": false
+    },
+    {
+     "w": "ha",
+     "ini": 38.729,
+     "fin": 38.829,
+     "kw": false
+    },
+    {
+     "w": "logrado.",
+     "ini": 38.829,
+     "fin": 39.289,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "La reina se rio: «Una sola entrada, rompefaroles. Nadie lo ha logrado».",
+   "oido": "La reina se rio. Una sola entrada, rompefaroles. Nadie lo ha logrado»."
+  },
+  {
+   "plano": "palanca1",
+   "p": "giro",
+   "ini": 39.486,
+   "fin": 41.747,
+   "palabras": [
+    {
+     "w": "Él",
+     "ini": 39.486,
+     "fin": 39.666,
+     "kw": false
+    },
+    {
+     "w": "bajó",
+     "ini": 39.666,
+     "fin": 39.946,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 39.946,
+     "fin": 40.046,
+     "kw": false
+    },
+    {
+     "w": "primera",
+     "ini": 40.046,
+     "fin": 40.326,
+     "kw": true
+    },
+    {
+     "w": "palanca…",
+     "ini": 40.326,
+     "fin": 40.926,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 40.926,
+     "fin": 41.226,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 41.226,
+     "fin": 41.386,
+     "kw": false
+    },
+    {
+     "w": "sentó.",
+     "ini": 41.386,
+     "fin": 41.666,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Él bajó la primera palanca… y se sentó.",
+   "oido": "Él bajó la primera palanca… y se sentó."
+  },
+  {
+   "plano": "corte",
+   "p": "giro",
+   "ini": 41.907,
+   "fin": 44.781,
+   "palabras": [
+    {
+     "w": "Pasaron",
+     "ini": 41.907,
+     "fin": 42.327,
+     "kw": false
+    },
+    {
+     "w": "diez",
+     "ini": 42.327,
+     "fin": 42.547,
+     "kw": true
+    },
+    {
+     "w": "minutos.",
+     "ini": 42.547,
+     "fin": 43.027,
+     "kw": true
+    },
+    {
+     "w": "La",
+     "ini": 43.367,
+     "fin": 43.767,
+     "kw": false
+    },
+    {
+     "w": "corte",
+     "ini": 43.767,
+     "fin": 44.107,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 44.107,
+     "fin": 44.247,
+     "kw": false
+    },
+    {
+     "w": "burlaba.",
+     "ini": 44.247,
+     "fin": 44.667,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Pasaron diez minutos. La corte se burlaba.",
+   "oido": "Pasaron diez minutos. La corte se burlaba."
+  },
+  {
+   "plano": "cambio",
+   "p": "giro",
+   "ini": 44.941,
+   "fin": 48.3,
+   "palabras": [
+    {
+     "w": "Entonces",
+     "ini": 44.941,
+     "fin": 45.281,
+     "kw": false
+    },
+    {
+     "w": "subió",
+     "ini": 45.281,
+     "fin": 45.761,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 45.761,
+     "fin": 45.901,
+     "kw": false
+    },
+    {
+     "w": "primera,",
+     "ini": 45.901,
+     "fin": 46.221,
+     "kw": true
+    },
+    {
+     "w": "bajó",
+     "ini": 46.801,
+     "fin": 47.041,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 47.041,
+     "fin": 47.141,
+     "kw": false
+    },
+    {
+     "w": "segunda",
+     "ini": 47.141,
+     "fin": 47.481,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 47.481,
+     "fin": 47.861,
+     "kw": false
+    },
+    {
+     "w": "entró.",
+     "ini": 47.861,
+     "fin": 48.201,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Entonces subió la primera, bajó la segunda y entró.",
+   "oido": "Entonces subió la primera, bajó la segunda y entró."
+  },
+  {
+   "plano": "toca",
+   "p": "giro",
+   "ini": 48.46,
+   "fin": 52.458,
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 48.46,
+     "fin": 48.64,
+     "kw": false
+    },
+    {
+     "w": "lámpara",
+     "ini": 48.64,
+     "fin": 49.02,
+     "kw": true
+    },
+    {
+     "w": "estaba",
+     "ini": 49.02,
+     "fin": 49.26,
+     "kw": false
+    },
+    {
+     "w": "apagada.",
+     "ini": 49.26,
+     "fin": 49.8,
+     "kw": true
+    },
+    {
+     "w": "La",
+     "ini": 50.04,
+     "fin": 50.54,
+     "kw": false
+    },
+    {
+     "w": "tocó…",
+     "ini": 50.54,
+     "fin": 51.08,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 51.08,
+     "fin": 51.62,
+     "kw": false
+    },
+    {
+     "w": "estaba",
+     "ini": 51.62,
+     "fin": 51.88,
+     "kw": false
+    },
+    {
+     "w": "caliente.",
+     "ini": 51.88,
+     "fin": 52.28,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "La lámpara estaba apagada. La tocó… y estaba caliente.",
+   "oido": "La lámpara estaba apagada. La tocó… y estaba caliente."
+  },
+  {
+   "plano": "diag1",
+   "p": "explica",
+   "ini": 52.618,
+   "fin": 56.279,
+   "palabras": [
+    {
+     "w": "¿Cómo",
+     "ini": 52.618,
+     "fin": 52.778,
+     "kw": false
+    },
+    {
+     "w": "lo",
+     "ini": 52.778,
+     "fin": 52.918,
+     "kw": false
+    },
+    {
+     "w": "supo?",
+     "ini": 52.918,
+     "fin": 53.258,
+     "kw": false
+    },
+    {
+     "w": "Si",
+     "ini": 53.578,
+     "fin": 53.978,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 53.978,
+     "fin": 54.098,
+     "kw": false
+    },
+    {
+     "w": "lámpara",
+     "ini": 54.098,
+     "fin": 54.458,
+     "kw": true
+    },
+    {
+     "w": "está",
+     "ini": 54.458,
+     "fin": 54.618,
+     "kw": false
+    },
+    {
+     "w": "encendida,",
+     "ini": 54.618,
+     "fin": 55.138,
+     "kw": true
+    },
+    {
+     "w": "es",
+     "ini": 55.298,
+     "fin": 55.658,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 55.658,
+     "fin": 55.778,
+     "kw": false
+    },
+    {
+     "w": "segunda.",
+     "ini": 55.778,
+     "fin": 56.098,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "¿Cómo lo supo? Si la lámpara está encendida, es la segunda.",
+   "oido": "¿Cómo lo supo? Si la lámpara está encendida, es la segunda."
+  },
+  {
+   "plano": "diag2",
+   "p": "explica",
+   "ini": 56.439,
+   "fin": 60.737,
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 56.439,
+     "fin": 56.599,
+     "kw": false
+    },
+    {
+     "w": "está",
+     "ini": 56.599,
+     "fin": 56.739,
+     "kw": false
+    },
+    {
+     "w": "apagada",
+     "ini": 56.739,
+     "fin": 57.079,
+     "kw": true
+    },
+    {
+     "w": "pero",
+     "ini": 57.079,
+     "fin": 57.259,
+     "kw": false
+    },
+    {
+     "w": "caliente,",
+     "ini": 57.259,
+     "fin": 57.719,
+     "kw": true
+    },
+    {
+     "w": "es",
+     "ini": 57.919,
+     "fin": 58.219,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 58.219,
+     "fin": 58.339,
+     "kw": false
+    },
+    {
+     "w": "primera.",
+     "ini": 58.339,
+     "fin": 58.619,
+     "kw": true
+    },
+    {
+     "w": "Estuvo",
+     "ini": 58.939,
+     "fin": 59.479,
+     "kw": false
+    },
+    {
+     "w": "prendida",
+     "ini": 59.479,
+     "fin": 59.879,
+     "kw": false
+    },
+    {
+     "w": "diez",
+     "ini": 59.879,
+     "fin": 60.079,
+     "kw": true
+    },
+    {
+     "w": "minutos.",
+     "ini": 60.079,
+     "fin": 60.439,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Si está apagada pero caliente, es la primera: estuvo prendida diez minutos.",
+   "oido": "Si está apagada pero caliente, es la primera. Estuvo prendida diez minutos."
+  },
+  {
+   "plano": "diag3",
+   "p": "explica",
+   "ini": 60.897,
+   "fin": 62.852,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 60.897,
+     "fin": 60.997,
+     "kw": false
+    },
+    {
+     "w": "si",
+     "ini": 60.997,
+     "fin": 61.157,
+     "kw": false
+    },
+    {
+     "w": "está",
+     "ini": 61.157,
+     "fin": 61.317,
+     "kw": false
+    },
+    {
+     "w": "fría,",
+     "ini": 61.317,
+     "fin": 61.637,
+     "kw": true
+    },
+    {
+     "w": "es",
+     "ini": 61.817,
+     "fin": 62.177,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 62.177,
+     "fin": 62.317,
+     "kw": false
+    },
+    {
+     "w": "tercera.",
+     "ini": 62.317,
+     "fin": 62.737,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Y si está fría, es la tercera.",
+   "oido": "Y si está fría, es la tercera."
+  },
+  {
+   "plano": "final",
+   "p": "cierre",
+   "ini": 63.012,
+   "fin": 67.663,
+   "palabras": [
+    {
+     "w": "Salió",
+     "ini": 63.012,
+     "fin": 63.392,
+     "kw": false
+    },
+    {
+     "w": "libre,",
+     "ini": 63.392,
+     "fin": 63.652,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 63.892,
+     "fin": 64.192,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 64.192,
+     "fin": 64.312,
+     "kw": false
+    },
+    {
+     "w": "lámpara",
+     "ini": 64.312,
+     "fin": 64.652,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 64.652,
+     "fin": 64.752,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 64.752,
+     "fin": 64.872,
+     "kw": false
+    },
+    {
+     "w": "reina",
+     "ini": 64.872,
+     "fin": 65.152,
+     "kw": false
+    },
+    {
+     "w": "bajo",
+     "ini": 65.152,
+     "fin": 65.352,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 65.352,
+     "fin": 65.492,
+     "kw": false
+    },
+    {
+     "w": "brazo.",
+     "ini": 65.492,
+     "fin": 65.852,
+     "kw": false
+    },
+    {
+     "w": "¿Tú",
+     "ini": 66.252,
+     "fin": 66.812,
+     "kw": false
+    },
+    {
+     "w": "habrías",
+     "ini": 66.812,
+     "fin": 67.112,
+     "kw": false
+    },
+    {
+     "w": "salido?",
+     "ini": 67.112,
+     "fin": 67.472,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Salió libre, con la lámpara de la reina bajo el brazo. ¿Tú habrías salido?",
+   "oido": "Salió libre, con la lámpara de la reina bajo el brazo. ¿Tú habrías salido?"
+  }
+ ]
+}
