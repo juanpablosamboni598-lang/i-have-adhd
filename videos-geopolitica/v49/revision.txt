@@ -1,0 +1,5 @@
+v49/corazon_v49.mp4: 315.5 s analizados
+movimiento en la franja central: mediana 9.97, mínimo por segundo 1.92 (umbral 0.6)
+detalle del fondo: mediana 4.61 (umbral 2.2)
+tramos con personajes quietos: 0 
+tramos con fondo vacío: 9 [0:08.0–0:09.0] [0:39.0–0:43.0] [0:44.0–0:46.0] [3:31.0–3:32.0] [4:13.0–4:14.0] [4:23.0–4:25.0] [4:29.0–4:31.0] [4:32.0–4:34.0] [4:36.0–4:40.0]

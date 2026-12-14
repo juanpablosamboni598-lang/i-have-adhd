@@ -898,6 +898,19 @@ const P25 = () => { const f = useCurrentFrame(); const t = f / FPS25; const FL =
     </CAM25.Provider>
     <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 30%, rgba(255,230,170,0.18), rgba(0,0,0,0) 45%), radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(20,10,30,0.5) 100%)' }} />
   </AbsoluteFill>; };
+// v49 · miniatura (regla 9 del 13 dic): mismo dibujo del video, 2 personajes, 2 etiquetas, 2 palabras
+const Thumb49 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
+  <BlurG s={5}>{SETS.salon(1.0).bg}</BlurG><rect width={W} height={H} fill="#140A2E" opacity="0.25" />
+  <Glow x={560} y={560} r={640} c="#FF4F5E" o={0.38} /><Glow x={1400} y={560} r={600} c="#FF6FD8" o={0.30} />
+  {[0, 1, 2].map((k) => <circle key={k} cx={560} cy={610} r={150 + k * 70} fill="none" stroke="#FF4F5E" strokeWidth={10 - k * 3} opacity={0.55 - k * 0.15} />)}
+  <Char k="S" exp="picaro" pose="manos" x={1400} y={600} s={1.6} t={0.4} />
+  <Char k="X" exp="sonrojado" x={560} y={590} s={1.8} t={0.2} />
+  <Tiemblo x={560} y={450} s={1.6} t={0.3} />
+  <Etiqueta x={560} y={115} val="LATIDOS 200#r" t={2} s={1.6} />
+  <text x="560" y="1040" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="64" fill="#5CE8FF" stroke={OUT} strokeWidth="12" paintOrder="stroke">TÚ</text>
+  <text x="1400" y="1040" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="64" fill="#FF6FD8" stroke={OUT} strokeWidth="12" paintOrder="stroke">TU CRUSH</text>
+  <text x="980" y="300" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="150" fill="#fff" stroke={OUT} strokeWidth="22" paintOrder="stroke" transform="rotate(-5 980 300)">¡LO ESCUCHA!</text>
+  <Vignette o={0.45} /></svg></AbsoluteFill>;
 const Thumb41 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
   <BlurG s={5}>{SETS.salon(1.0).bg}</BlurG><rect width={W} height={H} fill="#140A2E" opacity="0.2" />
   <Glow x={500} y={520} r={620} c="#FFD23F" o={0.30} /><Glow x={1430} y={520} r={600} c="#5CFF9A" o={0.30} />
@@ -1153,6 +1166,7 @@ registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V49-${String(i).padStart(2, '0')}`} component={Scene25} defaultProps={{ i }} durationInFrames={sc.frames * 2} fps={60} width={W} height={H} />)}
   {D.map((sc, i) => <Composition key={`2d${i}`} id={`V49PLANO-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
   <Composition id="P25" component={P25} durationInFrames={300} fps={60} width={W} height={H} />
+  <Composition id="THUMB49" component={Thumb49} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB41" component={Thumb41} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB11" component={Thumb11} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB10" component={Thumb10} durationInFrames={1} fps={30} width={W} height={H} />
