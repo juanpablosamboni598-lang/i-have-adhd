@@ -1,0 +1,592 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Clase de historia. Te pegas el dedo chiquito del pie contra la mesa. Y no gritas tú. ¡Ay! ¡Mi pie! Sofía, la chica que te gusta, está a cinco mesas. Y se agarra el pie. El mismo pie. Desde esta mañana, todo lo que tú sientes, ella lo siente. El dolor, el frío, los nervios. Todo. Señorita, ¿está bien? Nadie la tocó. Todo. Incluso lo que sientes cuando la miras. Y ella todavía no sabe de dónde viene. Y lo peor: el viernes Sofía canta sola en el festival, frente a todo el colegio. Si tú te pones nervioso, ella se congela. Tienes cuatro días para aprender a no sentir nada. O para que ella descubra que eres tú.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "salon;X=asustado@0.5;gente;gp;kw:¡AY!;sh",
+    "f": "Clase de historia. Te pegas el dedo chiquito del pie contra la mesa. Y no gritas tú."
+   },
+   {
+    "v": "salon;S=sorprendido@0.5;pp;kw:¡MI PIE!",
+    "f": "¡Ay! ¡Mi pie!",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;S=enojado@0.5;pm;et:S=SIENTE 100%#m",
+    "f": "Sofía, la chica que te gusta, está a cinco mesas. Y se agarra el pie. El mismo pie."
+   },
+   {
+    "v": "neutro;obj:reloj",
+    "f": "Desde esta mañana, todo lo que tú sientes, ella lo siente. El dolor, el frío, los nervios. Todo."
+   },
+   {
+    "v": "salon;T=sorprendido@0.5;pp",
+    "f": "Señorita, ¿está bien? Nadie la tocó.",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;X=preocupado@0.5;pp;th:¿todo… todo?",
+    "f": "Todo. Incluso lo que sientes cuando la miras. Y ella todavía no sabe de dónde viene."
+   },
+   {
+    "v": "pasillo;X=asustado@0.5;gente;gp;ui:FALTAN 4 DÍAS",
+    "f": "Y lo peor: el viernes Sofía canta sola en el festival, frente a todo el colegio. Si tú te pones nervioso, ella se congela."
+   },
+   {
+    "v": "pasillo;X=decidido@0.5;pp;kw:VIERNES",
+    "f": "Tienes cuatro días para aprender a no sentir nada. O para que ella descubra que eres tú."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "tension",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.153,
+    "impacto"
+   ],
+   [
+    0.188,
+    "ding"
+   ],
+   [
+    0.339,
+    "pop"
+   ],
+   [
+    0.675,
+    "pop"
+   ],
+   [
+    0.867,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el recreo, Mateo, tu mejor amigo, sacó su arma secreta: una salsa picante llamada La Diabla. Una gota y no sientes la lengua en una semana. Ni los nervios. No le hiciste caso. Tú tenías otro truco: contar las baldosas del techo. Treinta y siete. Siempre te calma. Hasta que Sofía pasó junto a tu mesa del comedor y te dijo hola. Noventa por ciento de nervios. Y en la fila, a Sofía se le cayó la bandeja. ¿Por qué me tiemblan las manos? ¡Si solo es arroz! Te dije. Una gota de La Diabla. Última oferta. Y esto es real: en mil novecientos noventa y tres, la psicóloga Elaine Hatfield y su equipo describieron el contagio emocional: imitamos sin darnos cuenta la cara y el ánimo de quien tenemos cerca. Esa tarde, en la biblioteca, sentiste de golpe mariposas en el estómago. Sin razón. No estabas mirando a nadie. Raro.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;MT=riendo@0.5;gente;gp;th:salsa",
+    "f": "En el recreo, Mateo, tu mejor amigo, sacó su arma secreta: una salsa picante llamada La Diabla."
+   },
+   {
+    "v": "patio;MT=picaro@0.5;pp",
+    "f": "Una gota y no sientes la lengua en una semana. Ni los nervios.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=pensando@0.5;pp;nota:Contar baldosas|37 en el techo",
+    "f": "No le hiciste caso. Tú tenías otro truco: contar las baldosas del techo. Treinta y siete. Siempre te calma."
+   },
+   {
+    "v": "comedor;S=sonrisa@0.5;gente;pm",
+    "f": "Hasta que Sofía pasó junto a tu mesa del comedor y te dijo hola."
+   },
+   {
+    "v": "comedor;X=sonrojado@0.5;pp;et:X=NERVIOS 90%#r;kw:¡ZAS!",
+    "f": "Noventa por ciento de nervios. Y en la fila, a Sofía se le cayó la bandeja."
+   },
+   {
+    "v": "comedor;S=sorprendido@0.5;pp",
+    "f": "¿Por qué me tiemblan las manos? ¡Si solo es arroz!",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "comedor;MT=riendo@0.5;pp;kw:LA DIABLA",
+    "f": "Te dije. Una gota de La Diabla. Última oferta.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "pasillo;X=preocupado@0.5;gente;pm;nota:Contagio emocional|Hatfield, 1993",
+    "f": "Y esto es real: en mil novecientos noventa y tres, la psicóloga Elaine Hatfield y su equipo describieron el contagio emocional: imitamos sin darnos cuenta la cara y el ánimo de quien tenemos cerca."
+   },
+   {
+    "v": "biblio;X=sorprendido@0.5;gente;pm;th:¿y esto?",
+    "f": "Esa tarde, en la biblioteca, sentiste de golpe mariposas en el estómago. Sin razón. No estabas mirando a nadie. Raro."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.217,
+    "pop"
+   ],
+   [
+    0.424,
+    "impacto"
+   ],
+   [
+    0.596,
+    "impacto"
+   ],
+   [
+    0.665,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Martes. Educación física. Quemados. Y Bruno, el grandote que te esconde la mochila desde primero, tenía la pelota. Xeno. Te toca. Pum. En la cara. Al otro lado del colegio, en el ensayo del festival, Sofía soltó el micrófono y se agarró la nariz. ¿Otra vez el pie, señorita? No, profe. Ahora la nariz. Como si me hubieran pegado un pelotazo. Entendiste algo: si te cuidabas tú, la cuidabas a ella. Así que esquivaste cada pelota. Cada puerta. Cada escalón. Y esa tarde, en la escalera, sentiste un frío enorme por dentro. Como tristeza. Pero tú estabas bien. Raro otra vez.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "gimnasio;X=asustado@0.5;gente;gp;ui:FALTAN 3 DÍAS",
+    "f": "Martes. Educación física. Quemados. Y Bruno, el grandote que te esconde la mochila desde primero, tenía la pelota."
+   },
+   {
+    "v": "gimnasio;K=picaro@0.5;pp;kw:¡TE TOCA!",
+    "f": "Xeno. Te toca.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "gimnasio;X=asustado@0.5;pp;sh;kw:¡PUM!",
+    "f": "Pum. En la cara."
+   },
+   {
+    "v": "musica;S=enojado@0.5;pm;kw:¡AU!",
+    "f": "Al otro lado del colegio, en el ensayo del festival, Sofía soltó el micrófono y se agarró la nariz."
+   },
+   {
+    "v": "musica;T=sorprendido@0.5;pp",
+    "f": "¿Otra vez el pie, señorita?",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "musica;S=pensando@0.5;pp;th:¿un pelotazo?",
+    "f": "No, profe. Ahora la nariz. Como si me hubieran pegado un pelotazo.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "escalera;X=pensando@0.5;pm;obj:puerta;et:X=NERVIOS 60%#d",
+    "f": "Entendiste algo: si te cuidabas tú, la cuidabas a ella. Así que esquivaste cada pelota. Cada puerta. Cada escalón."
+   },
+   {
+    "v": "escalera;X=sorprendido@0.5;pp;th:¿frío?",
+    "f": "Y esa tarde, en la escalera, sentiste un frío enorme por dentro. Como tristeza. Pero tú estabas bien. Raro otra vez."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.188,
+    "impacto"
+   ],
+   [
+    0.218,
+    "impacto"
+   ],
+   [
+    0.258,
+    "impacto"
+   ],
+   [
+    0.624,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Miércoles. En el chat del colegio ya decían que Sofía estaba embrujada. Doscientos videos de ella gritando sin razón. Ya entendí. Cada vez que a Xeno le pasa algo, ella grita. Lo voy a probar. Y en pleno almuerzo, Bruno te metió un helado por la espalda. Frío, frío, frío. Y tuviste que aguantarlo sin moverte. Con cara de nada. Sofía tembló un segundo. Solo uno. Bruno no vio nada. Hermano, eso fue heroico. Asqueroso, pero heroico. Qué raro. Juraría que ibas a gritar. Mañana pruebo con algo peor. Y esto también es real: en dos mil cuatro, la neurocientífica Tania Singer vio que, cuando una persona sabía que su pareja recibía un pequeño choque doloroso, en su cerebro se encendían zonas ligadas al dolor. Esa tarde ayudaste a Sofía con su ensayo. Contaste baldosas. Treinta y siete. Nervios al veinte. Ella cantó perfecto. Qué raro. Contigo cerca me siento tranquila. Y en ese momento sentiste una alegría enorme que no era tuya. Raro. Muy raro.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "salon;X=preocupado@0.5;gente;gp;ui:FALTAN 2 DÍAS;fx:chat;chat:#SofíaEmbrujada|¿qué le pasa?|200 videos",
+    "f": "Miércoles. En el chat del colegio ya decían que Sofía estaba embrujada. Doscientos videos de ella gritando sin razón."
+   },
+   {
+    "v": "salon;K=decidido@0.5;pp;kw:¡LO DESCUBRÍ!",
+    "f": "Ya entendí. Cada vez que a Xeno le pasa algo, ella grita. Lo voy a probar.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "comedor;K=picaro@0.5;gente;pm;obj:pastel",
+    "f": "Y en pleno almuerzo, Bruno te metió un helado por la espalda."
+   },
+   {
+    "v": "comedor;X=asustado@0.5;pp;sh;kw:¡FRÍO!",
+    "f": "Frío, frío, frío. Y tuviste que aguantarlo sin moverte. Con cara de nada."
+   },
+   {
+    "v": "comedor;S=sorprendido@0.5;pp;th:¿helado?",
+    "f": "Sofía tembló un segundo. Solo uno. Bruno no vio nada."
+   },
+   {
+    "v": "comedor;MT=riendo@0.5;pp;th:salsa",
+    "f": "Hermano, eso fue heroico. Asqueroso, pero heroico.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "comedor;K=enojado@0.5;pp",
+    "f": "Qué raro. Juraría que ibas a gritar. Mañana pruebo con algo peor.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "patio;X=pensando@0.5;gente;gp;nota:Empatía y dolor|Singer, 2004 · Science",
+    "f": "Y esto también es real: en dos mil cuatro, la neurocientífica Tania Singer vio que, cuando una persona sabía que su pareja recibía un pequeño choque doloroso, en su cerebro se encendían zonas ligadas al dolor."
+   },
+   {
+    "v": "biblio;X=sonrojado@0.5;pp;et:X=NERVIOS 20%#v",
+    "f": "Esa tarde ayudaste a Sofía con su ensayo. Contaste baldosas. Treinta y siete. Nervios al veinte. Ella cantó perfecto."
+   },
+   {
+    "v": "biblio;S=sonrisa@0.5;pp",
+    "f": "Qué raro. Contigo cerca me siento tranquila.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "biblio;X=sorprendido@0.5;pp;th:¿alegría?",
+    "f": "Y en ese momento sentiste una alegría enorme que no era tuya. Raro. Muy raro."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 4,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.124,
+    "impacto"
+   ],
+   [
+    0.231,
+    "pop"
+   ],
+   [
+    0.293,
+    "impacto"
+   ],
+   [
+    0.556,
+    "pop"
+   ],
+   [
+    0.773,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Jueves. Subiste a la azotea a pensar. Mañana cantaba ella. Y tú te ibas a morir de nervios. Plan A: no vas. Te quedas en tu casa. Lejos. No. Quiero verla. Pero no voy a sentir nada. Nada. Y en el cuarto del conserje viste la lista de asientos del festival. Tu nombre, en primera fila. Justo frente a ella. Plan B: La Diabla. Una gota y te quedas sin sentir nada por una hora. Esa noche no dormiste. Ensayaste la cara de no sentir nada. Te salió cara de susto. Mijo, ¿por qué haces muecas a las tres de la mañana? A las siete, en la cocina, guardaste la salsa de Mateo en el bolsillo. Por si acaso.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "azotea;X=pensando@0.5;gp;ui:FALTA 1 DÍA",
+    "f": "Jueves. Subiste a la azotea a pensar. Mañana cantaba ella. Y tú te ibas a morir de nervios."
+   },
+   {
+    "v": "azotea;MT=decidido@0.5;pp",
+    "f": "Plan A: no vas. Te quedas en tu casa. Lejos.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "azotea;X=decidido@0.5;pp;kw:NO",
+    "f": "No. Quiero verla. Pero no voy a sentir nada. Nada.",
+    "dice": "X",
+    "mente": "X"
+   },
+   {
+    "v": "conserje;X=sorprendido@0.42;MT=asustado@0.58;pm;kw:¡PRIMERA FILA!",
+    "f": "Y en el cuarto del conserje viste la lista de asientos del festival. Tu nombre, en primera fila. Justo frente a ella."
+   },
+   {
+    "v": "conserje;MT=picaro@0.5;pp;th:salsa",
+    "f": "Plan B: La Diabla. Una gota y te quedas sin sentir nada por una hora.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "cuarto;nite;X=preocupado@0.5;pm;et:X=NERVIOS 95%#r",
+    "f": "Esa noche no dormiste. Ensayaste la cara de no sentir nada. Te salió cara de susto."
+   },
+   {
+    "v": "cuarto;nite;M=sorprendido@0.5;pp",
+    "f": "Mijo, ¿por qué haces muecas a las tres de la mañana?",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cocina;X=decidido@0.5;pp;obj:reloj",
+    "f": "A las siete, en la cocina, guardaste la salsa de Mateo en el bolsillo. Por si acaso."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 5,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.245,
+    "impacto"
+   ],
+   [
+    0.329,
+    "impacto"
+   ],
+   [
+    0.65,
+    "ding"
+   ],
+   [
+    0.877,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Viernes. El festival. Luces, todo el colegio y tú en primera fila. Sofía subió al escenario. Te miró. Y te sonrió. Cien por ciento. Y arriba, Sofía se quedó congelada. Muda. Con el micrófono en la mano. ¡Se congeló! ¡Graben, graben! ¡Hermano, respira! ¡Se está poniendo morada! En tu casa, tu mamá veía la transmisión del colegio. Con palomitas. Y gritó: respira, mijo. Sacaste La Diabla. Una gota y dejabas de sentir. Pero también dejarías de sentirla a ella. Así que guardaste la salsa, miraste al techo y contaste. Una. Dos. Diez. Treinta y siete baldosas. Diez por ciento. Respiraste. Y la miraste sin miedo. Y Sofía cantó. Todo el colegio se quedó callado. Se oyó hasta en la calle. La gente se paró a escuchar. Xeno… las mariposas de la biblioteca. El frío de la escalera. La alegría del miércoles. ¿Sabes de quién eran? Eran mías. Desde el lunes yo también te siento. Y eso que sentiste… es lo que siento cuando te veo. Nervios: cero. Por primera vez en toda la semana, los dos sintieron exactamente lo mismo.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "fiesta;X=preocupado@0.5;gente;gp;fx:reflectores;ui:HOY",
+    "f": "Viernes. El festival. Luces, todo el colegio y tú en primera fila."
+   },
+   {
+    "v": "fiesta;S=sonrisa@0.5;gente;pm",
+    "f": "Sofía subió al escenario. Te miró. Y te sonrió."
+   },
+   {
+    "v": "fiesta;X=asustado@0.5;pp;et:X=NERVIOS 100%#r;kw:¡BUM!;sh",
+    "f": "Cien por ciento. Y arriba, Sofía se quedó congelada. Muda. Con el micrófono en la mano."
+   },
+   {
+    "v": "fiesta;K=riendo@0.5;pp;kw:¡SE CONGELÓ!",
+    "f": "¡Se congeló! ¡Graben, graben!",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "fiesta;MT=asustado@0.5;pp",
+    "f": "¡Hermano, respira! ¡Se está poniendo morada!",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "cocina;M=preocupado@0.5;pp;obj:celu",
+    "f": "En tu casa, tu mamá veía la transmisión del colegio. Con palomitas. Y gritó: respira, mijo."
+   },
+   {
+    "v": "fiesta;X=decidido@0.5;low;th:La Diabla",
+    "f": "Sacaste La Diabla. Una gota y dejabas de sentir. Pero también dejarías de sentirla a ella."
+   },
+   {
+    "v": "fiesta;X=decidido@0.5;pp;kw:37",
+    "f": "Así que guardaste la salsa, miraste al techo y contaste. Una. Dos. Diez. Treinta y siete baldosas."
+   },
+   {
+    "v": "fiesta;X=sonrisa@0.5;pp;et:X=NERVIOS 10%#v",
+    "f": "Diez por ciento. Respiraste. Y la miraste sin miedo."
+   },
+   {
+    "v": "fiesta;S=decidido@0.5;pm;fx:brillo",
+    "f": "Y Sofía cantó. Todo el colegio se quedó callado."
+   },
+   {
+    "v": "calle;gente;gp",
+    "f": "Se oyó hasta en la calle. La gente se paró a escuchar."
+   },
+   {
+    "v": "fiesta;S=sonrojado@0.5;pp;kw:¿SABES QUÉ?",
+    "f": "Xeno… las mariposas de la biblioteca. El frío de la escalera. La alegría del miércoles. ¿Sabes de quién eran?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "fiesta;S=sonrisa@0.5;pp",
+    "f": "Eran mías. Desde el lunes yo también te siento. Y eso que sentiste… es lo que siento cuando te veo.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "fiesta;X=sorprendido@0.36;S=sonrojado@0.64;pm;fx:confeti",
+    "f": "Nervios: cero. Por primera vez en toda la semana, los dos sintieron exactamente lo mismo."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 6,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.127,
+    "impacto"
+   ],
+   [
+    0.216,
+    "impacto"
+   ],
+   [
+    0.281,
+    "pop"
+   ],
+   [
+    0.449,
+    "impacto"
+   ],
+   [
+    0.553,
+    "ding"
+   ],
+   [
+    0.603,
+    "brillo"
+   ],
+   [
+    0.71,
+    "impacto"
+   ],
+   [
+    0.937,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "¿Entonces me devuelves La Diabla? Hay que celebrar. Se echó una gota entera. Lloró media hora. El lunes siguiente llegaste al colegio con Sofía. Tranquilo. Normal. Feliz. Sin gritos, sin pelotazos, sin helados. Hasta que Mateo se pegó el pie contra un casillero. ¡Ay! ¡Mi pie! ¿Por qué me duele a mí? Y tú: si tu crush pudiera sentir todo lo que sientes, ¿qué sentirías a propósito? ¿Y qué esconderías? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;MT=riendo@0.5;gente;pp;th:salsa",
+    "f": "¿Entonces me devuelves La Diabla? Hay que celebrar.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;MT=llorando@0.5;pp;kw:¡AAAH!",
+    "f": "Se echó una gota entera. Lloró media hora."
+   },
+   {
+    "v": "pasillo;X=riendo@0.42;S=sonrisa@0.58;gente;gp",
+    "f": "El lunes siguiente llegaste al colegio con Sofía. Tranquilo. Normal. Feliz. Sin gritos, sin pelotazos, sin helados."
+   },
+   {
+    "v": "pasillo;MT=sorprendido@0.5;pp;kw:¡AY!",
+    "f": "Hasta que Mateo se pegó el pie contra un casillero."
+   },
+   {
+    "v": "pasillo;K=sorprendido@0.5;pp;kw:¿PARTE 2?",
+    "f": "¡Ay! ¡Mi pie! ¿Por qué me duele a mí?",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿Y TÚ?",
+    "f": "Y tú: si tu crush pudiera sentir todo lo que sientes, ¿qué sentirías a propósito? ¿Y qué esconderías? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 7,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.117,
+    "impacto"
+   ],
+   [
+    0.45,
+    "impacto"
+   ],
+   [
+    0.583,
+    "impacto"
+   ],
+   [
+    0.713,
+    "pop"
+   ]
+  ]
+ }
+]
