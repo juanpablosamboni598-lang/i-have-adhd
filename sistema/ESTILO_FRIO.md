@@ -55,6 +55,7 @@ la misma gradación.
 - **Texto:** una frase a la vez, centrada, blanca, sobria (sans fina, 54-70 px), sombra suave.
   Máximo una palabra clave por frase en **azul frío `#6FA8FF`** o en blanco bold, un poco más
   grande. Aparece con un fundido de 0.25 s más una subida de 8 px. Sin cajas de color.
+- **Motor:** `sistema/engine/frio_build.py plan.json` (ejemplo: `frio_plan_ejemplo.json`). Planos con zoom lento, gradación, texto y SFX ya integrados.
 - **Zona segura:** se mantiene: x 8-84 %, y 12-76 %, y `check_safe.js` hasta "OK".
 - Sin partículas de colores, sin light leaks rosas y sin dotgrid. Solo grano, viñeta y, como máximo,
   lluvia o polvo muy sutil.
