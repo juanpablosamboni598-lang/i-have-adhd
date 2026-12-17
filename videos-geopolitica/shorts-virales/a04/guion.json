@@ -1,0 +1,23 @@
+{
+ "titulo": "Día 1 de mi mamá descubriendo el botón de reenviar",
+ "referencia": "Misma fórmula que a03 (la ganadora: 5.800 vistas en 32 h), que copia a Zost 'Día N' (ceuHCv9OVQs). Gancho 'Día uno de…', calendario, zoom al chat del celular, escalada por días, giro final positivo y llamada a compartir. Personajes propios: Mateo, su mamá Lucía y el tío Beto.",
+ "kw": ["uno","reenviar","diez","cuarenta","acaso","tres","flores","jefe","siete","internet","nevera","doce","cadenas","falsas","tío","veinte","verdad","detective","treinta","falso","fuentes","preguntarle","reenvía"],
+ "lineas": [
+  {"p":"gancho","plano":"mateo_cel","dia":1,"t":"Día uno de mi mamá descubriendo el botón de reenviar.","emo":"burla"},
+  {"p":"d1","plano":"cel_cadena","dia":1,"t":"Le llegó una cadena: reenvíala a diez personas o tendrás mala suerte.","emo":"intriga"},
+  {"p":"d1","plano":"mama_cel","dia":1,"t":"Y la reenvió a cuarenta. Por si acaso.","emo":"burla"},
+  {"p":"d3","plano":"cocina","dia":3,"t":"Día tres. Seis de la mañana. Una imagen de buenos días con flores… a todos sus contactos.","emo":"narr"},
+  {"p":"d3","plano":"mateo_oye","dia":3,"t":"Incluido mi jefe.","emo":"tension"},
+  {"p":"d7","plano":"sofa","dia":7,"t":"Día siete. Me escribió asustada:","emo":"susp"},
+  {"p":"d7","plano":"cel_noticia","dia":7,"t":"¡Mañana apagan el internet tres días! ¡Avísale a todos!","emo":"tension"},
+  {"p":"d7","plano":"mama_cel","dia":7,"t":"Y llenó la nevera. Por si acaso.","emo":"burla"},
+  {"p":"d12","plano":"cel_grupo","dia":12,"t":"Día doce. El grupo de la familia ya era puras cadenas.","emo":"susp"},
+  {"p":"d12","plano":"tio","dia":12,"t":"Mi tío dijo que eran falsas. Ella le mandó una cadena… para mi tío.","emo":"burla"},
+  {"p":"d20","plano":"mesa","dia":20,"t":"Día veinte. Le enseñé a revisar si una noticia es verdad.","emo":"narr"},
+  {"p":"d20","plano":"mama_lupa","dia":20,"t":"Le encantó. Se compró una lupa de detective.","emo":"burla"},
+  {"p":"d30","plano":"mateo_cel","dia":30,"t":"Día treinta. Mi tío mandó una cadena al grupo…","emo":"susp"},
+  {"p":"d30","plano":"cel_falso","dia":30,"t":"y mi mamá le contestó en dos segundos: falso, con fuentes.","emo":"burla"},
+  {"p":"giro","plano":"tio","dia":30,"t":"Ahora mi tío no reenvía nada sin preguntarle a ella primero.","emo":"burla"},
+  {"p":"cta","plano":"mateo_cierre","dia":30,"t":"Mándaselo a quien reenvía todo en tu familia.","emo":"narr"}
+ ]
+}
