@@ -911,6 +911,19 @@ const Thumb49 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width
   <text x="1400" y="1040" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="64" fill="#FF6FD8" stroke={OUT} strokeWidth="12" paintOrder="stroke">TU CRUSH</text>
   <text x="980" y="300" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="150" fill="#fff" stroke={OUT} strokeWidth="22" paintOrder="stroke" transform="rotate(-5 980 300)">¡LO ESCUCHA!</text>
   <Vignette o={0.45} /></svg></AbsoluteFill>;
+// v50 · miniatura (regla 9 del 13 dic): mismo dibujo del video, 2 personajes, 2 etiquetas, 2 palabras
+const Thumb50 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
+  <BlurG s={5}>{SETS.salon(1.0).bg}</BlurG><rect width={W} height={H} fill="#140A2E" opacity="0.25" />
+  <Glow x={560} y={560} r={640} c="#5CE8FF" o={0.32} /><Glow x={1400} y={560} r={600} c="#FF6FD8" o={0.38} />
+  {[0, 1, 2].map((k) => <circle key={k} cx={1400} cy={610} r={150 + k * 70} fill="none" stroke="#FF6FD8" strokeWidth={10 - k * 3} opacity={0.55 - k * 0.15} />)}
+  <Char k="S" exp="sorprendido" pose="manos" x={1400} y={600} s={1.6} t={0.4} />
+  <Char k="X" exp="asustado" x={560} y={590} s={1.8} t={0.2} />
+  <Tiemblo x={1400} y={450} s={1.6} t={0.3} />
+  <Etiqueta x={1400} y={115} val="SIENTE 100%#m" t={2} s={1.6} />
+  <text x="560" y="1040" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="64" fill="#5CE8FF" stroke={OUT} strokeWidth="12" paintOrder="stroke">TÚ</text>
+  <text x="1400" y="1040" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="64" fill="#FF6FD8" stroke={OUT} strokeWidth="12" paintOrder="stroke">TU CRUSH</text>
+  <text x="980" y="300" textAnchor="middle" fontFamily={FONT} fontWeight="900" fontSize="150" fill="#fff" stroke={OUT} strokeWidth="22" paintOrder="stroke" transform="rotate(-5 980 300)">¡LO SIENTE!</text>
+  <Vignette o={0.45} /></svg></AbsoluteFill>;
 const Thumb41 = () => <AbsoluteFill style={{ background: '#120A26' }}><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
   <BlurG s={5}>{SETS.salon(1.0).bg}</BlurG><rect width={W} height={H} fill="#140A2E" opacity="0.2" />
   <Glow x={500} y={520} r={620} c="#FFD23F" o={0.30} /><Glow x={1430} y={520} r={600} c="#5CFF9A" o={0.30} />
@@ -1166,6 +1179,7 @@ registerRoot(() => <>
   {D.map((sc, i) => <Composition key={i} id={`V50-${String(i).padStart(2, '0')}`} component={Scene25} defaultProps={{ i }} durationInFrames={sc.frames * 2} fps={60} width={W} height={H} />)}
   {D.map((sc, i) => <Composition key={`2d${i}`} id={`V50PLANO-${String(i).padStart(2, '0')}`} component={Scene} defaultProps={{ i }} durationInFrames={sc.frames} fps={30} width={W} height={H} />)}
   <Composition id="P25" component={P25} durationInFrames={300} fps={60} width={W} height={H} />
+  <Composition id="THUMB50" component={Thumb50} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB49" component={Thumb49} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB41" component={Thumb41} durationInFrames={1} fps={30} width={W} height={H} />
   <Composition id="THUMB11" component={Thumb11} durationInFrames={1} fps={30} width={W} height={H} />
