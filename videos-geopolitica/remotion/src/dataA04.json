@@ -1,0 +1,1154 @@
+{
+ "frames": 3165,
+ "dur": 52.737541666666665,
+ "lineas": [
+  {
+   "plano": "mateo_cel",
+   "p": "gancho",
+   "dia": 1,
+   "emo": "burla",
+   "ini": 0.25,
+   "fin": 2.973,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 0.25,
+     "fin": 0.59,
+     "kw": false
+    },
+    {
+     "w": "uno",
+     "ini": 0.59,
+     "fin": 0.79,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 0.79,
+     "fin": 0.91,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.91,
+     "fin": 1.05,
+     "kw": false
+    },
+    {
+     "w": "mamá",
+     "ini": 1.05,
+     "fin": 1.31,
+     "kw": false
+    },
+    {
+     "w": "descubriendo",
+     "ini": 1.31,
+     "fin": 1.93,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 1.93,
+     "fin": 2.03,
+     "kw": false
+    },
+    {
+     "w": "botón",
+     "ini": 2.03,
+     "fin": 2.31,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 2.31,
+     "fin": 2.43,
+     "kw": false
+    },
+    {
+     "w": "reenviar.",
+     "ini": 2.43,
+     "fin": 2.91,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día uno de mi mamá descubriendo el botón de reenviar.",
+   "oido": "Día uno de mi mamá descubriendo el botón de reenviar."
+  },
+  {
+   "plano": "cel_cadena",
+   "p": "d1",
+   "dia": 1,
+   "emo": "intriga",
+   "ini": 3.123,
+   "fin": 7.691,
+   "palabras": [
+    {
+     "w": "Le",
+     "ini": 3.123,
+     "fin": 3.303,
+     "kw": false
+    },
+    {
+     "w": "llegó",
+     "ini": 3.303,
+     "fin": 3.583,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 3.583,
+     "fin": 3.803,
+     "kw": false
+    },
+    {
+     "w": "cadena,",
+     "ini": 3.803,
+     "fin": 4.183,
+     "kw": false
+    },
+    {
+     "w": "reenvíala",
+     "ini": 4.563,
+     "fin": 5.163,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 5.163,
+     "fin": 5.323,
+     "kw": false
+    },
+    {
+     "w": "diez",
+     "ini": 5.323,
+     "fin": 5.463,
+     "kw": true
+    },
+    {
+     "w": "personas",
+     "ini": 5.463,
+     "fin": 5.983,
+     "kw": false
+    },
+    {
+     "w": "o",
+     "ini": 5.983,
+     "fin": 6.523,
+     "kw": false
+    },
+    {
+     "w": "tendrás",
+     "ini": 6.523,
+     "fin": 6.903,
+     "kw": false
+    },
+    {
+     "w": "mala",
+     "ini": 6.903,
+     "fin": 7.123,
+     "kw": false
+    },
+    {
+     "w": "suerte.",
+     "ini": 7.123,
+     "fin": 7.503,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Le llegó una cadena: reenvíala a diez personas o tendrás mala suerte.",
+   "oido": "Le llegó una cadena, reenvíala a diez personas o tendrás mala suerte."
+  },
+  {
+   "plano": "mama_cel",
+   "p": "d1",
+   "dia": 1,
+   "emo": "burla",
+   "ini": 7.841,
+   "fin": 10.268,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 7.841,
+     "fin": 7.941,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 7.941,
+     "fin": 8.061,
+     "kw": false
+    },
+    {
+     "w": "reenvió",
+     "ini": 8.061,
+     "fin": 8.501,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 8.501,
+     "fin": 8.661,
+     "kw": false
+    },
+    {
+     "w": "cuarenta.",
+     "ini": 8.661,
+     "fin": 9.201,
+     "kw": true
+    },
+    {
+     "w": "Por",
+     "ini": 9.341,
+     "fin": 9.661,
+     "kw": false
+    },
+    {
+     "w": "si",
+     "ini": 9.661,
+     "fin": 9.821,
+     "kw": false
+    },
+    {
+     "w": "acaso.",
+     "ini": 9.821,
+     "fin": 10.141,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y la reenvió a cuarenta. Por si acaso.",
+   "oido": "Y la reenvió a cuarenta. Por si acaso."
+  },
+  {
+   "plano": "cocina",
+   "p": "d3",
+   "dia": 3,
+   "emo": "narr",
+   "ini": 10.418,
+   "fin": 16.172,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 10.418,
+     "fin": 10.758,
+     "kw": false
+    },
+    {
+     "w": "tres.",
+     "ini": 10.758,
+     "fin": 11.058,
+     "kw": true
+    },
+    {
+     "w": "Seis",
+     "ini": 11.518,
+     "fin": 11.938,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 11.938,
+     "fin": 12.058,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 12.058,
+     "fin": 12.138,
+     "kw": false
+    },
+    {
+     "w": "mañana.",
+     "ini": 12.138,
+     "fin": 12.438,
+     "kw": false
+    },
+    {
+     "w": "Una",
+     "ini": 12.758,
+     "fin": 13.158,
+     "kw": false
+    },
+    {
+     "w": "imagen",
+     "ini": 13.158,
+     "fin": 13.458,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 13.458,
+     "fin": 13.618,
+     "kw": false
+    },
+    {
+     "w": "buenos",
+     "ini": 13.618,
+     "fin": 13.858,
+     "kw": false
+    },
+    {
+     "w": "días",
+     "ini": 13.858,
+     "fin": 14.118,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 14.118,
+     "fin": 14.358,
+     "kw": false
+    },
+    {
+     "w": "flores…",
+     "ini": 14.358,
+     "fin": 14.858,
+     "kw": true
+    },
+    {
+     "w": "a",
+     "ini": 14.858,
+     "fin": 15.118,
+     "kw": false
+    },
+    {
+     "w": "todos",
+     "ini": 15.118,
+     "fin": 15.358,
+     "kw": false
+    },
+    {
+     "w": "sus",
+     "ini": 15.358,
+     "fin": 15.518,
+     "kw": false
+    },
+    {
+     "w": "contactos.",
+     "ini": 15.518,
+     "fin": 16.078,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Día tres. Seis de la mañana. Una imagen de buenos días con flores… a todos sus contactos.",
+   "oido": "Día tres. Seis de la mañana. Una imagen de buenos días con flores… a todos sus contactos."
+  },
+  {
+   "plano": "mateo_oye",
+   "p": "d3",
+   "dia": 3,
+   "emo": "tension",
+   "ini": 16.322,
+   "fin": 17.322,
+   "palabras": [
+    {
+     "w": "Incluido",
+     "ini": 16.322,
+     "fin": 16.862,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 16.862,
+     "fin": 17.002,
+     "kw": false
+    },
+    {
+     "w": "jefe.",
+     "ini": 17.002,
+     "fin": 17.242,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Incluido mi jefe.",
+   "oido": "Incluido mi jefe."
+  },
+  {
+   "plano": "sofa",
+   "p": "d7",
+   "dia": 7,
+   "emo": "susp",
+   "ini": 17.472,
+   "fin": 19.545,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 17.472,
+     "fin": 17.752,
+     "kw": false
+    },
+    {
+     "w": "siete.",
+     "ini": 17.752,
+     "fin": 18.032,
+     "kw": true
+    },
+    {
+     "w": "Me",
+     "ini": 18.312,
+     "fin": 18.612,
+     "kw": false
+    },
+    {
+     "w": "escribió",
+     "ini": 18.612,
+     "fin": 18.972,
+     "kw": false
+    },
+    {
+     "w": "asustada.",
+     "ini": 18.972,
+     "fin": 19.432,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día siete. Me escribió asustada:",
+   "oido": "Día siete. Me escribió asustada."
+  },
+  {
+   "plano": "cel_noticia",
+   "p": "d7",
+   "dia": 7,
+   "emo": "tension",
+   "ini": 19.695,
+   "fin": 23.121,
+   "palabras": [
+    {
+     "w": "Mañana",
+     "ini": 19.695,
+     "fin": 20.455,
+     "kw": false
+    },
+    {
+     "w": "apagan",
+     "ini": 20.455,
+     "fin": 20.775,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 20.775,
+     "fin": 20.915,
+     "kw": false
+    },
+    {
+     "w": "internet",
+     "ini": 20.915,
+     "fin": 21.235,
+     "kw": true
+    },
+    {
+     "w": "tres",
+     "ini": 21.235,
+     "fin": 21.495,
+     "kw": true
+    },
+    {
+     "w": "días.",
+     "ini": 21.495,
+     "fin": 21.795,
+     "kw": false
+    },
+    {
+     "w": "¡Avísale",
+     "ini": 22.015,
+     "fin": 22.495,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 22.495,
+     "fin": 22.635,
+     "kw": false
+    },
+    {
+     "w": "todos!",
+     "ini": 22.635,
+     "fin": 22.835,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "¡Mañana apagan el internet tres días! ¡Avísale a todos!",
+   "oido": "Mañana apagan el internet tres días. ¡Avísale a todos!"
+  },
+  {
+   "plano": "mama_cel",
+   "p": "d7",
+   "dia": 7,
+   "emo": "burla",
+   "ini": 23.271,
+   "fin": 25.333,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 23.271,
+     "fin": 23.411,
+     "kw": false
+    },
+    {
+     "w": "llenó",
+     "ini": 23.411,
+     "fin": 23.691,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 23.691,
+     "fin": 23.791,
+     "kw": false
+    },
+    {
+     "w": "nevera.",
+     "ini": 23.791,
+     "fin": 24.211,
+     "kw": true
+    },
+    {
+     "w": "Por",
+     "ini": 24.271,
+     "fin": 24.611,
+     "kw": false
+    },
+    {
+     "w": "si",
+     "ini": 24.611,
+     "fin": 24.811,
+     "kw": false
+    },
+    {
+     "w": "acaso.",
+     "ini": 24.811,
+     "fin": 25.191,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y llenó la nevera. Por si acaso.",
+   "oido": "Y llenó la nevera. Por si acaso."
+  },
+  {
+   "plano": "cel_grupo",
+   "p": "d12",
+   "dia": 12,
+   "emo": "susp",
+   "ini": 25.483,
+   "fin": 28.445,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 25.483,
+     "fin": 25.743,
+     "kw": false
+    },
+    {
+     "w": "doce.",
+     "ini": 25.743,
+     "fin": 26.003,
+     "kw": true
+    },
+    {
+     "w": "El",
+     "ini": 26.243,
+     "fin": 26.623,
+     "kw": false
+    },
+    {
+     "w": "grupo",
+     "ini": 26.623,
+     "fin": 26.823,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 26.823,
+     "fin": 26.943,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 26.943,
+     "fin": 27.003,
+     "kw": false
+    },
+    {
+     "w": "familia",
+     "ini": 27.003,
+     "fin": 27.323,
+     "kw": false
+    },
+    {
+     "w": "ya",
+     "ini": 27.323,
+     "fin": 27.503,
+     "kw": false
+    },
+    {
+     "w": "era",
+     "ini": 27.503,
+     "fin": 27.623,
+     "kw": false
+    },
+    {
+     "w": "puras",
+     "ini": 27.623,
+     "fin": 27.923,
+     "kw": false
+    },
+    {
+     "w": "cadenas.",
+     "ini": 27.923,
+     "fin": 28.263,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día doce. El grupo de la familia ya era puras cadenas.",
+   "oido": "Día doce. El grupo de la familia ya era puras cadenas."
+  },
+  {
+   "plano": "tio",
+   "p": "d12",
+   "dia": 12,
+   "emo": "burla",
+   "ini": 28.595,
+   "fin": 32.829,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 28.595,
+     "fin": 28.795,
+     "kw": false
+    },
+    {
+     "w": "tío",
+     "ini": 28.795,
+     "fin": 28.955,
+     "kw": true
+    },
+    {
+     "w": "dijo",
+     "ini": 28.955,
+     "fin": 29.196,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 29.196,
+     "fin": 29.376,
+     "kw": false
+    },
+    {
+     "w": "eran",
+     "ini": 29.376,
+     "fin": 29.536,
+     "kw": false
+    },
+    {
+     "w": "falsas.",
+     "ini": 29.536,
+     "fin": 30.155,
+     "kw": true
+    },
+    {
+     "w": "Ella",
+     "ini": 30.315,
+     "fin": 30.736,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 30.736,
+     "fin": 30.856,
+     "kw": false
+    },
+    {
+     "w": "mandó",
+     "ini": 30.856,
+     "fin": 31.155,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 31.155,
+     "fin": 31.315,
+     "kw": false
+    },
+    {
+     "w": "cadena…",
+     "ini": 31.315,
+     "fin": 31.935,
+     "kw": false
+    },
+    {
+     "w": "para",
+     "ini": 31.935,
+     "fin": 32.216,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 32.216,
+     "fin": 32.435,
+     "kw": false
+    },
+    {
+     "w": "tío.",
+     "ini": 32.435,
+     "fin": 32.695,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Mi tío dijo que eran falsas. Ella le mandó una cadena… para mi tío.",
+   "oido": "Mi tío dijo que eran falsas. Ella le mandó una cadena… para mi tío."
+  },
+  {
+   "plano": "mesa",
+   "p": "d20",
+   "dia": 20,
+   "emo": "narr",
+   "ini": 32.979,
+   "fin": 36.39,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 32.979,
+     "fin": 33.299,
+     "kw": false
+    },
+    {
+     "w": "veinte.",
+     "ini": 33.299,
+     "fin": 33.739,
+     "kw": true
+    },
+    {
+     "w": "Le",
+     "ini": 34.039,
+     "fin": 34.339,
+     "kw": false
+    },
+    {
+     "w": "enseñé",
+     "ini": 34.339,
+     "fin": 34.699,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 34.699,
+     "fin": 34.779,
+     "kw": false
+    },
+    {
+     "w": "revisar",
+     "ini": 34.779,
+     "fin": 35.139,
+     "kw": false
+    },
+    {
+     "w": "si",
+     "ini": 35.139,
+     "fin": 35.319,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 35.319,
+     "fin": 35.519,
+     "kw": false
+    },
+    {
+     "w": "noticia",
+     "ini": 35.519,
+     "fin": 35.879,
+     "kw": false
+    },
+    {
+     "w": "es",
+     "ini": 35.879,
+     "fin": 36.039,
+     "kw": false
+    },
+    {
+     "w": "verdad.",
+     "ini": 36.039,
+     "fin": 36.219,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día veinte. Le enseñé a revisar si una noticia es verdad.",
+   "oido": "Día veinte. Le enseñé a revisar si una noticia es verdad."
+  },
+  {
+   "plano": "mama_lupa",
+   "p": "d20",
+   "dia": 20,
+   "emo": "burla",
+   "ini": 36.54,
+   "fin": 38.948,
+   "palabras": [
+    {
+     "w": "Le",
+     "ini": 36.54,
+     "fin": 36.74,
+     "kw": false
+    },
+    {
+     "w": "encantó.",
+     "ini": 36.74,
+     "fin": 37.22,
+     "kw": false
+    },
+    {
+     "w": "Se",
+     "ini": 37.32,
+     "fin": 37.54,
+     "kw": false
+    },
+    {
+     "w": "compró",
+     "ini": 37.54,
+     "fin": 37.86,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 37.86,
+     "fin": 38.02,
+     "kw": false
+    },
+    {
+     "w": "lupa",
+     "ini": 38.02,
+     "fin": 38.24,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 38.24,
+     "fin": 38.38,
+     "kw": false
+    },
+    {
+     "w": "detective.",
+     "ini": 38.38,
+     "fin": 38.64,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Le encantó. Se compró una lupa de detective.",
+   "oido": "Le encantó. Se compró una lupa de detective."
+  },
+  {
+   "plano": "mateo_cel",
+   "p": "d30",
+   "dia": 30,
+   "emo": "susp",
+   "ini": 39.098,
+   "fin": 41.841,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 39.098,
+     "fin": 39.338,
+     "kw": false
+    },
+    {
+     "w": "treinta.",
+     "ini": 39.338,
+     "fin": 39.678,
+     "kw": true
+    },
+    {
+     "w": "Mi",
+     "ini": 39.978,
+     "fin": 40.358,
+     "kw": false
+    },
+    {
+     "w": "tío",
+     "ini": 40.358,
+     "fin": 40.558,
+     "kw": true
+    },
+    {
+     "w": "mandó",
+     "ini": 40.558,
+     "fin": 40.878,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 40.878,
+     "fin": 41.018,
+     "kw": false
+    },
+    {
+     "w": "cadena",
+     "ini": 41.018,
+     "fin": 41.338,
+     "kw": false
+    },
+    {
+     "w": "al",
+     "ini": 41.338,
+     "fin": 41.438,
+     "kw": false
+    },
+    {
+     "w": "grupo.",
+     "ini": 41.438,
+     "fin": 41.658,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día treinta. Mi tío mandó una cadena al grupo…",
+   "oido": "Día treinta. Mi tío mandó una cadena al grupo."
+  },
+  {
+   "plano": "cel_falso",
+   "p": "d30",
+   "dia": 30,
+   "emo": "burla",
+   "ini": 41.991,
+   "fin": 45.82,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 41.991,
+     "fin": 42.111,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 42.111,
+     "fin": 42.231,
+     "kw": false
+    },
+    {
+     "w": "mamá",
+     "ini": 42.231,
+     "fin": 42.511,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 42.511,
+     "fin": 42.611,
+     "kw": false
+    },
+    {
+     "w": "contestó",
+     "ini": 42.611,
+     "fin": 43.111,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 43.111,
+     "fin": 43.271,
+     "kw": false
+    },
+    {
+     "w": "dos",
+     "ini": 43.271,
+     "fin": 43.471,
+     "kw": false
+    },
+    {
+     "w": "segundos,",
+     "ini": 43.471,
+     "fin": 43.931,
+     "kw": false
+    },
+    {
+     "w": "falso,",
+     "ini": 44.191,
+     "fin": 44.751,
+     "kw": true
+    },
+    {
+     "w": "con",
+     "ini": 44.951,
+     "fin": 45.111,
+     "kw": false
+    },
+    {
+     "w": "fuentes.",
+     "ini": 45.111,
+     "fin": 45.551,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "y mi mamá le contestó en dos segundos: falso, con fuentes.",
+   "oido": "Y mi mamá le contestó en dos segundos, falso, con fuentes."
+  },
+  {
+   "plano": "tio",
+   "p": "giro",
+   "dia": 30,
+   "emo": "burla",
+   "ini": 45.97,
+   "fin": 49.246,
+   "palabras": [
+    {
+     "w": "Ahora",
+     "ini": 45.97,
+     "fin": 46.27,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 46.27,
+     "fin": 46.45,
+     "kw": false
+    },
+    {
+     "w": "tío",
+     "ini": 46.45,
+     "fin": 46.65,
+     "kw": true
+    },
+    {
+     "w": "no",
+     "ini": 46.65,
+     "fin": 46.83,
+     "kw": false
+    },
+    {
+     "w": "reenvía",
+     "ini": 46.83,
+     "fin": 47.25,
+     "kw": true
+    },
+    {
+     "w": "nada",
+     "ini": 47.25,
+     "fin": 47.59,
+     "kw": false
+    },
+    {
+     "w": "sin",
+     "ini": 47.59,
+     "fin": 47.79,
+     "kw": false
+    },
+    {
+     "w": "preguntarle",
+     "ini": 47.79,
+     "fin": 48.41,
+     "kw": true
+    },
+    {
+     "w": "a",
+     "ini": 48.41,
+     "fin": 48.51,
+     "kw": false
+    },
+    {
+     "w": "ella",
+     "ini": 48.51,
+     "fin": 48.71,
+     "kw": false
+    },
+    {
+     "w": "primero.",
+     "ini": 48.71,
+     "fin": 49.03,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Ahora mi tío no reenvía nada sin preguntarle a ella primero.",
+   "oido": "Ahora mi tío no reenvía nada sin preguntarle a ella primero."
+  },
+  {
+   "plano": "mateo_cierre",
+   "p": "cta",
+   "dia": 30,
+   "emo": "narr",
+   "ini": 49.396,
+   "fin": 51.688,
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 49.396,
+     "fin": 49.996,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 49.996,
+     "fin": 50.176,
+     "kw": false
+    },
+    {
+     "w": "quien",
+     "ini": 50.176,
+     "fin": 50.316,
+     "kw": false
+    },
+    {
+     "w": "reenvía",
+     "ini": 50.316,
+     "fin": 50.696,
+     "kw": true
+    },
+    {
+     "w": "todo",
+     "ini": 50.696,
+     "fin": 50.976,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 50.976,
+     "fin": 51.096,
+     "kw": false
+    },
+    {
+     "w": "tu",
+     "ini": 51.096,
+     "fin": 51.196,
+     "kw": false
+    },
+    {
+     "w": "familia.",
+     "ini": 51.196,
+     "fin": 51.536,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Mándaselo a quien reenvía todo en tu familia.",
+   "oido": "Mándaselo a quien reenvía todo en tu familia."
+  }
+ ]
+}
