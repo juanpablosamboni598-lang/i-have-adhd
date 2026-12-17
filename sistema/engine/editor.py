@@ -31,7 +31,7 @@ VIG = np.clip(1.08 - 0.62 * r ** 2.2, 0.28, 1.0)[..., None].astype(np.float32)
 rng = np.random.default_rng(3)
 GRAIN = [(rng.standard_normal((H // 2, W // 2)).astype(np.float32)) for _ in range(6)]
 
-def grade(img, gain, off, fi):
+def color(img, gain, off):
     f = img.astype(np.float32) / 255.0
     f = np.clip(f * gain + off, 0, 1)                         # normaliza exposición por clip
     y = f[..., 0] * 0.299 + f[..., 1] * 0.587 + f[..., 2] * 0.114
@@ -40,10 +40,11 @@ def grade(img, gain, off, fi):
     shadow = np.clip(1 - y * 2.2, 0, 1); high = np.clip((y - 0.6) * 2.5, 0, 1)
     f = f + shadow * np.array([-0.015, 0.005, 0.045], np.float32) + high * np.array([-0.02, 0.0, 0.025], np.float32)
     f = np.clip((f - 0.5) * 1.16 + 0.5 - 0.015, 0, 1)            # contraste
-    f = f * VIG
+    return f * 255
+
+def finish(frame, fi):
     g = np.repeat(np.repeat(GRAIN[fi % 6], 2, 0), 2, 1)[..., None]
-    f = f + g * 0.035
-    return (np.clip(f, 0, 1) * 255).astype(np.uint8)
+    return frame * VIG + g * 0.035 * 255
 
 # ---------------- lectura de clips con rampa de velocidad ----------------
 def src_dur(path):
@@ -67,10 +68,18 @@ def local_to_src(sh, tl):
 
 class ShotReader:
     def __init__(self, sh):
-        self.sh = sh; self.black = sh['clip'] == 'black'
+        self.sh = sh; self.black = sh.get('clip') == 'black'; self.split = 'split' in sh
+        self.w, self.h = sh.get('_w', W), sh.get('_h', H)
+        if self.split:
+            n = len(sh['split']); ph = (H - 10 * (n - 1)) // n // 2 * 2
+            self.panels = []
+            for k, pn in enumerate(sh['split']):
+                pn = dict(pn); pn['t0'] = pn['t']; pn['t1'] = sh['t1']; pn['_w'] = W; pn['_h'] = ph
+                self.panels.append((k * (ph + 10), pn, ShotReader(pn)))
+            return
         if self.black: return
         m = max(sh.get('frame', 1.0) * max(sh.get('push', [1, 1])), 1.0) * 1.14  # margen para punch
-        self.m = m; self.CW, self.CH = int(W * m) // 2 * 2, int(H * m) // 2 * 2
+        self.m = m; self.CW, self.CH = int(self.w * m) // 2 * 2, int(self.h * m) // 2 * 2
         path = f"clips_raw/{sh['clip']}.mp4"; sd = src_dur(path)
         need = local_to_src(sh, sh['t1'] - sh['t0']) + 0.2
         src = min(sh.get('src', 0), max(0, sd - need - 0.05))
@@ -94,28 +103,37 @@ class ShotReader:
             self.gain = g * self.sh.get('expo', 1.0); self.off = float(np.clip(tgt50 - p50 * g, -0.35, 0.2))
         return self.cur
     def close(self):
-        if not self.black: self.p.kill()
+        if self.split:
+            for _, _, r in self.panels: r.close()
+        elif not self.black: self.p.kill()
 
 # ---------------- textos ----------------
+from PIL import ImageChops
 def font(p, s): return ImageFont.truetype(p, s)
 FS_SUB = font(F_SUB, 66); FK_SUB = font(F_KEY, 72)
 def render_word(w, key, big=False, size=150):
     f = font(F_BIG, size) if big else (FK_SUB if key else FS_SUB)
-    col = ACC if key else WHITE
+    outline = isinstance(key, str) and 'o' in key
+    col = ACC if (key and key not in ('o',)) else WHITE
     tw = int(f.getlength(w)) + 40; th = int(f.size * 1.45)
     im = Image.new('RGBA', (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.text((20, int(f.size * 0.12)), w, font=f, fill=col + (255,))
-    al = im.split()[3]
-    a1 = al.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(3)).point(lambda v: int(v * 0.85))
-    a2 = al.filter(ImageFilter.GaussianBlur(12 if not big else 16)).point(lambda v: min(255, int(v * 1.3)))
-    from PIL import ImageChops; a = ImageChops.lighter(a1, a2)
+    if outline:
+        d.text((20, int(f.size * 0.12)), w, font=f, fill=(0, 0, 0, 0), stroke_width=max(5, size // 20), stroke_fill=col + (255,))
+        al = im.split()[3]
+        a = al.filter(ImageFilter.GaussianBlur(10)).point(lambda v: int(v * 0.8))
+    else:
+        d.text((20, int(f.size * 0.12)), w, font=f, fill=col + (255,))
+        al = im.split()[3]
+        a1 = al.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(3)).point(lambda v: int(v * 0.85))
+        a2 = al.filter(ImageFilter.GaussianBlur(12 if not big else 16)).point(lambda v: min(255, int(v * 1.3)))
+        a = ImageChops.lighter(a1, a2)
     sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); sh.putalpha(a)
     return np.array(Image.alpha_composite(sh, im)).astype(np.float32) / 255.0, f
 
 def layout_line(words, big, size):
     items = []
     for w, t, k in words:
-        arr, f = render_word(w, bool(k), big, size); items.append([w, t, bool(k), arr, f])
+        arr, f = render_word(w, k, big, size); items.append([w, t, k, arr, f])
     space = items[0][4].getlength(' ') * (0.9 if big else 1.0)
     tot = sum(it[3].shape[1] - 40 for it in items) + space * (len(items) - 1)
     return items, tot, space
@@ -139,7 +157,7 @@ for b in E.get('big', []):
         assert x >= W * 0.08 - 1, ('texto grande ancho', ln, tot)
         for it in items:
             lines.append((x - 20, y0 + li * lh, it)); x += it[3].shape[1] - 40 + space
-    BIGS.append((b['t0'], b['t1'], lines, b.get('dim', 0.55)))
+    BIGS.append((b['t0'], b['t1'], lines, b.get('dim', 0.55), b.get('slam', True)))
 
 def blit(frame, arr, x, y, alpha):
     h, w = arr.shape[:2]; x = int(round(x)); y = int(round(y))
@@ -150,21 +168,21 @@ def blit(frame, arr, x, y, alpha):
     frame[y0:y1, x0:x1] = frame[y0:y1, x0:x1] * (1 - al) + a[..., :3] * 255 * al
 
 def ease(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
+def scaled(arr, sc):
+    im = Image.fromarray((arr * 255).astype(np.uint8)); nw = max(1, int(im.width * sc)); nh = max(1, int(im.height * sc))
+    return np.array(im.resize((nw, nh), Image.BILINEAR)).astype(np.float32) / 255
 
-def draw_text(frame, t):
-    for t0, t1, lines, dim in BIGS:
+def draw_text(frame, t, ox, oy):
+    for t0, t1, lines, dim, slam in BIGS:
         if t0 <= t < t1:
             frame *= (1 - dim * ease((t - t0) / 0.15))
             for x, y, (w, tw, k, arr, f) in lines:
                 if t < tw - 0.02: continue
-                p = ease((t - tw + 0.02) / 0.14); out = min(1, (t1 - t) / 0.12)
-                sc = 1 + 0.06 * (1 - p) if k else 1
-                if sc != 1:
-                    im = Image.fromarray((arr * 255).astype(np.uint8)); nw = int(im.width * sc); nh = int(im.height * sc)
-                    a2 = np.array(im.resize((nw, nh), Image.BILINEAR)).astype(np.float32) / 255
-                    blit(frame, a2, x - (nw - im.width) / 2, y - (nh - im.height) / 2, p * out)
-                else:
-                    blit(frame, arr, x, y + 14 * (1 - p), p * out)
+                p = ease((t - tw + 0.02) / (0.11 if slam else 0.14)); out = min(1, (t1 - t) / 0.12)
+                sc = 1 + (0.55 if slam else 0.06) * (1 - p)
+                a2 = scaled(arr, sc) if sc > 1.002 else arr
+                blit(frame, a2, x - (a2.shape[1] - arr.shape[1]) / 2 + ox, y - (a2.shape[0] - arr.shape[0]) / 2 + oy,
+                     min(1, p * 1.6) * out)
     for t0, t1, pos in SUBS:
         if t0 <= t < t1:
             out = min(1, (t1 - t) / 0.1)
@@ -172,7 +190,89 @@ def draw_text(frame, t):
                 if t < tw - 0.03: continue
                 p = ease((t - tw + 0.03) / 0.13)
                 y = H * SUB_Y - arr.shape[0] / 2 + 10 * (1 - p) - (4 if k else 0)
-                blit(frame, arr, x, y, p * out)
+                if k:
+                    sc = 1 + 0.28 * (1 - ease((t - tw + 0.03) / 0.18))
+                    a2 = scaled(arr, sc) if sc > 1.002 else arr
+                    blit(frame, a2, x - (a2.shape[1] - arr.shape[1]) / 2 + ox * 0.4, y - (a2.shape[0] - arr.shape[0]) / 2 + oy * 0.4, p * out)
+                    uw = (arr.shape[1] - 40) * ease((t - tw) / 0.22); uy = int(H * SUB_Y + arr.shape[0] * 0.30)
+                    if uw > 2:
+                        frame[uy:uy + 5, int(x + 20):int(x + 20 + uw)] = frame[uy:uy + 5, int(x + 20):int(x + 20 + uw)] * (1 - out) + np.array(ACC, np.float32) * out
+                else:
+                    blit(frame, arr, x + ox * 0.4, y + oy * 0.4, p * out)
+
+# ---------------- efectos ----------------
+IMPACTS = E.get('impacts', [[t, 1.0] for t, g in E.get('booms', [])])
+def impact_state(t):
+    sx = sy = chroma = flash = 0.0; zp = 1.0
+    for ti, st in IMPACTS:
+        dt = t - ti
+        if 0 <= dt < 0.6:
+            dec = math.exp(-dt * 9)
+            sx += st * 26 * dec * math.sin(dt * 83 + ti * 7); sy += st * 20 * dec * math.cos(dt * 71 + ti * 3)
+            chroma += st * 14 * math.exp(-dt * 10); flash = max(flash, st * 0.38 * max(0, 1 - dt / 0.1))
+            zp *= 1 + 0.05 * st * math.exp(-dt * 8)
+    for pt in PUNCHES:
+        dt = t - pt
+        if 0 <= dt < 0.3: chroma += 5 * (1 - dt / 0.3)
+    return sx, sy, chroma, flash, zp
+PUNCHES = [p for s in E['shots'] for p in s.get('punch', [])]
+
+def chroma_fx(frame, k):
+    k = int(round(k))
+    if k < 1: return frame
+    out = frame.copy(); out[..., 0] = np.roll(frame[..., 0], k, 1); out[..., 2] = np.roll(frame[..., 2], -k, 1)
+    return out
+
+def glitch_fx(frame, t, amt):
+    r = np.random.default_rng(int(t * 1000)); out = chroma_fx(frame, 18 * amt)
+    for _ in range(int(6 + 8 * amt)):
+        y0 = int(r.integers(0, H - 40)); hh = int(r.integers(8, 90)); dx = int(r.integers(-90, 90) * amt)
+        out[y0:y0 + hh] = np.roll(out[y0:y0 + hh], dx, 1)
+        if r.random() < 0.3: out[y0:y0 + hh] = out[y0:y0 + hh] * 0.6 + np.array([40, 70, 140], np.float32) * 0.4
+    return out
+
+LEAK_BASE = None
+def leak_fx(frame, p):
+    global LEAK_BASE
+    if LEAK_BASE is None:
+        ly, lx = np.mgrid[0:H // 8, 0:W // 8].astype(np.float32)
+        LEAK_BASE = (ly, lx)
+    ly, lx = LEAK_BASE; cx = (-0.3 + 1.6 * p) * W / 8; cy = (0.3 + 0.3 * p) * H / 8
+    g = np.exp(-(((lx - cx) / (W / 8 * 0.35)) ** 2 + ((ly - cy) / (H / 8 * 0.5)) ** 2))
+    a = math.sin(math.pi * p)
+    g = np.array(Image.fromarray((g * 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)).astype(np.float32) / 255
+    return frame + g[..., None] * np.array([110, 160, 255], np.float32) * a * 0.75
+
+# lluvia en el cristal: textura vertical que cae
+r3 = np.random.default_rng(5); RAIN = np.zeros((H * 2, W), np.float32)
+for _ in range(900):
+    x = int(r3.integers(0, W)); y = int(r3.integers(0, H * 2 - 140)); ln = int(r3.integers(30, 130)); a = float(r3.uniform(0.25, 1))
+    RAIN[y:y + ln, x] = np.linspace(0, a, ln)
+RAIN = np.array(Image.fromarray((RAIN * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))).astype(np.float32) / 255
+
+def in_ranges(t, rs):
+    for r_ in rs:
+        if r_[0] <= t < r_[1]: return r_
+    return None
+
+def render_clip(rd, sh, t, fi, w, h, shk, zp):
+    tl = t - sh['t0']; src = local_to_src(sh, tl)
+    img = rd.frame_at(src)
+    if img is None: return np.zeros((h, w, 3), np.float32)
+    d = sh['t1'] - sh['t0']; z0, z1 = sh.get('push', [1.0, 1.06])
+    z = sh.get('frame', 1.0) * (z0 + (z1 - z0) * (tl / max(d, 1e-3))) * zp
+    for pt in sh.get('punch', []):
+        if t >= pt: z *= 1 + 0.10 * ease((t - pt) / 0.18)
+    z = min(max(z, 1.0), rd.m)
+    cw = min(w * rd.m / z, rd.CW); ch = min(h * rd.m / z, rd.CH)
+    hx = 0 if sh.get('still') else 5 * math.sin(t * 2.3 + sh['t0']) + 3 * math.sin(t * 5.1)
+    hy = 0 if sh.get('still') else 4 * math.cos(t * 1.9 + sh['t0']) + 2 * math.sin(t * 4.3)
+    cx = rd.CW / 2 + sh.get('ox', 0) * (rd.CW - cw) / 2 + (shk[0] + hx) * cw / w
+    cy = rd.CH / 2 + sh.get('oy', 0) * (rd.CH - ch) / 2 + (shk[1] + hy) * ch / h
+    cx = min(max(cx, cw / 2), rd.CW - cw / 2); cy = min(max(cy, ch / 2), rd.CH - ch / 2)
+    box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
+    im = Image.fromarray(img).resize((w, h), Image.BILINEAR, box=box)
+    return color(np.asarray(im), rd.gain, rd.off)
 
 # ---------------- render de video ----------------
 shots = E['shots']
@@ -189,29 +289,42 @@ if '--solo-audio' not in sys.argv:
             if rd: rd.close()
             cur_i += 1; rd = ShotReader(shots[cur_i])
         sh = shots[cur_i]
+        sx, sy, chroma, flash, zp = impact_state(t)
         if rd.black:
             frame = np.zeros((H, W, 3), np.float32)
+        elif rd.split:
+            frame = np.zeros((H, W, 3), np.float32)
+            for y0, pn, prd in rd.panels:
+                if t < pn['t']: continue
+                p = ease((t - pn['t']) / 0.28); ph = pn['_h']
+                pf = render_clip(prd, pn, t, fi, W, ph, (sx, sy), zp)
+                dx = int((1 - p) * W * (1 if (y0 // max(ph, 1)) % 2 == 0 else -1))
+                pf = np.roll(pf, dx, 1)
+                if dx > 0: pf[:, :dx] = 0
+                elif dx < 0: pf[:, dx:] = 0
+                frame[y0:y0 + ph] = pf
         else:
-            tl = t - sh['t0']; src = local_to_src(sh, tl)
-            img = rd.frame_at(src)
-            d = sh['t1'] - sh['t0']; z0, z1 = sh.get('push', [1.0, 1.06])
-            z = sh.get('frame', 1.0) * (z0 + (z1 - z0) * (tl / d))
-            for pt in sh.get('punch', []):                       # zoom de énfasis
-                if t >= pt: z *= 1 + 0.10 * ease((t - pt) / 0.18)
-            z = min(max(z, 1.0), rd.m)
-            cw = min(W * rd.m / z, rd.CW); ch = min(H * rd.m / z, rd.CH)
-            cx = rd.CW / 2 + sh.get('ox', 0) * (rd.CW - cw) / 2; cy = rd.CH / 2 + sh.get('oy', 0) * (rd.CH - ch) / 2
-            cx = min(max(cx, cw / 2), rd.CW - cw / 2); cy = min(max(cy, ch / 2), rd.CH - ch / 2)
-            box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
-            im = Image.fromarray(img).resize((W, H), Image.BILINEAR, box=box)
-            frame = grade(np.asarray(im), rd.gain, rd.off, fi).astype(np.float32)
+            frame = render_clip(rd, sh, t, fi, W, H, (sx, sy), zp)
         for s2 in shots:                                          # motion blur en whip
             if s2.get('whip_in') and abs(t - s2['t0']) < 4 / FPS + 1e-6:
                 k = 1 - abs(t - s2['t0']) * FPS / 4.5; n = 7; sh_px = int(150 * k)
                 acc = np.zeros_like(frame)
                 for j in range(n): acc += np.roll(frame, int((j - n / 2) * sh_px / n), axis=1)
                 frame = acc / n
-        draw_text(frame, t)
+        if in_ranges(t, E.get('rain_fx', [])):
+            off = int((t * 1400) % H); frame += RAIN[H - off:2 * H - off, :, None] * 255 * 0.16
+        lk = in_ranges(t, E.get('leaks', []))
+        if lk: frame = leak_fx(frame, (t - lk[0]) / (lk[1] - lk[0]))
+        frame = finish(frame, fi)
+        draw_text(frame, t, sx * 0.6, sy * 0.6)
+        if chroma > 0.5: frame = chroma_fx(frame, chroma)
+        gl = in_ranges(t, E.get('glitch', []))
+        if gl: frame = glitch_fx(frame, t, 1 - (t - gl[0]) / (gl[1] - gl[0]) * 0.5)
+        if flash > 0: frame = frame + (255 - frame) * flash
+        for b in E.get('bars', []):                               # barras de cine
+            if b[0] <= t < b[1]:
+                bh = int(H * 0.085 * ease(min((t - b[0]) / 0.35, (b[1] - t) / 0.35)))
+                if bh > 0: frame[:bh] = 0; frame[H - bh:] = 0
         ff.stdin.write(np.clip(frame, 0, 255).astype(np.uint8).tobytes())
         if fi % 150 == 0: print('cuadro', fi, '/', NF, flush=True)
     rd.close(); ff.stdin.close(); ff.wait()
@@ -270,6 +383,14 @@ for t0, t1, typ, g in E.get('amb', []):
     elif typ == 'typing':
         tp = load('sfx/typing.wav'); x = tp[:n] / np.abs(tp).max()
         if len(x) < n: x = np.pad(x, ((0, n - len(x)), (0, 0)))
+    elif typ == 'riser':
+        tt = np.arange(n) / SR; nz = r2.standard_normal((n, 2)); x = np.zeros((n, 2))
+        for j in range(8):
+            fc = 300 * (12 ** ((j + 0.5) / 8)); b, a = butter(2, [fc * 0.8 / (SR / 2), min(fc * 1.25, 18000) / (SR / 2)], 'band')
+            seg = slice(j * n // 8, n); x[seg] += lfilter(b, a, nz[seg], axis=0) * ((j + 1) / 8)
+        x = x / np.abs(x).max() * (tt / tt[-1])[:, None] ** 2
+        x[-int(0.01 * SR):] *= np.linspace(1, 0, int(0.01 * SR))[:, None]
+        add(x.astype(np.float32), t0, g); continue
     else: continue
     fl = min(int(0.3 * SR), n // 3); w_ = np.ones(n, np.float32); w_[:fl] = np.linspace(0, 1, fl); w_[-fl:] = np.linspace(1, 0, fl)
     add((x * w_[:, None]).astype(np.float32), t0, g)
