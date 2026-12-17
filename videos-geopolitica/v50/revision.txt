@@ -1,0 +1,5 @@
+v50/sentir_v50.mp4: 330.2 s analizados
+movimiento en la franja central: mediana 9.05, mínimo por segundo 1.51 (umbral 0.6)
+detalle del fondo: mediana 4.59 (umbral 2.2)
+tramos con personajes quietos: 0 
+tramos con fondo vacío: 12 [0:45.0–0:47.0] [3:18.0–3:20.0] [3:23.0–3:24.0] [3:26.0–3:27.0] [3:44.0–3:47.0] [3:55.0–3:57.0] [4:06.0–4:10.0] [4:24.0–4:27.0] [4:39.0–4:41.0] [4:46.0–4:50.0] [4:52.0–4:55.0] [5:06.0–5:07.0]
