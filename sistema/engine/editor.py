@@ -1,0 +1,290 @@
+#!/usr/bin/env python3
+"""Editor v1 (estilo frío y general). Compositor cuadro a cuadro en Python.
+Uso: python3 editor.py edl.json   (dentro de la carpeta del video)
+
+edl.json:
+ dur, fps
+ voice: {file, gaps:[[t_insert, seg]]}         -> inserta silencios en la voz (t en tiempo original)
+ shots: [{t0,t1, clip|"black", src, frame:1.0-1.7, push:[z0,z1], ox,oy (-1..1),
+          ramp:[[t_local, speed],...], punch:[t_abs,...], whip_in:bool}]
+ subs:  [{t0,t1, words:[[w, t_abs, key?]]}]     -> subtítulo en y=SUB_Y, palabra por palabra
+ big:   [{t0,t1, lines:[[[w,t_abs,key?],...],...]}] -> texto grande a pantalla completa
+ music: {file, vol, segs:[[t_out_start, t_out_end, src_start]]}, booms:[[t, gain]], sfx:[[file,t,gain]]
+ amb:   [[t0,t1,type,gain]] type rain|wind|tick|traffic|typing
+"""
+import json, subprocess, sys, os, math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+E = json.load(open(sys.argv[1]))
+W, H = 1080, 1920; FPS = E.get('fps', 30); D = E['dur']; NF = int(round(D * FPS)); SR = 44100
+SUB_Y = 0.64
+F_SUB = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
+F_KEY = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
+F_BIG = '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
+ACC = (120, 172, 255); WHITE = (240, 243, 248)
+
+# ---------------- color: tratamiento único ----------------
+yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+r = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H * 0.47) / (H * 0.6)) ** 2)
+VIG = np.clip(1.08 - 0.62 * r ** 2.2, 0.28, 1.0)[..., None].astype(np.float32)
+rng = np.random.default_rng(3)
+GRAIN = [(rng.standard_normal((H // 2, W // 2)).astype(np.float32)) for _ in range(6)]
+
+def grade(img, gain, off, fi):
+    f = img.astype(np.float32) / 255.0
+    f = np.clip(f * gain + off, 0, 1)                         # normaliza exposición por clip
+    y = f[..., 0] * 0.299 + f[..., 1] * 0.587 + f[..., 2] * 0.114
+    f = y[..., None] * 0.82 + f * 0.18                          # desatura casi todo
+    y = y[..., None]
+    shadow = np.clip(1 - y * 2.2, 0, 1); high = np.clip((y - 0.6) * 2.5, 0, 1)
+    f = f + shadow * np.array([-0.015, 0.005, 0.045], np.float32) + high * np.array([-0.02, 0.0, 0.025], np.float32)
+    f = np.clip((f - 0.5) * 1.16 + 0.5 - 0.015, 0, 1)            # contraste
+    f = f * VIG
+    g = np.repeat(np.repeat(GRAIN[fi % 6], 2, 0), 2, 1)[..., None]
+    f = f + g * 0.035
+    return (np.clip(f, 0, 1) * 255).astype(np.uint8)
+
+# ---------------- lectura de clips con rampa de velocidad ----------------
+def src_dur(path):
+    return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
+                                capture_output=True, text=True).stdout)
+
+def local_to_src(sh, tl):
+    """integra la velocidad: devuelve segundos de fuente desde src."""
+    ramp = sh.get('ramp') or [[0, 1.0]]
+    pts = sorted(ramp); tot = 0.0; steps = 40
+    dt = tl / steps if tl > 0 else 0
+    for k in range(steps):
+        t = (k + 0.5) * dt
+        if t <= pts[0][0]: s = pts[0][1]
+        elif t >= pts[-1][0]: s = pts[-1][1]
+        else:
+            for (a, sa), (b, sb) in zip(pts, pts[1:]):
+                if a <= t <= b: s = sa + (sb - sa) * (t - a) / (b - a); break
+        tot += s * dt
+    return tot
+
+class ShotReader:
+    def __init__(self, sh):
+        self.sh = sh; self.black = sh['clip'] == 'black'
+        if self.black: return
+        m = max(sh.get('frame', 1.0) * max(sh.get('push', [1, 1])), 1.0) * 1.14  # margen para punch
+        self.m = m; self.CW, self.CH = int(W * m) // 2 * 2, int(H * m) // 2 * 2
+        path = f"clips_raw/{sh['clip']}.mp4"; sd = src_dur(path)
+        need = local_to_src(sh, sh['t1'] - sh['t0']) + 0.2
+        src = min(sh.get('src', 0), max(0, sd - need - 0.05))
+        self.src = src
+        vf = f"fps={FPS},scale={self.CW}:{self.CH}:force_original_aspect_ratio=increase,crop={self.CW}:{self.CH}"
+        self.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(src), '-i', path, '-t', str(need + 0.5),
+                                   '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+        self.idx = -1; self.cur = None; self.fs = self.CW * self.CH * 3
+        self.gain, self.off = None, None
+    def frame_at(self, src_t):
+        want = int(src_t * FPS)
+        while self.idx < want:
+            b = self.p.stdout.read(self.fs)
+            if len(b) < self.fs: break
+            self.cur = np.frombuffer(b, np.uint8).reshape(self.CH, self.CW, 3); self.idx += 1
+        if self.gain is None and self.cur is not None:
+            y = self.cur[::8, ::8].astype(np.float32).mean(2) / 255
+            p50, p98 = np.percentile(y, 50), np.percentile(y, 98)
+            tgt50, tgt98 = 0.24, 0.80
+            g = (tgt98 - tgt50) / max(p98 - p50, 0.08); g = float(np.clip(g, 0.6, 2.2))
+            self.gain = g * self.sh.get('expo', 1.0); self.off = float(np.clip(tgt50 - p50 * g, -0.35, 0.2))
+        return self.cur
+    def close(self):
+        if not self.black: self.p.kill()
+
+# ---------------- textos ----------------
+def font(p, s): return ImageFont.truetype(p, s)
+FS_SUB = font(F_SUB, 66); FK_SUB = font(F_KEY, 72)
+def render_word(w, key, big=False, size=150):
+    f = font(F_BIG, size) if big else (FK_SUB if key else FS_SUB)
+    col = ACC if key else WHITE
+    tw = int(f.getlength(w)) + 40; th = int(f.size * 1.45)
+    im = Image.new('RGBA', (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.text((20, int(f.size * 0.12)), w, font=f, fill=col + (255,))
+    al = im.split()[3]
+    a1 = al.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(3)).point(lambda v: int(v * 0.85))
+    a2 = al.filter(ImageFilter.GaussianBlur(12 if not big else 16)).point(lambda v: min(255, int(v * 1.3)))
+    from PIL import ImageChops; a = ImageChops.lighter(a1, a2)
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); sh.putalpha(a)
+    return np.array(Image.alpha_composite(sh, im)).astype(np.float32) / 255.0, f
+
+def layout_line(words, big, size):
+    items = []
+    for w, t, k in words:
+        arr, f = render_word(w, bool(k), big, size); items.append([w, t, bool(k), arr, f])
+    space = items[0][4].getlength(' ') * (0.9 if big else 1.0)
+    tot = sum(it[3].shape[1] - 40 for it in items) + space * (len(items) - 1)
+    return items, tot, space
+
+def norm(x): return (x[0], x[1], x[2] if len(x) > 2 else 0)
+SUBS = []
+for s in E.get('subs', []):
+    items, tot, space = layout_line([norm(x) for x in s['words']], False, 66)
+    x = (W - tot) / 2; pos = []
+    for it in items:
+        pos.append((x - 20, it)); x += it[3].shape[1] - 40 + space
+    assert pos[0][0] + 20 >= W * 0.08 and x - space <= W * 0.92, ('subtítulo ancho', s)
+    SUBS.append((s['t0'], s['t1'], pos))
+BIGS = []
+for b in E.get('big', []):
+    size = b.get('size', 150); lines = []
+    lh = int(size * 1.08); y0 = H * b.get('y', 0.45) - lh * len(b['lines']) / 2
+    for li, ln in enumerate(b['lines']):
+        items, tot, space = layout_line([norm(x) for x in ln], True, size)
+        x = (W - tot) / 2
+        assert x >= W * 0.08 - 1, ('texto grande ancho', ln, tot)
+        for it in items:
+            lines.append((x - 20, y0 + li * lh, it)); x += it[3].shape[1] - 40 + space
+    BIGS.append((b['t0'], b['t1'], lines, b.get('dim', 0.55)))
+
+def blit(frame, arr, x, y, alpha):
+    h, w = arr.shape[:2]; x = int(round(x)); y = int(round(y))
+    x0, y0 = max(x, 0), max(y, 0); x1, y1 = min(x + w, W), min(y + h, H)
+    if x1 <= x0 or y1 <= y0: return
+    a = arr[y0 - y:y1 - y, x0 - x:x1 - x]
+    al = a[..., 3:4] * alpha
+    frame[y0:y1, x0:x1] = frame[y0:y1, x0:x1] * (1 - al) + a[..., :3] * 255 * al
+
+def ease(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
+
+def draw_text(frame, t):
+    for t0, t1, lines, dim in BIGS:
+        if t0 <= t < t1:
+            frame *= (1 - dim * ease((t - t0) / 0.15))
+            for x, y, (w, tw, k, arr, f) in lines:
+                if t < tw - 0.02: continue
+                p = ease((t - tw + 0.02) / 0.14); out = min(1, (t1 - t) / 0.12)
+                sc = 1 + 0.06 * (1 - p) if k else 1
+                if sc != 1:
+                    im = Image.fromarray((arr * 255).astype(np.uint8)); nw = int(im.width * sc); nh = int(im.height * sc)
+                    a2 = np.array(im.resize((nw, nh), Image.BILINEAR)).astype(np.float32) / 255
+                    blit(frame, a2, x - (nw - im.width) / 2, y - (nh - im.height) / 2, p * out)
+                else:
+                    blit(frame, arr, x, y + 14 * (1 - p), p * out)
+    for t0, t1, pos in SUBS:
+        if t0 <= t < t1:
+            out = min(1, (t1 - t) / 0.1)
+            for x, (w, tw, k, arr, f) in pos:
+                if t < tw - 0.03: continue
+                p = ease((t - tw + 0.03) / 0.13)
+                y = H * SUB_Y - arr.shape[0] / 2 + 10 * (1 - p) - (4 if k else 0)
+                blit(frame, arr, x, y, p * out)
+
+# ---------------- render de video ----------------
+shots = E['shots']
+for i, s in enumerate(shots):
+    assert abs(s['t0'] - (shots[i - 1]['t1'] if i else 0)) < 1e-6, ('hueco entre planos', i)
+if '--solo-audio' not in sys.argv:
+    ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
+                           '-i', '-', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuv420p', 'edit_mudo.mp4'],
+                          stdin=subprocess.PIPE)
+    cur_i = -1; rd = None
+    for fi in range(NF):
+        t = fi / FPS
+        while cur_i + 1 < len(shots) and t >= shots[cur_i + 1]['t0']:
+            if rd: rd.close()
+            cur_i += 1; rd = ShotReader(shots[cur_i])
+        sh = shots[cur_i]
+        if rd.black:
+            frame = np.zeros((H, W, 3), np.float32)
+        else:
+            tl = t - sh['t0']; src = local_to_src(sh, tl)
+            img = rd.frame_at(src)
+            d = sh['t1'] - sh['t0']; z0, z1 = sh.get('push', [1.0, 1.06])
+            z = sh.get('frame', 1.0) * (z0 + (z1 - z0) * (tl / d))
+            for pt in sh.get('punch', []):                       # zoom de énfasis
+                if t >= pt: z *= 1 + 0.10 * ease((t - pt) / 0.18)
+            z = min(max(z, 1.0), rd.m)
+            cw = min(W * rd.m / z, rd.CW); ch = min(H * rd.m / z, rd.CH)
+            cx = rd.CW / 2 + sh.get('ox', 0) * (rd.CW - cw) / 2; cy = rd.CH / 2 + sh.get('oy', 0) * (rd.CH - ch) / 2
+            cx = min(max(cx, cw / 2), rd.CW - cw / 2); cy = min(max(cy, ch / 2), rd.CH - ch / 2)
+            box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
+            im = Image.fromarray(img).resize((W, H), Image.BILINEAR, box=box)
+            frame = grade(np.asarray(im), rd.gain, rd.off, fi).astype(np.float32)
+        for s2 in shots:                                          # motion blur en whip
+            if s2.get('whip_in') and abs(t - s2['t0']) < 4 / FPS + 1e-6:
+                k = 1 - abs(t - s2['t0']) * FPS / 4.5; n = 7; sh_px = int(150 * k)
+                acc = np.zeros_like(frame)
+                for j in range(n): acc += np.roll(frame, int((j - n / 2) * sh_px / n), axis=1)
+                frame = acc / n
+        draw_text(frame, t)
+        ff.stdin.write(np.clip(frame, 0, 255).astype(np.uint8).tobytes())
+        if fi % 150 == 0: print('cuadro', fi, '/', NF, flush=True)
+    rd.close(); ff.stdin.close(); ff.wait()
+
+# ---------------- audio ----------------
+def load(path):
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+    return np.frombuffer(b, np.float32).reshape(-1, 2).copy()
+N = int(D * SR)
+v = load(E['voice']['file'])
+parts = []; last = 0
+for tg, seg in sorted(E['voice'].get('gaps', [])):
+    parts += [v[int(last * SR):int(tg * SR)], np.zeros((int(seg * SR), 2), np.float32)]; last = tg
+parts.append(v[int(last * SR):]); v = np.concatenate(parts)
+voice = np.zeros((N, 2), np.float32); voice[:min(N, len(v))] = v[:N]
+voice /= max(1e-6, np.abs(voice).max()); voice *= 0.7
+env = np.abs(voice).mean(1); k = int(0.05 * SR)
+env = np.convolve(env, np.ones(k) / k, 'same'); env = env / max(env.max(), 1e-6)
+from scipy.ndimage import maximum_filter1d
+env = maximum_filter1d(env, int(0.25 * SR)); env = np.convolve(env, np.ones(int(0.12 * SR)) / int(0.12 * SR), 'same')
+duck = 1 - 0.62 * np.clip(env * 3, 0, 1)
+m = E['music']; mus = load(m['file']); music = np.zeros((N, 2), np.float32)
+for a0, a1, s0 in m['segs']:
+    n = int((a1 - a0) * SR); seg = mus[int(s0 * SR):int(s0 * SR) + n]
+    fade = np.ones(len(seg), np.float32); fi_ = min(int(0.04 * SR), len(seg)); fo = min(int(m.get('fade_out', 0.25) * SR), len(seg))
+    fade[:fi_] = np.linspace(0, 1, fi_); fade[-fo:] *= np.linspace(1, 0, fo)
+    music[int(a0 * SR):int(a0 * SR) + len(seg)] += seg * fade[:, None]
+music *= m['vol'] * duck[:, None]
+fx = np.zeros((N, 2), np.float32)
+def add(arr, t, g):
+    i = int(t * SR)
+    if i < 0: arr = arr[-i:]; i = 0
+    arr = arr[:N - i]; fx[i:i + len(arr)] += arr * g
+cache = {}
+for f, t, g in E.get('sfx', []):
+    if f not in cache: a = load(f); cache[f] = a / max(1e-6, np.abs(a).max())
+    add(cache[f], t, g)
+from scipy.signal import butter, lfilter
+r2 = np.random.default_rng(11)
+for t0, t1, typ, g in E.get('amb', []):
+    n = int((t1 - t0) * SR)
+    if typ == 'rain':
+        b, a = butter(2, [800 / (SR / 2), 7000 / (SR / 2)], 'band'); x = lfilter(b, a, r2.standard_normal((n, 2)), axis=0)
+        dr = (r2.random((n, 2)) > 0.9994) * r2.standard_normal((n, 2)) * 4; x = x / np.abs(x).max() + lfilter(b, a, dr, axis=0) * 0.6
+    elif typ == 'wind':
+        b, a = butter(2, 380 / (SR / 2), 'low'); x = lfilter(b, a, r2.standard_normal((n, 2)), axis=0)
+        x = x / np.abs(x).max() * (0.6 + 0.4 * np.sin(np.linspace(0, 3, n)))[:, None]
+    elif typ == 'tick':
+        x = np.zeros((n, 2), np.float32); c = load('sfx/click.wav'); c = c / np.abs(c).max()
+        step = E.get('tick_rate', 0.5)
+        for j in range(int((t1 - t0) / step)):
+            i = int(j * step * SR); seg = c[:n - i]; x[i:i + len(seg)] += seg * (1 if j % 2 else 0.8)
+    elif typ == 'traffic':
+        b, a = butter(2, [60 / (SR / 2), 900 / (SR / 2)], 'band'); x = lfilter(b, a, r2.standard_normal((n, 2)), axis=0)
+        x = x / np.abs(x).max() * (0.7 + 0.3 * np.sin(np.linspace(0, 9, n)))[:, None]
+    elif typ == 'typing':
+        tp = load('sfx/typing.wav'); x = tp[:n] / np.abs(tp).max()
+        if len(x) < n: x = np.pad(x, ((0, n - len(x)), (0, 0)))
+    else: continue
+    fl = min(int(0.3 * SR), n // 3); w_ = np.ones(n, np.float32); w_[:fl] = np.linspace(0, 1, fl); w_[-fl:] = np.linspace(1, 0, fl)
+    add((x * w_[:, None]).astype(np.float32), t0, g)
+for t, g in E.get('booms', []):
+    nn = int(SR * 2.4); tt = np.arange(nn) / SR; f = 50 * np.exp(-tt * 1.3) + 36
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 2.0); add(np.stack([x, x], 1).astype(np.float32), t, g)
+mix = voice + music + fx
+mix.astype(np.float32).tofile('mix.f32')
+a1 = subprocess.run(['ffmpeg', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', 'mix.f32', '-af',
+                     'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+js = json.loads(a1[a1.rfind('{'):a1.rfind('}') + 1])
+ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:"
+      f"measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true")
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', 'edit_mudo.mp4', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', 'mix.f32',
+                '-af', ln, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '23', '-maxrate', '4M', '-bufsize', '8M',
+                '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '44100', '-t', str(D), '-movflags', '+faststart',
+                E.get('out', 'final_v2.mp4')], check=True)
+print('OK', E.get('out', 'final_v2.mp4'))

@@ -76,3 +76,6 @@ la misma gradación.
 - [ ] Todo es frío: no queda ningún color cálido saturado en pantalla.
 - [ ] `check_safe.js` da OK.
 - [ ] El final deja una acción concreta, no desesperanza.
+
+## Edición profesional
+Ver NOTAS_EDICION.md (notas por segundo y 8 reglas). Motor: engine/editor.py + EDL JSON (ejemplo en edl/28-frio.json).
