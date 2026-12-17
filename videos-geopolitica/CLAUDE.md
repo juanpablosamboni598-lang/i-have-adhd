@@ -20,6 +20,8 @@ Prueba: del 20 nov al 9 dic la gente vio en promedio 64 s (17 %) de los videos l
 - Ritmo: un cambio (chiste, giro, número que sube) cada 10–15 s; frases cortas.
 - Al publicar: idioma del título y del audio en español (`default_language: es`, `default_audio_language: es` con `posts_update_post_metadata`).
 
+**Regla del dueño (17 dic 2026): esta sesión NO sube Shorts. Los Shorts los publica otra sesión. Aquí solo los videos largos de jxseng (YouTube) y Quatoom (Facebook).**
+
 ## Cambios del análisis de virales (13 dic 2026, OBLIGATORIO desde v49 y sr06, en los dos canales)
 Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALISIS-VIRALES-SIN-RESOLVER.md` (Sin resolver). Con el inicio nuevo, v45 siguió en 58 % a los 30 s y 37 % al 1:00. sr02 perdió la mitad en 16 s: el 79 % de sus vistas vino de Brasil.
 1. **Idioma (Sin resolver, causa n.º 1):** al publicar, `posts_update_post_metadata` con `default_language: es` y `default_audio_language: es`, igual que jxseng. Sin eso YouTube traduce el título y lo muestra en Brasil y EE. UU.
