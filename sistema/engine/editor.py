@@ -69,6 +69,7 @@ def local_to_src(sh, tl):
 class ShotReader:
     def __init__(self, sh):
         self.sh = sh; self.black = sh.get('clip') == 'black'; self.split = 'split' in sh
+        if sh.get('band'): sh['_h'] = int(W / sh.get('band_ratio', 2.0)) // 2 * 2
         self.w, self.h = sh.get('_w', W), sh.get('_h', H)
         if self.split:
             n = len(sh['split']); ph = (H - 10 * (n - 1)) // n // 2 * 2
@@ -303,6 +304,9 @@ if '--solo-audio' not in sys.argv:
                 if dx > 0: pf[:, :dx] = 0
                 elif dx < 0: pf[:, dx:] = 0
                 frame[y0:y0 + ph] = pf
+        elif sh.get('band'):                                      # plano de cine: banda 2:1 con negro arriba/abajo
+            frame = np.zeros((H, W, 3), np.float32); bh = rd.h; y0 = int(H * sh.get('band_y', 0.40) - bh / 2)
+            frame[y0:y0 + bh] = render_clip(rd, sh, t, fi, W, bh, (sx * 0.5, sy * 0.5), zp)
         else:
             frame = render_clip(rd, sh, t, fi, W, H, (sx, sy), zp)
         for s2 in shots:                                          # motion blur en whip
