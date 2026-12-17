@@ -1,0 +1,658 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Las puertas del supermercado se cierran solas. Afuera, una pared de niebla blanca se traga el parqueadero entero. Y un carro con las luces prendidas desaparece adentro. Don Ramiro, el celador de la noche, pega cinta en la rendija de la puerta con las manos temblando. ¡Nadie sale, muchacho! El que entra en esa niebla no vuelve. Tu celular vibra una sola vez: alerta de emergencia. No salgan de donde estén. La niebla durará unos treinta días. Después, sin señal. Treinta días. Tú, un celador gruñón y Manolo, el maniquí de la sección de ropa. En un supermercado que la gente saqueó esta mañana. Y una regla: puertas cerradas, rejillas tapadas y nadie toca el vidrio. Y algo, del otro lado del vidrio, acaba de tocar dos veces.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "cajas;N=asustado@0.5;gp;fx:niebla;kw:¡NO SALGAS!;sh",
+    "f": "Las puertas del supermercado se cierran solas. Afuera, una pared de niebla blanca se traga el parqueadero entero. Y un carro con las luces prendidas desaparece adentro."
+   },
+   {
+    "v": "cajas;G=asustado@0.5;low;et:G=CONFIANZA 0%#r",
+    "f": "Don Ramiro, el celador de la noche, pega cinta en la rendija de la puerta con las manos temblando."
+   },
+   {
+    "v": "cajas;G=enojado@0.5;pp;kw:¡NI UN PASO!",
+    "f": "¡Nadie sale, muchacho! El que entra en esa niebla no vuelve.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=asustado@0.5;pp;obj:celu",
+    "f": "Tu celular vibra una sola vez: alerta de emergencia. No salgan de donde estén. La niebla durará unos treinta días. Después, sin señal."
+   },
+   {
+    "v": "mall;N=preocupado@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Treinta días. Tú, un celador gruñón y Manolo, el maniquí de la sección de ropa. En un supermercado que la gente saqueó esta mañana."
+   },
+   {
+    "v": "super;G=enojado@0.5;pp",
+    "f": "Y una regla: puertas cerradas, rejillas tapadas y nadie toca el vidrio.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cajas;nite;N=asustado@0.5;pp;fx:niebla;kw:¡TOC, TOC!;sh",
+    "f": "Y algo, del otro lado del vidrio, acaba de tocar dos veces."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.231,
+    "ding"
+   ],
+   [
+    0.369,
+    "impacto"
+   ],
+   [
+    0.465,
+    "pop"
+   ],
+   [
+    0.645,
+    "ding"
+   ],
+   [
+    0.916,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día uno. Inventario. De los estantes vacíos rescatas treinta botellas de medio litro. Quince litros de agua. Para tomar, una persona necesita unos dos litros al día. Ustedes son dos. Menos de cuatro días de agua. Y faltan treinta. En la panadería quedan cuarenta panes, unos enlatados y una caja de bocadillos. Si comemos poquito, ocho días. En la bodega de atrás: una linterna, cinta plateada y un generador con veinte litros de gasolina. El generador es mío. Y la linterna también. ¿Y Manolo? Porque ya le puse el delantal de cajero. Cuatro días de agua. Ocho de comida. Y veintinueve por delante. Con una niebla que no se mueve.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "super;N=pensando@0.5;gp;ui:AGUA 15 L",
+    "f": "Día uno. Inventario. De los estantes vacíos rescatas treinta botellas de medio litro. Quince litros de agua."
+   },
+   {
+    "v": "super;N=preocupado@0.5;pp;nota:2 litros al día|por persona",
+    "f": "Para tomar, una persona necesita unos dos litros al día. Ustedes son dos. Menos de cuatro días de agua. Y faltan treinta."
+   },
+   {
+    "v": "cocina;G=sorprendido@0.5;pp;ui:COMIDA: 8 DÍAS",
+    "f": "En la panadería quedan cuarenta panes, unos enlatados y una caja de bocadillos. Si comemos poquito, ocho días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=decidido@0.5;pm;obj:linterna",
+    "f": "En la bodega de atrás: una linterna, cinta plateada y un generador con veinte litros de gasolina."
+   },
+   {
+    "v": "conserje;G=pensando@0.5;pp;et:G=CONFIANZA 10%#r",
+    "f": "El generador es mío. Y la linterna también.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=picaro@0.5;MQ=normal@0.72;pp",
+    "f": "¿Y Manolo? Porque ya le puse el delantal de cajero.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "cajas;nite;N=preocupado@0.5;gp;fx:niebla;ui:FALTAN 29 DÍAS",
+    "f": "Cuatro días de agua. Ocho de comida. Y veintinueve por delante. Con una niebla que no se mueve."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.175,
+    "pop"
+   ],
+   [
+    0.375,
+    "pop"
+   ],
+   [
+    0.538,
+    "pop"
+   ],
+   [
+    0.693,
+    "ding"
+   ],
+   [
+    0.856,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día tres. Cuatro litros. Subes por la escalera de la bodega hasta la azotea. Y te quedas sin aire. La niebla cubre la ciudad como un mar blanco. Solo asoman las puntas de los edificios. Y en el techo, el tanque de agua del supermercado. Quinientos litros. Pero lleva meses al sol, con hojas y bichos adentro. En la panadería la hierves un minuto en la estufa de gas. Así ya se puede tomar. ¿Y eso dónde lo aprendiste? En un video. Usted debería ver más videos. Pero el generador traga gasolina. Quedan ocho litros. Y sin él se apagan los congeladores. Un congelador lleno y cerrado aguanta el frío unas cuarenta y ocho horas sin luz. Así que comen primero lo de la nevera. Y el congelador no se abre.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "escalera;N=preocupado@0.5;gp;ui:AGUA 4 L",
+    "f": "Día tres. Cuatro litros. Subes por la escalera de la bodega hasta la azotea."
+   },
+   {
+    "v": "azotea;N=asustado@0.5;gp;fx:niebla",
+    "f": "Y te quedas sin aire."
+   },
+   {
+    "v": "azotea;N=sorprendido@0.5;pp;kw:¡UN MAR BLANCO!",
+    "f": "La niebla cubre la ciudad como un mar blanco. Solo asoman las puntas de los edificios. Y en el techo, el tanque de agua del supermercado."
+   },
+   {
+    "v": "azotea;N=decidido@0.5;pm;ui:AGUA 500 L",
+    "f": "Quinientos litros. Pero lleva meses al sol, con hojas y bichos adentro."
+   },
+   {
+    "v": "cocina;N=pensando@0.5;pp;nota:Hervir el agua|1 minuto",
+    "f": "En la panadería la hierves un minuto en la estufa de gas. Así ya se puede tomar."
+   },
+   {
+    "v": "cocina;G=sorprendido@0.5;pp;et:G=CONFIANZA 30%#d",
+    "f": "¿Y eso dónde lo aprendiste?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;N=picaro@0.5;pp",
+    "f": "En un video. Usted debería ver más videos.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "conserje;N=preocupado@0.5;gp;ui:GASOLINA 8 L",
+    "f": "Pero el generador traga gasolina. Quedan ocho litros. Y sin él se apagan los congeladores."
+   },
+   {
+    "v": "conserje;N=pensando@0.5;pp;nota:Congelador lleno|48 horas",
+    "f": "Un congelador lleno y cerrado aguanta el frío unas cuarenta y ocho horas sin luz. Así que comen primero lo de la nevera. Y el congelador no se abre."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "3",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.155,
+    "impacto"
+   ],
+   [
+    0.364,
+    "pop"
+   ],
+   [
+    0.455,
+    "pop"
+   ],
+   [
+    0.585,
+    "ding"
+   ],
+   [
+    0.684,
+    "pop"
+   ],
+   [
+    0.799,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día siete. A medianoche, una sombra enorme se pega al vidrio de la entrada. Alta como dos personas. Y respira. Se esconden detrás del pasillo de enlatados. Sin linterna. Casi sin respirar. La sombra sigue la luz de las neveras. Ya sé. Va detrás de la luz y del ruido. Le pegas a Manolo una linterna prendida y una radio, y lo empujas en un carrito por el pasillo hasta la puerta de atrás. La sombra se despega del vidrio y se va detrás de la luz de Manolo. Lejos de ustedes. Silencio. Ese maniquí trabaja más que el gerente. Pero en la panadería el pan se llenó de moho. Quedan dos días de comida. Y faltan veintitrés.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "cajas;nite;N=asustado@0.5;gp;fx:niebla;kw:¡ESTÁ AHÍ!",
+    "f": "Día siete. A medianoche, una sombra enorme se pega al vidrio de la entrada. Alta como dos personas. Y respira."
+   },
+   {
+    "v": "super;nite;N=asustado@0.42;G=asustado@0.58;pm",
+    "f": "Se esconden detrás del pasillo de enlatados. Sin linterna. Casi sin respirar. La sombra sigue la luz de las neveras."
+   },
+   {
+    "v": "super;nite;N=decidido@0.5;MQ=normal@0.72;pp;kw:PLAN MANOLO",
+    "f": "Ya sé. Va detrás de la luz y del ruido.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "super;nite;MQ=normal@0.5;gp;kw:¡VAMOS, MANOLO!",
+    "f": "Le pegas a Manolo una linterna prendida y una radio, y lo empujas en un carrito por el pasillo hasta la puerta de atrás."
+   },
+   {
+    "v": "conserje;nite;N=riendo@0.5;pp",
+    "f": "La sombra se despega del vidrio y se va detrás de la luz de Manolo. Lejos de ustedes. Silencio."
+   },
+   {
+    "v": "conserje;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 60%#d",
+    "f": "Ese maniquí trabaja más que el gerente.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;N=preocupado@0.5;pm;ui:COMIDA: 2 DÍAS",
+    "f": "Pero en la panadería el pan se llenó de moho. Quedan dos días de comida. Y faltan veintitrés."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "7",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.349,
+    "impacto"
+   ],
+   [
+    0.434,
+    "impacto"
+   ],
+   [
+    0.808,
+    "ding"
+   ],
+   [
+    0.867,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día doce. En el plano del supermercado encuentras algo: el muelle de carga. Y ahí quedó parqueado el camión de la mañana. Diez metros de niebla entre la puerta y el camión. Te amarras una cuerda a la cintura. Don Ramiro sostiene la otra punta. Si tiras tres veces, te jalo. Aunque no vea nada. Adentro de la niebla no ves tus propias manos. Algo se mueve a tu izquierda. Cuentas los pasos: ocho, nueve, diez. El camión está lleno de enlatados y avena. Quince días de comida. Y en el camino de vuelta encuentras a Manolo, tirado pero entero. En la farmacia del supermercado, Don Ramiro te limpia un raspón. Despacio. Como un abuelo. Mi papá me contaba de una niebla así, cuando era niño. Nadie le creía. Y el hombre que no te dejaba tocar su linterna ahora te la presta para dormir.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "conserje;N=pensando@0.5;gp;obj:plano",
+    "f": "Día doce. En el plano del supermercado encuentras algo: el muelle de carga. Y ahí quedó parqueado el camión de la mañana."
+   },
+   {
+    "v": "calle;N=decidido@0.5;gp;fx:niebla;kw:10 METROS",
+    "f": "Diez metros de niebla entre la puerta y el camión. Te amarras una cuerda a la cintura. Don Ramiro sostiene la otra punta."
+   },
+   {
+    "v": "calle;G=asustado@0.5;pp;kw:¡TRES TIRONES!",
+    "f": "Si tiras tres veces, te jalo. Aunque no vea nada.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;N=asustado@0.5;pp;fx:niebla",
+    "f": "Adentro de la niebla no ves tus propias manos. Algo se mueve a tu izquierda. Cuentas los pasos: ocho, nueve, diez."
+   },
+   {
+    "v": "calle;N=sonrisa@0.5;pm;ui:COMIDA: 15 DÍAS",
+    "f": "El camión está lleno de enlatados y avena. Quince días de comida. Y en el camino de vuelta encuentras a Manolo, tirado pero entero."
+   },
+   {
+    "v": "enfermeria;G=preocupado@0.5;pp;et:G=CONFIANZA 90%#v",
+    "f": "En la farmacia del supermercado, Don Ramiro te limpia un raspón. Despacio. Como un abuelo."
+   },
+   {
+    "v": "enfermeria;G=triste@0.5;pp",
+    "f": "Mi papá me contaba de una niebla así, cuando era niño. Nadie le creía.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "enfermeria;N=sonrojado@0.5;pp;et:N=80%#v",
+    "f": "Y el hombre que no te dejaba tocar su linterna ahora te la presta para dormir."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "12",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.162,
+    "impacto"
+   ],
+   [
+    0.32,
+    "impacto"
+   ],
+   [
+    0.544,
+    "pop"
+   ],
+   [
+    0.71,
+    "ding"
+   ],
+   [
+    0.91,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día dieciocho. En el pasillo de electrónica, Don Ramiro arma una radio con pilas de juguetes. Una hora después, la radio hace crrr… y una voz entra entre el ruido. Atención. La niebla empezará a levantarse el día treinta. No salgan antes. Repetimos: no salgan antes. Y lo del papá de Don Ramiro era verdad: en Londres, en diciembre de mil novecientos cincuenta y dos, una niebla de humo duró cinco días. Se calcula que murieron unas cuatro mil personas. Don Ramiro te abraza tan fuerte que se le cae la gorra. Manolo, con su delantal, parece que sonríe. Doce días. Solo hay que aguantar doce días más.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "super;N=pensando@0.5;gp;et:N=50%#d",
+    "f": "Día dieciocho. En el pasillo de electrónica, Don Ramiro arma una radio con pilas de juguetes."
+   },
+   {
+    "v": "super;G=decidido@0.5;pp;kw:¡SEÑAL!",
+    "f": "Una hora después, la radio hace crrr… y una voz entra entre el ruido."
+   },
+   {
+    "v": "super;N=sorprendido@0.5;pp;nota:Se levanta|el día 30",
+    "f": "Atención. La niebla empezará a levantarse el día treinta. No salgan antes. Repetimos: no salgan antes."
+   },
+   {
+    "v": "londres;nite;gp;fx:niebla;kw:LONDRES, 1952",
+    "f": "Y lo del papá de Don Ramiro era verdad: en Londres, en diciembre de mil novecientos cincuenta y dos, una niebla de humo duró cinco días. Se calcula que murieron unas cuatro mil personas."
+   },
+   {
+    "v": "super;G=sonrisa@0.42;N=riendo@0.58;pm;et:G=CONFIANZA 95%#v",
+    "f": "Don Ramiro te abraza tan fuerte que se le cae la gorra. Manolo, con su delantal, parece que sonríe."
+   },
+   {
+    "v": "cajas;N=decidido@0.5;gp;fx:niebla;ui:FALTAN 12 DÍAS",
+    "f": "Doce días. Solo hay que aguantar doce días más."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "18",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.158,
+    "impacto"
+   ],
+   [
+    0.298,
+    "pop"
+   ],
+   [
+    0.436,
+    "impacto"
+   ],
+   [
+    0.761,
+    "ding"
+   ],
+   [
+    0.937,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veinticuatro. El generador se apaga. Y por las rejillas del techo empieza a bajar un hilo de niebla blanca. Corren a la bodega por cinta y bolsas de basura. Don Ramiro con la linterna. Tú subido en una escalera. Si te toca, no respires. Cierras los ojos y bajas. ¿Entendido? Solo si usted baja conmigo. Tapas una rejilla. Y otra. Y otra. La niebla te roza los dedos: está helada. Queda la última. Hasta que sale el sol y la cinta aguanta. La niebla se queda afuera. Aguantaron la peor noche.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "super;nite;N=asustado@0.5;gp;fx:niebla;kw:¡ESTÁ ENTRANDO!",
+    "f": "Día veinticuatro. El generador se apaga. Y por las rejillas del techo empieza a bajar un hilo de niebla blanca."
+   },
+   {
+    "v": "conserje;nite;N=decidido@0.42;G=decidido@0.58;pm;obj:linterna",
+    "f": "Corren a la bodega por cinta y bolsas de basura. Don Ramiro con la linterna. Tú subido en una escalera."
+   },
+   {
+    "v": "conserje;nite;G=enojado@0.5;low",
+    "f": "Si te toca, no respires. Cierras los ojos y bajas. ¿Entendido?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;nite;N=preocupado@0.5;pp;et:N=30%#r",
+    "f": "Solo si usted baja conmigo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "super;nite;N=asustado@0.5;pm;kw:¡LA ÚLTIMA!",
+    "f": "Tapas una rejilla. Y otra. Y otra. La niebla te roza los dedos: está helada. Queda la última."
+   },
+   {
+    "v": "cajas;N=sonrisa@0.5;G=sonrisa@0.62;pm;fx:brillo",
+    "f": "Hasta que sale el sol y la cinta aguanta. La niebla se queda afuera. Aguantaron la peor noche."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "24",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.237,
+    "pop"
+   ],
+   [
+    0.574,
+    "ding"
+   ],
+   [
+    0.619,
+    "impacto"
+   ],
+   [
+    0.824,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día treinta. Al amanecer, la niebla empieza a bajar. Desde la azotea ves aparecer los techos, las calles, los carros. Justo como dijo la radio. Escribes S O S con carritos de mercado en el parqueadero. Manolo saluda con su delantal. Lo logramos, muchacho. Treinta días. Pero cuando bajan al parqueadero, ves algo en el asfalto mojado: huellas. Enormes. Que salen de la niebla y llegan hasta la puerta del supermercado. Y la cinta de la puerta está rota. Desde adentro.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=sorprendido@0.5;gp;fx:reflectores;kw:¡SE VA!",
+    "f": "Día treinta. Al amanecer, la niebla empieza a bajar. Desde la azotea ves aparecer los techos, las calles, los carros. Justo como dijo la radio."
+   },
+   {
+    "v": "azotea;N=decidido@0.5;MQ=normal@0.72;pm;kw:S.O.S.",
+    "f": "Escribes S O S con carritos de mercado en el parqueadero. Manolo saluda con su delantal."
+   },
+   {
+    "v": "azotea;G=sonrisa@0.5;pp;et:G=CONFIANZA 100%#v",
+    "f": "Lo logramos, muchacho. Treinta días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;N=asustado@0.5;gp;fx:niebla;kw:¿HUELLAS?",
+    "f": "Pero cuando bajan al parqueadero, ves algo en el asfalto mojado: huellas. Enormes. Que salen de la niebla y llegan hasta la puerta del supermercado."
+   },
+   {
+    "v": "cajas;N=pensando@0.5;pp;kw:¿PARTE 2?",
+    "f": "Y la cinta de la puerta está rota. Desde adentro."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.319,
+    "impacto"
+   ],
+   [
+    0.526,
+    "ding"
+   ],
+   [
+    0.578,
+    "impacto"
+   ],
+   [
+    0.887,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ahora dime tú: ¿te quedas en el supermercado o sales a buscar ayuda? ¿Y cuántos días habrías aguantado tú? Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=pensando@0.36;G=sonrisa@0.64;pm;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿te quedas en el supermercado o sales a buscar ayuda? ¿Y cuántos días habrías aguantado tú?"
+   },
+   {
+    "v": "azotea;N=picaro@0.5;MQ=normal@0.72;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.51,
+    "impacto"
+   ]
+  ]
+ }
+]
