@@ -1,0 +1,654 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Llueve tan fuerte que no ves la esquina. Y el río del barrio acaba de salirse. El agua café ya tapa las llantas de los carros. Don Ramiro, el portero que te regaña por cada portazo, cierra la reja del edificio y te jala del brazo. ¡Arriba, muchacho! ¡Con esa corriente no se juega! Tu celular vibra una sola vez: alerta de inundación. No salgan. Los rescates pueden tardar treinta días. Después, sin señal. Treinta días. Tú, un portero gruñón y Manolo, el maniquí de la sastrería del primer piso, que Don Ramiro subió por si acaso. Y una regla: nadie toca el agua de la calle. Ni para lavarse. Y en la escalera, el agua ya cubre el primer escalón.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "calle;N=asustado@0.5;gp;fx:lluvia;kw:¡EL RÍO!;sh",
+    "f": "Llueve tan fuerte que no ves la esquina. Y el río del barrio acaba de salirse. El agua café ya tapa las llantas de los carros."
+   },
+   {
+    "v": "conserje;G=asustado@0.5;low;et:G=CONFIANZA 0%#r",
+    "f": "Don Ramiro, el portero que te regaña por cada portazo, cierra la reja del edificio y te jala del brazo."
+   },
+   {
+    "v": "conserje;G=enojado@0.5;pp;kw:¡ARRIBA, YA!",
+    "f": "¡Arriba, muchacho! ¡Con esa corriente no se juega!",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;N=asustado@0.5;pp;obj:celu",
+    "f": "Tu celular vibra una sola vez: alerta de inundación. No salgan. Los rescates pueden tardar treinta días. Después, sin señal."
+   },
+   {
+    "v": "escalera;N=preocupado@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Treinta días. Tú, un portero gruñón y Manolo, el maniquí de la sastrería del primer piso, que Don Ramiro subió por si acaso."
+   },
+   {
+    "v": "cuarto;G=enojado@0.5;pp",
+    "f": "Y una regla: nadie toca el agua de la calle. Ni para lavarse.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;N=asustado@0.5;pp;fx:inunda;kw:¡YA SUBE!;sh",
+    "f": "Y en la escalera, el agua ya cubre el primer escalón."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.235,
+    "ding"
+   ],
+   [
+    0.39,
+    "impacto"
+   ],
+   [
+    0.466,
+    "pop"
+   ],
+   [
+    0.632,
+    "ding"
+   ],
+   [
+    0.919,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día uno. Agua por todas partes. Y ni una gota para tomar. En tu cocina: doce litros en botellas. Una persona necesita unos dos litros al día para tomar. Ustedes son dos. Seis días de agua. Y faltan treinta. Arroz, lentejas, atún y un paquete de arepas. Si comemos poquito, siete días. En la portería: una linterna, un radio de pilas, una soga y el bote inflable de la piscina del edificio. El bote es del edificio. O sea, mío. ¿Y Manolo? Porque ya le puse salvavidas. Seis días de agua. Siete de comida. Y la calle ya es un río que llega al primer piso.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "cocina;N=pensando@0.5;gp;ui:AGUA POTABLE 12 L",
+    "f": "Día uno. Agua por todas partes. Y ni una gota para tomar. En tu cocina: doce litros en botellas."
+   },
+   {
+    "v": "cocina;N=preocupado@0.5;pp;nota:2 litros al día|por persona",
+    "f": "Una persona necesita unos dos litros al día para tomar. Ustedes son dos. Seis días de agua. Y faltan treinta."
+   },
+   {
+    "v": "cocina;G=sorprendido@0.5;pp;ui:COMIDA: 7 DÍAS",
+    "f": "Arroz, lentejas, atún y un paquete de arepas. Si comemos poquito, siete días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=decidido@0.5;pm;obj:linterna",
+    "f": "En la portería: una linterna, un radio de pilas, una soga y el bote inflable de la piscina del edificio."
+   },
+   {
+    "v": "conserje;G=pensando@0.5;pp;et:G=CONFIANZA 10%#r",
+    "f": "El bote es del edificio. O sea, mío.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=picaro@0.5;MQ=normal@0.72;pp",
+    "f": "¿Y Manolo? Porque ya le puse salvavidas.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "calle;N=preocupado@0.5;gp;fx:lluvia;ui:AGUA: PISO 1",
+    "f": "Seis días de agua. Siete de comida. Y la calle ya es un río que llega al primer piso."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.199,
+    "pop"
+   ],
+   [
+    0.388,
+    "pop"
+   ],
+   [
+    0.511,
+    "pop"
+   ],
+   [
+    0.699,
+    "ding"
+   ],
+   [
+    0.841,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día cuatro. Un vecino intenta cruzar la calle a pie. Quince centímetros de agua en movimiento bastan para tumbar a una persona. Treinta, para arrastrar un carro. Don Ramiro le lanza la soga desde la ventana del segundo piso y lo jala hasta la reja. Por poco. Esa noche quedan tres litros. Pero arriba sigue cayendo agua limpia. Subes a la azotea con todas las ollas del edificio. En una hora, las ollas están llenas. Igual la hierves un minuto en la estufa, por si acaso. Así ya se puede tomar. Muchacho, eso no te lo enseñaron en el colegio. No. Me lo enseñó la lluvia. Hace cuatro días. Cuarenta litros. El agua para tomar, resuelta. Por ahora.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "calle;N=asustado@0.5;gp;nota:15 cm de corriente|te tumban",
+    "f": "Día cuatro. Un vecino intenta cruzar la calle a pie. Quince centímetros de agua en movimiento bastan para tumbar a una persona. Treinta, para arrastrar un carro."
+   },
+   {
+    "v": "calle;G=decidido@0.5;pp;kw:¡LA SOGA!",
+    "f": "Don Ramiro le lanza la soga desde la ventana del segundo piso y lo jala hasta la reja. Por poco."
+   },
+   {
+    "v": "azotea;nite;N=decidido@0.5;gp;fx:lluvia;ui:AGUA POTABLE 3 L",
+    "f": "Esa noche quedan tres litros. Pero arriba sigue cayendo agua limpia. Subes a la azotea con todas las ollas del edificio."
+   },
+   {
+    "v": "azotea;nite;N=sonrisa@0.5;pp;kw:¡LLENAS!",
+    "f": "En una hora, las ollas están llenas."
+   },
+   {
+    "v": "cocina;N=pensando@0.5;pp;nota:Hervir el agua|1 minuto",
+    "f": "Igual la hierves un minuto en la estufa, por si acaso. Así ya se puede tomar."
+   },
+   {
+    "v": "cocina;G=sorprendido@0.5;pp;et:G=CONFIANZA 35%#d",
+    "f": "Muchacho, eso no te lo enseñaron en el colegio.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;N=picaro@0.5;pp",
+    "f": "No. Me lo enseñó la lluvia. Hace cuatro días.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "cocina;N=sonrisa@0.42;MQ=normal@0.62;pm;ui:AGUA POTABLE 40 L",
+    "f": "Cuarenta litros. El agua para tomar, resuelta. Por ahora."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "4",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.239,
+    "impacto"
+   ],
+   [
+    0.418,
+    "pop"
+   ],
+   [
+    0.586,
+    "impacto"
+   ],
+   [
+    0.656,
+    "pop"
+   ],
+   [
+    0.791,
+    "ding"
+   ],
+   [
+    0.944,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día nueve. A medianoche, un ruido como de trueno. El muro del parqueadero se rompe y el agua sube un piso entero en una hora. Te despiertas con los pies mojados. Don Ramiro grita desde el pasillo. La comida está en la portería. Abajo. Ya sé. Manolo flota. Amarras a Manolo con su salvavidas, le pones encima las bolsas de comida y lo empujas por la escalera como una balsa. Funciona. Manolo sube flotando hasta el tercer piso con todo el mercado encima. Sin mojar ni una arepa. Ese maniquí rema mejor que mi cuñado. Pero las lentejas se mojaron y se dañaron. Quedan dos días de comida. Y faltan veintiuno.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "escalera;nite;N=asustado@0.5;gp;fx:inunda;kw:¡PISO 2!",
+    "f": "Día nueve. A medianoche, un ruido como de trueno. El muro del parqueadero se rompe y el agua sube un piso entero en una hora."
+   },
+   {
+    "v": "noche;nite;N=asustado@0.42;G=asustado@0.58;pm",
+    "f": "Te despiertas con los pies mojados. Don Ramiro grita desde el pasillo. La comida está en la portería. Abajo."
+   },
+   {
+    "v": "conserje;nite;N=decidido@0.5;MQ=normal@0.72;pp;kw:PLAN MANOLO",
+    "f": "Ya sé. Manolo flota.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "escalera;nite;MQ=normal@0.5;gp;fx:inunda;kw:¡REMA, MANOLO!",
+    "f": "Amarras a Manolo con su salvavidas, le pones encima las bolsas de comida y lo empujas por la escalera como una balsa."
+   },
+   {
+    "v": "escalera;nite;N=riendo@0.5;pp",
+    "f": "Funciona. Manolo sube flotando hasta el tercer piso con todo el mercado encima. Sin mojar ni una arepa."
+   },
+   {
+    "v": "cuarto;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 60%#d",
+    "f": "Ese maniquí rema mejor que mi cuñado.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;N=preocupado@0.5;pm;ui:COMIDA: 2 DÍAS",
+    "f": "Pero las lentejas se mojaron y se dañaron. Quedan dos días de comida. Y faltan veintiuno."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "9",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.406,
+    "impacto"
+   ],
+   [
+    0.442,
+    "impacto"
+   ],
+   [
+    0.813,
+    "ding"
+   ],
+   [
+    0.876,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día catorce. Desde el balcón ves la panadería de la esquina. El segundo piso sigue seco. Y la vitrina tiene pan. Treinta metros de agua café. Inflas el bote de la piscina. Te amarras la soga a la cintura. Don Ramiro sostiene la otra punta. Si tiras tres veces, te jalo. Y no sueltes el remo. Pasa flotando un carro. Una nevera. Un sofá con un gato encima, muy ofendido. Remas despacio, lejos de la corriente. Vuelves con pan, harina y enlatados. Quince días de comida. Y con el gato, que ahora se llama Capitán. En el botiquín del edificio, Don Ramiro te cura las ampollas de las manos. Despacio. Como un abuelo. Llevo treinta años cuidando este edificio. Nunca había tenido a quién cuidar de verdad. Y el portero que te regañaba por cada portazo ahora te guarda la mejor arepa.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "balcon;N=pensando@0.5;gp;obj:plano",
+    "f": "Día catorce. Desde el balcón ves la panadería de la esquina. El segundo piso sigue seco. Y la vitrina tiene pan."
+   },
+   {
+    "v": "calle;N=decidido@0.5;gp;fx:inunda;kw:30 METROS",
+    "f": "Treinta metros de agua café. Inflas el bote de la piscina. Te amarras la soga a la cintura. Don Ramiro sostiene la otra punta."
+   },
+   {
+    "v": "calle;G=asustado@0.5;pp;kw:¡TRES TIRONES!",
+    "f": "Si tiras tres veces, te jalo. Y no sueltes el remo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;N=asustado@0.5;pp;fx:lluvia",
+    "f": "Pasa flotando un carro. Una nevera. Un sofá con un gato encima, muy ofendido. Remas despacio, lejos de la corriente."
+   },
+   {
+    "v": "calle;N=sonrisa@0.5;pm;ui:COMIDA: 15 DÍAS",
+    "f": "Vuelves con pan, harina y enlatados. Quince días de comida. Y con el gato, que ahora se llama Capitán."
+   },
+   {
+    "v": "enfermeria;G=preocupado@0.5;pp;et:G=CONFIANZA 90%#v",
+    "f": "En el botiquín del edificio, Don Ramiro te cura las ampollas de las manos. Despacio. Como un abuelo."
+   },
+   {
+    "v": "enfermeria;G=triste@0.5;pp",
+    "f": "Llevo treinta años cuidando este edificio. Nunca había tenido a quién cuidar de verdad.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "enfermeria;N=sonrojado@0.5;pp;et:N=80%#v",
+    "f": "Y el portero que te regañaba por cada portazo ahora te guarda la mejor arepa."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "14",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.158,
+    "impacto"
+   ],
+   [
+    0.327,
+    "impacto"
+   ],
+   [
+    0.555,
+    "pop"
+   ],
+   [
+    0.689,
+    "ding"
+   ],
+   [
+    0.914,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día dieciocho. En el apartamento del quinto piso, el de las luces de colores, Don Ramiro arregla el radio de pilas. Una hora después: crrr… y una voz entre la lluvia. Atención. Los botes de rescate llegarán a su barrio el día treinta. Marquen S O S en las azoteas. Repetimos: día treinta. Y no es exagerado: en Mawsynram, en la India, el lugar más lluvioso del mundo, caen unos once mil ochocientos milímetros de lluvia al año. Aquí ya van dos semanas seguidas. Don Ramiro te abraza tan fuerte que se le cae la gorra. Manolo, con su salvavidas, parece que aplaude. Doce días. Solo hay que aguantar doce días más.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "fiesta;nite;N=pensando@0.5;gp;et:N=50%#d",
+    "f": "Día dieciocho. En el apartamento del quinto piso, el de las luces de colores, Don Ramiro arregla el radio de pilas."
+   },
+   {
+    "v": "fiesta;nite;G=decidido@0.5;pp;kw:¡SEÑAL!",
+    "f": "Una hora después: crrr… y una voz entre la lluvia."
+   },
+   {
+    "v": "fiesta;nite;N=sorprendido@0.5;pp;nota:Rescate: día 30|S.O.S. en techos",
+    "f": "Atención. Los botes de rescate llegarán a su barrio el día treinta. Marquen S O S en las azoteas. Repetimos: día treinta."
+   },
+   {
+    "v": "calle;gp;nota:Mawsynram, India|11.870 mm al año",
+    "f": "Y no es exagerado: en Mawsynram, en la India, el lugar más lluvioso del mundo, caen unos once mil ochocientos milímetros de lluvia al año. Aquí ya van dos semanas seguidas."
+   },
+   {
+    "v": "fiesta;nite;G=sonrisa@0.42;N=riendo@0.58;pm;et:G=CONFIANZA 95%#v",
+    "f": "Don Ramiro te abraza tan fuerte que se le cae la gorra. Manolo, con su salvavidas, parece que aplaude."
+   },
+   {
+    "v": "balcon;N=decidido@0.5;gp;ui:FALTAN 12 DÍAS",
+    "f": "Doce días. Solo hay que aguantar doce días más."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "18",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.198,
+    "impacto"
+   ],
+   [
+    0.297,
+    "pop"
+   ],
+   [
+    0.493,
+    "pop"
+   ],
+   [
+    0.77,
+    "ding"
+   ],
+   [
+    0.94,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veinticuatro. Una tormenta eléctrica. Y el agua llega a tu piso. Sube por la alfombra, por la cama, por tus pies. Suben todo a la azotea: el agua, la comida, las cobijas. Don Ramiro con la linterna. Tú cargando a Manolo. Si el agua llega al último piso, te subes al tanque y no miras atrás. ¿Entendido? Solo si usted sube conmigo. Toda la noche bajo un plástico, con los rayos encima. Y el agua subiendo, escalón por escalón. Hasta que sale el sol. La lluvia para. Y el agua se queda a dos escalones de la azotea. Aguantaron la peor noche.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "cuarto;nite;N=asustado@0.5;gp;fx:inunda;kw:¡PISO 3!",
+    "f": "Día veinticuatro. Una tormenta eléctrica. Y el agua llega a tu piso. Sube por la alfombra, por la cama, por tus pies."
+   },
+   {
+    "v": "escalera;nite;N=decidido@0.42;G=decidido@0.58;pm;obj:linterna",
+    "f": "Suben todo a la azotea: el agua, la comida, las cobijas. Don Ramiro con la linterna. Tú cargando a Manolo."
+   },
+   {
+    "v": "escalera;nite;G=enojado@0.5;low",
+    "f": "Si el agua llega al último piso, te subes al tanque y no miras atrás. ¿Entendido?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=preocupado@0.5;pp;et:N=30%#r",
+    "f": "Solo si usted sube conmigo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "azotea;nite;N=asustado@0.5;pm;fx:rayo;kw:¡AGUANTA!",
+    "f": "Toda la noche bajo un plástico, con los rayos encima. Y el agua subiendo, escalón por escalón."
+   },
+   {
+    "v": "azotea;N=sonrisa@0.5;G=sonrisa@0.62;pm;fx:brillo",
+    "f": "Hasta que sale el sol. La lluvia para. Y el agua se queda a dos escalones de la azotea. Aguantaron la peor noche."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "24",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.234,
+    "pop"
+   ],
+   [
+    0.583,
+    "ding"
+   ],
+   [
+    0.622,
+    "impacto"
+   ],
+   [
+    0.797,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día treinta. Al amanecer se oye un motor. Un bote de rescate naranja dobla la esquina. Justo como dijo la radio. Escribes S O S con cobijas en el piso de la azotea. Manolo agita su salvavidas. Lo logramos, muchacho. Treinta días. Pero el que maneja el bote no lleva uniforme de rescate. Lleva una gorra de portero. Igualita a la de Don Ramiro. Y Don Ramiro, pálido, susurra: es mi hermano gemelo. Hace treinta años que no lo veo.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=sorprendido@0.5;gp;fx:reflectores;kw:¡UN BOTE!",
+    "f": "Día treinta. Al amanecer se oye un motor. Un bote de rescate naranja dobla la esquina. Justo como dijo la radio."
+   },
+   {
+    "v": "azotea;N=decidido@0.5;MQ=normal@0.72;pm;kw:S.O.S.",
+    "f": "Escribes S O S con cobijas en el piso de la azotea. Manolo agita su salvavidas."
+   },
+   {
+    "v": "azotea;G=sonrisa@0.5;pp;et:G=CONFIANZA 100%#v",
+    "f": "Lo logramos, muchacho. Treinta días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;N=asustado@0.5;gp;fx:inunda;kw:¿QUIÉN ES?",
+    "f": "Pero el que maneja el bote no lleva uniforme de rescate. Lleva una gorra de portero. Igualita a la de Don Ramiro."
+   },
+   {
+    "v": "azotea;N=pensando@0.5;pp;kw:¿PARTE 2?",
+    "f": "Y Don Ramiro, pálido, susurra: es mi hermano gemelo. Hace treinta años que no lo veo."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.273,
+    "impacto"
+   ],
+   [
+    0.483,
+    "ding"
+   ],
+   [
+    0.535,
+    "impacto"
+   ],
+   [
+    0.81,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ahora dime tú: ¿te subes a ese bote o esperas el siguiente? ¿Y cuántos días habrías aguantado tú? Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=pensando@0.36;G=sonrisa@0.64;pm;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿te subes a ese bote o esperas el siguiente? ¿Y cuántos días habrías aguantado tú?"
+   },
+   {
+    "v": "azotea;N=picaro@0.5;MQ=normal@0.72;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.496,
+    "impacto"
+   ]
+  ]
+ }
+]
