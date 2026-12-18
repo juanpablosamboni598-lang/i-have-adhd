@@ -102,3 +102,6 @@ Motor: `engine/editor.py`. Cada técnica tiene su clave en el EDL (ver al final)
 - Las capturas van como pop sobre gris oscuro (y 0.30) para no chocar con el subtítulo.
 - Fondos claros: expo 0.72 y `sub_halo: 1` para que el subtítulo blanco se lea.
 - Créditos en sistema/fuentes/<video>.md.
+
+
+> Estilo "estrategia de negocio" (ritmo calmado, tipografía editorial): ver [FICHAS_ESTRATEGIA.md](FICHAS_ESTRATEGIA.md).
