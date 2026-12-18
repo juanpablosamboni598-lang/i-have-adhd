@@ -121,5 +121,30 @@ class TestCompositor(unittest.TestCase):
         c.cerrar()
 
 
+class TestFunciones2(unittest.TestCase):
+    def test_escala_por_eje(self):
+        # barra 40x20 con ex=2 anclada a la izquierda en x=50 → ocupa x 50..130 (crece hacia la derecha)
+        c = Compositor(W, H, [color([255, 255, 0], w=0.2, h=20 / H, x=0.25, ancla=[0, 0.5], ex=2)])
+        f = c.render(0)
+        self.assertEqual(f[150, 52, 0], 255); self.assertEqual(f[150, 127, 0], 255); self.assertEqual(f[150, 134, 0], 0); self.assertEqual(f[150, 46, 0], 0)
+        self.assertEqual(f[150 - 12, 90, 0], 0)                         # alto sin cambio
+        anim = Compositor(W, H, [color([255, 255, 0], w=0.2, h=20 / H, x=0.25, ancla=[0, 0.5], ex=[[0, 0, 'lin'], [1, 1]])])
+        self.assertEqual(anim.render(0.5)[150, 66, 0], 255); self.assertEqual(anim.render(0.5)[150, 74, 0], 0)   # a la mitad: 20 px
+
+    def test_mascara_texto(self):
+        d = tempfile.mkdtemp(); p = os.path.join(d, 'g.png')
+        Image.fromarray(np.full((100, 100, 3), (0, 255, 0), np.uint8)).save(p)
+        c = Compositor(W, H, [{'tipo': 'imagen', 'src': p, 't0': 0, 't1': 5, 'mascara': {'texto': 'I', 'tam': 200}}], fondo=[0, 0, 0])
+        f = c.render(0)
+        self.assertEqual(f[150, 100, 1], 255)                           # dentro de la "I": verde
+        self.assertEqual(f[150, 60, 1], 0)                              # fuera de la letra: fondo
+
+    def test_filtros_imagen(self):
+        d = tempfile.mkdtemp(); p = os.path.join(d, 'r.png')
+        Image.fromarray(np.full((50, 50, 3), (200, 0, 0), np.uint8)).save(p)
+        f = Compositor(W, H, [{'tipo': 'imagen', 'src': p, 't0': 0, 't1': 5, 'ajuste': 'cubrir', 'bn': True, 'brillo': 0.5}]).render(0)
+        px = f[150, 100].astype(int); self.assertTrue(abs(px[0] - px[1]) <= 1 and 25 < px[0] < 40, px)   # gris (≈60) × 0.5
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)

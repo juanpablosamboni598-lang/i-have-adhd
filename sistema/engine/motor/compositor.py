@@ -64,22 +64,23 @@ class Compositor:
     def dibujar(self, cv, l, t):
         tl = t - l.t0
         esc = float(l.p('escala', 1.0, tl)); op = float(l.p('opacidad', 1.0, tl))
-        if esc <= 1e-4 or op <= 1e-3: return
+        ex = float(l.p('ex', 1.0, tl)); ey = float(l.p('ey', 1.0, tl))           # escala independiente por eje
+        if esc * min(ex, ey) <= 1e-4 or op <= 1e-3: return
         rotd = float(l.p('rot', 0.0, tl)); rot = math.radians(rotd)
         ax, ay = l.p('ancla', [0.5, 0.5], tl)
         Tx, Ty = float(l.p('x', 0.5, tl)) * self.W, float(l.p('y', 0.5, tl)) * self.H
         img0, r0 = l.f.imagen(t)
-        k0 = r0 / esc
+        k0 = r0 / (esc * max(ex, ey))
         img, r = l.reducir(img0, r0, int(k0 // 2) if k0 >= 4 else 1)
-        k = r / esc; rw, rh = img.size
+        kx, ky = r / (esc * ex), r / (esc * ey); rw, rh = img.size
         Ax, Ay = PAD + ax * (rw - 2 * PAD), PAD + ay * (rh - 2 * PAD)
         sh = l.c.get('sombra'); m = int(sh.get('blur', 20) * self.K * 2 + 2) if sh else 0
         ox, oy = Tx - Ax, Ty - Ay
-        if abs(rotd) < 1e-6 and abs(k - 1) < 1e-6 and abs(ox - round(ox)) < 1e-3 and abs(oy - round(oy)) < 1e-3 and not m:
+        if abs(rotd) < 1e-6 and abs(kx - 1) < 1e-6 and abs(ky - 1) < 1e-6 and abs(ox - round(ox)) < 1e-3 and abs(oy - round(oy)) < 1e-3 and not m:
             out = img.convert('RGBA'); bx, by = round(ox), round(oy)          # atajo: sin remuestreo
         else:
             cs, sn = math.cos(rot), math.sin(rot)
-            pts = [(Tx + (cs * (qx - Ax) - sn * (qy - Ay)) / k, Ty + (sn * (qx - Ax) + cs * (qy - Ay)) / k)
+            pts = [(Tx + cs * (qx - Ax) / kx - sn * (qy - Ay) / ky, Ty + sn * (qx - Ax) / kx + cs * (qy - Ay) / ky)
                    for qx, qy in ((0, 0), (rw, 0), (rw, rh), (0, rh))]
             bx = math.floor(min(p[0] for p in pts)) - m; by = math.floor(min(p[1] for p in pts)) - m
             ex = math.ceil(max(p[0] for p in pts)) + m; ey = math.ceil(max(p[1] for p in pts)) + m
@@ -87,8 +88,8 @@ class Compositor:
             cx0, cy0 = max(bx, -m - 64), max(by, -m - 64); cx1, cy1 = min(ex, self.W + m + 64), min(ey, self.H + m + 64)
             if cx1 <= cx0 or cy1 <= cy0: return
             bx, by = cx0, cy0
-            a_, b_ = k * cs, k * sn; d_, e_ = -k * sn, k * cs
-            c_ = Ax + k * (cs * (bx - Tx) + sn * (by - Ty)); f_ = Ay + k * (-sn * (bx - Tx) + cs * (by - Ty))
+            a_, b_ = kx * cs, kx * sn; d_, e_ = -ky * sn, ky * cs
+            c_ = Ax + kx * (cs * (bx - Tx) + sn * (by - Ty)); f_ = Ay + ky * (-sn * (bx - Tx) + cs * (by - Ty))
             out = img.transform((cx1 - cx0, cy1 - cy0), Image.AFFINE, (a_, b_, c_, d_, e_, f_), resample=Image.BILINEAR).convert('RGBA')
         if op < 0.999:
             out.putalpha(out.getchannel('A').point(lambda v: round(v * op)))
