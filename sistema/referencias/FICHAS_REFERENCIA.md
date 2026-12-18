@@ -79,3 +79,19 @@ Motor: `engine/editor.py`. Cada técnica tiene su clave en el EDL (ver al final)
 | Corchetes de enfoque | `brackets: [[t0, t1, cx, cy, w, h]]` (fracciones de la pantalla) |
 | Ráfaga de cortes | Planos de 0.15-0.3 s seguidos en `shots` |
 | Número gigante | `big` con `size` 300-420 |
+
+---
+
+## R5 · Historia de empresa estilo "documental de negocios" (18/12/2026) ← ESTILO PRINCIPAL PARA MARCAS
+| | |
+|---|---|
+| Formato | 1024x576, 24 fps, 79 s. 84 cortes: mediana ~0.9 s. Nunca más de 2.5 s en un plano. |
+| Apertura | Collage denso: 10+ fotos que caen una tras otra (cada 0.1-0.15 s) sobre fondo gris oscuro, alrededor del texto. |
+| Planos | Clips de cine y entrevistas a pantalla completa. Capítulos "#1", "#2" en blanco enorme sobre el plano. Recorte de artículo con resaltador amarillo. Muro de muchas miniaturas. Tarjeta inclinada sobre el mismo plano desenfocado. Plano vertical con bandas negras. Flash de negativo de 2-3 cuadros en un golpe. Logo en degradado con brillo. |
+| Subtítulos | Pequeños (~3 % de la altura), sans negrita blanca con sombra suave, **justo al centro**. Se arman palabra a palabra, 1-4 palabras por frase. Una palabra en **serif itálica** para dar énfasis ("te *inspiró*", "*algo*"). Sin cajas ni colores. |
+| Pausas | Frase sola sobre negro o blanco ("¿Dos años?", "Nada.") antes del giro. |
+| Color | Natural del material, contraste medio. |
+| Audio | Cama musical continua, -14.6 LUFS, LRA 5.5. Whoosh suave en los cortes, golpe en los capítulos. |
+| Voz | Narrador con emoción (ElevenLabs v3 con etiquetas [serious], [whispers], [sighs], [pause], [excited], [curious]). |
+| Cierre | Frase de cierre sobre negro (en nuestro canal: callback + "¿Qué marca te cuento después?", sin "síguenos"). |
+| EDL | `sub_style: "r5"`, `sub_y: 0.50`, `ref_ser: 62`, clave `"i"` = itálica, `grade: "natural"`, `{"clip":"color","rgb":[36,36,40]}` + `pops` para el collage, `card: true`, `invert: [[t0,t1]]`, `big` para "#1". Ejemplo: `sistema/edl/29-burberry.json`. |

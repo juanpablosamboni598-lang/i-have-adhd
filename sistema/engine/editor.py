@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 E = json.load(open(sys.argv[1]))
 W, H = 1080, 1920; FPS = E.get('fps', 30); D = E['dur']; NF = int(round(D * FPS)); SR = 44100
-SUB_Y = E.get('sub_y', 0.64); REF = E.get('sub_style') == 'ref'
+SUB_Y = E.get('sub_y', 0.64); REF = E.get('sub_style') in ('ref', 'r5')
 HERE = os.path.dirname(os.path.abspath(__file__))
 F_SER = os.path.join(HERE, '..', 'fonts', 'InstrumentSerif-Italic.ttf')
 F_SUB = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
@@ -33,10 +33,15 @@ VIG = np.clip(1.08 - 0.62 * r ** 2.2, 0.28, 1.0)[..., None].astype(np.float32)
 rng = np.random.default_rng(3)
 GRAIN = [(rng.standard_normal((H // 2, W // 2)).astype(np.float32)) for _ in range(6)]
 
+NATURAL = E.get('grade') == 'natural'
 def color(img, gain, off):
     f = img.astype(np.float32) / 255.0
     f = np.clip(f * gain + off, 0, 1)                         # normaliza exposición por clip
     y = f[..., 0] * 0.299 + f[..., 1] * 0.587 + f[..., 2] * 0.114
+    if NATURAL:                                                # gradación natural (R5): color vivo, leve teal/naranja
+        y3 = y[..., None]; f = y3 * 0.12 + f * 0.88
+        f = f + np.clip(1 - y3 * 2.4, 0, 1) * np.array([-0.012, 0.004, 0.02], np.float32) + np.clip((y3 - 0.55) * 2, 0, 1) * np.array([0.02, 0.008, -0.012], np.float32)
+        return np.clip((f - 0.5) * 1.08 + 0.5, 0, 1) * 255
     f = y[..., None] * 0.82 + f * 0.18                          # desatura casi todo
     y = y[..., None]
     shadow = np.clip(1 - y * 2.2, 0, 1); high = np.clip((y - 0.6) * 2.5, 0, 1)
@@ -70,7 +75,7 @@ def local_to_src(sh, tl):
 
 class ShotReader:
     def __init__(self, sh):
-        self.sh = sh; self.black = sh.get('clip') == 'black'; self.split = 'split' in sh
+        self.sh = sh; self.black = sh.get('clip') in ('black', 'color'); self.split = 'split' in sh
         if sh.get('band'): sh['_h'] = int(W / sh.get('band_ratio', 2.0)) // 2 * 2
         self.w, self.h = sh.get('_w', W), sh.get('_h', H)
         if self.split:
@@ -151,15 +156,18 @@ for s in ([] if REF else E.get('subs', [])):
     assert pos[0][0] + 20 >= W * 0.08 and x - space <= W * 0.92, ('subtítulo ancho', s)
     SUBS.append((s['t0'], s['t1'], pos))
 # ---- estilo "ref" (fichas R1-R3): serif itálica + negrita con brillo azul, resaltador, armado al centro
-FR_SER = font(F_SER, E.get('ref_ser', 86)); FR_KEY = font(F_BIG, E.get('ref_key', 96)); FR_HI = font(F_KEY, E.get('ref_ser', 86) - 6)
+R5 = E.get('sub_style') == 'r5'; REF = REF or R5
+F_SEMI = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
+FR_SER = font(F_SEMI if R5 else F_SER, E.get('ref_ser', 86)); FR_KEY = font(F_BIG, E.get('ref_key', 96)); FR_HI = font(F_KEY, E.get('ref_ser', 86) - 6)
+FR_IT = font(F_SER, int(E.get('ref_ser', 86) * 1.25))
 def render_ref(w, key):
-    f = FR_KEY if key == 1 else (FR_HI if key == 'h' else FR_SER)
+    f = FR_KEY if key == 1 else (FR_HI if key == 'h' else (FR_IT if key == 'i' else FR_SER))
     tw = int(f.getlength(w)) + 60 + 40; th = int(f.size * 1.6); bl = int(f.size * 1.2)
     im = Image.new('RGBA', (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    col = (150, 192, 255) if key == 1 else WHITE
+    col = ((120, 170, 255) if R5 else (150, 192, 255)) if key == 1 else WHITE
     d.text((50, bl), w, font=f, fill=col + (255,), anchor='ls')
     al = im.split()[3]
-    if key == 1:
+    if key == 1 and not R5:
         g = ImageChops.lighter(al.filter(ImageFilter.GaussianBlur(22)).point(lambda v: min(255, int(v * 3.0))), al.filter(ImageFilter.GaussianBlur(6)).point(lambda v: min(255, int(v * 1.4))))
         glow = Image.new('RGBA', im.size, (70, 130, 255, 0)); glow.putalpha(g)
         sh2 = Image.new('RGBA', im.size, (0, 0, 0, 0)); sh2.putalpha(al.filter(ImageFilter.GaussianBlur(4)).point(lambda v: int(v * 0.6)))
@@ -202,9 +210,9 @@ def draw_ref(frame, t, ox, oy):
                 hw = (arr.shape[1] - 90) * ease((t - tw) / 0.25)
                 y0 = int(y + bl - f.size * 0.78); y1 = int(y + bl + f.size * 0.16); x0 = int(x + 42)
                 if hw > 2: frame[y0:y1, x0:int(x0 + hw)] = frame[y0:y1, x0:int(x0 + hw)] * (1 - 0.85 * out) + np.array((38, 92, 210), np.float32) * 0.85 * out
-            sc = 1 + (0.30 if k == 1 else 0.10) * (1 - ease((t - tw + 0.03) / 0.18))
+            sc = 1 + (0.0 if R5 else (0.30 if k == 1 else 0.10)) * (1 - ease((t - tw + 0.03) / 0.18))
             a2 = scaled(arr, sc) if sc > 1.002 else arr
-            blit(frame, a2, x - (a2.shape[1] - arr.shape[1]) / 2 + ox * 0.4, y - (a2.shape[0] - arr.shape[0]) / 2 + oy * 0.4 + 10 * (1 - p), p * out)
+            blit(frame, a2, x - (a2.shape[1] - arr.shape[1]) / 2 + ox * 0.4, y - (a2.shape[0] - arr.shape[0]) / 2 + oy * 0.4 + (0 if R5 else 10) * (1 - p), (min(1, p * 2.5) if R5 else p) * out)
 
 # ---- collage de fotos que saltan (R3) y corchetes de enfoque (R2)
 POPS = []
@@ -386,7 +394,7 @@ if '--solo-audio' not in sys.argv:
         sh = shots[cur_i]
         sx, sy, chroma, flash, zp = impact_state(t)
         if rd.black:
-            frame = np.zeros((H, W, 3), np.float32)
+            frame = np.zeros((H, W, 3), np.float32) + np.array(sh.get('rgb', [0, 0, 0]), np.float32)
         elif rd.split:
             frame = np.zeros((H, W, 3), np.float32)
             for y0, pn, prd in rd.panels:
@@ -401,6 +409,19 @@ if '--solo-audio' not in sys.argv:
         elif sh.get('band'):                                      # plano de cine: banda 2:1 con negro arriba/abajo
             frame = np.zeros((H, W, 3), np.float32); bh = rd.h; y0 = int(H * sh.get('band_y', 0.40) - bh / 2)
             frame[y0:y0 + bh] = render_clip(rd, sh, t, fi, W, bh, (sx * 0.5, sy * 0.5), zp)
+        elif sh.get('card'):                                      # tarjeta inclinada sobre el mismo plano desenfocado (R5)
+            full = render_clip(rd, sh, t, fi, W, H, (sx, sy), zp)
+            bg = Image.fromarray(np.clip(full, 0, 255).astype(np.uint8)).resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(3)).resize((W, H), Image.BILINEAR)
+            frame = np.asarray(bg).astype(np.float32) * 0.55
+            q = ease((t - sh['t0']) / 0.3); cs = sh.get('card_scale', 0.66) * (0.9 + 0.1 * q)
+            cw, ch = int(W * cs), int(H * cs * 0.62)
+            crop = Image.fromarray(np.clip(full, 0, 255).astype(np.uint8)).resize((cw, int(cw * H / W)), Image.BILINEAR)
+            top = (crop.height - ch) // 2; crop = crop.crop((0, top, cw, top + ch)).convert('RGBA')
+            crop = crop.rotate(sh.get('card_rot', -4) * (0.6 + 0.4 * q), expand=True, resample=Image.BICUBIC)
+            ca = np.asarray(crop).astype(np.float32) / 255
+            shd = np.zeros_like(ca); shd[..., 3] = np.asarray(Image.fromarray((ca[..., 3] * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(18))).astype(np.float32) / 255 * 0.8
+            blit(frame, shd, (W - ca.shape[1]) / 2 + 10, H * sh.get('card_y', 0.45) - ca.shape[0] / 2 + 16, q)
+            blit(frame, ca, (W - ca.shape[1]) / 2, H * sh.get('card_y', 0.45) - ca.shape[0] / 2, 1.0)
         else:
             frame = render_clip(rd, sh, t, fi, W, H, (sx, sy), zp)
         for s2 in shots:                                          # motion blur en whip
@@ -421,6 +442,7 @@ if '--solo-audio' not in sys.argv:
         if chroma > 0.5: frame = chroma_fx(frame, chroma)
         gl = in_ranges(t, E.get('glitch', []))
         if gl: frame = glitch_fx(frame, t, 1 - (t - gl[0]) / (gl[1] - gl[0]) * 0.5)
+        if in_ranges(t, E.get('invert', [])): frame = 255 - np.clip(frame, 0, 255)
         if flash > 0: frame = frame + (255 - frame) * flash
         for b in E.get('bars', []):                               # barras de cine
             if b[0] <= t < b[1]:
