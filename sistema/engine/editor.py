@@ -18,7 +18,9 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 E = json.load(open(sys.argv[1]))
 W, H = 1080, 1920; FPS = E.get('fps', 30); D = E['dur']; NF = int(round(D * FPS)); SR = 44100
-SUB_Y = 0.64
+SUB_Y = E.get('sub_y', 0.64); REF = E.get('sub_style') == 'ref'
+HERE = os.path.dirname(os.path.abspath(__file__))
+F_SER = os.path.join(HERE, '..', 'fonts', 'InstrumentSerif-Italic.ttf')
 F_SUB = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
 F_KEY = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
 F_BIG = '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
@@ -141,13 +143,105 @@ def layout_line(words, big, size):
 
 def norm(x): return (x[0], x[1], x[2] if len(x) > 2 else 0)
 SUBS = []
-for s in E.get('subs', []):
+for s in ([] if REF else E.get('subs', [])):
     items, tot, space = layout_line([norm(x) for x in s['words']], False, 66)
     x = (W - tot) / 2; pos = []
     for it in items:
         pos.append((x - 20, it)); x += it[3].shape[1] - 40 + space
     assert pos[0][0] + 20 >= W * 0.08 and x - space <= W * 0.92, ('subtítulo ancho', s)
     SUBS.append((s['t0'], s['t1'], pos))
+# ---- estilo "ref" (fichas R1-R3): serif itálica + negrita con brillo azul, resaltador, armado al centro
+FR_SER = font(F_SER, E.get('ref_ser', 86)); FR_KEY = font(F_BIG, E.get('ref_key', 96)); FR_HI = font(F_KEY, E.get('ref_ser', 86) - 6)
+def render_ref(w, key):
+    f = FR_KEY if key == 1 else (FR_HI if key == 'h' else FR_SER)
+    tw = int(f.getlength(w)) + 60 + 40; th = int(f.size * 1.6); bl = int(f.size * 1.2)
+    im = Image.new('RGBA', (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    col = (150, 192, 255) if key == 1 else WHITE
+    d.text((50, bl), w, font=f, fill=col + (255,), anchor='ls')
+    al = im.split()[3]
+    if key == 1:
+        g = ImageChops.lighter(al.filter(ImageFilter.GaussianBlur(22)).point(lambda v: min(255, int(v * 3.0))), al.filter(ImageFilter.GaussianBlur(6)).point(lambda v: min(255, int(v * 1.4))))
+        glow = Image.new('RGBA', im.size, (70, 130, 255, 0)); glow.putalpha(g)
+        sh2 = Image.new('RGBA', im.size, (0, 0, 0, 0)); sh2.putalpha(al.filter(ImageFilter.GaussianBlur(4)).point(lambda v: int(v * 0.6)))
+        out = Image.alpha_composite(Image.alpha_composite(glow, sh2), im)
+    else:
+        sh2 = Image.new('RGBA', im.size, (0, 0, 0, 0))
+        sh2.putalpha(al.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(6)).point(lambda v: int(v * 0.9)))
+        out = Image.alpha_composite(sh2, im)
+    return np.array(out).astype(np.float32) / 255.0, f, bl
+
+RSUBS = []
+if REF:
+    for s in E.get('subs', []):
+        ws = [norm(x) for x in s['words']]; items = [(w, t, k) + render_ref(w, k) for w, t, k in ws]
+        lines = [[]]; maxw = W * 0.80
+        for it in items:
+            cur = lines[-1]
+            if s.get('stack') and cur and (it[2] == 1) != (cur[-1][2] == 1): lines.append([it]); continue
+            wid = sum(x[3].shape[1] - 100 for x in cur) + 22 * len(cur) + it[3].shape[1] - 100
+            if cur and wid > maxw: lines.append([it])
+            else: cur.append(it)
+        lh = [max(x[4].size for x in ln) * 1.08 for ln in lines]
+        y = H * SUB_Y - sum(lh) / 2; pos = []
+        for ln, h in zip(lines, lh):
+            tot = sum(x[3].shape[1] - 100 for x in ln) + 22 * (len(ln) - 1); x = (W - tot) / 2; base = y + h * 0.82
+            assert x >= W * 0.08, ('sub ref ancho', s)
+            for it in ln:
+                pos.append((x - 50, base - it[5], it)); x += it[3].shape[1] - 100 + 22
+            y += h
+        RSUBS.append((s['t0'], s['t1'], pos))
+
+def draw_ref(frame, t, ox, oy):
+    for t0, t1, pos in RSUBS:
+        if not (t0 <= t < t1): continue
+        out = min(1, (t1 - t) / 0.08)
+        for x, y, (w, tw, k, arr, f, bl) in pos:
+            if t < tw - 0.03: continue
+            p = ease((t - tw + 0.03) / 0.12)
+            if k == 'h':                                           # resaltador que se pinta de izq. a der.
+                hw = (arr.shape[1] - 90) * ease((t - tw) / 0.25)
+                y0 = int(y + bl - f.size * 0.78); y1 = int(y + bl + f.size * 0.16); x0 = int(x + 42)
+                if hw > 2: frame[y0:y1, x0:int(x0 + hw)] = frame[y0:y1, x0:int(x0 + hw)] * (1 - 0.85 * out) + np.array((38, 92, 210), np.float32) * 0.85 * out
+            sc = 1 + (0.30 if k == 1 else 0.10) * (1 - ease((t - tw + 0.03) / 0.18))
+            a2 = scaled(arr, sc) if sc > 1.002 else arr
+            blit(frame, a2, x - (a2.shape[1] - arr.shape[1]) / 2 + ox * 0.4, y - (a2.shape[0] - arr.shape[0]) / 2 + oy * 0.4 + 10 * (1 - p), p * out)
+
+# ---- collage de fotos que saltan (R3) y corchetes de enfoque (R2)
+POPS = []
+for pp in E.get('pops', []):
+    im = Image.open(pp['img']).convert('RGBA'); pw = int(W * pp.get('w', 0.5)); ph = int(im.height * pw / im.width)
+    im = im.resize((pw, ph), Image.LANCZOS)
+    a = np.array(im).astype(np.float32) / 255.0
+    if pp.get('grade', True):                                   # mismo tono frío que los clips
+        lum = (a[..., 0] * 0.3 + a[..., 1] * 0.59 + a[..., 2] * 0.11)[..., None]
+        a[..., :3] = np.clip(lum * np.array([0.90, 0.97, 1.08]) * pp.get('gain', 1.12), 0, 1)
+    if pp.get('rot'): a = np.array(Image.fromarray((a * 255).astype(np.uint8)).rotate(pp['rot'], expand=True, resample=Image.BICUBIC)).astype(np.float32) / 255
+    sh = Image.fromarray((a[..., 3] * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(14))
+    pad = np.zeros((a.shape[0] + 40, a.shape[1] + 40, 4), np.float32); pad[..., 3] = 0
+    pad[28:28 + a.shape[0], 24:24 + a.shape[1], 3] = np.array(sh).astype(np.float32) / 255 * 0.7
+    top = pad.copy(); top[20:20 + a.shape[0], 20:20 + a.shape[1]] = 0
+    al = a[..., 3:4]; region = pad[20:20 + a.shape[0], 20:20 + a.shape[1]]
+    region[..., :3] = a[..., :3] * al; region[..., 3:4] = al + region[..., 3:4] * (1 - al)
+    region[..., :3] = np.where(region[..., 3:4] > 0, region[..., :3] / np.maximum(region[..., 3:4], 1e-4), 0)
+    POPS.append((pp['t'], pp.get('t1', 1e9), pp['x'] * W, pp['y'] * H, pad))
+def draw_pops(frame, t):
+    for t0, t1, cx, cy, arr in POPS:
+        if not (t0 <= t < t1): continue
+        q = min(1, (t - t0) / 0.26); sc = 1.0 + 0.14 * math.sin(q * math.pi) * (1 - q * 0.3) if q < 1 else 1.0
+        sc *= 0.55 + 0.45 * ease(q / 0.6); out = min(1, (t1 - t) / 0.1)
+        a2 = scaled(arr, sc) if abs(sc - 1) > 0.002 else arr
+        blit(frame, a2, cx - a2.shape[1] / 2, cy - a2.shape[0] / 2, min(1, q * 3) * out)
+def draw_brackets(frame, t):
+    for t0, t1, cx, cy, bw, bh in E.get('brackets', []):
+        if not (t0 <= t < t1): continue
+        q = ease((t - t0) / 0.2); s = 1.18 - 0.18 * q; a = q * min(1, (t1 - t) / 0.1)
+        w2, h2 = bw * W * s / 2, bh * H * s / 2; L = int(min(w2, h2) * 0.35); th = 6
+        x0, x1, y0, y1 = int(cx * W - w2), int(cx * W + w2), int(cy * H - h2), int(cy * H + h2)
+        for (xa, ya, dx, dy) in [(x0, y0, 1, 1), (x1, y0, -1, 1), (x0, y1, 1, -1), (x1, y1, -1, -1)]:
+            for rx0, rx1, ry0, ry1 in [(min(xa, xa + dx * L), max(xa, xa + dx * L), min(ya, ya + dy * th), max(ya, ya + dy * th)),
+                                       (min(xa, xa + dx * th), max(xa, xa + dx * th), min(ya, ya + dy * L), max(ya, ya + dy * L))]:
+                frame[max(ry0, 0):ry1, max(rx0, 0):rx1] = frame[max(ry0, 0):ry1, max(rx0, 0):rx1] * (1 - a) + 245 * a
+
 BIGS = []
 for b in E.get('big', []):
     size = b.get('size', 150); lines = []
@@ -319,8 +413,11 @@ if '--solo-audio' not in sys.argv:
             off = int((t * 1400) % H); frame += RAIN[H - off:2 * H - off, :, None] * 255 * 0.16
         lk = in_ranges(t, E.get('leaks', []))
         if lk: frame = leak_fx(frame, (t - lk[0]) / (lk[1] - lk[0]))
+        draw_pops(frame, t)
         frame = finish(frame, fi)
+        draw_brackets(frame, t)
         draw_text(frame, t, sx * 0.6, sy * 0.6)
+        draw_ref(frame, t, sx * 0.6, sy * 0.6)
         if chroma > 0.5: frame = chroma_fx(frame, chroma)
         gl = in_ranges(t, E.get('glitch', []))
         if gl: frame = glitch_fx(frame, t, 1 - (t - gl[0]) / (gl[1] - gl[0]) * 0.5)

@@ -68,3 +68,6 @@ planos de 3.6-5.1 s sin cambio (Tommy 32.4-37.5; Burberry 14.4-19.5) y −16 LUF
 7. **Color único:** primero se normaliza la exposición de cada clip y después todos llevan la misma gradación, viñeta y grano.
 8. **Sonido editado:** la música baja sola con la voz, hay silencio antes de la frase más fuerte y un golpe en el remate.
    El objetivo es un LRA de 5 LU o más y −14 LUFS.
+
+## Fichas de referencia (18/12/2026)
+Antes de editar, leer `sistema/referencias/FICHAS_REFERENCIA.md`: 4 estilos medidos (R1 tipografía cinética, R2 documental rápido, R3 collage editorial, R4 vlog cinematográfico) y sus claves en el EDL (`sub_style: "ref"`, `pops`, `brackets`, resaltador `"h"`, ráfagas).
