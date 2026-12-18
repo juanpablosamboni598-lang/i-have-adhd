@@ -95,3 +95,10 @@ Motor: `engine/editor.py`. Cada técnica tiene su clave en el EDL (ver al final)
 | Voz | Narrador con emoción (ElevenLabs v3 con etiquetas [serious], [whispers], [sighs], [pause], [excited], [curious]). |
 | Cierre | Frase de cierre sobre negro (en nuestro canal: callback + "¿Qué marca te cuento después?", sin "síguenos"). |
 | EDL | `sub_style: "r5"`, `sub_y: 0.50`, `ref_ser: 62`, clave `"i"` = itálica, `grade: "natural"`, `{"clip":"color","rgb":[36,36,40]}` + `pops` para el collage, `card: true`, `invert: [[t0,t1]]`, `big` para "#1". Ejemplo: `sistema/edl/29-burberry.json`. |
+
+## Flujo "documental con pruebas" (30-burberry-doc)
+- Material real primero: Wikimedia Commons (anuncios, retratos, lugares; anotar licencia), películas de dominio público de archive.org, capturas de artículos con la frase resaltada en amarillo (caps.js con Playwright).
+- Un plano por frase, 0.5-0.8 s (mediana 0.6). Si un plano dura más de 0.9 s, partirlo: reencuadre y luego otra imagen real.
+- Las capturas van como pop sobre gris oscuro (y 0.30) para no chocar con el subtítulo.
+- Fondos claros: expo 0.72 y `sub_halo: 1` para que el subtítulo blanco se lea.
+- Créditos en sistema/fuentes/<video>.md.

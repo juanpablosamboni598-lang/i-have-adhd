@@ -176,6 +176,9 @@ def render_ref(w, key):
         sh2 = Image.new('RGBA', im.size, (0, 0, 0, 0))
         sh2.putalpha(al.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(6)).point(lambda v: int(v * 0.9)))
         out = Image.alpha_composite(sh2, im)
+        if E.get('sub_halo'):                                    # halo oscuro amplio: legible sobre fondos blancos
+            h = Image.new('RGBA', im.size, (0, 0, 0, 0)); h.putalpha(al.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(14)).point(lambda v: min(255, int(v * 1.6))))
+            out = Image.alpha_composite(h, out)
     return np.array(out).astype(np.float32) / 255.0, f, bl
 
 RSUBS = []
@@ -237,6 +240,7 @@ def draw_pops(frame, t):
         if not (t0 <= t < t1): continue
         q = min(1, (t - t0) / 0.26); sc = 1.0 + 0.14 * math.sin(q * math.pi) * (1 - q * 0.3) if q < 1 else 1.0
         sc *= 0.55 + 0.45 * ease(q / 0.6); out = min(1, (t1 - t) / 0.1)
+        if t1 < 1e8: sc *= 1 + 0.05 * (t - t0) / max(t1 - t0, 0.1)          # leve zoom mientras está en pantalla
         a2 = scaled(arr, sc) if abs(sc - 1) > 0.002 else arr
         blit(frame, a2, cx - a2.shape[1] / 2, cy - a2.shape[0] / 2, min(1, q * 3) * out)
 def draw_brackets(frame, t):
