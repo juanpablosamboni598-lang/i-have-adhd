@@ -159,20 +159,20 @@ const Cabeza = ({ who, exp = 'normal', t, look = 0, habla, capa }) => {
 };
 
 // Mano con dedos (piel), apuntando en el ángulo del antebrazo.
-const Mano = ({ x, y, ang = 90, abierta }) => <g transform={`translate(${x} ${y}) rotate(${ang - 90})`}>
+const Mano = ({ x, y, ang = 90, abierta }) => <g transform={`translate(${x} ${y}) rotate(${ang - 90}) scale(0.88)`}>
   {abierta
     ? <path d="M-14 -6 Q-20 10 -12 20 L-14 38 Q-14 44 -9 44 Q-4 44 -4 38 L-4 24 L-2 44 Q-2 50 3 50 Q8 50 8 44 L7 24 L10 40 Q11 45 15 45 Q20 44 19 38 L16 18 Q22 8 18 -4 Q24 -2 26 -10 Q22 -18 14 -12 Q0 -16 -14 -6Z" fill="url(#pielG)" stroke={OL} strokeWidth="3.5" strokeLinejoin="round" />
     : <path d="M-15 -6 Q-22 12 -12 26 Q0 36 12 26 Q20 14 16 -2 Q24 -2 25 -10 Q20 -18 12 -12 Q0 -16 -15 -6Z M-8 14 L-8 24 M2 16 L2 27" fill="url(#pielG)" stroke={OL} strokeWidth="3.5" strokeLinejoin="round" strokeLinecap="round" />}
 </g>;
 
 const POSE = {
-  abajo: [[-104, -318, -100, -228], [104, -318, 100, -228]],
-  cadera: [[-132, -318, -92, -262], [104, -318, 100, -228]],
-  saluda: [[-104, -318, -100, -228], [150, -430, 176, -540]],
+  abajo: [[-98, -326, -90, -242], [98, -326, 90, -242]],
+  cadera: [[-130, -322, -96, -270], [98, -326, 90, -242]],
+  saluda: [[-98, -326, -90, -242], [150, -430, 176, -540]],
   arriba: [[-140, -470, -150, -586], [140, -470, 150, -586]],
   cara: [[-112, -420, -72, -506], [112, -420, 72, -506]],
   celu: [[-104, -330, -30, -326], [104, -330, 30, -326]],
-  senala: [[-104, -318, -100, -228], [170, -410, 252, -440]],
+  senala: [[-98, -326, -90, -242], [170, -410, 252, -440]],
 };
 const Brazo = ({ s, sh, el, ha, who, rot }) => {
   const p = PJ[who];
@@ -180,8 +180,8 @@ const Brazo = ({ s, sh, el, ha, who, rot }) => {
   const cx = el[0] + (ha[0] - el[0]) * 0.78, cy = el[1] + (ha[1] - el[1]) * 0.78, ex = el[0] + (ha[0] - el[0]) * 0.92, ey = el[1] + (ha[1] - el[1]) * 0.92;
   const ang = Math.atan2(ha[1] - el[1], ha[0] - el[0]) * 57.3;
   return <g>
-    <path d={d} fill="none" stroke={OL} strokeWidth="35.5" strokeLinecap="round" strokeLinejoin="round" />
-    <path d={d} fill="none" stroke={`url(#ro${who})`} strokeWidth="29" strokeLinecap="round" strokeLinejoin="round" />
+    <path d={d} fill="none" stroke={OL} strokeWidth="32" strokeLinecap="round" strokeLinejoin="round" />
+    <path d={d} fill="none" stroke={`url(#ro${who})`} strokeWidth="25.5" strokeLinecap="round" strokeLinejoin="round" />
     <path d={d} transform="translate(5 4)" fill="none" stroke="#000" strokeOpacity="0.18" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
     <path d={d} transform="translate(-6 -5)" fill="none" stroke="#FFFFFF" strokeOpacity="0.3" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
     <path d={`M${el[0]} ${el[1]} m${s * -6} 6 q${s * 4} 6 ${s * 10} 4`} fill="none" stroke={p.ropaS} strokeWidth="3" opacity="0.8" />
@@ -208,38 +208,33 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo' }) => {
       {who === 'X' && <path d={`M${s * 14} -24 l${s * 14} 4 M${s * 16} -16 l${s * 14} 4`} stroke="#9AA3B8" strokeWidth="2.5" strokeLinecap="round" />}
     </g>)}
     <g transform={`translate(0 ${-590 + resp * -0.2}) scale(1.2)`}><Cabeza who={who} capa="atras" t={t} /></g>
-    {bz.map((b, i) => i === 0 && <Brazo key={i} s={-1} sh={[-80, -404]} el={b.el} ha={b.ha} who={who} rot={abierta} />)}
     <g transform={`translate(0 ${resp * 0.3})`}>
-      <path d="M-15 -462 L-15 -414 L15 -414 L15 -462Z" fill="url(#pielG)" stroke={OL} strokeWidth="3.4" />
-      <path d="M0 -458 L0 -420" stroke="#AFBCD2" strokeWidth="2.5" />
-      <path d="M-13 -446 L13 -446 L13 -430 Q0 -426 -13 -430Z" fill="#6A7AA0" opacity="0.4" />
+      {who === 'X' && <path d="M-74 -420 Q-80 -462 -34 -470 L34 -470 Q80 -462 74 -420 Q40 -436 0 -436 Q-40 -436 -74 -420Z" fill={p.ropaS} stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />}
+      <path d="M-15 -466 L-15 -432 L15 -432 L15 -466Z" fill="url(#pielG)" stroke={OL} strokeWidth="3.4" />
+      <path d="M0 -462 L0 -436" stroke="#AFBCD2" strokeWidth="2.5" />
+      <path d="M-20 -442 Q-58 -436 -82 -414 Q-96 -400 -97 -372 L-101 -246 Q0 -232 101 -246 L97 -372 Q96 -400 82 -414 Q58 -436 20 -442Z" fill={who === 'X' ? `url(#ro${who})` : p.blusa} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
       {who === 'X' ? <g>
-        <path d="M-62 -428 Q-94 -424 -96 -392 L-104 -236 L104 -236 L96 -392 Q94 -424 62 -428Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
-        <path d="M-66 -428 Q-70 -452 -30 -460 Q0 -452 30 -460 Q70 -452 66 -428 Q30 -404 0 -404 Q-30 -404 -66 -428Z" fill={p.ropaS} stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />
-        <path d="M-40 -440 Q0 -424 40 -440" fill="none" stroke="#14612F" strokeWidth="3" />
-        <path d="M-16 -412 L-20 -352 M16 -412 L20 -352" stroke="#FFFFFF" strokeWidth="3.8" strokeLinecap="round" />
-        <rect x="-24" y="-356" width="8" height="12" rx="2" fill="#B7BCCB" stroke={OL} strokeWidth="2" /><rect x="16" y="-356" width="8" height="12" rx="2" fill="#B7BCCB" stroke={OL} strokeWidth="2" />
-        <text x="0" y="-306" textAnchor="middle" fontFamily={TIT3} fontSize="58" fill="#1C7A3D" stroke={OL} strokeWidth="2.5">?</text>
-        <path d="M-58 -296 L58 -296 L70 -250 L-70 -250Z" fill={p.ropa} stroke={OL} strokeWidth="3.5" strokeLinejoin="round" />
-        <path d="M-52 -290 L52 -290 L62 -256 L-62 -256Z" fill="none" stroke="#E9FFF0" strokeWidth="2.5" strokeDasharray="7 6" opacity="0.8" />
-        <path d="M-86 -340 Q-70 -330 -64 -316 M80 -380 Q66 -370 62 -356" fill="none" stroke={p.ropaS} strokeWidth="3" opacity="0.8" />
-        <path d="M-62 -428 Q-94 -424 -96 -392 L-104 -236 L104 -236 L96 -392 Q94 -424 62 -428Z" fill="url(#cil)" /><path d="M-62 -428 Q-94 -424 -96 -392 L-104 -236 L104 -236 L96 -392 Q94 -424 62 -428Z" fill="url(#caidaV)" />
-        <rect x="-106" y="-238" width="212" height="24" rx="6" fill={p.ropaS} stroke={OL} strokeWidth="3.6" />
-        {Array.from({ length: 17 }).map((_, i) => <path key={i} d={`M${-96 + i * 12} -234 L${-84 + i * 12} -218`} stroke="#14612F" strokeWidth="2" opacity="0.7" />)}
+        <path d="M-24 -442 Q0 -426 24 -442 L22 -432 Q0 -416 -22 -432Z" fill={p.ropaS} stroke={OL} strokeWidth="3" strokeLinejoin="round" />
+        <path d="M-12 -426 L-15 -372 M12 -426 L15 -372" stroke="#FFFFFF" strokeWidth="4.5" strokeLinecap="round" />
+        <rect x="-19" y="-376" width="7" height="11" rx="2" fill="#B7BCCB" stroke={OL} strokeWidth="2" /><rect x="12" y="-376" width="7" height="11" rx="2" fill="#B7BCCB" stroke={OL} strokeWidth="2" />
+        <text x="0" y="-318" textAnchor="middle" fontFamily={TIT3} fontSize="46" fill="#1C7A3D" stroke={OL} strokeWidth="2">?</text>
+        <path d="M-50 -300 Q0 -306 50 -300 L58 -262 Q0 -256 -58 -262Z" fill={p.ropa} stroke={OL} strokeWidth="3" strokeLinejoin="round" />
+        <path d="M-44 -295 Q0 -300 44 -295 L50 -267 Q0 -262 -50 -267Z" fill="none" stroke="#E9FFF0" strokeWidth="2.2" strokeDasharray="6 5" opacity="0.8" />
+        <path d="M-50 -300 Q-40 -282 -58 -262 M50 -300 Q40 -282 58 -262" fill="none" stroke={p.ropaS} strokeWidth="3" />
       </g> : <g>
-        <path d="M-58 -428 Q-90 -424 -92 -392 L-88 -230 L88 -230 L92 -392 Q90 -424 58 -428Z" fill={p.blusa} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
-        <path d="M-30 -428 Q0 -398 30 -428" fill="none" stroke={OL} strokeWidth="3.5" />
-        <path d="M-58 -428 Q-90 -424 -92 -392 L-88 -230 L-36 -230 L-30 -330 L-40 -420Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />
-        <path d="M58 -428 Q90 -424 92 -392 L88 -230 L36 -230 L30 -330 L40 -420Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />
-        <path d="M-40 -420 L-24 -380 L-36 -372 M40 -420 L24 -380 L36 -372" fill="none" stroke={OL} strokeWidth="3.5" strokeLinejoin="round" />
-        <path d="M-80 -300 L-46 -300 M46 -300 L80 -300" stroke={p.ropaS} strokeWidth="3.5" />
-        <circle cx="-34" cy="-290" r="5" fill="#F4E9FF" stroke={OL} strokeWidth="2" /><circle cx="-34" cy="-260" r="5" fill="#F4E9FF" stroke={OL} strokeWidth="2" />
-        <path d="M-58 -428 Q-90 -424 -92 -392 L-88 -230 L88 -230 L92 -392 Q90 -424 58 -428Z" fill="url(#cil)" opacity="0.8" />
-        <rect x="-92" y="-238" width="184" height="12" rx="4" fill={p.ropaS} stroke={OL} strokeWidth="3.5" />
+        <path d="M-22 -442 Q0 -418 22 -442" fill="none" stroke={OL} strokeWidth="3" />
+        <path d="M-20 -442 Q-58 -436 -82 -414 Q-96 -400 -97 -372 L-101 -246 L-40 -240 L-30 -340 L-38 -428Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />
+        <path d="M20 -442 Q58 -436 82 -414 Q96 -400 97 -372 L101 -246 L40 -240 L30 -340 L38 -428Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />
+        <path d="M-38 -428 L-22 -392 L-34 -384 M38 -428 L22 -392 L34 -384" fill="none" stroke={OL} strokeWidth="3" strokeLinejoin="round" />
+        <path d="M-84 -300 L-50 -298 M50 -298 L84 -300" stroke={p.ropaS} strokeWidth="3" />
+        <circle cx="-33" cy="-300" r="4.5" fill="#F4E9FF" stroke={OL} strokeWidth="2" /><circle cx="-34" cy="-272" r="4.5" fill="#F4E9FF" stroke={OL} strokeWidth="2" />
       </g>}
-      {pose === 'celu' && <g transform="translate(0 -346) rotate(-4)"><rect x="-34" y="-60" width="68" height="120" rx="12" fill="#23252F" stroke={OL} strokeWidth="4" /><rect x="-26" y="-50" width="52" height="100" rx="7" fill="#BFE6FF" /><path d="M-20 -44 L-4 -44 L-20 -10Z" fill="#FFF" opacity="0.4" /></g>}
+      <path d="M-20 -442 Q-58 -436 -82 -414 Q-96 -400 -97 -372 L-101 -246 Q0 -232 101 -246 L97 -372 Q96 -400 82 -414 Q58 -436 20 -442Z" fill="url(#cil)" opacity="0.85" /><path d="M-20 -442 Q-58 -436 -82 -414 Q-96 -400 -97 -372 L-101 -246 Q0 -232 101 -246 L97 -372 Q96 -400 82 -414 Q58 -436 20 -442Z" fill="url(#caidaV)" />
+      <path d="M-101 -262 Q0 -248 101 -262 L101 -246 Q0 -232 -101 -246Z" fill={p.ropaS} stroke={OL} strokeWidth="3.4" strokeLinejoin="round" />
+      {Array.from({ length: 17 }).map((_, i) => { const x = -92 + i * 11.5; return <path key={i} d={`M${x} ${-258 + 0.0012 * x * x * 0} L${x} ${-246 + 0.0014 * x * x - 14 + 14}`} stroke={p.ropaS === '#1D8443' ? '#14612F' : '#6A50AA'} strokeWidth="1.8" opacity="0.7" />; })}
+      {pose === 'celu' && <g transform="translate(0 -340) rotate(-4)"><rect x="-34" y="-60" width="68" height="120" rx="12" fill="#23252F" stroke={OL} strokeWidth="4" /><rect x="-26" y="-50" width="52" height="100" rx="7" fill="#BFE6FF" /><path d="M-20 -44 L-4 -44 L-20 -10Z" fill="#FFF" opacity="0.4" /></g>}
     </g>
-    {bz.map((b, i) => i === 1 && <Brazo key={i} s={1} sh={[80, -404]} el={b.el} ha={b.ha} who={who} rot={abierta} />)}
+    {bz.map((b, i) => <Brazo key={i} s={i ? 1 : -1} sh={[i ? 78 : -78, -408]} el={b.el} ha={b.ha} who={who} rot={abierta} />)}
     <g transform={`translate(0 ${-590 + resp * -0.2}) scale(1.2)`}><Cabeza who={who} exp={exp} t={t} look={look} habla={habla} capa="frente" /></g>
     <Gloss x={-80} y={-810} w={170} h={320} o={0.22} />
     {pose === 'cara' && bz.map((b, i) => <Mano key={i} x={b.ha[0]} y={b.ha[1]} ang={i ? -60 : -120} abierta />)}
