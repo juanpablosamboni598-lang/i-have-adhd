@@ -1,0 +1,55 @@
+{
+ "dur": 59.3,
+ "voz": {
+  "file": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/voz_will.mp3"
+ },
+ "musica": {
+  "file": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../../musica2/Robbero_-_Whisper.mp3",
+  "vol": 0.16,
+  "duck": 0.5,
+  "segs": [
+   [
+    0,
+    47.379999999999995,
+    20.0
+   ],
+   [
+    48.86,
+    59.3,
+    68.86
+   ]
+  ]
+ },
+ "sfx": [
+  [
+   "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/sfx/click.wav",
+   8.82,
+   0.25
+  ],
+  [
+   "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/sfx/click.wav",
+   34.44,
+   0.25
+  ],
+  [
+   "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/sfx/click.wav",
+   36.24,
+   0.25
+  ],
+  [
+   "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/sfx/click.wav",
+   48.86,
+   0.25
+  ],
+  [
+   "boom",
+   38.9,
+   0.45
+  ],
+  [
+   "boom",
+   56.66,
+   0.45
+  ]
+ ]
+}

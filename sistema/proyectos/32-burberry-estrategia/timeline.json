@@ -1,0 +1,3890 @@
+{
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "dur": 59.3,
+ "fondo": [
+  8,
+  8,
+  9
+ ],
+ "capas": [
+  {
+   "tipo": "grupo",
+   "t0": 0,
+   "t1": 3.28,
+   "z": 0,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 0,
+     "t1": 3.28,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c43.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.35,
+       "lin"
+      ],
+      [
+       3.28,
+       1.5
+      ]
+     ],
+     "brillo": 0.62
+    },
+    {
+     "tipo": "texto",
+     "t0": 0,
+     "t1": 3.28,
+     "texto": "Burberry casi",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.43083854166666663,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 0,
+     "t1": 3.28,
+     "texto": "DESAPARECE",
+     "fuente": "pop_xb",
+     "tam": 118,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4799999999999999,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       3.28,
+       1.02
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 1.68,
+     "t1": 3.28,
+     "texto": "por culpa de su propio cuadro.",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.5291614583333334,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 3.28,
+   "t1": 4.34,
+   "z": 1,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 3.28,
+     "t1": 4.34,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/b02.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       1.06,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 4.34,
+   "t1": 7.16,
+   "z": 2,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 4.34,
+     "t1": 7.16,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/b03.jpg",
+     "ajuste": "cubrir",
+     "escala": 1.14,
+     "x": [
+      [
+       0,
+       0.55,
+       "lin"
+      ],
+      [
+       2.8200000000000003,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 7.16,
+   "t1": 8.82,
+   "z": 3,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 7.16,
+     "t1": 8.82,
+     "texto": "En",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.42101562499999995,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 7.68,
+     "t1": 8.82,
+     "texto": "1856",
+     "fuente": "pop_xb",
+     "tam": 230,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.1400000000000006,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 8.82,
+   "t1": 10.52,
+   "z": 4,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 8.82,
+     "t1": 10.52,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c11.jpg",
+     "ancho": 0.66,
+     "alto": 0.4,
+     "radio": 40,
+     "x": 0.46,
+     "y": 0.56,
+     "sombra": {
+      "blur": 30,
+      "opacidad": 0.18,
+      "dy": 12
+     },
+     "escala": [
+      [
+       0,
+       0.94,
+       "out"
+      ],
+      [
+       0.25,
+       1.0,
+       "lin"
+      ],
+      [
+       1.6999999999999993,
+       1.03
+      ]
+     ],
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.12,
+       1
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 10.52,
+   "t1": 11.24,
+   "z": 5,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 10.52,
+     "t1": 11.24,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c15.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       0.7200000000000006,
+       1.1
+      ]
+     ],
+     "bn": true
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 11.24,
+   "t1": 12.84,
+   "z": 6,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 11.24,
+     "t1": 12.84,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c14.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.3,
+       "lin"
+      ],
+      [
+       1.5999999999999996,
+       1.55
+      ]
+     ],
+     "bn": true,
+     "contraste": 1.2,
+     "brillo": 0.65
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 12.84,
+   "t1": 14.82,
+   "z": 7,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 12.84,
+     "t1": 14.82,
+     "texto": "Todos vendían:",
+     "fuente": "pop_r",
+     "tam": 42,
+     "rgb": [
+      90,
+      90,
+      92
+     ],
+     "x": 0.46,
+     "y": 0.44
+    },
+    {
+     "tipo": "texto",
+     "t0": 13.56,
+     "t1": 14.82,
+     "texto": "Abrigos de goma.",
+     "fuente": "pop",
+     "tam": 70,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.5,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 14.82,
+   "t1": 16.58,
+   "z": 8,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 14.82,
+     "t1": 16.58,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/clips/st84916.mp4",
+     "desde": 0.0,
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.759999999999998,
+       1.07
+      ]
+     ],
+     "brillo": 0.75
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 16.58,
+   "t1": 18.76,
+   "z": 9,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 16.58,
+     "t1": 18.76,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/clips/st223788.mp4",
+     "desde": 0.0,
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       2.1800000000000033,
+       1.07
+      ]
+     ],
+     "bn": true,
+     "brillo": 0.7
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 18.76,
+   "t1": 19.9,
+   "z": 10,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 18.76,
+     "t1": 19.9,
+     "texto": "Incómodos.",
+     "fuente": "pop_xb",
+     "tam": 120,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.48,
+     "escala": [
+      [
+       0,
+       1.06,
+       "out"
+      ],
+      [
+       0.2,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 19.9,
+   "t1": 21.82,
+   "z": 11,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 19.9,
+     "t1": 21.82,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/cut/c03.png",
+     "ancho": 0.5663258350374916,
+     "x": 0.46,
+     "y": 0.47,
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.9200000000000017,
+       1.05
+      ]
+     ],
+     "sombra": {
+      "blur": 24,
+      "opacidad": 0.4,
+      "dy": 12
+     }
+    }
+   ],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 21.82,
+   "t1": 22.36,
+   "z": 12,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 21.82,
+     "t1": 22.36,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c47.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       0.5399999999999991,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 22.36,
+   "t1": 24.34,
+   "z": 13,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 22.36,
+     "t1": 24.34,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c48.jpg",
+     "ajuste": "cubrir",
+     "escala": 1.14,
+     "x": [
+      [
+       0,
+       0.55,
+       "lin"
+      ],
+      [
+       1.9800000000000004,
+       0.45
+      ]
+     ],
+     "brillo": 0.6
+    },
+    {
+     "tipo": "texto",
+     "t0": 22.36,
+     "t1": 24.34,
+     "texto": "que se llamó",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4467447916666666,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 22.88,
+     "t1": 24.34,
+     "texto": "GABARDINA",
+     "fuente": "pop_xb",
+     "tam": 126,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.49788541666666664,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.4600000000000009,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 24.34,
+   "t1": 25.26,
+   "z": 14,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 24.34,
+     "t1": 25.26,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c29.jpg",
+     "ajuste": "cubrir",
+     "escala": 1.14,
+     "x": [
+      [
+       0,
+       0.45,
+       "lin"
+      ],
+      [
+       0.9200000000000017,
+       0.55
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 25.26,
+   "t1": 25.84,
+   "z": 15,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 25.26,
+     "t1": 25.84,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c27.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       0.5799999999999983,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 25.84,
+   "t1": 27.52,
+   "z": 16,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 25.84,
+     "t1": 27.52,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/clips/somme105.mp4",
+     "desde": 0.5,
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.6799999999999997,
+       1.07
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 27.52,
+   "t1": 28.9,
+   "z": 17,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 27.52,
+     "t1": 28.9,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/clips/somme2175.mp4",
+     "desde": 0.0,
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.379999999999999,
+       1.07
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 28.9,
+   "t1": 30.24,
+   "z": 18,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 28.9,
+     "t1": 30.24,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/clips/somme2070.mp4",
+     "desde": 0.0,
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.08,
+       "lin"
+      ],
+      [
+       1.3399999999999999,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 30.24,
+   "t1": 32.38,
+   "z": 19,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 30.24,
+     "t1": 32.38,
+     "texto": "Así nació el",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.38390624999999995,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 31.0,
+     "t1": 32.38,
+     "texto": "TRENCH\nCOAT",
+     "fuente": "pop_xb",
+     "tam": 190,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.3800000000000026,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 32.38,
+   "t1": 33.28,
+   "z": 20,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 32.38,
+     "t1": 33.28,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c08.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       0.8999999999999986,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 33.28,
+   "t1": 34.44,
+   "z": 21,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 33.28,
+     "t1": 34.44,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c46.jpg",
+     "ajuste": "cubrir",
+     "escala": 1.14,
+     "x": [
+      [
+       0,
+       0.45,
+       "lin"
+      ],
+      [
+       1.1599999999999966,
+       0.55
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 34.44,
+   "t1": 36.24,
+   "z": 22,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 34.44,
+     "t1": 36.24,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c41.jpg",
+     "ancho": 0.7,
+     "alto": 0.46,
+     "radio": 40,
+     "x": 0.46,
+     "y": 0.56,
+     "sombra": {
+      "blur": 30,
+      "opacidad": 0.18,
+      "dy": 12
+     },
+     "escala": [
+      [
+       0,
+       0.94,
+       "out"
+      ],
+      [
+       0.25,
+       1.0,
+       "lin"
+      ],
+      [
+       1.8000000000000043,
+       1.03
+      ]
+     ],
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.12,
+       1
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 36.24,
+   "t1": 37.82,
+   "z": 23,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 36.24,
+     "t1": 37.82,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c52.jpg",
+     "ancho": 0.7,
+     "alto": 0.46,
+     "radio": 40,
+     "x": 0.46,
+     "y": 0.56,
+     "sombra": {
+      "blur": 30,
+      "opacidad": 0.18,
+      "dy": 12
+     },
+     "escala": [
+      [
+       0,
+       0.94,
+       "out"
+      ],
+      [
+       0.25,
+       1.0,
+       "lin"
+      ],
+      [
+       1.5799999999999983,
+       1.03
+      ]
+     ],
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.12,
+       1
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 37.82,
+   "t1": 40.26,
+   "z": 24,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 37.82,
+     "t1": 40.26,
+     "texto": "Pero pasó algo mucho",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.409140625,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 38.9,
+     "t1": 40.26,
+     "texto": "MÁS\nPELIGROSO",
+     "fuente": "pop_xb",
+     "tam": 139,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.3599999999999994,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 40.26,
+   "t1": 41.74,
+   "z": 25,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 40.26,
+     "t1": 41.74,
+     "texto": "A inicios de los",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.42101562499999995,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 40.94,
+     "t1": 41.74,
+     "texto": "2000",
+     "fuente": "pop_xb",
+     "tam": 230,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       0.8000000000000043,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 41.74,
+   "t1": 43.8,
+   "z": 26,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 41.74,
+     "t1": 43.8,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/clips/st315600.mp4",
+     "desde": 0.0,
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       2.059999999999995,
+       1.07
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 43.8,
+   "t1": 45.84,
+   "z": 27,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 43.8,
+     "t1": 45.84,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c24.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       2.0400000000000063,
+       1.1
+      ]
+     ],
+     "blur": 14,
+     "brillo": 0.6
+    },
+    {
+     "tipo": "texto",
+     "t0": 43.8,
+     "t1": 45.84,
+     "texto": "COPIAS",
+     "fuente": "pop_xb",
+     "tam": 150,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.48,
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0
+      ]
+     ],
+     "sombra": {
+      "blur": 18,
+      "opacidad": 0.5,
+      "dy": 6
+     }
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 45.84,
+   "t1": 47.48,
+   "z": 28,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 45.84,
+     "t1": 47.48,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c20.jpg",
+     "ajuste": "cubrir",
+     "escala": 1.15,
+     "y": [
+      [
+       0,
+       0.45,
+       "lin"
+      ],
+      [
+       1.6399999999999935,
+       0.55
+      ]
+     ],
+     "bn": true,
+     "brillo": 0.8
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 47.48,
+   "t1": 48.86,
+   "z": 29,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 47.48,
+     "t1": 48.86,
+     "texto": "¿La solución?",
+     "fuente": "pop_xb",
+     "tam": 104,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.48,
+     "escala": [
+      [
+       0,
+       1.06,
+       "out"
+      ],
+      [
+       0.2,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 48.86,
+   "t1": 50.84,
+   "z": 30,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 48.86,
+     "t1": 50.84,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c38.jpg",
+     "ancho": 0.7,
+     "alto": 0.44,
+     "radio": 40,
+     "x": 0.46,
+     "y": 0.5,
+     "sombra": {
+      "blur": 30,
+      "opacidad": 0.18,
+      "dy": 12
+     },
+     "escala": [
+      [
+       0,
+       0.94,
+       "out"
+      ],
+      [
+       0.25,
+       1.0,
+       "lin"
+      ],
+      [
+       1.980000000000004,
+       1.03
+      ]
+     ],
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.12,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "color",
+     "t0": 49.86,
+     "t1": 50.84,
+     "rgb": [
+      8,
+      8,
+      9
+     ],
+     "w": 0.74,
+     "h": 0.47,
+     "radio": 40,
+     "x": 0.09000000000000002,
+     "y": 0.5,
+     "ancla": [
+      0,
+      0.5
+     ],
+     "ex": [
+      [
+       0,
+       0,
+       "in"
+      ],
+      [
+       0.5,
+       1
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 50.84,
+   "t1": 52.24,
+   "z": 31,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 50.84,
+     "t1": 52.24,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/img/c50.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       1.3999999999999986,
+       1.1
+      ]
+     ],
+     "bn": true
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 52.24,
+   "t1": 53.7,
+   "z": 32,
+   "capas": [
+    {
+     "tipo": "color",
+     "t0": 52.24,
+     "t1": 53.7,
+     "rgb": [
+      232,
+      224,
+      206
+     ],
+     "w": 0.62,
+     "h": 0.34875,
+     "radio": 335,
+     "x": 0.46,
+     "y": 0.52
+    },
+    {
+     "tipo": "imagen",
+     "t0": 52.24,
+     "t1": 53.7,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/cut/c09.png",
+     "ancho": 0.43915876288659794,
+     "x": 0.46,
+     "y": 0.53,
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.4600000000000009,
+       1.05
+      ]
+     ],
+     "sombra": {
+      "blur": 24,
+      "opacidad": 0.4,
+      "dy": 12
+     }
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 53.7,
+   "t1": 55.52,
+   "z": 33,
+   "capas": [],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 55.52,
+   "t1": 57.68,
+   "z": 34,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 55.52,
+     "t1": 57.68,
+     "src": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/../31-burberry-motor/fuente/clips/st368211.mp4",
+     "desde": 0.0,
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       2.1599999999999966,
+       1.07
+      ]
+     ],
+     "brillo": 0.7
+    },
+    {
+     "tipo": "texto",
+     "t0": 55.52,
+     "t1": 57.68,
+     "texto": "Vale por lo que",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.43585937499999994,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 56.66,
+     "t1": 57.68,
+     "texto": "PROTEGE",
+     "fuente": "pop_xb",
+     "tam": 170,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.0200000000000031,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 57.68,
+   "t1": 59.3,
+   "z": 35,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 57.68,
+     "t1": 59.3,
+     "texto": "¿Qué marca te cuento",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.43907552083333334,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 58.58,
+     "t1": 59.3,
+     "texto": "DESPUÉS?",
+     "fuente": "pop_xb",
+     "tam": 157,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666667,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       0.7199999999999989,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "texto",
+   "t0": 3.28,
+   "t1": 3.52,
+   "texto": "Y",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 3.52,
+   "t1": 3.8,
+   "texto": "cómo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 3.8,
+   "t1": 3.98,
+   "texto": "se",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 3.98,
+   "t1": 4.34,
+   "texto": "salvó",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 4.34,
+   "t1": 4.52,
+   "texto": "es",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 4.52,
+   "t1": 4.64,
+   "texto": "una",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 4.64,
+   "t1": 4.98,
+   "texto": "lección",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 4.98,
+   "t1": 5.18,
+   "texto": "para",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 5.18,
+   "t1": 5.48,
+   "texto": "cualquier",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 5.48,
+   "t1": 6.22,
+   "texto": "marca.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 8.82,
+   "t1": 8.98,
+   "texto": "Thomas",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 8.98,
+   "t1": 9.5,
+   "texto": "Burberry",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 9.5,
+   "t1": 9.74,
+   "texto": "tenía",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 9.74,
+   "t1": 10.06,
+   "texto": "21",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 10.06,
+   "t1": 10.52,
+   "texto": "años",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 10.52,
+   "t1": 10.74,
+   "texto": "y",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 10.74,
+   "t1": 10.86,
+   "texto": "una",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 10.86,
+   "t1": 11.12,
+   "texto": "tienda",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 11.12,
+   "t1": 11.24,
+   "texto": "en",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 11.24,
+   "t1": 11.34,
+   "texto": "un",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 11.34,
+   "t1": 11.54,
+   "texto": "pueblo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 11.54,
+   "t1": 11.7,
+   "texto": "de",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 11.7,
+   "t1": 12.56,
+   "texto": "Inglaterra.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 14.82,
+   "t1": 14.96,
+   "texto": "no",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 14.96,
+   "t1": 15.28,
+   "texto": "dejaban",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 15.28,
+   "t1": 15.48,
+   "texto": "pasar",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 15.48,
+   "t1": 15.66,
+   "texto": "el",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 15.66,
+   "t1": 16.26,
+   "texto": "agua,",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 16.58,
+   "t1": 16.74,
+   "texto": "pero",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 16.74,
+   "t1": 17.08,
+   "texto": "tampoco",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 17.08,
+   "t1": 17.54,
+   "texto": "dejaban",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 17.54,
+   "t1": 18.44,
+   "texto": "respirar.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 19.9,
+   "t1": 20.16,
+   "texto": "Él",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.66,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 20.16,
+   "t1": 20.5,
+   "texto": "hizo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.66,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 20.5,
+   "t1": 20.68,
+   "texto": "algo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.66,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 20.68,
+   "t1": 21.5,
+   "texto": "distinto.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.66,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 21.82,
+   "t1": 22.04,
+   "texto": "Creó",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 22.04,
+   "t1": 22.18,
+   "texto": "una",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 22.18,
+   "t1": 22.36,
+   "texto": "tela",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 24.34,
+   "t1": 24.86,
+   "texto": "Amundsen",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 24.86,
+   "t1": 25.02,
+   "texto": "la",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 25.02,
+   "t1": 25.26,
+   "texto": "llevó",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 25.26,
+   "t1": 25.36,
+   "texto": "al",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 25.36,
+   "t1": 25.58,
+   "texto": "Polo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 25.58,
+   "t1": 25.84,
+   "texto": "Sur,",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 25.84,
+   "t1": 26.52,
+   "texto": "y",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 26.52,
+   "t1": 26.62,
+   "texto": "en",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 26.62,
+   "t1": 26.7,
+   "texto": "la",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 26.7,
+   "t1": 26.96,
+   "texto": "Primera",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 26.96,
+   "t1": 27.14,
+   "texto": "Guerra",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 27.14,
+   "t1": 27.52,
+   "texto": "Mundial",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 27.52,
+   "t1": 28.3,
+   "texto": "vistió",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 28.3,
+   "t1": 28.36,
+   "texto": "a",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 28.36,
+   "t1": 28.46,
+   "texto": "los",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 28.46,
+   "t1": 28.9,
+   "texto": "oficiales",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 28.9,
+   "t1": 28.98,
+   "texto": "en",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 28.98,
+   "t1": 29.08,
+   "texto": "las",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 29.08,
+   "t1": 30.02,
+   "texto": "trincheras.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 32.38,
+   "t1": 32.66,
+   "texto": "Después",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 32.66,
+   "t1": 32.96,
+   "texto": "le",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 32.96,
+   "t1": 33.16,
+   "texto": "puso",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 33.16,
+   "t1": 33.28,
+   "texto": "un",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 33.28,
+   "t1": 33.52,
+   "texto": "forro",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 33.52,
+   "t1": 33.62,
+   "texto": "de",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 33.62,
+   "t1": 34.36,
+   "texto": "cuadros,",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 34.44,
+   "t1": 34.74,
+   "texto": "y",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 34.74,
+   "t1": 34.9,
+   "texto": "ese",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 34.9,
+   "t1": 35.3,
+   "texto": "cuadro",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 35.3,
+   "t1": 35.46,
+   "texto": "se",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 35.46,
+   "t1": 35.68,
+   "texto": "volvió",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 35.68,
+   "t1": 35.8,
+   "texto": "el",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 35.8,
+   "t1": 36.24,
+   "texto": "símbolo",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 36.24,
+   "t1": 36.36,
+   "texto": "del",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 36.36,
+   "t1": 36.6,
+   "texto": "lujo",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 36.6,
+   "t1": 37.52,
+   "texto": "británico.",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.3,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 41.74,
+   "t1": 41.82,
+   "texto": "el",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 41.82,
+   "t1": 42.1,
+   "texto": "cuadro",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 42.1,
+   "t1": 42.32,
+   "texto": "estaba",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 42.32,
+   "t1": 42.46,
+   "texto": "en",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 42.46,
+   "t1": 42.66,
+   "texto": "todas",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 42.66,
+   "t1": 43.54,
+   "texto": "partes,",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 45.84,
+   "t1": 45.98,
+   "texto": "La",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 45.98,
+   "t1": 46.24,
+   "texto": "marca",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 46.24,
+   "t1": 46.38,
+   "texto": "se",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 46.38,
+   "t1": 47.08,
+   "texto": "hundía.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 48.86,
+   "t1": 49.24,
+   "texto": "Esconder",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.24,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 49.24,
+   "t1": 49.46,
+   "texto": "su",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.24,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 49.46,
+   "t1": 49.72,
+   "texto": "propio",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.24,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 49.72,
+   "t1": 50.38,
+   "texto": "símbolo.",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.24,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 50.84,
+   "t1": 51.22,
+   "texto": "Usarlo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 51.22,
+   "t1": 51.5,
+   "texto": "menos",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 51.5,
+   "t1": 52.24,
+   "texto": "y",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 52.24,
+   "t1": 52.48,
+   "texto": "volver",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.21,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 52.48,
+   "t1": 52.66,
+   "texto": "al",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.21,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 52.66,
+   "t1": 53.48,
+   "texto": "abrigo.",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.21,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 53.7,
+   "t1": 54.02,
+   "texto": "Porque",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 54.02,
+   "t1": 54.16,
+   "texto": "una",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 54.16,
+   "t1": 54.38,
+   "texto": "marca",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 54.38,
+   "t1": 54.58,
+   "texto": "no",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 54.58,
+   "t1": 54.78,
+   "texto": "vale",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 54.78,
+   "t1": 54.94,
+   "texto": "por",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 54.94,
+   "t1": 55.04,
+   "texto": "lo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 55.04,
+   "t1": 55.12,
+   "texto": "que",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 55.12,
+   "t1": 55.52,
+   "texto": "repite.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 12,
+    "opacidad": 0.8,
+    "dy": 3
+   }
+  }
+ ],
+ "audio": "/home/user/tiktok-marcas/videos/32-burberry-estrategia/audio.wav"
+}

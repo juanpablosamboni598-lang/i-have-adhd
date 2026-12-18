@@ -23,7 +23,7 @@ Es mucho más calmado que las referencias documentales R2, R5 y R6. La personali
 ## 1. Subtítulos
 
 - **Dos capas de texto, con funciones distintas:**
-  1. **Palabra guía.** Sale una sola palabra a la vez, la que se está diciendo, pequeña: unos 34 px a 1080 de ancho. Va al centro exacto (x 0.5, y 0.50).
+  1. **Palabra guía.** Sale una sola palabra a la vez, la que se está diciendo, pequeña: unos 70 px a 1080 de ancho (≈20 % del ancho). Va al centro exacto (x 0.5, y 0.50).
      - Sobre imagen, va en blanco: en las referencias está en serif itálica, en algunas con sombra suave y en otras sin sombra.
      - Sobre fondo de color, va en sans regular pequeña.
      - Aparece en corte, sin animación, y cambia con cada palabra. Es casi un metrónomo: acompaña sin tapar la imagen.
@@ -39,9 +39,10 @@ Es mucho más calmado que las referencias documentales R2, R5 y R6. La personali
 - **Colores:** blanco sobre foto o negro, negro sobre blanco. Sin contorno ni caja.
 - **Nunca:** bloques largos, más de 4 palabras grandes a la vez, ni emojis.
 - **Para el motor:**
-  - Palabra guía: `fuente serif` 34 px, blanca, sombra 0.5.
+  - Palabra guía: `serif` 74 px blanca con sombra 0.8 sobre imagen; `pop_r` 50 px negra sobre blanco.
   - Bloque: `medium` 40 (contexto) + `black` 120-150 (clave).
-  - Faltan una serif fina y condensada, y una sans geométrica tipo Poppins. Por ahora uso Instrument Serif e Inter ExtraBold.
+  - Bloque: contexto `serif_r` 74 (Instrument Serif Regular) + clave `pop_xb` 150-230 (Poppins ExtraBold). Fuentes OFL en sistema/fonts.
+  - Ejemplo aplicado: sistema/proyectos/32-burberry-estrategia/build.py.
 
 ## 2. Estructura de la narración
 

@@ -15,6 +15,10 @@ FUENTES = {
     'black': '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf',
     'medium': '/usr/share/fonts/opentype/inter/Inter-Medium.otf',
     'serif': os.path.join(HERE, '..', '..', 'fonts', 'InstrumentSerif-Italic.ttf'),
+    'serif_r': os.path.join(HERE, '..', '..', 'fonts', 'InstrumentSerif-Regular.ttf'),
+    'pop': os.path.join(HERE, '..', '..', 'fonts', 'Poppins-Bold.ttf'),
+    'pop_xb': os.path.join(HERE, '..', '..', 'fonts', 'Poppins-ExtraBold.ttf'),
+    'pop_r': os.path.join(HERE, '..', '..', 'fonts', 'Poppins-Regular.ttf'),
 }
 MAX_RASTER = 4096
 
