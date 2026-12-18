@@ -1,4 +1,23 @@
-# Estilo nuevo N1 (18 dic 2026)
+# Estilo N2: siluetas tipo MasterBlox (18 dic 2026, el que va)
+
+El dueño vio N1 y pidió "Otro estilo"; entre las opciones eligió "Siluetas tipo MasterBlox". El motor es `remotion/src/nuevo/estiloN2.jsx` (demo `DEMO-N2`), hecho desde cero.
+
+| Recurso | Para qué está |
+| --- | --- |
+| Cara oscura redonda con ojos blancos enormes (pupila y 2 brillos), rubor rosa y boca abierta con lengua | Igual que MasterBlox: la emoción se lee desde lejos |
+| Cuerpo simple: torso con la ropa del personaje, brazos de manga gruesa, manos oscuras, piernas finas y tenis blancos | Siluetas limpias; poses: abajo, arriba, cara, señala, celu |
+| Borde blanco tipo sticker con sombra suave (filtro `sticker`) | Separa al personaje del fondo, como ellos |
+| Fondos pintados sin contorno y desenfocados (`dof`) | Profundidad: el personaje nítido, el fondo suave |
+| Brillo general (bloom), rayos de sol, brillos de lámpara y partículas | La "luz bonita" de MasterBlox |
+| Letras Lilita One (títulos y palabra grande) y Fredoka (subtítulos y chat) | Letras redondas y gruesas como las de ellos. Licencia OFL, en `remotion/public/fonts` |
+| Rótulo de hora, palabra grande amarilla, inserto del celular en vacío morado | Igual que N1 |
+
+Se mantiene la ropa: Xeno con gorra negra, visera amarilla y "?", flequillo castaño, buzo verde con cordones y "?"; Sofía con pelo largo castaño, broche de estrella, blusa blanca y chaqueta lila.
+Comparación lado a lado con MasterBlox (cuarto de noche, primer plano, celular, patio): mismo nivel. Se corrigió la cara tapada por la cobija y los brazos escondidos detrás de la cabeza. La hoja de comparación no se sube (lleva fotogramas de terceros).
+
+---
+
+# Estilo N1 (18 dic 2026, descartado por el dueño: "Otro estilo")
 
 Motor: `remotion/src/nuevo/estiloN1.jsx`. Está hecho desde cero y no importa nada de los motores viejos. Por ahora solo trae la demo `DEMO-N1` (4 tomas de 3 s).
 Para verlo: `npx remotion still src/nuevo/estiloN1.jsx DEMO-N1 out.png --frame=120 --browser-executable=/opt/pw-browsers/chromium`.
