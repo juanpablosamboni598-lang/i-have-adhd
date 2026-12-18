@@ -1,0 +1,50 @@
+{
+ "dur": 41.76,
+ "voz": {
+  "file": "/home/user/tiktok-marcas/videos/33-frio-motivacion/voz_will.mp3"
+ },
+ "musica": {
+  "file": "/home/user/tiktok-marcas/videos/33-frio-motivacion/../../musica/The3amAssociation_-_Gmin_Piano_Improv_(Friday).mp3",
+  "vol": 0.14,
+  "duck": 0.55,
+  "segs": [
+   [
+    0,
+    35.63,
+    0.0
+   ],
+   [
+    36.925,
+    41.76,
+    35.93
+   ]
+  ]
+ },
+ "sfx": [
+  [
+   "/home/user/tiktok-marcas/videos/33-frio-motivacion/lluvia.wav",
+   0.0,
+   0.1
+  ],
+  [
+   "boom",
+   11.94,
+   0.35
+  ],
+  [
+   "boom",
+   24.153,
+   0.35
+  ],
+  [
+   "boom",
+   40.44,
+   0.35
+  ],
+  [
+   "riser",
+   34.03,
+   0.18
+  ]
+ ]
+}
