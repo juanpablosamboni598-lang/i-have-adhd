@@ -1,0 +1,34 @@
+# Estilo nuevo N1 (18 dic 2026)
+
+Motor: `remotion/src/nuevo/estiloN1.jsx`. Está hecho desde cero y no importa nada de los motores viejos. Por ahora solo trae la demo `DEMO-N1` (4 tomas de 3 s).
+Para verlo: `npx remotion still src/nuevo/estiloN1.jsx DEMO-N1 out.png --frame=120 --browser-executable=/opt/pw-browsers/chromium`.
+Se basa en `FICHA_COMPETENCIA.md`. Cada recurso tiene una razón de estar:
+
+| Recurso | Para qué está | Diferencia de la ficha |
+| --- | --- | --- |
+| Luz por escena (`Luz`: tinte que oscurece y brillos que iluminan) | Que la emoción se vea: noche azul, lámpara cálida, sol del salón | n.º 1 |
+| Brillo suave en todo (bloom) y viñeta | La imagen se ve "pintada" y no plana | n.º 1 |
+| Decorados en perspectiva de borde a borde (`Cuarto`, `Salon`) | Sin pared vacía; da profundidad | n.º 2 |
+| El personaje hace algo (en la cama con el celular, en el pupitre) | Que no esté parado y quieto | n.º 3 |
+| Ojos grandes con 2 brillos, rubor, sudor y ojos de corazón (`Cabeza`) | Que la emoción se lea desde lejos | n.º 4 |
+| Primer plano del 60–80 % del alto | Para los momentos de emoción | n.º 4 |
+| Inserto del celular en un vacío morado con partículas | Contar la historia sin un personaje en pantalla | n.º 5 |
+| Rótulo de lugar y hora arriba a la izquierda (`Rotulo`) | Ubicar sin una tarjeta de título | n.º 6 |
+| Palabra grande amarilla solo en el momento clave (`Palabra`) | Remarcar el giro; ya no van etiquetas de neón | n.º 6 |
+| Subtítulo blanco con la palabra clave en amarillo (`Sub`) | Para quien ve sin sonido | se mantiene |
+| Cámara: empuje lento en cada toma (`Camara`) y fundido de 0,2 s entre tomas | Movimiento suave, sin barrido borroso | n.º 7 |
+
+Personajes redibujados (misma ropa y accesorios):
+- **Xeno:** gorra negra con visera amarilla y "?", flequillo castaño en puntas, buzo verde con capucha, cordones y "?".
+- **Sofía:** pelo largo castaño con flequillo, broche de estrella, blusa blanca y chaqueta lila.
+- Piel clara con sombra en degradado, luz de borde del color de la escena y contorno grueso.
+
+Expresiones: normal, sonrisa, feliz, sorprendido, nervioso, avergonzado, enamorado y enojado. Habla con la boca animada y parpadea solo.
+
+Comparación lado a lado con MasterBlox (18 dic): se hizo en la carpeta temporal de la sesión y NO se sube, porque lleva fotogramas de terceros. Resultado: en el cuarto de noche, el primer plano, el celular y el salón, el nuestro tiene el mismo nivel de luz y detalle. Donde quedaba más simple (Xeno pequeño en la cama y sin almohada, alfombra flotando, letra del pizarrón, pared vacía del salón, falta de brillo general) ya se corrigió.
+
+## Falta (después de que el dueño apruebe)
+1. Cuerpo entero sentado y caminando, con brazos que actúan.
+2. Más decorados en el mismo estilo (pasillo, patio, azotea de noche, fiesta) y más personajes (Mateo, Bruno, profe, mamá).
+3. Conectar el motor al pipeline (voz, datos y guion por tomas) y hacer un video completo de 8–10 min.
+4. Música y efectos nuevos (nada de los mismos SFX).
