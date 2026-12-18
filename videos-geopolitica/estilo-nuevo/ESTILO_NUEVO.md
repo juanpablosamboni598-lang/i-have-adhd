@@ -1,4 +1,22 @@
-# Estilo N3: el estilo NUEVO de MasterBlox (18 dic 2026, el que va)
+# Estilo N4: N3 con personajes dibujados al detalle (18 dic 2026, el que va)
+
+El dueño vio N3: "el video es más detallado, los personajes son mejores ilustrados, revisa el personaje entero y copia su diseño". Se estudiaron los personajes de MasterBlox (Navidad) en tamaño completo y se redibujaron Xeno y Sofía. Motor: `remotion/src/nuevo/estiloN4.jsx` (demo `DEMO-N4`).
+
+| Diseño de MasterBlox | En N4 |
+| --- | --- |
+| Cabeza grande (1/3 del alto), blanca con sombra suave y contorno fino | `Cabeza` con degradado `pielG` y contorno `OL` de 5 px |
+| Sombra del gorro sobre la cara | sombra bajo la visera de Xeno |
+| Ojos con esclera, iris en degradado con borde, pupila, 2 brillos, línea de pestañas gruesa y pestaña de abajo; la chica con pestañas sueltas | `OjoD` (Sofía con pestañas) |
+| Cejas finas, rubor con rayitas, boca con dientes y lengua | `CEJAS`, rubor rayado, `BocaD` |
+| Mechones de pelo que salen por los lados del gorro; pelo largo con mechas y brillo | mechones de Xeno; pelo de Sofía en dos capas (atrás del cuerpo y flequillo delante) |
+| Gorro con costuras, botón y brillo de plástico | gorra con 6 paneles, botón, brillo y visera con degradado |
+| Ropa con detalle: cuello y puños acanalados, costuras, estampado | buzo con capucha, cordones con puntas, "?" con contorno, bolsillo con pespunte, puños y pretina acanalados, arrugas; chaqueta de Sofía con solapas, botones y costuras |
+| Jean con costura y dobladillo; zapatos con suela | piernas con costura, dobladillo y tenis con suela y cordones |
+| Manos de piel con dedos; brazos con codo; poses naturales (mano en la cadera, saludar) | `Mano` con dedos (abierta o cerrada), `Brazo` de 2 tramos con puño acanalado; poses abajo, cadera, saluda, arriba, cara, celu, señala |
+
+---
+
+# Estilo N3: el estilo NUEVO de MasterBlox (18 dic 2026; base de N4)
 
 El dueño aclaró que quería el estilo del video más nuevo de MasterBlox (["¿Qué PASARÍA si tu CRUSH te diera el REGALO de Navidad más INESPERADO?"](https://www.youtube.com/watch?v=dZlUBBvvezU), 477 mil vistas en 2 días), no el de caras negras. Lo mandó por Dropbox. Motor: `remotion/src/nuevo/estiloN3.jsx` (demo `DEMO-N3`, 6 tomas de 2 s).
 
