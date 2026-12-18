@@ -12,6 +12,8 @@ El dueño vio N1 y pidió "Otro estilo"; entre las opciones eligió "Siluetas ti
 | Letras Lilita One (títulos y palabra grande) y Fredoka (subtítulos y chat) | Letras redondas y gruesas como las de ellos. Licencia OFL, en `remotion/public/fonts` |
 | Rótulo de hora, palabra grande amarilla, inserto del celular en vacío morado | Igual que N1 |
 
+**Personajes v2 (18 dic):** el dueño dijo que lo que no le gustaba eran los personajes. Se redibujaron más cerca de MasterBlox: cabeza azul oscuro con volumen (degradado y brillo), ojos blancos ovalados más grandes con pupila negra grande y 2 brillos, sin cejas ni párpados gruesos, pelo con rizos y brillos, gorra más pequeña para que se vea la cara, ropa con degradado, cuello corto, borde blanco fino con halo suave y sombra en el piso.
+
 Se mantiene la ropa: Xeno con gorra negra, visera amarilla y "?", flequillo castaño, buzo verde con cordones y "?"; Sofía con pelo largo castaño, broche de estrella, blusa blanca y chaqueta lila.
 Comparación lado a lado con MasterBlox (cuarto de noche, primer plano, celular, patio): mismo nivel. Se corrigió la cara tapada por la cobija y los brazos escondidos detrás de la cabeza. La hoja de comparación no se sube (lleva fotogramas de terceros).
 

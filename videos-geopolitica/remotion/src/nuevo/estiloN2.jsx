@@ -21,126 +21,144 @@ const ez = (t) => (t <= 0 ? 0 : t >= 1 ? 1 : t * t * (3 - 2 * t));
 const rnd = (k) => { const x = Math.sin(k * 91.7 + 17.3) * 43758.5453; return x - Math.floor(x); };
 const pop = (t, d = 0.35) => { if (t <= 0) return 0; if (t >= d) return 1; const u = t / d; return 1 + 2.2 * Math.pow(u - 1, 3) + 1.2 * Math.pow(u - 1, 2); };
 
-const CARA = '#2A1D1F', CARA_L = '#46333A', MANO = '#2A1D1F';
+const CARA = '#1E1B33', MANO = '#1E1B33';
 const PAL = {
-  X: { pelo: '#7A4A2A', peloL: '#B07A4E', gorra: '#2F2D3A', visera: '#F7C531', ropa: '#2DB35C', ropaS: '#1E8A45', pant: '#2B2F4A' },
-  S: { pelo: '#7B4A2C', peloL: '#B9824F', ropa: '#B497EA', ropaS: '#8C6FC9', blusa: '#FFFFFF', pant: '#33345A', broche: '#FFD23F' },
+  X: { pelo: '#6E4128', peloL: '#B47A4C', peloS: '#4A2A18', gorra: '#2B2A38', gorraL: '#4B4A5E', visera: '#F6C230', viseraS: '#C9930F', ropa: '#36B865', ropaS: '#1F8A48', pant: '#2A2E4C', pantS: '#1B1E36' },
+  S: { pelo: '#7A4529', peloL: '#C08550', peloS: '#4E2A16', ropa: '#B79AEE', ropaS: '#8668C8', blusa: '#FFFFFF', blusaS: '#DCD8EC', pant: '#323559', pantS: '#20223D', broche: '#FFD23F' },
 };
 
-// Filtro sticker: borde claro + sombra suave (como en MasterBlox).
+// Personajes v2 (pedido del dueño: "Los personajes" no gustaban). Copian a MasterBlox:
+// cabeza azul oscuro con volumen, ojos blancos ovalados grandes con pupila negra grande y brillo,
+// sin cejas ni párpados gruesos, pelo con volumen y rizos, ropa con sombra suave y borde fino.
 const Filtros = () => <defs>
-  <filter id="sticker" x="-20%" y="-20%" width="140%" height="140%">
-    <feMorphology in="SourceAlpha" operator="dilate" radius="5" result="d" />
-    <feFlood floodColor="#FFF6EC" floodOpacity="0.95" /><feComposite in2="d" operator="in" result="borde" />
-    <feGaussianBlur in="d" stdDeviation="10" result="sb" /><feOffset in="sb" dx="0" dy="10" result="so" />
-    <feFlood floodColor="#000" floodOpacity="0.28" /><feComposite in2="so" operator="in" result="sombra" />
-    <feMerge><feMergeNode in="sombra" /><feMergeNode in="borde" /><feMergeNode in="SourceGraphic" /></feMerge>
+  <filter id="sticker" x="-25%" y="-25%" width="150%" height="150%">
+    <feMorphology in="SourceAlpha" operator="dilate" radius="2.5" result="d" />
+    <feFlood floodColor="#FFFFFF" floodOpacity="0.6" /><feComposite in2="d" operator="in" result="borde" />
+    <feGaussianBlur in="d" stdDeviation="7" result="gl" /><feFlood floodColor="#FFFFFF" floodOpacity="0.22" /><feComposite in2="gl" operator="in" result="halo" />
+    <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="sb" /><feOffset in="sb" dx="0" dy="12" result="so" />
+    <feFlood floodColor="#000" floodOpacity="0.3" /><feComposite in2="so" operator="in" result="sombra" />
+    <feMerge><feMergeNode in="sombra" /><feMergeNode in="halo" /><feMergeNode in="borde" /><feMergeNode in="SourceGraphic" /></feMerge>
   </filter>
   <filter id="bloom" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="22" />
     <feComponentTransfer><feFuncR type="linear" slope="1.5" intercept="-0.45" /><feFuncG type="linear" slope="1.5" intercept="-0.45" /><feFuncB type="linear" slope="1.5" intercept="-0.45" /></feComponentTransfer></filter>
   <filter id="dof"><feGaussianBlur stdDeviation="4" /></filter>
-  <radialGradient id="caraG" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stopColor={CARA_L} /><stop offset="0.7" stopColor={CARA} /></radialGradient>
+  <radialGradient id="caraG" cx="0.36" cy="0.28" r="0.85"><stop offset="0" stopColor="#4C4870" /><stop offset="0.55" stopColor="#25223D" /><stop offset="1" stopColor="#13112A" /></radialGradient>
+  <linearGradient id="ojoG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#FFFFFF" /><stop offset="0.7" stopColor="#F4F6FB" /><stop offset="1" stopColor="#CFD6E8" /></linearGradient>
+  {Object.entries(PAL).map(([k, p]) => <g key={k}>
+    <linearGradient id={`ropa${k}`} x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stopColor={p.ropa} /><stop offset="1" stopColor={p.ropaS} /></linearGradient>
+    <linearGradient id={`pant${k}`} x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor={p.pant} /><stop offset="1" stopColor={p.pantS} /></linearGradient>
+    <linearGradient id={`pelo${k}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={p.peloL} /><stop offset="0.45" stopColor={p.pelo} /><stop offset="1" stopColor={p.peloS} /></linearGradient>
+  </g>)}
+  <linearGradient id="gorraG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4B4A5E" /><stop offset="1" stopColor="#24232F" /></linearGradient>
 </defs>;
 
-// ---------- Cara: ojos blancos enormes ----------
 const Ojos = ({ exp, look = 0, t, who }) => {
   const blink = (t + (who === 'S' ? 1.1 : 0)) % 3.6 > 3.48;
-  const lx = look * 9;
-  if (blink || exp === 'feliz') return <g fill="none" stroke="#FFFFFF" strokeWidth="11" strokeLinecap="round">
-    {exp === 'feliz' ? <><path d="M-62 4 Q-42 -22 -22 4" /><path d="M22 4 Q42 -22 62 4" /></> : <><path d="M-62 0 Q-42 8 -22 0" /><path d="M22 0 Q42 8 62 0" /></>}</g>;
-  const R = exp === 'sorprendido' ? 33 : 29, p = exp === 'sorprendido' ? 10 : 15;
-  return <g>{[-42, 42].map((x) => <g key={x} transform={`translate(${x} 0)`}>
-    <circle r={R} fill="#FFFFFF" />
+  const lx = look * 8 + (exp === 'nervioso' ? Math.sin(t * 40) * 1.5 : 0);
+  if (blink || exp === 'feliz') return <g fill="none" stroke="#F4F6FB" strokeWidth="9" strokeLinecap="round">
+    {exp === 'feliz' ? <><path d="M-62 8 Q-40 -18 -18 8" /><path d="M18 8 Q40 -18 62 8" /></> : <><path d="M-64 6 Q-40 14 -16 6" /><path d="M16 6 Q40 14 64 6" /></>}</g>;
+  const big = exp === 'sorprendido';
+  const rx = big ? 32 : 29, ry = big ? 38 : 34, pr = big ? 10 : exp === 'nervioso' ? 12 : 16;
+  return <g>{[-40, 40].map((x) => <g key={x} transform={`translate(${x} 4)`}>
+    <ellipse rx={rx} ry={ry} fill="url(#ojoG)" />
     {exp === 'enamorado'
-      ? <path transform={`translate(${lx} 3) scale(1.05)`} d="M0 14 C-22 -2 -16 -20 0 -10 C16 -20 22 -2 0 14Z" fill="#FF4F8B" />
-      : <circle cx={lx} cy={3} r={p} fill="#14090C" />}
-    <circle cx={lx - 6} cy={-6} r={exp === 'sorprendido' ? 4 : 6} fill="#FFFFFF" />
-    {exp === 'nervioso' && <path d={`M${-R + 4} -4 Q0 ${-R - 6} ${R - 4} -4`} fill="none" stroke={CARA} strokeWidth="10" />}
+      ? <path transform={`translate(${lx} 3)`} d="M0 15 C-24 -2 -17 -21 0 -10 C17 -21 24 -2 0 15Z" fill="#FF4F8B" />
+      : <circle cx={lx} cy={4} r={pr} fill="#0B0A14" />}
+    <circle cx={lx - 7} cy={-4} r={big ? 4 : 6.5} fill="#FFFFFF" />
+    <circle cx={lx + 6} cy={12} r="2.5" fill="#FFFFFF" opacity="0.85" />
   </g>)}</g>;
 };
 const Boca = ({ exp, habla, t }) => {
   const a = habla ? Math.max(0, Math.sin(t * 21) * Math.sin(t * 6.7)) : 0;
-  if (exp === 'sorprendido') return <ellipse cx="0" cy="58" rx="13" ry="17" fill="#5A1020" />;
-  if (exp === 'feliz' || exp === 'enamorado' || a > 0.3) {
-    const k = exp === 'feliz' || exp === 'enamorado' ? 1 : 0.6 + a * 0.5;
-    return <g transform={`translate(0 48) scale(1 ${k})`}><path d="M-30 0 Q0 4 30 0 Q24 36 0 38 Q-24 36 -30 0Z" fill="#5A1020" /><ellipse cx="0" cy="28" rx="14" ry="8" fill="#FF7E93" /><path d="M-26 2 L26 2" stroke="#FFFFFF" strokeWidth="6" strokeLinecap="round" /></g>;
+  if (exp === 'sorprendido') return <ellipse cx="0" cy="58" rx="9" ry="12" fill="#3B0E1C" />;
+  if (exp === 'feliz' || exp === 'enamorado' || a > 0.25) {
+    const k = exp === 'feliz' || exp === 'enamorado' ? 1 : 0.5 + a * 0.6;
+    return <g transform={`translate(0 50) scale(1 ${k})`}><path d="M-24 0 Q0 4 24 0 Q20 30 0 32 Q-20 30 -24 0Z" fill="#3B0E1C" /><ellipse cx="0" cy="23" rx="11" ry="6" fill="#FF7E98" /><path d="M-20 2 L20 2" stroke="#FFFFFF" strokeWidth="5" strokeLinecap="round" /></g>;
   }
-  if (exp === 'nervioso') return <path d="M-26 60 q6.5 -8 13 0 t13 0 t13 0 t13 0" fill="none" stroke="#F3D9DE" strokeWidth="6" strokeLinecap="round" />;
-  return <path d="M-18 56 Q0 66 18 56" fill="none" stroke="#F3D9DE" strokeWidth="6" strokeLinecap="round" />;
+  if (exp === 'nervioso') return <path d="M-18 60 q4.5 -6 9 0 t9 0 t9 0 t9 0" fill="none" stroke="#E8E2F2" strokeWidth="4.5" strokeLinecap="round" />;
+  if (exp === 'avergonzado') return <path d="M-10 60 Q0 56 10 60" fill="none" stroke="#E8E2F2" strokeWidth="4.5" strokeLinecap="round" />;
+  return <path d="M-14 56 Q0 63 14 56" fill="none" stroke="#E8E2F2" strokeWidth="4.5" strokeLinecap="round" />;
 };
+
+const Rizos = ({ pts, r = 17, k }) => <g>{pts.map(([x, y], i) => <g key={i}>
+  <circle cx={x} cy={y} r={r} fill={`url(#pelo${k})`} />
+  <path d={`M${x - r * 0.55} ${y - r * 0.2} Q${x - r * 0.1} ${y - r * 0.8} ${x + r * 0.5} ${y - r * 0.35}`} fill="none" stroke={PAL[k].peloL} strokeWidth="3.5" strokeLinecap="round" opacity="0.8" />
+</g>)}</g>;
 
 const Cabeza = ({ who, exp = 'normal', t, look, habla }) => {
   const p = PAL[who];
-  const rub = exp === 'avergonzado' || exp === 'enamorado' ? 0.85 : 0.5;
+  const rub = exp === 'avergonzado' || exp === 'enamorado' ? 0.8 : 0.42;
   return <g>
-    {who === 'S' && <path d="M-122 -20 Q-150 -150 0 -150 Q150 -150 122 -20 L140 210 Q100 236 76 200 L60 60 L-60 60 L-76 200 Q-100 236 -140 210Z" fill={p.pelo} />}
-    <circle r="110" fill="url(#caraG)" />
-    <ellipse cx="-66" cy="40" rx="22" ry="12" fill="#FF6FA0" opacity={rub} />
-    <ellipse cx="66" cy="40" rx="22" ry="12" fill="#FF6FA0" opacity={rub} />
-    {exp === 'avergonzado' && [-76, -64, -52, 52, 64, 76].map((x, i) => <path key={i} d={`M${x} 32 l-7 14`} stroke="#FF8FB4" strokeWidth="4" strokeLinecap="round" />)}
-    <Ojos exp={exp === 'avergonzado' ? 'nervioso' : exp} look={look} t={t} who={who} />
+    {who === 'S' && <g>
+      <path d="M-104 -30 Q-130 -130 0 -136 Q130 -130 104 -30 Q124 60 118 150 Q126 200 100 236 Q84 210 70 220 L56 70 L-56 70 L-70 220 Q-84 210 -100 236 Q-126 200 -118 150 Q-124 60 -104 -30Z" fill={`url(#peloS)`} />
+      {[-96, -80, 80, 96].map((x, i) => <path key={i} d={`M${x} 40 Q${x + (x < 0 ? -10 : 10)} 120 ${x} 200`} fill="none" stroke={p.peloL} strokeWidth="4" opacity="0.5" strokeLinecap="round" />)}
+    </g>}
+    {who === 'X' && <Rizos k="X" pts={[[-92, -22], [-98, 8], [92, -22], [98, 8]]} r={20} />}
+    <circle r="100" fill="url(#caraG)" />
+    <ellipse cx="-34" cy="-52" rx="38" ry="20" fill="#FFFFFF" opacity="0.07" transform="rotate(-20 -34 -52)" />
+    <ellipse cx="-58" cy="38" rx="18" ry="10" fill="#FF7AA8" opacity={rub} />
+    <ellipse cx="58" cy="38" rx="18" ry="10" fill="#FF7AA8" opacity={rub} />
+    {exp === 'avergonzado' && [-66, -56, -46, 46, 56, 66].map((x, i) => <path key={i} d={`M${x} 30 l-6 12`} stroke="#FF8FB4" strokeWidth="3.5" strokeLinecap="round" />)}
+    <Ojos exp={exp === 'avergonzado' ? 'normal' : exp} look={exp === 'avergonzado' ? -0.6 : look} t={t} who={who} />
     <Boca exp={exp} habla={habla} t={t} />
-    {exp === 'nervioso' && <path transform={`translate(104 ${-44 + (t * 36) % 26})`} d="M0 -18 Q12 4 0 12 Q-12 4 0 -18Z" fill="#8FD8FF" />}
+    {exp === 'nervioso' && <path transform={`translate(92 ${-30 + (t * 30) % 22})`} d="M0 -16 Q11 4 0 11 Q-11 4 0 -16Z" fill="#9EDCFF" />}
     {who === 'X' && <g>
-      <path d="M-104 -46 Q-80 -20 -64 -48 Q-46 -16 -26 -50 Q-6 -18 14 -50 Q34 -18 54 -50 Q74 -20 92 -48 Q104 -36 106 -60 L-106 -60Z" fill={p.pelo} />
-      <path d="M-108 -54 Q-104 -150 0 -154 Q104 -150 108 -54Z" fill={p.gorra} />
-      <path d="M-60 -130 Q-30 -146 10 -144" fill="none" stroke="#4A4858" strokeWidth="10" strokeLinecap="round" />
-      <path d="M-120 -56 Q0 -26 120 -56 Q124 -40 108 -34 Q0 -4 -108 -34 Q-124 -40 -120 -56Z" fill={p.visera} />
-      <circle cx="0" cy="-100" r="26" fill={p.visera} /><text x="0" y="-86" textAnchor="middle" fontFamily={TIT} fontSize="40" fill={p.gorra}>?</text>
+      <Rizos k="X" pts={[[-74, -50], [-50, -58], [-24, -62], [2, -63], [28, -62], [54, -58], [78, -50]]} r={18} />
+      <path d="M-90 -62 Q-88 -150 0 -154 Q88 -150 90 -62Z" fill="url(#gorraG)" />
+      <path d="M-50 -132 Q-24 -146 12 -144" fill="none" stroke="#6A6982" strokeWidth="8" strokeLinecap="round" opacity="0.7" />
+      <path d="M-102 -64 Q0 -42 102 -64 Q106 -52 94 -46 Q0 -26 -94 -46 Q-106 -52 -102 -64Z" fill={p.visera} />
+      <path d="M-90 -48 Q0 -30 90 -48" fill="none" stroke={p.viseraS} strokeWidth="5" opacity="0.8" />
+      <circle cx="0" cy="-104" r="21" fill={p.visera} /><text x="0" y="-93" textAnchor="middle" fontFamily={TIT} fontSize="32" fill="#24232F">?</text>
     </g>}
     {who === 'S' && <g>
-      <path d="M-112 -24 Q-108 -134 0 -136 Q108 -134 112 -24 Q90 -70 52 -66 Q36 -40 14 -68 Q-14 -40 -36 -70 Q-78 -76 -112 -24Z" fill={p.pelo} />
-      <path d="M-60 -108 Q-24 -126 20 -124" fill="none" stroke={p.peloL} strokeWidth="9" strokeLinecap="round" />
-      <path transform="translate(78 -94) rotate(14)" d="M0 -24 L7 -8 L24 -7 L11 4 L15 21 L0 12 L-15 21 L-11 4 L-24 -7 L-7 -8Z" fill={p.broche} />
+      <path d="M-100 -26 Q-100 -118 0 -122 Q100 -118 100 -26 Q88 -58 62 -62 Q52 -40 32 -62 Q14 -38 -6 -64 Q-26 -38 -44 -64 Q-76 -64 -100 -26Z" fill={`url(#peloS)`} />
+      <path d="M-56 -96 Q-22 -112 22 -110" fill="none" stroke={p.peloL} strokeWidth="7" strokeLinecap="round" opacity="0.85" />
+      <path transform="translate(70 -84) rotate(14)" d="M0 -20 L6 -7 L20 -6 L9 3 L12 18 L0 10 L-12 18 L-9 3 L-20 -6 L-6 -7Z" fill={p.broche} stroke="#E0A800" strokeWidth="2" />
     </g>}
   </g>;
 };
 
-// ---------- Cuerpo entero: origen = entre los pies. Alto ~620 ----------
-const BRAZOS = {
-  abajo: [[-78, 0, -96, 160], [78, 0, 96, 160]],
-  arriba: [[-78, 0, -190, -120], [78, 0, 190, -120]],
-  celu: [[-78, 0, -40, 90], [78, 0, 40, 90]],
-  senala: [[-78, 0, -96, 160], [78, 0, 210, -20]],
-  cara: [[-78, 0, -100, -100], [78, 0, 100, -100]],
+// Cuerpo entero (origen entre los pies; alto ~660; cabeza en y -560).
+const MANOS = {
+  abajo: [[-96, -228], [96, -228]], arriba: [[-150, -540], [150, -540]], cara: [[-72, -482], [72, -482]],
+  senala: [[-96, -228], [210, -430]], celu: [[-30, -300], [30, -300]],
 };
+const Mano = ({ x, y }) => <g><circle cx={x} cy={y} r="17" fill={MANO} /><circle cx={x - 6} cy={y - 5} r="5" fill="#FFFFFF" opacity="0.08" /></g>;
 const Cuerpo = ({ who, exp, t, look, habla, brazos = 'abajo', paso = 0 }) => {
   const p = PAL[who];
-  const resp = Math.sin(t * 2.2) * 4;
-  const bz = BRAZOS[brazos];
-  const sway = Math.sin(t * 1.3) * 3 + (brazos === 'arriba' ? Math.sin(t * 9) * 14 : 0);
-  const pierna = (s) => { const a = paso ? Math.sin(t * 9 + (s > 0 ? Math.PI : 0)) * 22 : 0; return <g transform={`translate(${s * 34} -230) rotate(${a})`}>
-    <rect x="-17" y="0" width="34" height="210" rx="16" fill={p.pant} />
-    <path d={`M-26 200 Q-28 232 ${s * 8 + 30} 232 Q${s * 8 + 46} 214 18 196Z`} fill="#FFFFFF" /><path d={`M-24 222 L${s * 8 + 36} 222`} stroke="#D9DCE6" strokeWidth="6" /></g>; };
-  return <g filter="url(#sticker)">
+  const resp = Math.sin(t * 2.2) * 3;
+  const sway = Math.sin(t * 1.3) * 3 + (brazos === 'arriba' ? Math.sin(t * 9) * 12 : 0);
+  const manos = MANOS[brazos].map(([x, y], i) => [x, y + (i ? sway : -sway)]);
+  const pierna = (s) => { const a = paso ? Math.sin(t * 9 + (s > 0 ? Math.PI : 0)) * 20 : 0; return <g transform={`translate(${s * 30} -210) rotate(${a})`}>
+    <rect x="-16" y="0" width="32" height="196" rx="15" fill={`url(#pant${who})`} />
+    <path d={`M-22 186 Q-24 214 ${s * 6 + 26} 214 Q${s * 6 + 40} 200 16 182Z`} fill="#FFFFFF" />
+    <path d={`M-22 207 L${s * 6 + 32} 207`} stroke="#CDD2E0" strokeWidth="5" /></g>; };
+  const brazo = ([x1, y1], i) => { const sx = i ? 74 : -74, sy = -388 + resp * 0.3; const mx = (sx + x1) / 2 + (i ? 26 : -26), my = (sy + y1) / 2 + 18;
+    return <path key={i} d={`M${sx} ${sy} Q${mx} ${my} ${x1} ${y1}`} fill="none" stroke={`url(#ropa${who})`} strokeWidth="30" strokeLinecap="round" />; };
+  return <g><ellipse cx="0" cy="6" rx="96" ry="16" fill="#000" opacity="0.22" /><g filter="url(#sticker)">
     {pierna(-1)}{pierna(1)}
-    <g transform={`translate(0 ${-430 + resp * 0.3})`}>
-      {bz.map(([x0, y0, x1, y1], i) => { const ys = y1 + (i ? sway : -sway); return <g key={i}>
-        <path d={`M${x0} ${y0 + 20} Q${(x0 + x1) / 2 + (i ? 30 : -30)} ${(y0 + ys) / 2 + 30} ${x1} ${ys}`} fill="none" stroke={p.ropa} strokeWidth="40" strokeLinecap="round" />
-        </g>; })}
-      <path d="M-86 -10 Q-92 -26 -60 -30 L60 -30 Q92 -26 86 -10 L98 200 Q0 214 -98 200Z" fill={p.ropa} />
+    {manos.map(brazo)}
+    <g transform={`translate(0 ${resp * 0.3})`}>
+      <rect x="-14" y="-420" width="28" height="22" fill={MANO} />
+      <path d="M-58 -404 Q-84 -402 -86 -374 L-84 -204 Q0 -192 84 -204 L86 -374 Q84 -402 58 -404Z" fill={`url(#ropa${who})`} />
       {who === 'X' ? <g>
-        <path d="M-60 -30 Q0 30 60 -30 Q46 14 0 22 Q-46 14 -60 -30Z" fill={p.ropaS} />
-        <path d="M-20 10 L-26 80 M20 10 L26 80" stroke="#FFFFFF" strokeWidth="7" strokeLinecap="round" />
-        <text x="0" y="160" textAnchor="middle" fontFamily={TIT} fontSize="96" fill={p.ropaS}>?</text>
-        <rect x="-98" y="182" width="196" height="22" rx="10" fill={p.ropaS} />
+        <path d="M-50 -404 Q0 -366 50 -404 Q42 -376 0 -370 Q-42 -376 -50 -404Z" fill={p.ropaS} />
+        <path d="M-56 -406 Q-64 -436 -30 -446 M56 -406 Q64 -436 30 -446" fill="none" stroke={p.ropaS} strokeWidth="14" strokeLinecap="round" />
+        <path d="M-14 -378 L-18 -330 M14 -378 L18 -330" stroke="#FFFFFF" strokeWidth="5" strokeLinecap="round" />
+        <text x="0" y="-298" textAnchor="middle" fontFamily={TIT} fontSize="60" fill={p.ropaS} opacity="0.95">?</text>
+        <path d="M-48 -268 L48 -268 L56 -226 L-56 -226Z" fill="none" stroke={p.ropaS} strokeWidth="4" opacity="0.6" />
+        <rect x="-84" y="-218" width="168" height="16" rx="8" fill={p.ropaS} />
       </g> : <g>
-        <path d="M-40 -30 L-56 204 L56 204 L40 -30 Q0 40 -40 -30Z" fill={p.blusa} />
-        <path d="M-40 -30 L-12 70 M40 -30 L12 70" stroke={p.ropaS} strokeWidth="7" />
+        <path d="M-34 -404 L-44 -200 L44 -200 L34 -404 Q0 -368 -34 -404Z" fill={p.blusa} />
+        <path d="M-34 -404 L-44 -200" stroke={p.blusaS} strokeWidth="6" /><path d="M34 -404 L44 -200" stroke={p.blusaS} strokeWidth="6" />
       </g>}
-      {brazos === 'celu' && <g transform="translate(0 92) rotate(-6)"><rect x="-38" y="-66" width="76" height="132" rx="14" fill="#22242E" /><rect x="-30" y="-56" width="60" height="112" rx="8" fill="#BFE6FF" /></g>}
+      {brazos === 'celu' && <g transform="translate(0 -308) rotate(-6)"><rect x="-32" y="-56" width="64" height="112" rx="12" fill="#22242E" /><rect x="-25" y="-48" width="50" height="96" rx="7" fill="#BFE6FF" /></g>}
     </g>
-    <g transform={`translate(0 ${-590 + resp * -0.2})`}><Cabeza who={who} exp={exp} t={t} look={look} habla={habla} /></g>
-    <g transform={`translate(0 ${-430 + resp * 0.3})`}>{bz.map(([, , x1, y1], i) => <circle key={i} cx={x1} cy={y1 + (i ? sway : -sway)} r="23" fill={MANO} />)}</g>
-  </g>;
+    <g transform={`translate(0 ${-512 + resp * -0.2})`}><Cabeza who={who} exp={exp} t={t} look={look} habla={habla} /></g>
+    {manos.map(([x, y], i) => <Mano key={i} x={x} y={y} />)}
+  </g></g>;
 };
-
-const Busto = (props) => <g filter="url(#sticker)"><g transform="translate(0 160)">
-  <path d="M-150 20 Q-160 -10 -100 -14 L100 -14 Q160 -10 150 20 L176 340 L-176 340Z" fill={PAL[props.who].ropa} />
-  {props.who === 'X' ? <g><path d="M-80 -14 Q0 60 80 -14 Q60 40 0 48 Q-60 40 -80 -14Z" fill={PAL.X.ropaS} /><path d="M-26 30 L-32 120 M26 30 L32 120" stroke="#FFF" strokeWidth="9" strokeLinecap="round" /><text x="0" y="250" textAnchor="middle" fontFamily={TIT} fontSize="130" fill={PAL.X.ropaS}>?</text></g>
-    : <path d="M-54 -14 L-76 340 L76 340 L54 -14 Q0 80 -54 -14Z" fill="#FFF" />}
-</g><Cabeza {...props} /></g>;
-
+const Busto = (props) => <g transform="translate(0 512)"><Cuerpo {...props} brazos={props.brazos || 'abajo'} /></g>;
 // ---------- Luz y post ----------
 const Glow = ({ x, y, r, c, o = 0.7, k }) => <g><defs><radialGradient id={`g${k}`}><stop offset="0" stopColor={c} stopOpacity={o} /><stop offset="1" stopColor={c} stopOpacity="0" /></radialGradient></defs>
   <circle cx={x} cy={y} r={r} fill={`url(#g${k})`} style={{ mixBlendMode: 'screen' }} /></g>;
@@ -209,7 +227,7 @@ const T1 = ({ f }) => { const t = f / FPS; return <g>
       <rect x="-420" y="-330" width="840" height="310" rx="40" fill="#6E4A30" /><rect x="-380" y="-300" width="760" height="40" rx="20" fill="#86593A" />
       <ellipse cx="0" cy="-150" rx="250" ry="80" fill="#F2F0FA" />
     </g>
-    <g transform="translate(1120 600) scale(0.82)"><Cabeza who="X" exp="nervioso" t={t} look={0.5} /></g>
+    <g transform="translate(1120 590) scale(0.9)"><Cabeza who="X" exp="nervioso" t={t} look={0.5} /></g>
     <g transform="translate(1120 740) scale(1.1)">
       <path d="M-440 0 Q0 -90 440 0 L470 320 L-470 320Z" fill="#2E9CA0" />
       <path d="M-380 60 Q0 0 380 60 M-400 160 Q0 100 400 160" fill="none" stroke="#237E83" strokeWidth="12" strokeLinecap="round" />
@@ -225,7 +243,7 @@ const T1 = ({ f }) => { const t = f / FPS; return <g>
 const T2 = ({ f }) => { const t = f / FPS; return <g>
   <g filter="url(#dof)" transform="translate(-500 -260) scale(1.5)"><CuartoNoche t={t} /></g>
   <g filter="url(#dof)"><Glow x={300} y={200} r={600} c="#FFC46B" o={0.4} k="d" /></g>
-  <Cam f={f} z1={1.05} cy={460}><g transform="translate(960 450) scale(2.3)"><Busto who="X" exp="avergonzado" t={t} look={0.3} habla /></g></Cam>
+  <Cam f={f} z1={1.05} cy={460}><g transform="translate(960 500) scale(2.4)"><Busto who="X" exp="avergonzado" t={t} look={0.3} habla /></g></Cam>
   <Glow x={960} y={1080} r={560} c="#9FDCFF" o={0.4} k="e" /><Particulas t={t} n={26} c="#D5E2FF" sube={12} /><Vineta o={0.65} />
   <Sub txt="Ella no está aquí. Pero siente que te oyó." clave={['oyó.']} />
 </g>; };
@@ -248,8 +266,8 @@ const T3 = ({ f }) => { const t = f / FPS; const bb = [{ at: 0.4, yo: false, txt
 const T4 = ({ f }) => { const t = f / FPS; return <g>
   <Cam f={f} z0={1.04} z1={1} cy={700}>
     <g filter="url(#dof)"><Patio t={t} /></g>
-    <g transform="translate(760 930) scale(0.92)"><Cuerpo who="X" exp="sorprendido" t={t} look={0.8} brazos="cara" /></g>
-    <g transform="translate(1160 930) scale(0.92)"><Cuerpo who="S" exp="feliz" t={t} look={-0.8} brazos="arriba" /></g>
+    <g transform="translate(760 960) scale(1.0)"><Cuerpo who="X" exp="sorprendido" t={t} look={0.8} brazos="cara" /></g>
+    <g transform="translate(1160 960) scale(1.0)"><Cuerpo who="S" exp="feliz" t={t} look={-0.8} brazos="arriba" /></g>
   </Cam>
   <Rayos t={t} x={1750} /><Glow x={1750} y={60} r={700} c="#FFF1B8" o={0.45} k="f" />
   <Particulas t={t} n={36} c="#FFFFFF" sube={10} /><Vineta o={0.35} />
