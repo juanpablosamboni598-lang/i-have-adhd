@@ -421,9 +421,9 @@ const A5 = ({ f }) => { const t = f / FPS; return <g>
   <Rayos t={t} x={1700} /><Vineta o={0.45} /><Sub txt="Ella también lo pensaba." clave={['también']} /></g>; };
 const A6 = ({ f }) => { const t = f / FPS; return <g><Cam3 f={f} cy={560} z={1.06}>
   <Salon t={t} />
-  <g transform="translate(760 1180) scale(1.3)"><Cuerpo who="X" exp="avergonzado" t={t} look={0.8} pose="cara" id="a6x" rim="#FFE29A" /></g>
-  <g transform="translate(1160 1180) scale(1.3)"><Cuerpo who="S" exp="feliz" t={t} look={-0.8} pose="arriba" id="a6s" rim="#FFE29A" /></g>
-</Cam3><Rayos t={t} x={1600} /><Destellos t={t} /><Vineta o={0.4} /><Titulo txt="¡TE ESCUCHÓ!" t={t - 0.2} y={180} /></g>; };
+  <g transform="translate(760 1250) scale(1.3)"><Cuerpo who="X" exp="avergonzado" t={t} look={0.8} pose="cara" id="a6x" rim="#FFE29A" /></g>
+  <g transform="translate(1160 1250) scale(1.3)"><Cuerpo who="S" exp="feliz" t={t} look={-0.8} pose="arriba" id="a6s" rim="#FFE29A" /></g>
+</Cam3><Rayos t={t} x={1600} /><Destellos t={t} /><Vineta o={0.4} /><Titulo txt="¡TE ESCUCHÓ!" t={t - 0.2} y={130} /></g>; };
 
 const TOMAS3 = [A1, A2, A3, A4, A5, A6];
 const Demo3 = () => {
