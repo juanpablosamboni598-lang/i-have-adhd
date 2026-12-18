@@ -1,0 +1,3537 @@
+{
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "dur": 54.6,
+ "fondo": [
+  8,
+  8,
+  9
+ ],
+ "capas": [
+  {
+   "tipo": "grupo",
+   "t0": 0,
+   "t1": 2.06,
+   "z": 0,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 0,
+     "t1": 2.06,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/rostro1.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.18,
+       "lin"
+      ],
+      [
+       2.06,
+       1.28
+      ]
+     ],
+     "brillo": 0.55
+    },
+    {
+     "tipo": "texto",
+     "t0": 0,
+     "t1": 2.06,
+     "texto": "Nadie va a venir",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4472395833333333,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "sombra": {
+      "blur": 16,
+      "opacidad": 0.6,
+      "dy": 4
+     }
+    },
+    {
+     "tipo": "texto",
+     "t0": 0,
+     "t1": 2.06,
+     "texto": "A SALVARTE",
+     "fuente": "pop_xb",
+     "tam": 124,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.49788541666666664,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       2.06,
+       1.02
+      ]
+     ],
+     "sombra": {
+      "blur": 16,
+      "opacidad": 0.6,
+      "dy": 4
+     }
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 2.06,
+   "t1": 2.92,
+   "z": 1,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 2.06,
+     "t1": 2.92,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/libreta1.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       0.8599999999999999,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 2.92,
+   "t1": 4.06,
+   "z": 2,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 2.92,
+     "t1": 4.06,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/libreta0.jpg",
+     "ajuste": "cubrir",
+     "escala": 1.14,
+     "x": [
+      [
+       0,
+       0.45,
+       "lin"
+      ],
+      [
+       1.1399999999999997,
+       0.55
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 4.06,
+   "t1": 5.58,
+   "z": 3,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 4.06,
+     "t1": 5.58,
+     "texto": "haría",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.4234895833333333,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 4.3,
+     "t1": 5.58,
+     "texto": "ESTO",
+     "fuente": "pop_xb",
+     "tam": 220,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.2800000000000002,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 5.58,
+   "t1": 7.36,
+   "z": 4,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 5.58,
+     "t1": 7.36,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/espera0.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       1.7800000000000002,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 7.36,
+   "t1": 8.54,
+   "z": 5,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 7.36,
+     "t1": 8.54,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/calendario0.jpg",
+     "ancho": 0.66,
+     "alto": 0.44,
+     "radio": 40,
+     "x": 0.46,
+     "y": 0.56,
+     "sombra": {
+      "blur": 30,
+      "opacidad": 0.18,
+      "dy": 12
+     },
+     "escala": [
+      [
+       0,
+       0.94,
+       "out"
+      ],
+      [
+       0.25,
+       1.0,
+       "lin"
+      ],
+      [
+       1.1799999999999988,
+       1.03
+      ]
+     ],
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.12,
+       1
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 8.54,
+   "t1": 9.8,
+   "z": 6,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 8.54,
+     "t1": 9.8,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/clips/v_cama0.mp4",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.2600000000000016,
+       1.07
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 9.8,
+   "t1": 11.46,
+   "z": 7,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 9.8,
+     "t1": 11.46,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/telefono0.jpg",
+     "ajuste": "cubrir",
+     "escala": 1.14,
+     "x": [
+      [
+       0,
+       0.55,
+       "lin"
+      ],
+      [
+       1.6600000000000001,
+       0.45
+      ]
+     ],
+     "bn": true
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 11.46,
+   "t1": 13.36,
+   "z": 8,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 11.46,
+     "t1": 13.36,
+     "texto": "Y nunca",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.4309114583333333,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 11.88,
+     "t1": 13.36,
+     "texto": "LLEGA.",
+     "fuente": "pop_xb",
+     "tam": 190,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.4799999999999986,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 13.36,
+   "t1": 14.8,
+   "z": 9,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 13.36,
+     "t1": 14.8,
+     "texto": "Yo aplicaría una regla",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4621145833333333,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 14.28,
+     "t1": 14.8,
+     "texto": "que llamaría",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.49788541666666664,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 14.8,
+   "t1": 17.64,
+   "z": 10,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 14.8,
+     "t1": 17.64,
+     "texto": "la regla de",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4041927083333333,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 16.12,
+     "t1": 17.64,
+     "texto": "UNA SOLA\nCOSA",
+     "fuente": "pop_xb",
+     "tam": 149,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.5199999999999996,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 17.64,
+   "t1": 19.12,
+   "z": 11,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 17.64,
+     "t1": 19.12,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/nota2.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       1.4800000000000004,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 19.12,
+   "t1": 20.26,
+   "z": 12,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 19.12,
+     "t1": 20.26,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/clips/v_escribe0.mp4",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.1400000000000006,
+       1.07
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 20.26,
+   "t1": 22.48,
+   "z": 13,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 20.26,
+     "t1": 22.48,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/nota1.jpg",
+     "ancho": 0.66,
+     "alto": 0.44,
+     "radio": 40,
+     "x": 0.46,
+     "y": 0.56,
+     "sombra": {
+      "blur": 30,
+      "opacidad": 0.18,
+      "dy": 12
+     },
+     "escala": [
+      [
+       0,
+       0.94,
+       "out"
+      ],
+      [
+       0.25,
+       1.0,
+       "lin"
+      ],
+      [
+       2.219999999999999,
+       1.03
+      ]
+     ],
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.12,
+       1
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 22.48,
+   "t1": 23.54,
+   "z": 14,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 22.48,
+     "t1": 23.54,
+     "texto": "No diez.",
+     "fuente": "pop_r",
+     "tam": 64,
+     "rgb": [
+      120,
+      120,
+      124
+     ],
+     "x": 0.46,
+     "y": 0.48
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 23.54,
+   "t1": 24.64,
+   "z": 15,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 23.54,
+     "t1": 24.64,
+     "texto": "UNA.",
+     "fuente": "pop_xb",
+     "tam": 240,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4799999999999999,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.1000000000000014,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 24.64,
+   "t1": 25.78,
+   "z": 16,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 24.64,
+     "t1": 25.78,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/despertador0.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       1.1400000000000006,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 25.78,
+   "t1": 27.54,
+   "z": 17,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 25.78,
+     "t1": 27.54,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/telefono1.jpg",
+     "ajuste": "cubrir",
+     "escala": 1.15,
+     "y": [
+      [
+       0,
+       0.45,
+       "lin"
+      ],
+      [
+       1.759999999999998,
+       0.55
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 27.54,
+   "t1": 28.64,
+   "z": 18,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 27.54,
+     "t1": 28.64,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/levantarse0.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       1.1000000000000014,
+       1.1
+      ]
+     ],
+     "bn": true
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 28.64,
+   "t1": 30.16,
+   "z": 19,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 28.64,
+     "t1": 30.16,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/clips/v_correr1.mp4",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.5199999999999996,
+       1.07
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 30.16,
+   "t1": 31.56,
+   "z": 20,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 30.16,
+     "t1": 31.56,
+     "texto": "¿Por qué\nfunciona?",
+     "fuente": "pop_xb",
+     "tam": 130,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.4799999999999999,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.3999999999999986,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 31.56,
+   "t1": 32.8,
+   "z": 21,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 31.56,
+     "t1": 32.8,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/cerebro0.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       1.2399999999999984,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 32.8,
+   "t1": 34.5,
+   "z": 22,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 32.8,
+     "t1": 34.5,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/clips/v_escribe1.mp4",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.7000000000000028,
+       1.07
+      ]
+     ],
+     "bn": true
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 34.5,
+   "t1": 36.94,
+   "z": 23,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 34.5,
+     "t1": 36.94,
+     "texto": "La motivación llega",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4356119791666666,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 35.32,
+     "t1": 36.94,
+     "texto": "DESPUÉS",
+     "fuente": "pop_xb",
+     "tam": 171,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.49788541666666664,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.6199999999999974,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 36.94,
+   "t1": 38.78,
+   "z": 24,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 36.94,
+     "t1": 38.78,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/correr0.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       1.8400000000000034,
+       1.1
+      ]
+     ],
+     "bn": true
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 38.78,
+   "t1": 40.06,
+   "z": 25,
+   "capas": [
+    {
+     "tipo": "video",
+     "t0": 38.78,
+     "t1": 40.06,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/clips/v_correr0.mp4",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.0,
+       "lin"
+      ],
+      [
+       1.2800000000000011,
+       1.07
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 40.06,
+   "t1": 40.56,
+   "z": 26,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 40.06,
+     "t1": 40.56,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/caminar1.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       0.5,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 40.56,
+   "t1": 42.66,
+   "z": 27,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 40.56,
+     "t1": 42.66,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/confianza1.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       2.0999999999999943,
+       1.1
+      ]
+     ],
+     "brillo": 0.5
+    },
+    {
+     "tipo": "texto",
+     "t0": 40.56,
+     "t1": 42.66,
+     "texto": "confías un poco más",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.42843749999999997,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "sombra": {
+      "blur": 16,
+      "opacidad": 0.6,
+      "dy": 4
+     }
+    },
+    {
+     "tipo": "texto",
+     "t0": 41.68,
+     "t1": 42.66,
+     "texto": "EN TI",
+     "fuente": "pop_xb",
+     "tam": 200,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       0.9799999999999969,
+       1.02
+      ]
+     ],
+     "sombra": {
+      "blur": 16,
+      "opacidad": 0.6,
+      "dy": 4
+     }
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 42.66,
+   "t1": 44.0,
+   "z": 28,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 42.66,
+     "t1": 44.0,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/rostro0.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       1.3400000000000034,
+       1.1
+      ]
+     ],
+     "bn": true
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 44.0,
+   "t1": 45.86,
+   "z": 29,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 44.0,
+     "t1": 45.86,
+     "texto": "lo que nadie",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.39874999999999994,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 44.5,
+     "t1": 45.86,
+     "texto": "TE PUEDE\nDAR",
+     "fuente": "pop_xb",
+     "tam": 160,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.3599999999999994,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 45.86,
+   "t1": 47.88,
+   "z": 30,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 45.86,
+     "t1": 47.88,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/caminar0.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       2.020000000000003,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 47.88,
+   "t1": 48.82,
+   "z": 31,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 47.88,
+     "t1": 48.82,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/cima1.jpg",
+     "ajuste": "cubrir",
+     "escala": 1.15,
+     "y": [
+      [
+       0,
+       0.45,
+       "lin"
+      ],
+      [
+       0.9399999999999977,
+       0.55
+      ]
+     ]
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 48.82,
+   "t1": 50.94,
+   "z": 32,
+   "capas": [
+    {
+     "tipo": "imagen",
+     "t0": 48.82,
+     "t1": 50.94,
+     "src": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/fuente/cima0.jpg",
+     "ajuste": "cubrir",
+     "escala": [
+      [
+       0,
+       1.02,
+       "lin"
+      ],
+      [
+       2.1199999999999974,
+       1.1
+      ]
+     ],
+     "brillo": 0.6
+    },
+    {
+     "tipo": "texto",
+     "t0": 48.82,
+     "t1": 50.94,
+     "texto": "la persona que se",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.3888541666666666,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "sombra": {
+      "blur": 16,
+      "opacidad": 0.6,
+      "dy": 4
+     }
+    },
+    {
+     "tipo": "texto",
+     "t0": 49.38,
+     "t1": 50.94,
+     "texto": "SALVA\nSOLA",
+     "fuente": "pop_xb",
+     "tam": 180,
+     "rgb": [
+      255,
+      255,
+      255
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.5599999999999952,
+       1.02
+      ]
+     ],
+     "sombra": {
+      "blur": 16,
+      "opacidad": 0.6,
+      "dy": 4
+     }
+    }
+   ],
+   "fondo": null,
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 50.94,
+   "t1": 52.62,
+   "z": 33,
+   "capas": [],
+   "fondo": [
+    8,
+    8,
+    9
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "grupo",
+   "t0": 52.62,
+   "t1": 54.6,
+   "z": 34,
+   "capas": [
+    {
+     "tipo": "texto",
+     "t0": 52.62,
+     "t1": 54.6,
+     "texto": "Por eso tienes que",
+     "fuente": "serif_r",
+     "tam": 74,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.4234895833333333,
+     "interlineado": 0.0,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ]
+    },
+    {
+     "tipo": "texto",
+     "t0": 53.4,
+     "t1": 54.6,
+     "texto": "IR TÚ.",
+     "fuente": "pop_xb",
+     "tam": 220,
+     "rgb": [
+      14,
+      14,
+      16
+     ],
+     "x": 0.46,
+     "y": 0.4978854166666666,
+     "interlineado": -0.12,
+     "opacidad": [
+      [
+       0,
+       0,
+       "lin"
+      ],
+      [
+       0.08,
+       1
+      ]
+     ],
+     "escala": [
+      [
+       0,
+       1.08,
+       "out"
+      ],
+      [
+       0.22,
+       1.0,
+       "lin"
+      ],
+      [
+       1.2000000000000028,
+       1.02
+      ]
+     ]
+    }
+   ],
+   "fondo": [
+    246,
+    245,
+    242
+   ],
+   "r_max": 1.0
+  },
+  {
+   "tipo": "texto",
+   "t0": 2.06,
+   "t1": 2.34,
+   "texto": "Y",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 2.34,
+   "t1": 2.44,
+   "texto": "si",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 2.44,
+   "t1": 2.56,
+   "texto": "yo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 2.56,
+   "t1": 2.78,
+   "texto": "tuviera",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 2.78,
+   "t1": 2.92,
+   "texto": "que",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 2.92,
+   "t1": 3.16,
+   "texto": "empezar",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 3.16,
+   "t1": 3.34,
+   "texto": "de",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 3.34,
+   "t1": 3.52,
+   "texto": "cero",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 3.52,
+   "t1": 4.06,
+   "texto": "hoy,",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 5.58,
+   "t1": 5.78,
+   "texto": "La",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 5.78,
+   "t1": 6.02,
+   "texto": "mayoría",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 6.02,
+   "t1": 6.42,
+   "texto": "hace",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 6.42,
+   "t1": 6.54,
+   "texto": "lo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 6.54,
+   "t1": 7.2,
+   "texto": "mismo.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 7.36,
+   "t1": 7.7,
+   "texto": "Espera",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.28,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 7.7,
+   "t1": 7.8,
+   "texto": "el",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.28,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 7.8,
+   "t1": 8.4,
+   "texto": "lunes.",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.28,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 8.54,
+   "t1": 8.86,
+   "texto": "Espera",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 8.86,
+   "t1": 9.0,
+   "texto": "las",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 9.0,
+   "t1": 9.8,
+   "texto": "ganas.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 9.8,
+   "t1": 10.08,
+   "texto": "Espera",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 10.08,
+   "t1": 10.16,
+   "texto": "la",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 10.16,
+   "t1": 11.12,
+   "texto": "motivación.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 17.64,
+   "t1": 18.16,
+   "texto": "Funciona",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 18.16,
+   "t1": 18.8,
+   "texto": "así.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 19.12,
+   "t1": 19.38,
+   "texto": "Esta",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 19.38,
+   "t1": 19.66,
+   "texto": "noche",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 19.66,
+   "t1": 19.88,
+   "texto": "en",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 19.88,
+   "t1": 19.98,
+   "texto": "un",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 19.98,
+   "t1": 20.26,
+   "texto": "papel",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 20.26,
+   "t1": 21.04,
+   "texto": "escribes",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.28,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 21.04,
+   "t1": 21.38,
+   "texto": "una",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.28,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 21.38,
+   "t1": 21.66,
+   "texto": "sola",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.28,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 21.66,
+   "t1": 22.32,
+   "texto": "tarea,",
+   "fuente": "pop_r",
+   "tam": 50,
+   "rgb": [
+    14,
+    14,
+    16
+   ],
+   "x": 0.46,
+   "y": 0.28,
+   "z": 100
+  },
+  {
+   "tipo": "texto",
+   "t0": 24.64,
+   "t1": 25.04,
+   "texto": "Mañana",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 25.04,
+   "t1": 25.6,
+   "texto": "la",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 25.6,
+   "t1": 25.78,
+   "texto": "haces",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 25.78,
+   "t1": 26.1,
+   "texto": "antes",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 26.1,
+   "t1": 26.28,
+   "texto": "de",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 26.28,
+   "t1": 26.42,
+   "texto": "tocar",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 26.42,
+   "t1": 26.6,
+   "texto": "el",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 26.6,
+   "t1": 27.4,
+   "texto": "teléfono.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 27.54,
+   "t1": 27.98,
+   "texto": "Sin",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 27.98,
+   "t1": 28.64,
+   "texto": "ganas,",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 28.64,
+   "t1": 28.86,
+   "texto": "sin",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 28.86,
+   "t1": 29.82,
+   "texto": "pensarlo.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 31.56,
+   "t1": 31.82,
+   "texto": "Porque",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 31.82,
+   "t1": 31.96,
+   "texto": "tu",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 31.96,
+   "t1": 32.28,
+   "texto": "cerebro",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 32.28,
+   "t1": 32.46,
+   "texto": "no",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 32.46,
+   "t1": 32.8,
+   "texto": "necesita",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 32.8,
+   "t1": 33.38,
+   "texto": "motivación",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 33.38,
+   "t1": 33.54,
+   "texto": "para",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 33.54,
+   "t1": 34.22,
+   "texto": "actuar.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 36.94,
+   "t1": 37.14,
+   "texto": "Y",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 37.14,
+   "t1": 37.34,
+   "texto": "aquí",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 37.34,
+   "t1": 37.66,
+   "texto": "pasa",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 37.66,
+   "t1": 37.88,
+   "texto": "algo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 37.88,
+   "t1": 38.48,
+   "texto": "más.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 38.78,
+   "t1": 38.96,
+   "texto": "Cuando",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 38.96,
+   "t1": 39.3,
+   "texto": "cumples",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 39.3,
+   "t1": 39.98,
+   "texto": "una,",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 40.06,
+   "t1": 40.16,
+   "texto": "al",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 40.16,
+   "t1": 40.26,
+   "texto": "día",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 40.26,
+   "t1": 40.56,
+   "texto": "siguiente",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 42.66,
+   "t1": 42.88,
+   "texto": "Y",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 42.88,
+   "t1": 43.0,
+   "texto": "esa",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 43.0,
+   "t1": 43.52,
+   "texto": "confianza",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 43.52,
+   "t1": 43.64,
+   "texto": "es",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 43.64,
+   "t1": 43.78,
+   "texto": "lo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 43.78,
+   "t1": 44.0,
+   "texto": "único",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 45.86,
+   "t1": 46.0,
+   "texto": "No",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 46.0,
+   "t1": 46.18,
+   "texto": "estás",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 46.18,
+   "t1": 46.5,
+   "texto": "esperando",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 46.5,
+   "t1": 46.7,
+   "texto": "a",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 46.7,
+   "t1": 46.72,
+   "texto": "que",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 46.72,
+   "t1": 46.92,
+   "texto": "alguien",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 46.92,
+   "t1": 47.06,
+   "texto": "te",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 47.06,
+   "t1": 47.84,
+   "texto": "salve.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 47.88,
+   "t1": 48.0,
+   "texto": "Te",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 48.0,
+   "t1": 48.16,
+   "texto": "estás",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 48.16,
+   "t1": 48.64,
+   "texto": "convirtiendo",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 48.64,
+   "t1": 48.72,
+   "texto": "en",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 48.72,
+   "t1": 48.82,
+   "texto": "la",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 50.94,
+   "t1": 51.38,
+   "texto": "Nadie",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 51.38,
+   "t1": 51.52,
+   "texto": "va",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 51.52,
+   "t1": 51.6,
+   "texto": "a",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  },
+  {
+   "tipo": "texto",
+   "t0": 51.6,
+   "t1": 52.22,
+   "texto": "venir.",
+   "fuente": "serif",
+   "tam": 74,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "x": 0.46,
+   "y": 0.5,
+   "z": 100,
+   "sombra": {
+    "blur": 16,
+    "opacidad": 0.95,
+    "dy": 3
+   }
+  }
+ ],
+ "audio": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/audio.wav"
+}

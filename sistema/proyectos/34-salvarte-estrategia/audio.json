@@ -1,0 +1,45 @@
+{
+ "dur": 54.6,
+ "voz": {
+  "file": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/voz_will.mp3"
+ },
+ "musica": {
+  "file": "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/../../musica2/Robbero_-_The_Power_of_Will.mp3",
+  "vol": 0.16,
+  "duck": 0.5,
+  "segs": [
+   [
+    0,
+    50.839999999999996,
+    20.0
+   ],
+   [
+    52.62,
+    54.6,
+    72.62
+   ]
+  ]
+ },
+ "sfx": [
+  [
+   "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/../31-burberry-motor/fuente/sfx/click.wav",
+   7.36,
+   0.25
+  ],
+  [
+   "/home/user/tiktok-marcas/videos/34-salvarte-estrategia/../31-burberry-motor/fuente/sfx/click.wav",
+   20.26,
+   0.25
+  ],
+  [
+   "boom",
+   16.12,
+   0.45
+  ],
+  [
+   "boom",
+   53.4,
+   0.45
+  ]
+ ]
+}
