@@ -57,3 +57,20 @@ Compatibilidad: un adaptador convierte un EDL viejo a timeline para comparar amb
 | M7 | Rendimiento | Benchmark cuadros/s antes y después; diferencia de píxel ≤ 2. | Tabla de tiempos. |
 
 Herramientas: Python (numpy, PIL, scipy, onnxruntime/rembg), ffmpeg y Playwright, ya instalados. No hay OpenCV ni torch: el analizador usa numpy + ffmpeg. Si un módulo necesitara algo más, se mide la ventaja antes de proponerlo.
+
+## 4. Estado
+
+| Módulo | Estado | Evidencia |
+|---|---|---|
+| M1 Analizador | Hecho | 6 pruebas (`tests/test_analizar.py`), hojas en `analisis/` |
+| M2 Capas + compositor | Hecho | 18 pruebas de píxel (`tests/test_capas.py`), escena `demos/m2_capas.*` (8 capas, video real, cámara en grupo) |
+| M3 Keyframes | Base hecha (lin, ease, in, out, hold, back, vectores) | Falta: bezier, rutas, bucles, desenfoque de movimiento |
+
+Rendimiento M2 (escena de 8 capas, 1080×1920, `bench.py`): v1 numpy 1.56 cuadros/s → PIL `alpha_composite` + `ImageChops` 3.41 cuadros/s, diferencia máx. 2/255.
+
+### Formato de capa (timeline)
+`{"tipo": "color|imagen|video|texto|grupo", "t0", "t1", "z", "x", "y", "escala", "rot", "opacidad", "ancla", "mezcla", "sombra": {"blur","opacidad","dx","dy"}}`
+- imagen/video: `src`, `ajuste` (ancho|cubrir|contener), `ancho`, `alto`, `radio`, `borde`; video: `desde`, `velocidad`.
+- texto: `texto`, `fuente` (black|bold|medium|serif|ruta), `tam` (px a 1080 de ancho), `rgb`, `contorno`.
+- grupo: `capas` (hijas con x,y relativos al grupo), `w`, `h`, `fondo`. Mover/escalar el grupo = cámara.
+- Keyframes: `[[t_local, valor, curva], ...]` en x, y, escala, rot, opacidad, ancla.

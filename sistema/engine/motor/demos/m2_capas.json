@@ -1,0 +1,497 @@
+{
+ "ancho": 1080,
+ "alto": 1920,
+ "fps": 30,
+ "dur": 5,
+ "fondo": [
+  12,
+  12,
+  14
+ ],
+ "capas": [
+  {
+   "tipo": "grupo",
+   "t0": 0,
+   "t1": 5,
+   "z": 0,
+   "x": [
+    [
+     0,
+     0.52,
+     "lin"
+    ],
+    [
+     5,
+     0.47
+    ]
+   ],
+   "escala": [
+    [
+     0,
+     1.06,
+     "lin"
+    ],
+    [
+     5,
+     1.18
+    ]
+   ],
+   "capas": [
+    {
+     "tipo": "video",
+     "src": "/home/user/tiktok-marcas/videos/30-burberry-doc/clips_raw/somme2085.mp4",
+     "t0": 0,
+     "t1": 5,
+     "ajuste": "cubrir"
+    },
+    {
+     "tipo": "color",
+     "t0": 0,
+     "t1": 5,
+     "rgb": [
+      0,
+      0,
+      0
+     ],
+     "opacidad": 0.45
+    }
+   ]
+  },
+  {
+   "tipo": "color",
+   "t0": 0,
+   "t1": 5,
+   "z": 1,
+   "rgb": [
+    40,
+    90,
+    200
+   ],
+   "mezcla": "pantalla",
+   "opacidad": [
+    [
+     0,
+     0.1,
+     "ease"
+    ],
+    [
+     2.5,
+     0.22,
+     "ease"
+    ],
+    [
+     5,
+     0.1
+    ]
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "src": "/tmp/claude-0/-home-user-i-have-adhd/2b294597-02d2-5f4e-bb3f-60f70ed76ba1/scratchpad/bur_real/img/c03.jpg",
+   "t0": 0.2,
+   "t1": 5,
+   "z": 5,
+   "ancho": 0.34,
+   "borde": 10,
+   "radio": 6,
+   "sombra": {
+    "blur": 22,
+    "opacidad": 0.7,
+    "dy": 18
+   },
+   "x": [
+    [
+     0,
+     -0.3,
+     "out"
+    ],
+    [
+     0.45,
+     0.3,
+     "lin"
+    ],
+    [
+     5,
+     0.32
+    ]
+   ],
+   "y": [
+    [
+     0,
+     0.41,
+     "out"
+    ],
+    [
+     0.45,
+     0.36,
+     "lin"
+    ],
+    [
+     5,
+     0.345
+    ]
+   ],
+   "rot": [
+    [
+     0,
+     -25,
+     "back"
+    ],
+    [
+     0.5,
+     -7,
+     "lin"
+    ],
+    [
+     5,
+     -5
+    ]
+   ],
+   "escala": [
+    [
+     0,
+     0.6,
+     "back"
+    ],
+    [
+     0.45,
+     1.0,
+     "lin"
+    ],
+    [
+     5,
+     1.04
+    ]
+   ],
+   "opacidad": [
+    [
+     0,
+     0,
+     "lin"
+    ],
+    [
+     0.15,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "src": "/tmp/claude-0/-home-user-i-have-adhd/2b294597-02d2-5f4e-bb3f-60f70ed76ba1/scratchpad/bur_real/img/c04.jpg",
+   "t0": 0.55,
+   "t1": 5,
+   "z": 5,
+   "ancho": 0.34,
+   "borde": 10,
+   "radio": 6,
+   "sombra": {
+    "blur": 22,
+    "opacidad": 0.7,
+    "dy": 18
+   },
+   "x": [
+    [
+     0,
+     1.22,
+     "out"
+    ],
+    [
+     0.45,
+     0.62,
+     "lin"
+    ],
+    [
+     5,
+     0.64
+    ]
+   ],
+   "y": [
+    [
+     0,
+     0.37,
+     "out"
+    ],
+    [
+     0.45,
+     0.32,
+     "lin"
+    ],
+    [
+     5,
+     0.305
+    ]
+   ],
+   "rot": [
+    [
+     0,
+     20,
+     "back"
+    ],
+    [
+     0.5,
+     6,
+     "lin"
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "escala": [
+    [
+     0,
+     0.6,
+     "back"
+    ],
+    [
+     0.45,
+     1.0,
+     "lin"
+    ],
+    [
+     5,
+     1.04
+    ]
+   ],
+   "opacidad": [
+    [
+     0,
+     0,
+     "lin"
+    ],
+    [
+     0.15,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "src": "/tmp/claude-0/-home-user-i-have-adhd/2b294597-02d2-5f4e-bb3f-60f70ed76ba1/scratchpad/bur_real/img/c05.jpg",
+   "t0": 0.9,
+   "t1": 5,
+   "z": 5,
+   "ancho": 0.36,
+   "borde": 10,
+   "radio": 6,
+   "sombra": {
+    "blur": 22,
+    "opacidad": 0.7,
+    "dy": 18
+   },
+   "x": [
+    [
+     0,
+     -0.13999999999999996,
+     "out"
+    ],
+    [
+     0.45,
+     0.46,
+     "lin"
+    ],
+    [
+     5,
+     0.48000000000000004
+    ]
+   ],
+   "y": [
+    [
+     0,
+     0.5700000000000001,
+     "out"
+    ],
+    [
+     0.45,
+     0.52,
+     "lin"
+    ],
+    [
+     5,
+     0.505
+    ]
+   ],
+   "rot": [
+    [
+     0,
+     -15,
+     "back"
+    ],
+    [
+     0.5,
+     3,
+     "lin"
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "escala": [
+    [
+     0,
+     0.6,
+     "back"
+    ],
+    [
+     0.45,
+     1.0,
+     "lin"
+    ],
+    [
+     5,
+     1.04
+    ]
+   ],
+   "opacidad": [
+    [
+     0,
+     0,
+     "lin"
+    ],
+    [
+     0.15,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "imagen",
+   "src": "/tmp/claude-0/-home-user-i-have-adhd/2b294597-02d2-5f4e-bb3f-60f70ed76ba1/scratchpad/bur_real/caps/wiki_trench.png",
+   "t0": 1.6,
+   "t1": 5,
+   "z": 7,
+   "ancho": 0.66,
+   "radio": 10,
+   "sombra": {
+    "blur": 26,
+    "opacidad": 0.75,
+    "dy": 20
+   },
+   "x": 0.46,
+   "y": [
+    [
+     0,
+     0.95,
+     "out"
+    ],
+    [
+     0.5,
+     0.565,
+     "lin"
+    ],
+    [
+     3.4,
+     0.55
+    ]
+   ],
+   "rot": [
+    [
+     0,
+     4,
+     "out"
+    ],
+    [
+     0.5,
+     -1.5
+    ]
+   ],
+   "escala": [
+    [
+     0,
+     1,
+     "lin"
+    ],
+    [
+     3.4,
+     1.05
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "1914",
+   "fuente": "black",
+   "tam": 230,
+   "rgb": [
+    120,
+    170,
+    255
+   ],
+   "t0": 0.1,
+   "t1": 5,
+   "z": 9,
+   "x": 0.46,
+   "y": 0.17,
+   "escala": [
+    [
+     0,
+     1.6,
+     "out"
+    ],
+    [
+     0.25,
+     1.0,
+     "lin"
+    ],
+    [
+     5,
+     1.06
+    ]
+   ],
+   "opacidad": [
+    [
+     0,
+     0,
+     "lin"
+    ],
+    [
+     0.12,
+     1
+    ]
+   ],
+   "sombra": {
+    "blur": 18,
+    "opacidad": 0.8,
+    "dy": 6
+   }
+  },
+  {
+   "tipo": "texto",
+   "texto": "en las trincheras",
+   "fuente": "serif",
+   "tam": 96,
+   "t0": 2.2,
+   "t1": 5,
+   "z": 9,
+   "x": 0.46,
+   "y": [
+    [
+     0,
+     0.76,
+     "out"
+    ],
+    [
+     0.3,
+     0.735
+    ]
+   ],
+   "opacidad": [
+    [
+     0,
+     0,
+     "lin"
+    ],
+    [
+     0.2,
+     1
+    ]
+   ],
+   "sombra": {
+    "blur": 10,
+    "opacidad": 0.9,
+    "dy": 4
+   }
+  }
+ ]
+}
