@@ -43,6 +43,10 @@ const PJ = {
 };
 const DefsPJ = () => <defs>
   <radialGradient id="pielG" cx="0.4" cy="0.32" r="0.8"><stop offset="0" stopColor="#FFFFFF" /><stop offset="0.6" stopColor={SK} /><stop offset="1" stopColor={SKS} /></radialGradient>
+  <radialGradient id="volCara" cx="0.3" cy="0.22" r="1"><stop offset="0" stopColor="#FFFFFF" stopOpacity="0.75" /><stop offset="0.38" stopColor="#FFFFFF" stopOpacity="0" /><stop offset="0.72" stopColor="#5E6F94" stopOpacity="0.12" /><stop offset="1" stopColor="#4A5A80" stopOpacity="0.5" /></radialGradient>
+  <linearGradient id="cil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#000" stopOpacity="0.12" /><stop offset="0.22" stopColor="#FFFFFF" stopOpacity="0.32" /><stop offset="0.45" stopColor="#FFFFFF" stopOpacity="0" /><stop offset="0.75" stopColor="#000" stopOpacity="0.1" /><stop offset="1" stopColor="#000" stopOpacity="0.38" /></linearGradient>
+  <linearGradient id="caidaV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#000" stopOpacity="0" /><stop offset="0.7" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.22" /></linearGradient>
+  <filter id="suave" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" /></filter>
   <linearGradient id="gorraG4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4A4958" /><stop offset="1" stopColor="#1B1A25" /></linearGradient>
   <linearGradient id="viseraG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#FFD84A" /><stop offset="1" stopColor="#E0A90F" /></linearGradient>
   {Object.entries(PJ).map(([k, p]) => <g key={k}>
@@ -109,7 +113,11 @@ const Cabeza = ({ who, exp = 'normal', t, look = 0, habla, capa }) => {
       <path d="M-112 -44 L-156 -20 L-122 -12 L-148 16 L-110 10 L-118 34 L-96 18Z" fill={`url(#pe${who})`} stroke={OL} strokeWidth="4" strokeLinejoin="round" />
       <path d="M112 -40 L148 -24 L120 -12 L140 10 L104 8Z" fill={`url(#pe${who})`} stroke={OL} strokeWidth="4" strokeLinejoin="round" />
     </g>}
-    <path d="M-120 -8 Q-122 -118 0 -122 Q122 -118 120 -8 Q116 96 0 116 Q-116 96 -120 -8Z" fill="url(#pielG)" stroke={OL} strokeWidth="5" />
+    <path d="M-120 -8 Q-122 -118 0 -122 Q122 -118 120 -8 Q116 96 0 116 Q-116 96 -120 -8Z" fill="url(#pielG)" />
+    <path d="M-120 -8 Q-122 -118 0 -122 Q122 -118 120 -8 Q116 96 0 116 Q-116 96 -120 -8Z" fill="url(#volCara)" />
+    <ellipse cx="-50" cy="-66" rx="34" ry="20" fill="#FFFFFF" opacity="0.55" filter="url(#suave)" transform="rotate(-25 -50 -66)" />
+    <path d="M92 -60 Q118 0 96 66" fill="none" stroke="#FFFFFF" strokeWidth="6" opacity="0.5" strokeLinecap="round" filter="url(#suave)" />
+    <path d="M-120 -8 Q-122 -118 0 -122 Q122 -118 120 -8 Q116 96 0 116 Q-116 96 -120 -8Z" fill="none" stroke={OL} strokeWidth="5" />
     {who === 'X' && <path d="M-112 -40 Q0 -12 112 -40 Q100 -18 0 -2 Q-100 -18 -112 -40Z" fill="#9FB0C8" opacity="0.35" />}
     <ellipse cx="-62" cy="40" rx="22" ry="12" fill="#FF8DB0" opacity={0.5 * rub} />
     <ellipse cx="62" cy="40" rx="22" ry="12" fill="#FF8DB0" opacity={0.5 * rub} />
@@ -136,7 +144,8 @@ const Cabeza = ({ who, exp = 'normal', t, look = 0, habla, capa }) => {
     </g>}
     {who === 'S' && <g>
       <path d="M-122 -10 Q-118 -142 6 -150 Q120 -146 124 -20 Q112 -70 82 -78 Q90 -46 70 -30 Q66 -66 40 -82 Q30 -44 2 -36 Q16 -66 6 -88 Q-30 -60 -70 -60 Q-60 -78 -66 -92 Q-100 -70 -122 -10Z" fill={`url(#pe${who})`} stroke={OL} strokeWidth="4.5" strokeLinejoin="round" />
-      <path d="M-84 -118 Q-36 -142 24 -138" fill="none" stroke="#FFFFFF" strokeWidth="8" strokeLinecap="round" opacity="0.28" />
+      <path d="M-84 -118 Q-36 -142 24 -138" fill="none" stroke="#FFFFFF" strokeWidth="10" strokeLinecap="round" opacity="0.4" filter="url(#suave)" />
+      <path d="M-100 -60 Q-70 -110 -20 -126" fill="none" stroke="#FFFFFF" strokeWidth="5" strokeLinecap="round" opacity="0.3" />
       <path d="M-40 -70 Q-46 -100 -30 -130 M30 -80 Q40 -110 30 -136" fill="none" stroke={p.peloS} strokeWidth="2.5" opacity="0.7" />
       <path transform="translate(84 -96) rotate(14)" d="M0 -24 L7 -8 L24 -7 L11 4 L15 21 L0 12 L-15 21 L-11 4 L-24 -7 L-7 -8Z" fill="#FFD84A" stroke={OL} strokeWidth="3.5" strokeLinejoin="round" />
       <path transform="translate(84 -96) rotate(14)" d="M-4 -14 L0 -18 L3 -10Z M-12 -4 L-6 -5 L-8 0Z" fill="#FFFFFF" opacity="0.8" />
@@ -168,6 +177,8 @@ const Brazo = ({ s, sh, el, ha, who, rot }) => {
   return <g>
     <path d={d} fill="none" stroke={OL} strokeWidth="38" strokeLinecap="round" strokeLinejoin="round" />
     <path d={d} fill="none" stroke={`url(#ro${who})`} strokeWidth="29" strokeLinecap="round" strokeLinejoin="round" />
+    <path d={d} transform="translate(5 4)" fill="none" stroke="#000" strokeOpacity="0.18" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+    <path d={d} transform="translate(-6 -5)" fill="none" stroke="#FFFFFF" strokeOpacity="0.3" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
     <path d={`M${el[0]} ${el[1]} m${s * -6} 6 q${s * 4} 6 ${s * 10} 4`} fill="none" stroke={p.ropaS} strokeWidth="3" opacity="0.8" />
     <path d={`M${cx} ${cy} L${ex} ${ey}`} stroke={OL} strokeWidth="38" strokeLinecap="butt" />
     <path d={`M${cx} ${cy} L${ex} ${ey}`} stroke={p.ropaS} strokeWidth="30" strokeLinecap="butt" />
@@ -184,6 +195,7 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo' }) => {
   return <g><ellipse cx="0" cy="8" rx="96" ry="15" fill="#000" opacity="0.22" /><g filter="url(#rim3)">
     {[-1, 1].map((s) => <g key={s}>
       <path d={`M${s * 4} -232 L${s * 46} -232 L${s * 42} -30 L${s * 8} -30Z`} fill={`url(#je${who})`} stroke={OL} strokeWidth="4.5" strokeLinejoin="round" />
+      <path d={`M${s * 4} -232 L${s * 46} -232 L${s * 42} -30 L${s * 8} -30Z`} fill="url(#cil)" />
       <path d={`M${s * 26} -220 L${s * 25} -40`} stroke={p.jean} strokeWidth="2.5" opacity="0.8" />
       <path d={`M${s * 6} -44 L${s * 44} -44 L${s * 44} -30 L${s * 6} -30Z`} fill={p.jeanL} stroke={OL} strokeWidth="3.5" />
       <path d={`M${s * 2} -30 Q${s * 0} 6 ${s * 30} 8 Q${s * 64} 8 ${s * 64} -6 Q${s * 62} -24 ${s * 44} -30Z`} fill={p.zap} stroke={OL} strokeWidth="4.5" strokeLinejoin="round" />
@@ -194,6 +206,7 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo' }) => {
     {bz.map((b, i) => i === 0 && <Brazo key={i} s={-1} sh={[-80, -404]} el={b.el} ha={b.ha} who={who} rot={abierta} />)}
     <g transform={`translate(0 ${resp * 0.3})`}>
       <path d="M-14 -448 L-14 -414 L14 -414 L14 -448Z" fill="url(#pielG)" stroke={OL} strokeWidth="4" />
+      <path d="M-13 -446 L13 -446 L13 -430 Q0 -426 -13 -430Z" fill="#6A7AA0" opacity="0.4" />
       {who === 'X' ? <g>
         <path d="M-62 -428 Q-94 -424 -96 -392 L-92 -236 L92 -236 L96 -392 Q94 -424 62 -428Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="5" strokeLinejoin="round" />
         <path d="M-66 -428 Q-70 -452 -30 -460 Q0 -452 30 -460 Q70 -452 66 -428 Q30 -404 0 -404 Q-30 -404 -66 -428Z" fill={p.ropaS} stroke={OL} strokeWidth="4.5" strokeLinejoin="round" />
@@ -204,6 +217,7 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo' }) => {
         <path d="M-58 -296 L58 -296 L70 -250 L-70 -250Z" fill={p.ropa} stroke={OL} strokeWidth="3.5" strokeLinejoin="round" />
         <path d="M-52 -290 L52 -290 L62 -256 L-62 -256Z" fill="none" stroke="#E9FFF0" strokeWidth="2.5" strokeDasharray="7 6" opacity="0.8" />
         <path d="M-86 -340 Q-70 -330 -64 -316 M80 -380 Q66 -370 62 -356" fill="none" stroke={p.ropaS} strokeWidth="3" opacity="0.8" />
+        <path d="M-62 -428 Q-94 -424 -96 -392 L-92 -236 L92 -236 L96 -392 Q94 -424 62 -428Z" fill="url(#cil)" /><path d="M-62 -428 Q-94 -424 -96 -392 L-92 -236 L92 -236 L96 -392 Q94 -424 62 -428Z" fill="url(#caidaV)" />
         <rect x="-94" y="-238" width="188" height="24" rx="6" fill={p.ropaS} stroke={OL} strokeWidth="4.5" />
         {Array.from({ length: 15 }).map((_, i) => <path key={i} d={`M${-84 + i * 12} -234 L${-84 + i * 12} -218`} stroke="#14612F" strokeWidth="2" opacity="0.7" />)}
       </g> : <g>
@@ -214,6 +228,7 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo' }) => {
         <path d="M-40 -420 L-24 -380 L-36 -372 M40 -420 L24 -380 L36 -372" fill="none" stroke={OL} strokeWidth="3.5" strokeLinejoin="round" />
         <path d="M-80 -300 L-46 -300 M46 -300 L80 -300" stroke={p.ropaS} strokeWidth="3.5" />
         <circle cx="-34" cy="-290" r="5" fill="#F4E9FF" stroke={OL} strokeWidth="2" /><circle cx="-34" cy="-260" r="5" fill="#F4E9FF" stroke={OL} strokeWidth="2" />
+        <path d="M-58 -428 Q-90 -424 -92 -392 L-88 -230 L88 -230 L92 -392 Q90 -424 58 -428Z" fill="url(#cil)" opacity="0.8" />
         <rect x="-92" y="-238" width="184" height="12" rx="4" fill={p.ropaS} stroke={OL} strokeWidth="3.5" />
       </g>}
       {pose === 'celu' && <g transform="translate(0 -346) rotate(-4)"><rect x="-34" y="-60" width="68" height="120" rx="12" fill="#23252F" stroke={OL} strokeWidth="4" /><rect x="-26" y="-50" width="52" height="100" rx="7" fill="#BFE6FF" /><path d="M-20 -44 L-4 -44 L-20 -10Z" fill="#FFF" opacity="0.4" /></g>}

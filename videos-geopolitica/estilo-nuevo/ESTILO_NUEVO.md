@@ -14,6 +14,8 @@ El dueño vio N3: "el video es más detallado, los personajes son mejores ilustr
 | Jean con costura y dobladillo; zapatos con suela | piernas con costura, dobladillo y tenis con suela y cordones |
 | Manos de piel con dedos; brazos con codo; poses naturales (mano en la cadera, saludar) | `Mano` con dedos (abierta o cerrada), `Brazo` de 2 tramos con puño acanalado; poses abajo, cadera, saluda, arriba, cara, celu, señala |
 
+**Volumen tipo 3D (18 dic, pedido del dueño: "es como estilo 3D"):** cara con luz arriba a la izquierda, sombra abajo a la derecha, brillo suave en la frente y luz de borde (`volCara`); ropa y piernas con sombra cilíndrica (`cil`) y caída abajo (`caidaV`); brazos con brillo y sombra a lo largo; sombra del mentón sobre el cuello; brillo en el pelo.
+
 ---
 
 # Estilo N3: el estilo NUEVO de MasterBlox (18 dic 2026; base de N4)
