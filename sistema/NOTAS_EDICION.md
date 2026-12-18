@@ -71,3 +71,6 @@ planos de 3.6-5.1 s sin cambio (Tommy 32.4-37.5; Burberry 14.4-19.5) y −16 LUF
 
 ## Fichas de referencia (18/12/2026)
 Antes de editar, leer `sistema/referencias/FICHAS_REFERENCIA.md`: 4 estilos medidos (R1 tipografía cinética, R2 documental rápido, R3 collage editorial, R4 vlog cinematográfico) y sus claves en el EDL (`sub_style: "ref"`, `pops`, `brackets`, resaltador `"h"`, ráfagas).
+
+## Motor nuevo (en construcción)
+- Plan, diagnóstico y pruebas: engine/motor/ARQUITECTURA.md. M1 analizador: `python3 engine/motor/analizar.py video.mp4 -o a.json --hoja a.png`; comparar: `--tabla a.json b.json`. Pruebas: `python3 -m unittest tests.test_analizar` dentro de engine/motor.
