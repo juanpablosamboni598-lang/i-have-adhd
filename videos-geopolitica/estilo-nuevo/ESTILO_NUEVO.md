@@ -1,4 +1,27 @@
-# Estilo N2: siluetas tipo MasterBlox (18 dic 2026, el que va)
+# Estilo N3: el estilo NUEVO de MasterBlox (18 dic 2026, el que va)
+
+El dueño aclaró que quería el estilo del video más nuevo de MasterBlox (["¿Qué PASARÍA si tu CRUSH te diera el REGALO de Navidad más INESPERADO?"](https://www.youtube.com/watch?v=dZlUBBvvezU), 477 mil vistas en 2 días), no el de caras negras. Lo mandó por Dropbox. Motor: `remotion/src/nuevo/estiloN3.jsx` (demo `DEMO-N3`, 6 tomas de 2 s).
+
+Lo que hace ese video y copiamos:
+| Rasgo de MasterBlox (Navidad) | En N3 |
+| --- | --- |
+| Piel blanca azulada, contorno oscuro, cabeza grande y redonda | Piel `#EEF4FA` con sombra, contorno `INK`, cabeza de N1 |
+| Manos de guante blanco de 4 dedos | `Guante` |
+| Brillo de plástico en diagonal sobre gorros, pelo y objetos | `Gloss` y brillos en la gorra y el pelo |
+| Borde blanco fino alrededor del personaje | filtro `rim3` |
+| Fondos planos con contorno, ventanas con nieve, luces | decorados `Cuarto` y `Salon` con contorno |
+| Destellos de luz que cruzan la pantalla | `Destellos` |
+| Cortes muy rápidos: 69 en 2 min (los nuestros, 38) | tomas de 2 s con golpe de zoom al entrar (`Cam3`) |
+| Etiquetas amarillas con flecha ("LA MANO DE TU CRUSH") | `Etiqueta` |
+| Título verde con contorno ("¡TRATO HECHO!") | `Titulo` |
+| Rótulo de lugar y hora abajo a la izquierda | `Rotulo` |
+| Planos medios de dos personajes y primeros planos | tomas A4/A6 y A2/A5 |
+
+Se mantiene la ropa de Xeno y Sofía. La comparación lado a lado con el video de Navidad no se sube (fotogramas de terceros).
+
+---
+
+# Estilo N2: siluetas tipo MasterBlox (18 dic 2026, descartado: el dueño quería el estilo nuevo de MasterBlox)
 
 El dueño vio N1 y pidió "Otro estilo"; entre las opciones eligió "Siluetas tipo MasterBlox". El motor es `remotion/src/nuevo/estiloN2.jsx` (demo `DEMO-N2`), hecho desde cero.
 
