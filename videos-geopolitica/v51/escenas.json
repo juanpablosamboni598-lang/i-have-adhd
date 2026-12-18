@@ -1,0 +1,566 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Examen de matemáticas. Silencio total. Y tú piensas, sin abrir la boca: qué bonita es Sofía. ¿Quién dijo eso? Nadie dijo nada. Pero Sofía, la chica que te gusta, lo oyó. Clarito. Dentro de su cabeza. Desde hoy, todo lo que piensas a menos de diez metros de ella, Sofía lo escucha. Como una voz. Y no sabe de quién es. Señorita, en un examen no se habla. Y tú solo pensabas: no pienses, no pienses, no pienses. Ella oyó eso también. Y lo peor: el viernes es la fiesta de Navidad del colegio. El amigo secreto. Y a ti te tocó ella. Si piensas en el regalo, arruinas la sorpresa. Si piensas que te gusta, frente a todo el colegio, ella sabrá que la voz eres tú.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "salon;X=pensando@0.5;gente;gp;th:qué bonita es…",
+    "f": "Examen de matemáticas. Silencio total. Y tú piensas, sin abrir la boca: qué bonita es Sofía."
+   },
+   {
+    "v": "salon;S=sorprendido@0.5;pp;kw:¿QUIÉN DIJO ESO?",
+    "f": "¿Quién dijo eso?",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;S=sonrojado@0.5;pm;et:S=TE OYE 100%#m",
+    "f": "Nadie dijo nada. Pero Sofía, la chica que te gusta, lo oyó. Clarito. Dentro de su cabeza."
+   },
+   {
+    "v": "neutro;nota:Regla|10 metros",
+    "f": "Desde hoy, todo lo que piensas a menos de diez metros de ella, Sofía lo escucha. Como una voz. Y no sabe de quién es."
+   },
+   {
+    "v": "salon;T=enojado@0.5;pp",
+    "f": "Señorita, en un examen no se habla.",
+    "dice": "T",
+    "mente": "T"
+   },
+   {
+    "v": "salon;X=asustado@0.5;pp;th:no pienses… no pienses…",
+    "f": "Y tú solo pensabas: no pienses, no pienses, no pienses. Ella oyó eso también."
+   },
+   {
+    "v": "pasillo;X=asustado@0.5;gente;gp;ui:FALTAN 5 DÍAS;obj:pastel",
+    "f": "Y lo peor: el viernes es la fiesta de Navidad del colegio. El amigo secreto. Y a ti te tocó ella."
+   },
+   {
+    "v": "pasillo;X=decidido@0.5;pp;kw:VIERNES",
+    "f": "Si piensas en el regalo, arruinas la sorpresa. Si piensas que te gusta, frente a todo el colegio, ella sabrá que la voz eres tú."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "tension",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.135,
+    "impacto"
+   ],
+   [
+    0.168,
+    "ding"
+   ],
+   [
+    0.301,
+    "pop"
+   ],
+   [
+    0.661,
+    "pop"
+   ],
+   [
+    0.815,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "En el recreo se lo contaste a Mateo, tu mejor amigo. Él tenía la solución para todo. Fácil. Cuando no quieras que te oigan, canta un villancico en tu cabeza. Los peces en el río. Tapa todo. Lo probaste. Los peces en el río. Tú cantas igual de desafinado en la cabeza que en la clase de música. En el comedor, Sofía estaba triste. Había perdido la bufanda roja que le tejió su abuela. ¿Otra vez la voz? Ahora dice que le gusta mi bufanda. ¡Si ya no la tengo! Ochenta por ciento de nervios. Te alejaste diez metros. Contaste los pasos. Silencio. Y esto es real: en dos mil veinte, un estudio de la universidad de Queen's, en Canadá, estimó que tenemos unos seis mil doscientos pensamientos al día. Seis mil doscientos. Y Sofía iba a oír cada uno de los que tuvieras cerca de ella.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;MT=riendo@0.5;gente;gp;th:pizza",
+    "f": "En el recreo se lo contaste a Mateo, tu mejor amigo. Él tenía la solución para todo."
+   },
+   {
+    "v": "patio;MT=picaro@0.5;pp;kw:EL TRUCO",
+    "f": "Fácil. Cuando no quieras que te oigan, canta un villancico en tu cabeza. Los peces en el río. Tapa todo.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=pensando@0.5;pp;th:los peces en el río…",
+    "f": "Lo probaste. Los peces en el río. Tú cantas igual de desafinado en la cabeza que en la clase de música."
+   },
+   {
+    "v": "comedor;S=preocupado@0.5;gente;pm",
+    "f": "En el comedor, Sofía estaba triste. Había perdido la bufanda roja que le tejió su abuela."
+   },
+   {
+    "v": "comedor;S=sorprendido@0.5;pp;kw:¿OTRA VEZ?",
+    "f": "¿Otra vez la voz? Ahora dice que le gusta mi bufanda. ¡Si ya no la tengo!",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "comedor;X=sonrojado@0.5;pp;et:X=NERVIOS 80%#r",
+    "f": "Ochenta por ciento de nervios. Te alejaste diez metros. Contaste los pasos. Silencio."
+   },
+   {
+    "v": "pasillo;X=pensando@0.5;gente;pm;nota:6.200 pensamientos|al día · Tseng, 2020",
+    "f": "Y esto es real: en dos mil veinte, un estudio de la universidad de Queen's, en Canadá, estimó que tenemos unos seis mil doscientos pensamientos al día."
+   },
+   {
+    "v": "biblio;X=preocupado@0.5;gente;pm;th:6.200…",
+    "f": "Seis mil doscientos. Y Sofía iba a oír cada uno de los que tuvieras cerca de ella."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 2,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.126,
+    "impacto"
+   ],
+   [
+    0.513,
+    "impacto"
+   ],
+   [
+    0.632,
+    "ding"
+   ],
+   [
+    0.721,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Martes. Educación física. Bruno, el grandote que te esconde la mochila desde primero, se paró frente a Sofía. ¿Que oyes una voz? Seguro es un fantasma. O un perdedor. Y tú pensaste, sin querer: Bruno huele a calcetín. Sofía se rió tanto que se cayó del banco. ¿De qué te ríes? ¿Qué te dijo la voz? Que hueles a calcetín. Y tiene razón. Esa tarde ya era tendencia en el chat del colegio. La voz de Sofía. Trescientos videos. Todos buscaban al dueño. Así que hiciste un plan: siempre a once metros. En clase, en la fila, en la escalera. Once metros exactos. Y lo raro fue que Sofía, cuando no oía la voz, la buscaba.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "gimnasio;X=asustado@0.5;gente;gp;ui:FALTAN 4 DÍAS",
+    "f": "Martes. Educación física. Bruno, el grandote que te esconde la mochila desde primero, se paró frente a Sofía."
+   },
+   {
+    "v": "gimnasio;K=picaro@0.5;pp;kw:¿UNA VOZ?",
+    "f": "¿Que oyes una voz? Seguro es un fantasma. O un perdedor.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "gimnasio;X=enojado@0.5;pp;th:Bruno huele a calcetín",
+    "f": "Y tú pensaste, sin querer: Bruno huele a calcetín."
+   },
+   {
+    "v": "gimnasio;S=riendo@0.5;pp;kw:¡JA!",
+    "f": "Sofía se rió tanto que se cayó del banco."
+   },
+   {
+    "v": "gimnasio;K=enojado@0.5;pp",
+    "f": "¿De qué te ríes? ¿Qué te dijo la voz?",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "salon;S=riendo@0.5;pp",
+    "f": "Que hueles a calcetín. Y tiene razón.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "salon;X=preocupado@0.5;gente;gp;fx:chat;chat:#LaVozDeSofía|¿quién es?|300 videos",
+    "f": "Esa tarde ya era tendencia en el chat del colegio. La voz de Sofía. Trescientos videos. Todos buscaban al dueño."
+   },
+   {
+    "v": "escalera;X=pensando@0.5;pm;obj:reloj;et:X=DISTANCIA 11 M#a",
+    "f": "Así que hiciste un plan: siempre a once metros. En clase, en la fila, en la escalera. Once metros exactos."
+   },
+   {
+    "v": "escalera;S=sonrisa@0.5;pp;th:¿volverá?",
+    "f": "Y lo raro fue que Sofía, cuando no oía la voz, la buscaba."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.165,
+    "impacto"
+   ],
+   [
+    0.338,
+    "impacto"
+   ],
+   [
+    0.736,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Miércoles. Bruno anunció su plan frente a todos. En la fiesta, cada uno se acerca a Sofía y piensa algo. Cuando ella oiga la voz, sabremos quién es. Y se lo diremos a todo el colegio. Hermano, estás muerto. Muy muerto. Y esto también es real: en dos mil diez, Matthew Killingsworth y Daniel Gilbert vieron que pasamos casi la mitad del día, un cuarenta y siete por ciento, pensando en otra cosa. Esa tarde, en el salón de música, Sofía practicaba un villancico para la fiesta. Y tú, sin querer, pensaste en tu regalo: una bufanda roja. Nueva. Los peces en el río. Los peces en el río. Los peces en el río. Durante una hora. Ahora la voz canta. Y desafina horrible. Pero esa noche, Sofía le contó a su diario que era la única voz de la semana que la hacía reír.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "pasillo;K=decidido@0.5;gente;gp;ui:FALTAN 3 DÍAS;kw:¡TE VOY A ENCONTRAR!",
+    "f": "Miércoles. Bruno anunció su plan frente a todos."
+   },
+   {
+    "v": "pasillo;K=picaro@0.5;pp",
+    "f": "En la fiesta, cada uno se acerca a Sofía y piensa algo. Cuando ella oiga la voz, sabremos quién es. Y se lo diremos a todo el colegio.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "pasillo;MT=asustado@0.5;pp;th:pizza",
+    "f": "Hermano, estás muerto. Muy muerto.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "patio;X=pensando@0.5;gente;gp;nota:Mente que divaga|47 % · Science, 2010",
+    "f": "Y esto también es real: en dos mil diez, Matthew Killingsworth y Daniel Gilbert vieron que pasamos casi la mitad del día, un cuarenta y siete por ciento, pensando en otra cosa."
+   },
+   {
+    "v": "musica;S=sonrisa@0.5;pp",
+    "f": "Esa tarde, en el salón de música, Sofía practicaba un villancico para la fiesta."
+   },
+   {
+    "v": "musica;X=sonrojado@0.5;pp;th:una bufanda roja…",
+    "f": "Y tú, sin querer, pensaste en tu regalo: una bufanda roja. Nueva."
+   },
+   {
+    "v": "musica;X=asustado@0.5;pp;th:los peces en el río…;kw:¡LOS PECES!",
+    "f": "Los peces en el río. Los peces en el río. Los peces en el río. Durante una hora."
+   },
+   {
+    "v": "musica;S=riendo@0.5;pp",
+    "f": "Ahora la voz canta. Y desafina horrible.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;S=pensando@0.5;gp",
+    "f": "Pero esa noche, Sofía le contó a su diario que era la única voz de la semana que la hacía reír."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 4,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.303,
+    "pop"
+   ],
+   [
+    0.693,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "tension",
+  "texto": "Jueves. Recorriste la calle de las tiendas. No había ninguna bufanda roja como la de la abuela. Mijo, yo sé tejer. Si me ayudas, a medianoche está lista. Y tejieron. Tú enredabas la lana. Tu mamá la desenredaba. Cuatro horas. A medianoche la bufanda estaba lista. Y tú, muerto de miedo. Podías dejar el regalo en la mesa y quedarte a diez metros. Nadie se enteraría. O se la das en la mano. Y cantas los peces en el río más fuerte que nunca.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "calle;X=preocupado@0.5;gente;gp;ui:FALTA 1 DÍA",
+    "f": "Jueves. Recorriste la calle de las tiendas. No había ninguna bufanda roja como la de la abuela."
+   },
+   {
+    "v": "cocina;M=sonrisa@0.5;pp;obj:reloj",
+    "f": "Mijo, yo sé tejer. Si me ayudas, a medianoche está lista.",
+    "dice": "M",
+    "mente": "M"
+   },
+   {
+    "v": "cocina;X=sonrisa@0.42;M=sonrisa@0.58;pm",
+    "f": "Y tejieron. Tú enredabas la lana. Tu mamá la desenredaba. Cuatro horas."
+   },
+   {
+    "v": "cuarto;nite;X=preocupado@0.5;pm;et:X=NERVIOS 95%#r",
+    "f": "A medianoche la bufanda estaba lista. Y tú, muerto de miedo."
+   },
+   {
+    "v": "cuarto;nite;X=pensando@0.5;pp;th:diez metros…",
+    "f": "Podías dejar el regalo en la mesa y quedarte a diez metros. Nadie se enteraría."
+   },
+   {
+    "v": "conserje;MT=decidido@0.5;pm",
+    "f": "O se la das en la mano. Y cantas los peces en el río más fuerte que nunca.",
+    "dice": "MT",
+    "mente": "MT"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 5,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.222,
+    "pop"
+   ],
+   [
+    0.496,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Viernes. La fiesta de Navidad. Todo el colegio. Y Bruno, con un micrófono. Uno por uno. Se acercan a Sofía y piensan algo. A ver quién es la voz. Treinta compañeros pasaron frente a ella. Sofía negaba con la cabeza. Nada. Nada. Nada. Tú estabas al fondo, junto a la escalera. A once metros. A salvo. Hermano, la bufanda no se va a entregar sola. Ahora o nunca. Bueno, ahora el amigo secreto. ¿Quién tiene a Sofía? Era el momento. Diez metros. Nueve. Cinco. Uno. Cantando por dentro: los peces en el río. Es… roja. Como la de mi abuela. Y ahí se te olvidó el villancico. Y pensaste lo que llevabas toda la semana sin pensar: me gustas. En tu casa, tu mamá veía la transmisión del colegio por el celular. Y le gritó a la pantalla: ¡esa bufanda la tejí yo! ¡Lo oyó! ¡Mírenle la cara! ¡Es él! No. No oí nada. Sofía mintió. Frente a todo el colegio. Por ti. Afuera empezaron los fuegos artificiales. Todos salieron corriendo a verlos. En la azotea, solos, Sofía se puso la bufanda. Xeno, sé que eres tú desde el martes. Nadie desafina los peces en el río como tú. Y también me gustas. Ahora sí puedes pensarlo todo lo que quieras. Y por primera vez en la semana, no cantaste nada.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "fiesta;X=preocupado@0.5;gente;gp;fx:reflectores;ui:HOY",
+    "f": "Viernes. La fiesta de Navidad. Todo el colegio. Y Bruno, con un micrófono."
+   },
+   {
+    "v": "fiesta;K=picaro@0.5;pp;kw:¡EN FILA!",
+    "f": "Uno por uno. Se acercan a Sofía y piensan algo. A ver quién es la voz.",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "fiesta;S=preocupado@0.5;pm",
+    "f": "Treinta compañeros pasaron frente a ella. Sofía negaba con la cabeza. Nada. Nada. Nada."
+   },
+   {
+    "v": "escalera;X=asustado@0.5;gente;pm;et:X=DISTANCIA 11 M#a",
+    "f": "Tú estabas al fondo, junto a la escalera. A once metros. A salvo."
+   },
+   {
+    "v": "escalera;MT=decidido@0.5;pp;th:pizza",
+    "f": "Hermano, la bufanda no se va a entregar sola. Ahora o nunca.",
+    "dice": "MT",
+    "mente": "MT"
+   },
+   {
+    "v": "fiesta;K=enojado@0.5;pp;kw:¡AMIGO SECRETO!",
+    "f": "Bueno, ahora el amigo secreto. ¿Quién tiene a Sofía?",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "fiesta;X=decidido@0.5;low;th:los peces en el río…",
+    "f": "Era el momento. Diez metros. Nueve. Cinco. Uno. Cantando por dentro: los peces en el río."
+   },
+   {
+    "v": "fiesta;S=sorprendido@0.5;pp;kw:¡MI BUFANDA!",
+    "f": "Es… roja. Como la de mi abuela.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "fiesta;X=sonrojado@0.5;pp;et:X=NERVIOS 100%#r;kw:¡NO!;sh",
+    "f": "Y ahí se te olvidó el villancico. Y pensaste lo que llevabas toda la semana sin pensar: me gustas."
+   },
+   {
+    "v": "cocina;M=sorprendido@0.5;pp;obj:celu",
+    "f": "En tu casa, tu mamá veía la transmisión del colegio por el celular. Y le gritó a la pantalla: ¡esa bufanda la tejí yo!"
+   },
+   {
+    "v": "fiesta;K=riendo@0.5;pp;kw:¿ES ÉL?",
+    "f": "¡Lo oyó! ¡Mírenle la cara! ¡Es él!",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "fiesta;S=sonrisa@0.5;pp;kw:¡NO!",
+    "f": "No. No oí nada.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "fiesta;S=sonrojado@0.5;pp",
+    "f": "Sofía mintió. Frente a todo el colegio. Por ti."
+   },
+   {
+    "v": "calle;gente;gp;fx:confeti",
+    "f": "Afuera empezaron los fuegos artificiales. Todos salieron corriendo a verlos."
+   },
+   {
+    "v": "azotea;nite;S=sonrisa@0.5;pp;kw:¿SABES QUÉ?",
+    "f": "En la azotea, solos, Sofía se puso la bufanda."
+   },
+   {
+    "v": "azotea;nite;S=sonrisa@0.5;pp",
+    "f": "Xeno, sé que eres tú desde el martes. Nadie desafina los peces en el río como tú.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;S=sonrojado@0.5;pp",
+    "f": "Y también me gustas. Ahora sí puedes pensarlo todo lo que quieras.",
+    "dice": "S",
+    "mente": "S"
+   },
+   {
+    "v": "azotea;nite;X=sorprendido@0.36;S=sonrojado@0.64;pm;fx:brillo",
+    "f": "Y por primera vez en la semana, no cantaste nada."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 6,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.069,
+    "impacto"
+   ],
+   [
+    0.215,
+    "ding"
+   ],
+   [
+    0.318,
+    "impacto"
+   ],
+   [
+    0.431,
+    "impacto"
+   ],
+   [
+    0.462,
+    "impacto"
+   ],
+   [
+    0.558,
+    "pop"
+   ],
+   [
+    0.657,
+    "impacto"
+   ],
+   [
+    0.689,
+    "impacto"
+   ],
+   [
+    0.758,
+    "brillo"
+   ],
+   [
+    0.793,
+    "impacto"
+   ],
+   [
+    0.975,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "El lunes, Sofía llegó al colegio con la bufanda roja. Y tú, pensando lo que querías. Hasta que Mateo pensó: tengo hambre de pizza. ¿Quién dijo pizza? ¿Por qué oigo pizza en mi cabeza? Bruno miró a Mateo. Mateo miró a Bruno. Y los dos gritaron al mismo tiempo. Y tú: si tu crush oyera todo lo que piensas, ¿qué pensarías a propósito? ¿Y qué esconderías? Te leo en los comentarios.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "patio;X=riendo@0.42;S=sonrisa@0.58;gente;gp",
+    "f": "El lunes, Sofía llegó al colegio con la bufanda roja. Y tú, pensando lo que querías."
+   },
+   {
+    "v": "patio;MT=picaro@0.5;pp;th:pizza",
+    "f": "Hasta que Mateo pensó: tengo hambre de pizza."
+   },
+   {
+    "v": "patio;K=sorprendido@0.5;pp;kw:¿PARTE 2?",
+    "f": "¿Quién dijo pizza? ¿Por qué oigo pizza en mi cabeza?",
+    "dice": "K",
+    "mente": "K"
+   },
+   {
+    "v": "patio;MT=asustado@0.42;K=asustado@0.58;pm;kw:¡AAAH!",
+    "f": "Bruno miró a Mateo. Mateo miró a Bruno. Y los dos gritaron al mismo tiempo."
+   },
+   {
+    "v": "patio;X=pensando@0.36;S=sonrisa@0.64;pm;ui:¿Y TÚ?",
+    "f": "Y tú: si tu crush oyera todo lo que piensas, ¿qué pensarías a propósito? ¿Y qué esconderías? Te leo en los comentarios."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 7,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.348,
+    "impacto"
+   ],
+   [
+    0.489,
+    "impacto"
+   ],
+   [
+    0.71,
+    "pop"
+   ]
+  ]
+ }
+]
