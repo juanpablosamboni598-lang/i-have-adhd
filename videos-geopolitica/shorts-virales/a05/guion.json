@@ -1,0 +1,23 @@
+{
+ "titulo": "Día 1 de mi papá descubriendo las videollamadas",
+ "referencia": "Fórmula de a03 y a04 (Zost 'Día N', ceuHCv9OVQs), con el estilo más pegado a la referencia: fondos nítidos, cara clara, pelo plano, planos más abiertos. Personajes propios: Mateo, su papá Ernesto y la abuela Rosa.",
+ "kw": ["uno","videollamadas","oreja","pelos","tres","abajo","nariz","ventilador","siete","cinco","huevos","doce","grupal","veintitrés","tampoco","botón","veinte","filtros","gato","treinta","abuela","días","así"],
+ "lineas": [
+  {"p":"gancho","plano":"mateo_cel","dia":1,"t":"Día uno de mi papá descubriendo las videollamadas.","emo":"burla"},
+  {"p":"d1","plano":"cel_oreja","dia":1,"t":"Me llamó por video… y se puso el celular en la oreja.","emo":"intriga"},
+  {"p":"d1","plano":"papa_oreja","dia":1,"t":"Media hora hablándome con la oreja. Yo solo veía pelos.","emo":"burla"},
+  {"p":"d3","plano":"cel_nariz","dia":3,"t":"Día tres. Ya miraba la pantalla. Pero desde abajo.","emo":"narr"},
+  {"p":"d3","plano":"mateo_oye","dia":3,"t":"Toda la llamada vi su nariz… y el ventilador del techo.","emo":"burla"},
+  {"p":"d7","plano":"cama","dia":7,"t":"Día siete. Cinco de la mañana. Videollamada.","emo":"susp"},
+  {"p":"d7","plano":"papa_cocina","dia":7,"t":"Solo para enseñarme que había hecho huevos.","emo":"burla"},
+  {"p":"d12","plano":"cel_grupal","dia":12,"t":"Día doce. Descubrió la llamada grupal.","emo":"susp"},
+  {"p":"d12","plano":"grupal","dia":12,"t":"Llamó a veintitrés familiares al mismo tiempo. Nadie sabía por qué.","emo":"tension"},
+  {"p":"d12","plano":"papa","dia":12,"t":"Él tampoco. Solo quería probar el botón.","emo":"burla"},
+  {"p":"d20","plano":"mesa","dia":20,"t":"Día veinte. Le enseñé los filtros.","emo":"narr"},
+  {"p":"d20","plano":"banco","dia":20,"t":"Y entró a la reunión del banco… con orejas de gato.","emo":"burla"},
+  {"p":"d30","plano":"mateo_cel","dia":30,"t":"Día treinta. Mi papá me llamó otra vez…","emo":"susp"},
+  {"p":"d30","plano":"cel_abuela","dia":30,"t":"pero esta vez desde la casa de la abuela.","emo":"intriga"},
+  {"p":"giro","plano":"abuela","dia":30,"t":"Le enseñó a hacer videollamadas. Y ahora ella me llama todos los días… con el celular en la oreja.","emo":"burla"},
+  {"p":"cta","plano":"mateo_cierre","dia":30,"t":"Mándaselo a quien todavía contesta así.","emo":"narr"}
+ ]
+}

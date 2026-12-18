@@ -163,3 +163,21 @@ Fuentes de esta ficha (14 dic 2026):
 **Voz y música:**
 - Voz de 3,5–4 palabras por segundo, cómica y con intensidad que sube.
 - Música electrónica suave de pulso constante, muy baja.
+
+## 13. Ajustes del 18 dic 2026: copiar aún más (motor `zostA05.jsx`)
+
+El dueño pidió "copiar más". Se compararon a03/a04 con la referencia en los mismos segundos y se corrigió:
+
+| Diferencia con la referencia | Antes (a03/a04) | Ahora (a05) |
+| --- | --- | --- |
+| Fondos | desenfocados (dof) | nítidos, sin desenfoque, como en la referencia |
+| Primer plano (plato, taza, mesa) | muy desenfocado | nítido |
+| Cara | lila oscuro en los bordes | casi blanca con borde lavanda (luz arriba a la izquierda) |
+| Pelo | degradado, brillo y remolino | color plano oscuro, solo festón abajo |
+| Cejas en cara de sorpresa | sí | no (ojos ovalados solos) |
+| Contorno | 11 px | 14 px, más grueso |
+| Ropa | degradado marcado | casi plana con sombra solo en el borde |
+| Mamá y abuela | cuerpo de huevo | abrigo largo con botones y piernas finas |
+| Tinte morado | 17 % | 7 %, viñeta más suave |
+| Encuadre | casi todo primeros planos | se alternan primeros planos con planos abiertos de cuerpo entero (escala 0,62) |
+| Cocina | naranja y roja | paleta de la referencia: pared beige, alacenas verdes, azulejo claro, nevera blanca con imanes propios |

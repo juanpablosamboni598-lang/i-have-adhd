@@ -1,0 +1,1112 @@
+{
+ "frames": 3031,
+ "dur": 50.508291666666665,
+ "lineas": [
+  {
+   "plano": "mateo_cel",
+   "p": "gancho",
+   "dia": 1,
+   "emo": "burla",
+   "ini": 0.25,
+   "fin": 3.078,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 0.25,
+     "fin": 0.57,
+     "kw": false
+    },
+    {
+     "w": "uno",
+     "ini": 0.57,
+     "fin": 0.75,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 0.75,
+     "fin": 0.87,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.87,
+     "fin": 0.99,
+     "kw": false
+    },
+    {
+     "w": "papá",
+     "ini": 0.99,
+     "fin": 1.27,
+     "kw": false
+    },
+    {
+     "w": "descubriendo",
+     "ini": 1.27,
+     "fin": 1.91,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 1.91,
+     "fin": 2.13,
+     "kw": false
+    },
+    {
+     "w": "videollamadas.",
+     "ini": 2.13,
+     "fin": 2.87,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día uno de mi papá descubriendo las videollamadas.",
+   "oido": "Día uno de mi papá descubriendo las videollamadas."
+  },
+  {
+   "plano": "cel_oreja",
+   "p": "d1",
+   "dia": 1,
+   "emo": "intriga",
+   "ini": 3.228,
+   "fin": 5.941,
+   "palabras": [
+    {
+     "w": "Me",
+     "ini": 3.228,
+     "fin": 3.388,
+     "kw": false
+    },
+    {
+     "w": "llamó",
+     "ini": 3.388,
+     "fin": 3.608,
+     "kw": false
+    },
+    {
+     "w": "por",
+     "ini": 3.608,
+     "fin": 3.748,
+     "kw": false
+    },
+    {
+     "w": "video…",
+     "ini": 3.748,
+     "fin": 4.228,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 4.228,
+     "fin": 4.468,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 4.468,
+     "fin": 4.608,
+     "kw": false
+    },
+    {
+     "w": "puso",
+     "ini": 4.608,
+     "fin": 4.828,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 4.828,
+     "fin": 4.948,
+     "kw": false
+    },
+    {
+     "w": "celular",
+     "ini": 4.948,
+     "fin": 5.248,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 5.248,
+     "fin": 5.408,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 5.408,
+     "fin": 5.488,
+     "kw": false
+    },
+    {
+     "w": "oreja.",
+     "ini": 5.488,
+     "fin": 5.808,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Me llamó por video… y se puso el celular en la oreja.",
+   "oido": "Me llamó por video… y se puso el celular en la oreja."
+  },
+  {
+   "plano": "papa_oreja",
+   "p": "d1",
+   "dia": 1,
+   "emo": "burla",
+   "ini": 6.091,
+   "fin": 9.476,
+   "palabras": [
+    {
+     "w": "Media",
+     "ini": 6.091,
+     "fin": 6.451,
+     "kw": false
+    },
+    {
+     "w": "hora",
+     "ini": 6.451,
+     "fin": 6.771,
+     "kw": false
+    },
+    {
+     "w": "hablándome",
+     "ini": 6.771,
+     "fin": 7.311,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 7.311,
+     "fin": 7.471,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 7.471,
+     "fin": 7.591,
+     "kw": false
+    },
+    {
+     "w": "oreja.",
+     "ini": 7.591,
+     "fin": 7.971,
+     "kw": true
+    },
+    {
+     "w": "Yo",
+     "ini": 8.171,
+     "fin": 8.431,
+     "kw": false
+    },
+    {
+     "w": "solo",
+     "ini": 8.431,
+     "fin": 8.651,
+     "kw": false
+    },
+    {
+     "w": "veía",
+     "ini": 8.651,
+     "fin": 8.911,
+     "kw": false
+    },
+    {
+     "w": "pelos.",
+     "ini": 8.911,
+     "fin": 9.231,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Media hora hablándome con la oreja. Yo solo veía pelos.",
+   "oido": "Media hora hablándome con la oreja. Yo solo veía pelos."
+  },
+  {
+   "plano": "cel_nariz",
+   "p": "d3",
+   "dia": 3,
+   "emo": "narr",
+   "ini": 9.626,
+   "fin": 13.088,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 9.626,
+     "fin": 9.986,
+     "kw": false
+    },
+    {
+     "w": "tres.",
+     "ini": 9.986,
+     "fin": 10.286,
+     "kw": true
+    },
+    {
+     "w": "Ya",
+     "ini": 10.646,
+     "fin": 11.126,
+     "kw": false
+    },
+    {
+     "w": "miraba",
+     "ini": 11.126,
+     "fin": 11.426,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 11.426,
+     "fin": 11.546,
+     "kw": false
+    },
+    {
+     "w": "pantalla.",
+     "ini": 11.546,
+     "fin": 11.926,
+     "kw": false
+    },
+    {
+     "w": "Pero",
+     "ini": 12.186,
+     "fin": 12.446,
+     "kw": false
+    },
+    {
+     "w": "desde",
+     "ini": 12.446,
+     "fin": 12.626,
+     "kw": false
+    },
+    {
+     "w": "abajo.",
+     "ini": 12.626,
+     "fin": 12.926,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día tres. Ya miraba la pantalla. Pero desde abajo.",
+   "oido": "Día tres. Ya miraba la pantalla. Pero desde abajo."
+  },
+  {
+   "plano": "mateo_oye",
+   "p": "d3",
+   "dia": 3,
+   "emo": "burla",
+   "ini": 13.238,
+   "fin": 16.167,
+   "palabras": [
+    {
+     "w": "Toda",
+     "ini": 13.238,
+     "fin": 13.478,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 13.478,
+     "fin": 13.538,
+     "kw": false
+    },
+    {
+     "w": "llamada",
+     "ini": 13.538,
+     "fin": 13.858,
+     "kw": false
+    },
+    {
+     "w": "vi",
+     "ini": 13.858,
+     "fin": 14.098,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 14.098,
+     "fin": 14.238,
+     "kw": false
+    },
+    {
+     "w": "nariz…",
+     "ini": 14.238,
+     "fin": 14.698,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 14.698,
+     "fin": 15.018,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 15.018,
+     "fin": 15.118,
+     "kw": false
+    },
+    {
+     "w": "ventilador",
+     "ini": 15.118,
+     "fin": 15.598,
+     "kw": true
+    },
+    {
+     "w": "del",
+     "ini": 15.598,
+     "fin": 15.758,
+     "kw": false
+    },
+    {
+     "w": "techo.",
+     "ini": 15.758,
+     "fin": 16.078,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Toda la llamada vi su nariz… y el ventilador del techo.",
+   "oido": "Toda la llamada vi su nariz… y el ventilador del techo."
+  },
+  {
+   "plano": "cama",
+   "p": "d7",
+   "dia": 7,
+   "emo": "susp",
+   "ini": 16.317,
+   "fin": 19.684,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 16.317,
+     "fin": 16.657,
+     "kw": false
+    },
+    {
+     "w": "siete.",
+     "ini": 16.657,
+     "fin": 16.997,
+     "kw": true
+    },
+    {
+     "w": "Cinco",
+     "ini": 17.317,
+     "fin": 17.897,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 17.897,
+     "fin": 17.997,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 17.997,
+     "fin": 18.097,
+     "kw": false
+    },
+    {
+     "w": "mañana.",
+     "ini": 18.097,
+     "fin": 18.417,
+     "kw": false
+    },
+    {
+     "w": "Videollamada.",
+     "ini": 18.897,
+     "fin": 19.557,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día siete. Cinco de la mañana. Videollamada.",
+   "oido": "Día siete. Cinco de la mañana. Videollamada."
+  },
+  {
+   "plano": "papa_cocina",
+   "p": "d7",
+   "dia": 7,
+   "emo": "burla",
+   "ini": 19.834,
+   "fin": 22.321,
+   "palabras": [
+    {
+     "w": "Solo",
+     "ini": 19.834,
+     "fin": 20.174,
+     "kw": false
+    },
+    {
+     "w": "para",
+     "ini": 20.174,
+     "fin": 20.394,
+     "kw": false
+    },
+    {
+     "w": "enseñarme",
+     "ini": 20.394,
+     "fin": 20.994,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 20.994,
+     "fin": 21.174,
+     "kw": false
+    },
+    {
+     "w": "había",
+     "ini": 21.174,
+     "fin": 21.374,
+     "kw": false
+    },
+    {
+     "w": "hecho",
+     "ini": 21.374,
+     "fin": 21.674,
+     "kw": false
+    },
+    {
+     "w": "huevos.",
+     "ini": 21.674,
+     "fin": 22.194,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Solo para enseñarme que había hecho huevos.",
+   "oido": "Solo para enseñarme que había hecho huevos."
+  },
+  {
+   "plano": "cel_grupal",
+   "p": "d12",
+   "dia": 12,
+   "emo": "susp",
+   "ini": 22.471,
+   "fin": 24.686,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 22.471,
+     "fin": 22.731,
+     "kw": false
+    },
+    {
+     "w": "doce.",
+     "ini": 22.731,
+     "fin": 23.011,
+     "kw": true
+    },
+    {
+     "w": "Descubrió",
+     "ini": 23.271,
+     "fin": 23.831,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 23.831,
+     "fin": 23.971,
+     "kw": false
+    },
+    {
+     "w": "llamada",
+     "ini": 23.971,
+     "fin": 24.271,
+     "kw": false
+    },
+    {
+     "w": "grupal.",
+     "ini": 24.271,
+     "fin": 24.651,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día doce. Descubrió la llamada grupal.",
+   "oido": "Día doce. Descubrió la llamada grupal."
+  },
+  {
+   "plano": "grupal",
+   "p": "d12",
+   "dia": 12,
+   "emo": "tension",
+   "ini": 24.836,
+   "fin": 28.193,
+   "palabras": [
+    {
+     "w": "Llamó",
+     "ini": 24.836,
+     "fin": 25.276,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 25.276,
+     "fin": 25.336,
+     "kw": false
+    },
+    {
+     "w": "veintitrés",
+     "ini": 25.336,
+     "fin": 25.756,
+     "kw": true
+    },
+    {
+     "w": "familiares",
+     "ini": 25.756,
+     "fin": 26.256,
+     "kw": false
+    },
+    {
+     "w": "al",
+     "ini": 26.256,
+     "fin": 26.356,
+     "kw": false
+    },
+    {
+     "w": "mismo",
+     "ini": 26.356,
+     "fin": 26.576,
+     "kw": false
+    },
+    {
+     "w": "tiempo.",
+     "ini": 26.576,
+     "fin": 26.896,
+     "kw": false
+    },
+    {
+     "w": "Nadie",
+     "ini": 27.136,
+     "fin": 27.456,
+     "kw": false
+    },
+    {
+     "w": "sabía",
+     "ini": 27.456,
+     "fin": 27.736,
+     "kw": false
+    },
+    {
+     "w": "por",
+     "ini": 27.736,
+     "fin": 27.916,
+     "kw": false
+    },
+    {
+     "w": "qué.",
+     "ini": 27.916,
+     "fin": 28.016,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Llamó a veintitrés familiares al mismo tiempo. Nadie sabía por qué.",
+   "oido": "Llamó a veintitrés familiares al mismo tiempo. Nadie sabía por qué."
+  },
+  {
+   "plano": "papa",
+   "p": "d12",
+   "dia": 12,
+   "emo": "burla",
+   "ini": 28.343,
+   "fin": 30.858,
+   "palabras": [
+    {
+     "w": "Él",
+     "ini": 28.343,
+     "fin": 28.523,
+     "kw": false
+    },
+    {
+     "w": "tampoco.",
+     "ini": 28.523,
+     "fin": 28.903,
+     "kw": true
+    },
+    {
+     "w": "Solo",
+     "ini": 29.203,
+     "fin": 29.603,
+     "kw": false
+    },
+    {
+     "w": "quería",
+     "ini": 29.603,
+     "fin": 29.923,
+     "kw": false
+    },
+    {
+     "w": "probar",
+     "ini": 29.923,
+     "fin": 30.303,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 30.303,
+     "fin": 30.403,
+     "kw": false
+    },
+    {
+     "w": "botón.",
+     "ini": 30.403,
+     "fin": 30.743,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Él tampoco. Solo quería probar el botón.",
+   "oido": "Él tampoco. Solo quería probar el botón."
+  },
+  {
+   "plano": "mesa",
+   "p": "d20",
+   "dia": 20,
+   "emo": "narr",
+   "ini": 31.008,
+   "fin": 33.509,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 31.008,
+     "fin": 31.328,
+     "kw": false
+    },
+    {
+     "w": "veinte.",
+     "ini": 31.328,
+     "fin": 31.768,
+     "kw": true
+    },
+    {
+     "w": "Le",
+     "ini": 32.008,
+     "fin": 32.368,
+     "kw": false
+    },
+    {
+     "w": "enseñé",
+     "ini": 32.368,
+     "fin": 32.708,
+     "kw": false
+    },
+    {
+     "w": "los",
+     "ini": 32.708,
+     "fin": 32.868,
+     "kw": false
+    },
+    {
+     "w": "filtros.",
+     "ini": 32.868,
+     "fin": 33.308,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día veinte. Le enseñé los filtros.",
+   "oido": "Día veinte. Le enseñé los filtros."
+  },
+  {
+   "plano": "banco",
+   "p": "d20",
+   "dia": 20,
+   "emo": "burla",
+   "ini": 33.659,
+   "fin": 36.688,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 33.659,
+     "fin": 33.799,
+     "kw": false
+    },
+    {
+     "w": "entró",
+     "ini": 33.799,
+     "fin": 34.119,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 34.119,
+     "fin": 34.199,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 34.199,
+     "fin": 34.299,
+     "kw": false
+    },
+    {
+     "w": "reunión",
+     "ini": 34.299,
+     "fin": 34.719,
+     "kw": false
+    },
+    {
+     "w": "del",
+     "ini": 34.719,
+     "fin": 34.899,
+     "kw": false
+    },
+    {
+     "w": "banco…",
+     "ini": 34.899,
+     "fin": 35.459,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 35.459,
+     "fin": 35.679,
+     "kw": false
+    },
+    {
+     "w": "orejas",
+     "ini": 35.679,
+     "fin": 36.079,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 36.079,
+     "fin": 36.199,
+     "kw": false
+    },
+    {
+     "w": "gato.",
+     "ini": 36.199,
+     "fin": 36.519,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y entró a la reunión del banco… con orejas de gato.",
+   "oido": "Y entró a la reunión del banco… con orejas de gato."
+  },
+  {
+   "plano": "mateo_cel",
+   "p": "d30",
+   "dia": 30,
+   "emo": "susp",
+   "ini": 36.838,
+   "fin": 39.05,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 36.838,
+     "fin": 37.098,
+     "kw": false
+    },
+    {
+     "w": "treinta.",
+     "ini": 37.098,
+     "fin": 37.438,
+     "kw": true
+    },
+    {
+     "w": "Mi",
+     "ini": 37.698,
+     "fin": 38.078,
+     "kw": false
+    },
+    {
+     "w": "papá",
+     "ini": 38.078,
+     "fin": 38.278,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 38.278,
+     "fin": 38.398,
+     "kw": false
+    },
+    {
+     "w": "llamó",
+     "ini": 38.398,
+     "fin": 38.618,
+     "kw": false
+    },
+    {
+     "w": "otra",
+     "ini": 38.618,
+     "fin": 38.778,
+     "kw": false
+    },
+    {
+     "w": "vez.",
+     "ini": 38.778,
+     "fin": 38.958,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día treinta. Mi papá me llamó otra vez…",
+   "oido": "Día treinta. Mi papá me llamó otra vez."
+  },
+  {
+   "plano": "cel_abuela",
+   "p": "d30",
+   "dia": 30,
+   "emo": "intriga",
+   "ini": 39.2,
+   "fin": 41.325,
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 39.2,
+     "fin": 39.34,
+     "kw": false
+    },
+    {
+     "w": "esta",
+     "ini": 39.34,
+     "fin": 39.58,
+     "kw": false
+    },
+    {
+     "w": "vez",
+     "ini": 39.58,
+     "fin": 39.84,
+     "kw": false
+    },
+    {
+     "w": "desde",
+     "ini": 39.84,
+     "fin": 40.3,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 40.3,
+     "fin": 40.5,
+     "kw": false
+    },
+    {
+     "w": "casa",
+     "ini": 40.5,
+     "fin": 40.74,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 40.74,
+     "fin": 40.88,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 40.88,
+     "fin": 40.98,
+     "kw": false
+    },
+    {
+     "w": "abuela.",
+     "ini": 40.98,
+     "fin": 41.2,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "pero esta vez desde la casa de la abuela.",
+   "oido": "Pero esta vez desde la casa de la abuela."
+  },
+  {
+   "plano": "abuela",
+   "p": "giro",
+   "dia": 30,
+   "emo": "burla",
+   "ini": 41.475,
+   "fin": 47.169,
+   "palabras": [
+    {
+     "w": "Le",
+     "ini": 41.475,
+     "fin": 41.655,
+     "kw": false
+    },
+    {
+     "w": "enseñó",
+     "ini": 41.655,
+     "fin": 42.115,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 42.115,
+     "fin": 42.215,
+     "kw": false
+    },
+    {
+     "w": "hacer",
+     "ini": 42.215,
+     "fin": 42.455,
+     "kw": false
+    },
+    {
+     "w": "videollamadas.",
+     "ini": 42.455,
+     "fin": 43.295,
+     "kw": true
+    },
+    {
+     "w": "Y",
+     "ini": 43.355,
+     "fin": 43.595,
+     "kw": false
+    },
+    {
+     "w": "ahora",
+     "ini": 43.595,
+     "fin": 43.895,
+     "kw": false
+    },
+    {
+     "w": "ella",
+     "ini": 43.895,
+     "fin": 44.275,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 44.275,
+     "fin": 44.415,
+     "kw": false
+    },
+    {
+     "w": "llama",
+     "ini": 44.415,
+     "fin": 44.635,
+     "kw": false
+    },
+    {
+     "w": "todos",
+     "ini": 44.635,
+     "fin": 44.935,
+     "kw": false
+    },
+    {
+     "w": "los",
+     "ini": 44.935,
+     "fin": 45.175,
+     "kw": false
+    },
+    {
+     "w": "días…",
+     "ini": 45.175,
+     "fin": 45.655,
+     "kw": true
+    },
+    {
+     "w": "con",
+     "ini": 45.655,
+     "fin": 45.975,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 45.975,
+     "fin": 46.095,
+     "kw": false
+    },
+    {
+     "w": "celular",
+     "ini": 46.095,
+     "fin": 46.435,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 46.435,
+     "fin": 46.615,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 46.615,
+     "fin": 46.675,
+     "kw": false
+    },
+    {
+     "w": "oreja.",
+     "ini": 46.675,
+     "fin": 47.035,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Le enseñó a hacer videollamadas. Y ahora ella me llama todos los días… con el celular en la oreja.",
+   "oido": "Le enseñó a hacer videollamadas. Y ahora ella me llama todos los días… con el celular en la oreja."
+  },
+  {
+   "plano": "mateo_cierre",
+   "p": "cta",
+   "dia": 30,
+   "emo": "narr",
+   "ini": 47.319,
+   "fin": 49.458,
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 47.319,
+     "fin": 47.919,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 47.919,
+     "fin": 48.099,
+     "kw": false
+    },
+    {
+     "w": "quien",
+     "ini": 48.099,
+     "fin": 48.239,
+     "kw": false
+    },
+    {
+     "w": "todavía",
+     "ini": 48.239,
+     "fin": 48.519,
+     "kw": false
+    },
+    {
+     "w": "contesta",
+     "ini": 48.519,
+     "fin": 49.079,
+     "kw": false
+    },
+    {
+     "w": "así.",
+     "ini": 49.079,
+     "fin": 49.299,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Mándaselo a quien todavía contesta así.",
+   "oido": "Mándaselo a quien todavía contesta así."
+  }
+ ]
+}
