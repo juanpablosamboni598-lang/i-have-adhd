@@ -884,7 +884,7 @@ const VideoN4 = () => { const f = useCurrentFrame(), t = f / FPSV;
       <defs><radialGradient id="vinV" cx="0.5" cy="0.48" r="0.72"><stop offset="0.5" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#1E0806" stopOpacity="0.72" /></radialGradient></defs>
       <rect width={W} height={H} fill="url(#vinV)" />
       {P.nota && <Nota txt={P.nota} t={tl - 0.1} />}
-      {P.lista && <Lista items={P.lista} t={tl - 0.15} />}
+      {P.lista && <Lista items={P.lista} t={t - (P.listaA !== undefined ? P.listaA : P.a) - 0.15} />}
       {P.etq && <g transform={`translate(${P.etq[1]} ${P.etq[2]}) scale(1.45) translate(${-P.etq[1]} ${-P.etq[2]})`}><Etiqueta txt={P.etq[0]} x={P.etq[1]} y={P.etq[2]} t={t - P.etq[3]} fx={P.etq[4]} fy={P.etq[5]} /></g>}
       {P.kw && <Impacto txt={P.kw[0]} x={P.kw[1]} y={P.kw[2]} t={t - P.kw[3]} />}
       {P.cartel && <Cartel txt={P.cartel} t={tl - 0.2} />}

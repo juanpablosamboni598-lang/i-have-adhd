@@ -30,7 +30,7 @@ for i, l in enumerate(L):
     b0 = cur
     largo = b0 - a0
     fijo = 'lista' in l or 'nota' in l
-    n = 1 if fijo else max(1, min(3, round(largo / 2.3)))
+    n = (2 if largo > 4.5 else 1) if fijo else max(1, min(3, round(largo / 2.3)))
     cortes = [a0 + largo * k / n for k in range(n + 1)]
     if n == 2: cortes[1] = a0 + largo * 0.55
     hablante = l['who'] if l['who'] != 'N' else None
@@ -38,6 +38,8 @@ for i, l in enumerate(L):
         a, b = cortes[k], cortes[k + 1]
         v = VARIANTES[l['tipo']][k]
         pj = l['pj']
+        if fijo and k == 1:   # listas y notas largas: el segundo plano es Xeno reaccionando (QC: nada quieto)
+            v = 'pp'; pj = [{'who': 'X', 'exp': 'nervioso' if 'nota' in l else 'pensando', 'x': 0.5, 'pose': 'cara' if 'nota' in l else 'cadera'}]
         if v in ('pm', 'pp') and len(pj) > 1:   # en un plano cerrado sale quien habla, o el primero / el otro
             idx = next((j for j, c in enumerate(pj) if c['who'] == hablante), 0)
             if l['tipo'] == 'dos' and k == 2: idx = 1 - idx if len(pj) == 2 else idx
@@ -77,8 +79,8 @@ for i, l in enumerate(L):
             lx, ly = (tx - 420, max(130, ty - 200)) if tx > 760 else (tx + 420, max(130, ty - 200))
             P['etq'] = [txt, round(lx), round(ly), round(a + 0.3, 3), round((tx - lx) / 1.45), round((ty - ly) / 1.45)]
         if k == 0 and l.get('cartel'): P['cartel'] = l['cartel']
-        if l.get('nota'): P['nota'] = l['nota']
-        if l.get('lista'): P['lista'] = l['lista']
+        if l.get('nota') and k == 0: P['nota'] = l['nota']
+        if l.get('lista'): P['lista'] = l['lista']; P['listaA'] = round(a0, 3)
         if k == 0 and 'susto' in l.get('fx', ''): P['susto'] = round(a + 0.1, 3)
         if k == 0 and l['set'] != prev_set and i > 0: P['flash'] = False
         if l.get('obj') == 'cartel': P['carteles'] = True
