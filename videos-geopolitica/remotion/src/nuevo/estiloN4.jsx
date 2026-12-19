@@ -196,7 +196,7 @@ const Brazo = ({ s, sh, el, ha, who, rot }) => {
   </g>;
 };
 
-const TORS = 'M-58 -432 Q-112 -430 -120 -396 Q-118 -330 -64 -274 Q-58 -246 -84 -224 Q-88 -204 -74 -202 L74 -202 Q88 -204 84 -224 Q58 -246 64 -274 Q118 -330 120 -396 Q112 -430 58 -432Z';
+const TORS = 'M-58 -432 Q-112 -430 -120 -396 Q-118 -344 -62 -294 Q-54 -262 -86 -228 Q-96 -206 -80 -202 L80 -202 Q96 -206 86 -228 Q54 -262 62 -294 Q118 -344 120 -396 Q112 -430 58 -432Z';
 const TOR = 'M-58 -432 Q-112 -430 -122 -396 L-126 -224 Q-126 -204 -106 -202 L106 -202 Q126 -204 126 -224 L122 -396 Q112 -430 58 -432Z';
 const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo', poseB, k = 0 }) => {
   const p = PJ[who];
@@ -206,7 +206,7 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo', poseB, k = 0 }) => {
   const pfin = poseB || pose;
   const wave = pfin === 'saluda' ? Math.sin(t * 10) * 16 : pfin === 'arriba' ? Math.sin(t * 9) * 10 : Math.sin(t * 1.3) * 3;
   const A = POSE[pose], B = POSE[poseB || pose], kk = k * k * (3 - 2 * k);
-  const bz = A.map((a, i) => { const [ex, ey, hx, hy] = a.map((v, j) => v + (B[i][j] - v) * kk); const fx = who === 'S' ? 0.74 : 1; return { el: [ex * fx, ey + resp * 0.3], ha: [fx * hx + (i ? wave * 0.4 * kk : 0), hy + (i ? wave * (poseB ? kk : 1) : 0) + resp * 0.3] }; });
+  const bz = A.map((a, i) => { const [ex, ey, hx, hy] = a.map((v, j) => v + (B[i][j] - v) * kk); const fx = who === 'S' ? 0.88 : 1; return { el: [ex * fx, ey + resp * 0.3], ha: [fx * hx + (i ? wave * 0.4 * kk : 0), hy + (i ? wave * (poseB ? kk : 1) : 0) + resp * 0.3] }; });
   const pf = kk > 0.5 ? (poseB || pose) : pose;
   const abierta = pf === 'saluda' || pf === 'arriba' || pf === 'cara';
   return <g><ellipse cx="0" cy="8" rx="118" ry="17" fill="#000" opacity="0.24" /><g filter="url(#rim3)">
@@ -236,16 +236,16 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo', poseB, k = 0 }) => {
         <path d="M-108 -380 Q-96 -360 -92 -330 M108 -380 Q96 -360 92 -330 M-40 -260 Q-20 -250 0 -256" fill="none" stroke={p.ropaS} strokeWidth="2.6" opacity="0.7" />
       </g> : <g>
         <path d="M-30 -432 Q0 -404 30 -432" fill="none" stroke={OL} strokeWidth="3.2" />
-        <path d="M-58 -432 Q-112 -430 -120 -396 Q-118 -330 -64 -274 Q-58 -246 -84 -224 Q-88 -204 -74 -202 L-44 -202 L-34 -330 L-46 -426Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
-        <path d="M58 -432 Q112 -430 120 -396 Q118 -330 64 -274 Q58 -246 84 -224 Q88 -204 74 -202 L44 -202 L34 -330 L46 -426Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
+        <path d="M-58 -432 Q-112 -430 -120 -396 Q-118 -344 -62 -294 Q-54 -262 -86 -228 Q-96 -206 -80 -202 L-44 -202 L-34 -330 L-46 -426Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
+        <path d="M58 -432 Q112 -430 120 -396 Q118 -344 62 -294 Q54 -262 86 -228 Q96 -206 80 -202 L44 -202 L34 -330 L46 -426Z" fill={`url(#ro${who})`} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
         <path d="M-46 -426 L-28 -384 L-42 -374 M46 -426 L28 -384 L42 -374" fill="none" stroke={OL} strokeWidth="3.2" strokeLinejoin="round" />
-        <path d="M-74 -290 L-52 -288 M52 -288 L74 -290" stroke={p.ropaS} strokeWidth="3.4" />
+        <path d="M-64 -300 L-50 -298 M50 -298 L64 -300" stroke={p.ropaS} strokeWidth="3.4" />
         <circle cx="-38" cy="-296" r="5.5" fill="#F4E9FF" stroke={OL} strokeWidth="2.2" /><circle cx="-39" cy="-260" r="5.5" fill="#F4E9FF" stroke={OL} strokeWidth="2.2" />
       </g>}
       <path d={TT} fill="url(#cil)" opacity="0.85" /><path d={TT} fill="url(#caidaV)" />
-      {who === 'S' ? <path d="M-82 -230 L82 -230 L86 -222 Q88 -202 74 -202 L-74 -202 Q-88 -202 -86 -222Z" fill={p.ropaS} stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />
+      {who === 'S' ? <path d="M-82 -232 L82 -232 L90 -220 Q94 -202 80 -202 L-80 -202 Q-94 -202 -90 -220Z" fill={p.ropaS} stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />
       : <path d="M-126 -230 L126 -230 L126 -222 Q126 -202 106 -202 L-106 -202 Q-126 -202 -126 -222Z" fill={p.ropaS} stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />}
-      {Array.from({ length: 21 }).map((_, i) => { const r0 = who === 'S' ? -76 : -114, st = who === 'S' ? 7.6 : 11.4; return <path key={i} d={`M${r0 + i * st} -226 L${r0 + i * st} -206`} stroke={who === 'X' ? '#14612F' : '#6A50AA'} strokeWidth="2" opacity="0.7" />; })}
+      {Array.from({ length: 21 }).map((_, i) => { const r0 = who === 'S' ? -80 : -114, st = who === 'S' ? 8 : 11.4; return <path key={i} d={`M${r0 + i * st} -226 L${r0 + i * st} -206`} stroke={who === 'X' ? '#14612F' : '#6A50AA'} strokeWidth="2" opacity="0.7" />; })}
       {pose === 'celu' && <g transform="translate(0 -350) rotate(-4)"><rect x="-40" y="-70" width="80" height="140" rx="14" fill="#23252F" stroke={OL} strokeWidth="4" /><rect x="-31" y="-58" width="62" height="116" rx="8" fill="#BFE6FF" /><path d="M-24 -52 L-6 -52 L-24 -12Z" fill="#FFF" opacity="0.4" /></g>}
     </g>
     {bz.map((b, i) => <Brazo key={i} s={i ? 1 : -1} sh={[(i ? 104 : -104) * (who === 'S' ? 0.72 : 1), -402]} el={b.el} ha={b.ha} who={who} rot={abierta} />)}
