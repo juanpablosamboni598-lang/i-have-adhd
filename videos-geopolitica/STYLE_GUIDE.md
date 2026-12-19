@@ -7,7 +7,7 @@ Fuente: los 8 videos de la carpeta de Dropbox (guardada en `referencias/jxseng.m
 > **Ya existen fichas aprobadas de esta misma referencia** (MasterBlox, Navidad): `estilo-nuevo/FICHA_ESTILO_REFERENCIA.md` (dibujo y colores) y `estilo-nuevo/FICHA_MOVIMIENTO.md` (movimiento). **Si algo choca, mandan esas fichas.** Esta guía agrega lo que les faltaba: estadística de cortes del video completo, los 6 tipos de texto, las transiciones (rebobinar), el sonido por acción y la adaptación a 9:16.
 
 ## 1. Formato
-- Las referencias son 16:9. El video nuevo es **9:16, 1080×1920, 30 fps**.
+- Las referencias son 16:9. **El dueño pidió (19 dic) video largo de 8–10 min, sin Shorts: 16:9, 1920×1080, 60 fps (motor N4)**, todo lo importante centrado y nada en los bordes. Lo de 9:16 de abajo queda solo para si algún día se hacen Shorts.
 - Zona segura: lo importante va entre y=290 y y=1630 y entre x=90 y x=990. Los textos fijos van a ≥ 200 px de arriba y de abajo.
 - Adaptación: el plano de dos personajes pasa de "lado a lado" a "un personaje más grande delante y el otro detrás", o se resuelve con un corte entre los dos. Los planos de un personaje (lo más común) quedan casi iguales.
 
@@ -28,7 +28,7 @@ Fuente: los 8 videos de la carpeta de Dropbox (guardada en `referencias/jxseng.m
 | Textos: etiqueta de lugar | fondo `#1C2238` al 85 %, letra `#FFFFFF` |
 | Textos: señalador | fondo `#FFD43B`, borde y letra `#111111` |
 | Textos: lista numerada | tabla `#7A4A2A`, círculo `#E8541E`, letra `#FFFFFF` |
-| Textos: palabra de impacto ("¡NO!") | `#E0262B` con borde `#FFFFFF` |
+| Textos: palabra de impacto ("¡NO!") | `#F2506E` (rosa coral) con borde oscuro grueso `#2B1B24` (corregido en la prueba lado a lado) |
 
 ## 3. Líneas (medidas en un zoom de la cara)
 - Contorno de personajes: 2,5–3 px a 720p → **4–5 px a 1080×1920** (×1,5). Gris muy oscuro, no negro puro, con las puntas redondeadas.
@@ -75,7 +75,7 @@ Fuente: los 8 videos de la carpeta de Dropbox (guardada en `referencias/jxseng.m
 Las referencias **no tienen subtítulos palabra por palabra**. Usan 6 tipos de texto, todos en mayúsculas, con una sans gruesa y redondeada (tipo **Lilita One** o **Luckiest Guy**; la fuente exacta no se puede saber) y una manuscrita para las notas.
 1. **Etiqueta de lugar y hora:** "• PISCINA DE LA CASA · 11:04 PM", en una pastilla oscura abajo a la izquierda (en vertical irá arriba, dentro de la zona segura). Aparece letra por letra (efecto máquina de escribir) en unos 0,8 s y dura unos 3 s.
 2. **Señalador amarillo con flecha** ("LOS LENTES… ENCIMA", "LA MANO DE TU CRUSH"): entra con pop de escala 0 → 1,1 → 1 en 6 cuadros y dura 1,5–2 s.
-3. **Palabra de impacto** ("¡NO!"): grande, roja con borde blanco e inclinada −8°. Entra con pop y sacudida.
+3. **Palabra de impacto** ("¡NO!"): grande (unos 170 px en 1080p), rosa coral con borde oscuro grueso e inclinada −8°. Entra con pop y sacudida.
 4. **Cartel inferior** ("TÚ Y EL AGUA: ES COMPLICADO", "IGUALITOS"): pastilla azul oscura con borde claro, centrada abajo.
 5. **Lista numerada** ("① AGÁRRATE DE MÍ"): tabla de madera arriba, con un círculo naranja y el número. Baja desde arriba con rebote.
 6. **Notas y pantallas** (papel manuscrito, tablet con "historial de videos"): un objeto que entra deslizándose desde abajo.
@@ -104,3 +104,8 @@ Las referencias **no tienen subtítulos palabra por palabra**. Usan 6 tipos de t
 - Premisa "¿Qué pasaría si…?" con la crush, en escenas que escalan cada 1–2 minutos.
 - Cada escena empieza con un plano general, la etiqueta de lugar y una ráfaga de planos medios y primeros planos.
 - Hay un remate cómico cada 10–15 s (palabra de impacto, sacudida, señalador).
+
+## 12. Prueba de 5 s (19 dic)
+- Composición `PRUEBA-5S` en `remotion/src/nuevo/estiloN4.jsx` (la escena 1 corregida; `ESCENA-1` queda igual).
+- Corregido contra la referencia: fondo más oscuro y cálido, viñeta fuerte, rótulo de lugar con máquina de escribir y más grande, señalador amarillo 1,45 veces más grande, corazones flotando, palabra de impacto rosa coral con borde oscuro, sacudida de cámara y líneas de temblor en el susto, y fondo casi nítido en los planos medios.
+- Pendiente: la fuente exacta de los títulos (la de la referencia es más gruesa) y confirmar los SFX de oído.
