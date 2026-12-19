@@ -26,9 +26,14 @@ Colores medidos con cuentagotas sobre las capturas del dueño (1792×828).
 - Brillos de plástico en diagonal sobre gorros, moños y objetos rojos (franjas blancas al 30–55 %) y una curva de brillo en la copa del gorro.
 - Pelo con degradado, mechas oscuras y una banda de brillo.
 
-## 5. Proporciones (corregidas el 19 dic)
-- Cabeza grande: alrededor de 1/3 del alto.
-- Cuerpo robusto: piernas cortas y gruesas (escala 1.22 de ancho × 0.72 de alto respecto a la versión anterior), torso 12 % más ancho, brazos gruesos (34 px de relleno), manos grandes (×1.1) con dedos y zapatos gruesos.
+## 5. Proporciones del cuerpo (rehechas el 19 dic: "no me convence el cuerpo")
+En unidades del motor, con los pies en y=0 y la cabeza (radio 146) centrada en y=-560:
+- **Torso:** un bloque suave casi del ancho de la cabeza (252 de ancho, de y -432 a -202), con hombros redondeados altos y pretina acanalada abajo.
+- **Mangas:** gruesas (54 de relleno y 62 con contorno). Cuelgan casi rectas, pegadas al torso, desde el hombro (±104, -402), con el codo en ±124 y la mano a la altura de la cadera (y -228). Puño ancho y pliegue en el codo.
+- **Manos:** puño redondo blanco con pulgar y nudillos (unos 50 de ancho); abierta con 4 dedos para saludar.
+- **Piernas:** gruesas (62 de ancho cada una) y casi juntas (hueco de 6), de y -210 a -40, con costura, rodilla y dobladillo.
+- **Zapatos:** redondos y gruesos (80 de ancho), con suela.
+- **Cuello:** corto (28 de alto); en Xeno la capucha queda detrás del cuello.
 
 ## 6. Manos y detalles
 - Manos blancas con dedos marcados y contorno.
