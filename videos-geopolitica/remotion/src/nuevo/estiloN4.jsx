@@ -584,7 +584,57 @@ const Escena1 = () => { const f = useCurrentFrame(), t = f / FPS;
       <rect width={W} height={H} fill="#FFFFFF" opacity={flash} />
       <Grano f={f} />
     </svg></AbsoluteFill>; };
+// ---------- PRUEBA-5S (STYLE_GUIDE.md, 19 dic): Escena 1 corregida contra la referencia lado a lado ----------
+// Cambios: fondo más oscuro y saturado, viñeta fuerte, rótulo con máquina de escribir, señalador amarillo,
+// corazones, palabra de impacto roja grande con borde blanco y sacudida de cámara en el susto.
+const Rotulo2 = ({ txt, t }) => { if (t <= 0) return null; const n = Math.min(txt.length, Math.floor(t / 0.8 * txt.length)); const a = ez(t / 0.2);
+  return <g opacity={a} transform={`translate(60 ${H - 140})`}><rect width={txt.length * 24 + 84} height="74" rx="37" fill="#1C2238" opacity="0.85" />
+    <circle cx="38" cy="37" r="8" fill="#FFFFFF" /><text x="62" y="50" fontFamily={TIT3} fontSize="38" letterSpacing="1.5" fill="#FFFFFF">{txt.slice(0, n)}</text></g>; };
+const Impacto = ({ txt, x, y, t }) => { const s = pop(t, 0.18); if (s <= 0) return null; return <g transform={`translate(${x} ${y}) scale(${s}) rotate(-8)`}>
+  <text textAnchor="middle" fontFamily={TIT3} fontSize="170" fill="#F2506E" stroke="#2B1B24" strokeWidth="30" paintOrder="stroke" strokeLinejoin="round">{txt}</text>
+  <text textAnchor="middle" fontFamily={TIT3} fontSize="170" fill="#F2506E" stroke="#F2506E" strokeWidth="2" paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>; };
+const Corazones = ({ t, n = 9 }) => <g>{Array.from({ length: n }).map((_, i) => { const y = H - ((t * (60 + rnd(i) * 50) + rnd(i + 9) * H) % (H + 100)); const x = 200 + rnd(i + 3) * 1500 + 30 * Math.sin(t * 2 + i); const s = 0.6 + rnd(i + 5) * 0.8;
+  return <path key={i} transform={`translate(${x} ${y}) scale(${s})`} d="M0 10 C-14 -4 -26 6 -14 18 L0 30 L14 18 C26 6 14 -4 0 10Z" fill="#FF7A9A" opacity={0.55 + 0.3 * Math.sin(t * 3 + i)} />; })}</g>;
+const Lineas = ({ x, y, t }) => { if (t < 0 || t > 0.8) return null; const o = 1 - t / 0.8; return <g stroke={OL} strokeWidth="9" strokeLinecap="round" fill="none" opacity={o}>
+  {[-1, 1].map((sd) => <g key={sd}><path d={`M${x + sd * 330} ${y - 60} q${sd * 26} 60 0 120`} /><path d={`M${x + sd * 375} ${y - 40} q${sd * 22} 40 0 80`} /></g>)}</g>; };
+const PLANOS5 = PLANOS1.map((p, i) => i === 1 ? { ...p, etq: ['TU CRUSH', 520, 290, 2.6, 160, 110], amor: true } : i === 2 ? { ...p, txt: null, imp: ['¡¿A MÍ?!', 560, 330, 3.78], susto: 3.72 } : p);
+const Escena5 = () => { const f = useCurrentFrame(), t = f / FPS;
+  const P = PLANOS5.find((p) => t >= p.a && t < p.b) || PLANOS5[PLANOS5.length - 1];
+  const u = (t - P.a) / (P.b - P.a);
+  const z = P.punch ? (t - P.a < 0.15 ? 1.0 + 0.12 * sm((t - P.a) / 0.15) : 1.12 - 0.06 * sm((t - P.a - 0.15) / 0.65)) : P.z[0] + (P.z[1] - P.z[0]) * sm(u);
+  const zf = 1 + (z - 1) * 0.6;
+  const ts = P.susto !== undefined ? t - P.susto : -1; const sh = ts >= 0 && ts < 0.2 ? 8 * (1 - ts / 0.2) * Math.sin(ts * 2 * Math.PI * 12) : 0;
+  const flash = t < 0.25 ? 1 - sm(t / 0.25) : 0;
+  const [cx, cy] = P.c; const big = P.pj[0].s;
+  return <AbsoluteFill style={{ background: '#000' }}>
+    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
+      <g transform={`translate(${sh} 0)`}>
+      <g transform={`translate(${cx} ${cy}) scale(${zf * (big > 1.8 ? 1.4 : big > 1.5 ? 1.25 : big > 1.2 ? 1.12 : 1)}) translate(${-cx} ${-cy})`}>
+        <g style={{ filter: `blur(${big > 1.5 ? 2 : 1}px)` }}><SalaFondo t={t} /></g>
+        <g style={{ filter: `blur(${big > 1.5 ? 1.5 : 0.5}px)` }}><Sofa /></g>
+      </g>
+      <rect width={W} height={H} fill="#6A2A18" opacity="0.28" style={{ mixBlendMode: 'multiply' }} />
+      <defs><radialGradient id="calida5" cx="0.45" cy="0.4" r="0.7"><stop offset="0" stopColor="#FFB36A" stopOpacity="0.34" /><stop offset="1" stopColor="#FFB36A" stopOpacity="0" /></radialGradient></defs>
+      <rect width={W} height={H} fill="url(#calida5)" style={{ mixBlendMode: 'screen' }} />
+      {P.amor && <Corazones t={t} />}
+      <g transform={`translate(${cx} ${cy}) scale(${z}) translate(${-cx} ${-cy})`}>
+        {P.pj.map((c, i) => <PJx key={i} c={c} t={t} />)}
+        {P.circ && <Circulo x={P.circ[0]} y={P.circ[1]} r={P.circ[2]} t={t - P.circ[3]} />}
+      </g>
+      {P.susto !== undefined && <Lineas x={960} y={620} t={ts} />}
+      {big < 1.2 && <g filter="url(#rim3)"><Regalo x={330} y={1050} w={230} h={180} c="#3E8A4A" cs="#2A6A38" moño="#F2D8DA" /><Regalo x={1600} y={1055} w={240} h={190} c="#D62839" cs="#9E1A28" cinta="#F2C23C" moño="#F2C23C" /></g>}
+      {Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={(rnd(i + 40) * W + t * 12 * (i % 3)) % W} cy={rnd(i + 70) * H * 0.9 - t * 8} r={10 + rnd(i) * 26} fill="#FFE2C8" opacity={0.12 + 0.1 * Math.sin(t * 2 + i)} style={{ mixBlendMode: 'screen' }} />)}
+      </g>
+      <defs><radialGradient id="vinC5" cx="0.5" cy="0.48" r="0.72"><stop offset="0.5" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#1E0806" stopOpacity="0.78" /></radialGradient></defs>
+      <rect width={W} height={H} fill="url(#vinC5)" />
+      {P.etq && <g transform={`translate(${P.etq[1]} ${P.etq[2]}) scale(1.45) translate(${-P.etq[1]} ${-P.etq[2]})`}><Etiqueta txt={P.etq[0]} x={P.etq[1]} y={P.etq[2]} t={t - P.etq[3]} fx={P.etq[4]} fy={P.etq[5]} /></g>}
+      {P.imp && <Impacto txt={P.imp[0]} x={P.imp[1]} y={P.imp[2]} t={t - P.imp[3]} />}
+      {P.rot && <Rotulo2 txt={P.rot.toUpperCase()} t={t - P.a} />}
+      <rect width={W} height={H} fill="#FFFFFF" opacity={flash} />
+      <Grano f={f} />
+    </svg></AbsoluteFill>; };
 registerRoot(() => <>
+  <Composition id="PRUEBA-5S" component={Escena5} durationInFrames={300} fps={FPS} width={W} height={H} />
   <Composition id="DEMO-N4" component={Demo3} durationInFrames={DUR3 * TOMAS3.length} fps={FPS} width={W} height={H} />
   <Composition id="ESCENA-1" component={Escena1} durationInFrames={480} fps={FPS} width={W} height={H} />
   <Composition id="PRUEBA-XENO" component={PruebaXeno} durationInFrames={240} fps={FPS} width={W} height={H} />
