@@ -27,6 +27,7 @@ Colores medidos con cuentagotas sobre las capturas del dueño (1792×828).
 - Pelo con degradado, mechas oscuras y una banda de brillo.
 
 ## 5. Proporciones del cuerpo (rehechas el 19 dic: "no me convence el cuerpo")
+- **Sofía (chicas), pedido del dueño el 19 dic con capturas de la referencia:** cuerpo delgado, más angosto que la cabeza. Torso, cintura y piernas al 72 % de ancho (cintura marcada y cadera un poco más ancha), hombros a ±75, mangas de 36 px, manos al 80 % y el pelo largo cayendo detrás hasta la cintura. Xeno conserva el cuerpo robusto.
 En unidades del motor, con los pies en y=0 y la cabeza (radio 146) centrada en y=-560:
 - **Torso:** un bloque suave casi del ancho de la cabeza (252 de ancho, de y -432 a -202), con hombros redondeados altos y pretina acanalada abajo.
 - **Mangas:** gruesas (54 de relleno y 62 con contorno). Cuelgan casi rectas, pegadas al torso, desde el hombro (±104, -402), con el codo en ±124 y la mano a la altura de la cadera (y -228). Puño ancho y pliegue en el codo.

@@ -161,7 +161,7 @@ const Cabeza = ({ who, exp = 'normal', t, look = 0, habla, capa }) => {
 
 // Mano con dedos (piel), apuntando en el ángulo del antebrazo.
 // Mano tipo referencia: puño redondo blanco con pulgar y nudillos; abierta con dedos para saludar.
-const Mano = ({ x, y, ang = 90, abierta }) => <g transform={`translate(${x} ${y}) rotate(${ang - 90})`}>
+const Mano = ({ x, y, ang = 90, abierta, sc = 1 }) => <g transform={`translate(${x} ${y}) rotate(${ang - 90}) scale(${sc})`}>
   {abierta
     ? <path d="M-20 -6 Q-28 14 -18 28 L-20 50 Q-20 58 -13 58 Q-6 58 -6 50 L-5 34 L-3 58 Q-3 66 4 66 Q11 66 11 58 L10 34 L14 54 Q15 61 21 61 Q28 60 26 52 L22 26 Q30 12 25 -4 Q34 -2 36 -13 Q30 -24 19 -16 Q0 -22 -20 -6Z" fill="url(#pielG)" stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />
     : <g><path d="M-24 -4 Q-30 22 -14 36 Q2 46 18 36 Q30 24 26 0 Q36 0 37 -12 Q30 -24 17 -16 Q0 -22 -24 -4Z" fill="url(#pielG)" stroke={OL} strokeWidth="3.6" strokeLinejoin="round" />
@@ -180,19 +180,19 @@ const POSE = {
   senala: [[-124, -318, -120, -228], [192, -412, 272, -442]],
 };
 const Brazo = ({ s, sh, el, ha, who, rot }) => {
-  const p = PJ[who];
+  const p = PJ[who]; const w = who === 'S' ? 0.66 : 1;
   const d = `M${sh[0]} ${sh[1]} L${el[0]} ${el[1]} L${ha[0]} ${ha[1]}`;
   const c0 = [el[0] + (ha[0] - el[0]) * 0.72, el[1] + (ha[1] - el[1]) * 0.72], c1 = [el[0] + (ha[0] - el[0]) * 0.88, el[1] + (ha[1] - el[1]) * 0.88];
   const ang = Math.atan2(ha[1] - el[1], ha[0] - el[0]) * 57.3;
   return <g>
-    <path d={d} fill="none" stroke={OL} strokeWidth="62" strokeLinecap="round" strokeLinejoin="round" />
-    <path d={d} fill="none" stroke={`url(#ro${who})`} strokeWidth="54" strokeLinecap="round" strokeLinejoin="round" />
-    <path d={d} transform={`translate(${s * 9} 4)`} fill="none" stroke="#000" strokeOpacity="0.16" strokeWidth="16" strokeLinecap="round" strokeLinejoin="round" />
-    <path d={d} transform={`translate(${-s * 12} -2)`} fill="none" stroke="#FFFFFF" strokeOpacity="0.28" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d={d} fill="none" stroke={OL} strokeWidth={62 * w} strokeLinecap="round" strokeLinejoin="round" />
+    <path d={d} fill="none" stroke={`url(#ro${who})`} strokeWidth={54 * w} strokeLinecap="round" strokeLinejoin="round" />
+    <path d={d} transform={`translate(${s * 9} 4)`} fill="none" stroke="#000" strokeOpacity="0.16" strokeWidth={16 * w} strokeLinecap="round" strokeLinejoin="round" />
+    <path d={d} transform={`translate(${-s * 12} -2)`} fill="none" stroke="#FFFFFF" strokeOpacity="0.28" strokeWidth={8 * w} strokeLinecap="round" strokeLinejoin="round" />
     <path d={`M${el[0] - 14} ${el[1] - 4} q14 10 28 2`} fill="none" stroke={p.ropaS} strokeWidth="3" opacity="0.8" />
-    <path d={`M${c0[0]} ${c0[1]} L${c1[0]} ${c1[1]}`} stroke={OL} strokeWidth="64" strokeLinecap="butt" />
-    <path d={`M${c0[0]} ${c0[1]} L${c1[0]} ${c1[1]}`} stroke={p.ropaS} strokeWidth="56" strokeLinecap="butt" />
-    <Mano x={ha[0]} y={ha[1]} ang={ang} abierta={rot} />
+    <path d={`M${c0[0]} ${c0[1]} L${c1[0]} ${c1[1]}`} stroke={OL} strokeWidth={64 * w} strokeLinecap="butt" />
+    <path d={`M${c0[0]} ${c0[1]} L${c1[0]} ${c1[1]}`} stroke={p.ropaS} strokeWidth={56 * w} strokeLinecap="butt" />
+    <Mano x={ha[0]} y={ha[1]} ang={ang} abierta={rot} sc={who === 'S' ? 0.8 : 1} />
   </g>;
 };
 
@@ -206,11 +206,11 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo', poseB, k = 0 }) => {
   const pfin = poseB || pose;
   const wave = pfin === 'saluda' ? Math.sin(t * 10) * 16 : pfin === 'arriba' ? Math.sin(t * 9) * 10 : Math.sin(t * 1.3) * 3;
   const A = POSE[pose], B = POSE[poseB || pose], kk = k * k * (3 - 2 * k);
-  const bz = A.map((a, i) => { const [ex, ey, hx, hy] = a.map((v, j) => v + (B[i][j] - v) * kk); return { el: [ex, ey + resp * 0.3], ha: [hx + (i ? wave * 0.4 * kk : 0), hy + (i ? wave * (poseB ? kk : 1) : 0) + resp * 0.3] }; });
+  const bz = A.map((a, i) => { const [ex, ey, hx, hy] = a.map((v, j) => v + (B[i][j] - v) * kk); const fx = who === 'S' ? 0.74 : 1; return { el: [ex * fx, ey + resp * 0.3], ha: [fx * hx + (i ? wave * 0.4 * kk : 0), hy + (i ? wave * (poseB ? kk : 1) : 0) + resp * 0.3] }; });
   const pf = kk > 0.5 ? (poseB || pose) : pose;
   const abierta = pf === 'saluda' || pf === 'arriba' || pf === 'cara';
   return <g><ellipse cx="0" cy="8" rx="118" ry="17" fill="#000" opacity="0.24" /><g filter="url(#rim3)">
-    {[-1, 1].map((s) => <g key={s}>
+    <g transform={who === 'S' ? 'scale(0.72 1)' : undefined}>{[-1, 1].map((s) => <g key={s}>
       <path d={`M${s * 66} -210 Q${s * 68} -120 ${s * 60} -40 L${s * 4} -40 Q${s * 2} -120 ${s * 3} -210Z`} fill={`url(#je${who})`} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
       <path d={`M${s * 66} -210 Q${s * 68} -120 ${s * 60} -40 L${s * 4} -40 Q${s * 2} -120 ${s * 3} -210Z`} fill="url(#cil)" />
       <path d={`M${s * 40} -196 Q${s * 42} -120 ${s * 38} -58`} fill="none" stroke={p.jean} strokeWidth="2.6" opacity="0.8" />
@@ -219,9 +219,9 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo', poseB, k = 0 }) => {
       <path d={`M${s * -2} -44 Q${s * -6} 8 ${s * 40} 8 Q${s * 80} 8 ${s * 78} -14 Q${s * 74} -46 ${s * 40} -48 Q${s * 10} -50 ${s * -2} -44Z`} fill={p.zap} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
       <path d={`M${s * -3} -6 Q${s * 40} 2 ${s * 78} -8`} fill="none" stroke={who === 'X' ? '#C9CEDC' : '#1E1620'} strokeWidth="5" />
       <path d={`M${s * 14} -40 Q${s * 30} -46 ${s * 50} -40`} fill="none" stroke="#FFFFFF" strokeWidth="4" strokeLinecap="round" opacity="0.6" />
-    </g>)}
+    </g>)}</g>
     <g transform={`translate(0 ${-560 + resp * -0.2}) scale(1.2) rotate(${tilt} 0 100)`}><Cabeza who={who} capa="atras" t={t} /></g>
-    <g transform={`translate(0 ${resp * 0.3})`}>
+    <g transform={`translate(0 ${resp * 0.3})${who === 'S' ? ' scale(0.72 1)' : ''}`}>
       {who === 'X' && <path d="M-92 -426 Q-100 -472 -42 -478 L42 -478 Q100 -472 92 -426 Q48 -444 0 -444 Q-48 -444 -92 -426Z" fill={p.ropaS} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />}
       <path d="M-17 -452 L-17 -424 L17 -424 L17 -452Z" fill="url(#pielG)" stroke={OL} strokeWidth="3.4" />
       <path d={TT} fill={who === 'X' ? `url(#ro${who})` : p.blusa} stroke={OL} strokeWidth="4" strokeLinejoin="round" />
@@ -248,10 +248,10 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo', poseB, k = 0 }) => {
       {Array.from({ length: 21 }).map((_, i) => { const r0 = who === 'S' ? -76 : -114, st = who === 'S' ? 7.6 : 11.4; return <path key={i} d={`M${r0 + i * st} -226 L${r0 + i * st} -206`} stroke={who === 'X' ? '#14612F' : '#6A50AA'} strokeWidth="2" opacity="0.7" />; })}
       {pose === 'celu' && <g transform="translate(0 -350) rotate(-4)"><rect x="-40" y="-70" width="80" height="140" rx="14" fill="#23252F" stroke={OL} strokeWidth="4" /><rect x="-31" y="-58" width="62" height="116" rx="8" fill="#BFE6FF" /><path d="M-24 -52 L-6 -52 L-24 -12Z" fill="#FFF" opacity="0.4" /></g>}
     </g>
-    {bz.map((b, i) => <Brazo key={i} s={i ? 1 : -1} sh={[i ? 104 : -104, -402]} el={b.el} ha={b.ha} who={who} rot={abierta} />)}
+    {bz.map((b, i) => <Brazo key={i} s={i ? 1 : -1} sh={[(i ? 104 : -104) * (who === 'S' ? 0.72 : 1), -402]} el={b.el} ha={b.ha} who={who} rot={abierta} />)}
     <g transform={`translate(0 ${-560 + resp * -0.2}) scale(1.2) rotate(${tilt} 0 100)`}><Cabeza who={who} exp={exp} t={t} look={look} habla={habla} capa="frente" /></g>
     <Gloss x={-80} y={-780} w={170} h={320} o={0.22} />
-    {pf === 'cara' && bz.map((b, i) => <Mano key={i} x={b.ha[0]} y={b.ha[1]} ang={i ? -60 : -120} abierta />)}
+    {pf === 'cara' && bz.map((b, i) => <Mano key={i} x={b.ha[0]} y={b.ha[1]} ang={i ? -60 : -120} abierta sc={who === 'S' ? 0.8 : 1} />)}
   </g></g>;
 };
 
