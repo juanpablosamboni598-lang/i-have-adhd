@@ -1,4 +1,4 @@
-# Personajes profesionales (19 dic 2026, documento "Mejora profesional de personajes")
+# Personajes profesionales (19 dic 2026) — DESCARTADO: el dueño pidió volver al estilo anterior (N4 del commit 853e9b2). Se guarda como referencia.
 
 **Fuente única:** `remotion/src/nuevo/personajes.jsx` (exporta `Cabeza`, `Cuerpo`, `Mano`, `DefsPJ`, `EXPR`, `POSE`). Todas las escenas dibujan a Xeno y Sofía desde ahí: misma cara, ojos, pelo, proporciones, ropa y colores en cualquier escena. Hojas de control en `estiloN4.jsx`: `HOJA-EXPR` (cuerpo + 7 expresiones de cada uno) y `HOJA-POSES` (5 poses de cada uno).
 
