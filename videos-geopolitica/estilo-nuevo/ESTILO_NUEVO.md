@@ -1,3 +1,26 @@
+# Personajes profesionales (19 dic 2026) — DESCARTADO: el dueño pidió volver al estilo anterior (N4 del commit 853e9b2). Se guarda como referencia.
+
+**Fuente única:** `remotion/src/nuevo/personajes.jsx` (exporta `Cabeza`, `Cuerpo`, `Mano`, `DefsPJ`, `EXPR`, `POSE`). Todas las escenas dibujan a Xeno y Sofía desde ahí: misma cara, ojos, pelo, proporciones, ropa y colores en cualquier escena. Hojas de control en `estiloN4.jsx`: `HOJA-EXPR` (cuerpo + 7 expresiones de cada uno) y `HOJA-POSES` (5 poses de cada uno).
+
+Defectos que tenía y cómo se corrigieron:
+| Defecto | Corrección |
+| --- | --- |
+| Expresiones pobres: solo ojos abiertos o cerrados; las cejas casi no se movían | Tabla `EXPR` con párpado superior inclinado (enojo, tristeza), párpado inferior (sonrisa), pupila que cambia, mirada, cejas asimétricas y extras (lágrima, vena, sudor, "?"). Expresiones: normal, sonrisa, feliz, sorprendido, avergonzado, triste, confundido, enojado, nervioso, enamorado |
+| Xeno y Sofía tenían la misma cara | Xeno: cara redonda, ojos redondos y grandes, cejas gruesas y rectas. Sofía: mentón más suave, ojos almendrados con pestañas, cejas finas y arqueadas, labio rosado |
+| Cejas de Xeno tapadas por la gorra | La gorra sube un poco y las cejas se dibujan por encima del pelo |
+| Manos de una sola pieza | `Mano` con 4 dedos separados y pulgar (abierta) o dedos recogidos (relajada) |
+| Brazos como tubos del mismo grosor | Dos tramos (brazo más grueso que antebrazo), hombro marcado, pliegue en el codo, sombra, brillo y puño acanalado |
+| Piernas como rectángulos | Pierna que se afina hacia el tobillo, rodilla marcada, costura, dobladillo y zapatos con suela |
+| Pelo quieto; Sofía sin mechón lateral; Xeno con pelo oscuro | El pelo se mueve con el tiempo; Sofía tiene mechón lateral al frente con brillo; Xeno tiene pelo claro (caramelo) en mechones |
+| Piel blanca azulada | Piel gris clara (`#EDEDF2`), como el original |
+| Borde blanco grueso (aspecto de recorte) | Borde de 3 px con halo suave (`pjBorde`) |
+| Gorro de Navidad en lugar de la gorra | La gorra habitual va por defecto; el gorro de Navidad queda como opción (`gorro="navidad"`) solo para escenas navideñas |
+| Ropa plana | Pliegues discretos, sombra cilíndrica, puños y pretina acanalados, bolsillo con pespunte; chaqueta de Sofía con solapas, costuras y botones |
+
+Luz coherente en todo: viene de arriba a la izquierda (brillos del pelo, la cara y la ropa a la izquierda; sombras a la derecha).
+
+---
+
 # Estilo N4: N3 con personajes dibujados al detalle (18 dic 2026, el que va)
 
 El dueño vio N3: "el video es más detallado, los personajes son mejores ilustrados, revisa el personaje entero y copia su diseño". Se estudiaron los personajes de MasterBlox (Navidad) en tamaño completo y se redibujaron Xeno y Sofía. Motor: `remotion/src/nuevo/estiloN4.jsx` (demo `DEMO-N4`).
