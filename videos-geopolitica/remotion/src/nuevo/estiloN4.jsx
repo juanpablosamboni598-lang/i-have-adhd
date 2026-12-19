@@ -197,12 +197,16 @@ const Brazo = ({ s, sh, el, ha, who, rot }) => {
 };
 
 const TOR = 'M-58 -432 Q-112 -430 -122 -396 L-126 -224 Q-126 -204 -106 -202 L106 -202 Q126 -204 126 -224 L122 -396 Q112 -430 58 -432Z';
-const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo' }) => {
+const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo', poseB, k = 0 }) => {
   const p = PJ[who];
   const resp = Math.sin(t * 2.2) * 3;
-  const wave = pose === 'saluda' ? Math.sin(t * 10) * 16 : pose === 'arriba' ? Math.sin(t * 9) * 10 : Math.sin(t * 1.3) * 3;
-  const bz = POSE[pose].map(([ex, ey, hx, hy], i) => ({ el: [ex, ey + resp * 0.3], ha: [hx + (i ? wave * 0.4 : 0), hy + (i ? wave : 0) + resp * 0.3] }));
-  const abierta = pose === 'saluda' || pose === 'arriba' || pose === 'cara';
+  const tilt = Math.sin(t * 1.7 + (who === 'S' ? 1 : 0)) * 1.6 + (habla ? Math.sin(t * 7.5) * 1.4 : 0);
+  const pfin = poseB || pose;
+  const wave = pfin === 'saluda' ? Math.sin(t * 10) * 16 : pfin === 'arriba' ? Math.sin(t * 9) * 10 : Math.sin(t * 1.3) * 3;
+  const A = POSE[pose], B = POSE[poseB || pose], kk = k * k * (3 - 2 * k);
+  const bz = A.map((a, i) => { const [ex, ey, hx, hy] = a.map((v, j) => v + (B[i][j] - v) * kk); return { el: [ex, ey + resp * 0.3], ha: [hx + (i ? wave * 0.4 * kk : 0), hy + (i ? wave * (poseB ? kk : 1) : 0) + resp * 0.3] }; });
+  const pf = kk > 0.5 ? (poseB || pose) : pose;
+  const abierta = pf === 'saluda' || pf === 'arriba' || pf === 'cara';
   return <g><ellipse cx="0" cy="8" rx="118" ry="17" fill="#000" opacity="0.24" /><g filter="url(#rim3)">
     {[-1, 1].map((s) => <g key={s}>
       <path d={`M${s * 66} -210 Q${s * 68} -120 ${s * 60} -40 L${s * 4} -40 Q${s * 2} -120 ${s * 3} -210Z`} fill={`url(#je${who})`} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />
@@ -214,7 +218,7 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo' }) => {
       <path d={`M${s * -3} -6 Q${s * 40} 2 ${s * 78} -8`} fill="none" stroke={who === 'X' ? '#C9CEDC' : '#1E1620'} strokeWidth="5" />
       <path d={`M${s * 14} -40 Q${s * 30} -46 ${s * 50} -40`} fill="none" stroke="#FFFFFF" strokeWidth="4" strokeLinecap="round" opacity="0.6" />
     </g>)}
-    <g transform={`translate(0 ${-560 + resp * -0.2}) scale(1.2)`}><Cabeza who={who} capa="atras" t={t} /></g>
+    <g transform={`translate(0 ${-560 + resp * -0.2}) scale(1.2) rotate(${tilt} 0 100)`}><Cabeza who={who} capa="atras" t={t} /></g>
     <g transform={`translate(0 ${resp * 0.3})`}>
       {who === 'X' && <path d="M-92 -426 Q-100 -472 -42 -478 L42 -478 Q100 -472 92 -426 Q48 -444 0 -444 Q-48 -444 -92 -426Z" fill={p.ropaS} stroke={OL} strokeWidth="3.8" strokeLinejoin="round" />}
       <path d="M-17 -452 L-17 -424 L17 -424 L17 -452Z" fill="url(#pielG)" stroke={OL} strokeWidth="3.4" />
@@ -242,9 +246,9 @@ const Cuerpo = ({ who, exp, t, look, habla, pose = 'abajo' }) => {
       {pose === 'celu' && <g transform="translate(0 -350) rotate(-4)"><rect x="-40" y="-70" width="80" height="140" rx="14" fill="#23252F" stroke={OL} strokeWidth="4" /><rect x="-31" y="-58" width="62" height="116" rx="8" fill="#BFE6FF" /><path d="M-24 -52 L-6 -52 L-24 -12Z" fill="#FFF" opacity="0.4" /></g>}
     </g>
     {bz.map((b, i) => <Brazo key={i} s={i ? 1 : -1} sh={[i ? 104 : -104, -402]} el={b.el} ha={b.ha} who={who} rot={abierta} />)}
-    <g transform={`translate(0 ${-560 + resp * -0.2}) scale(1.2)`}><Cabeza who={who} exp={exp} t={t} look={look} habla={habla} capa="frente" /></g>
+    <g transform={`translate(0 ${-560 + resp * -0.2}) scale(1.2) rotate(${tilt} 0 100)`}><Cabeza who={who} exp={exp} t={t} look={look} habla={habla} capa="frente" /></g>
     <Gloss x={-80} y={-780} w={170} h={320} o={0.22} />
-    {pose === 'cara' && bz.map((b, i) => <Mano key={i} x={b.ha[0]} y={b.ha[1]} ang={i ? -60 : -120} abierta />)}
+    {pf === 'cara' && bz.map((b, i) => <Mano key={i} x={b.ha[0]} y={b.ha[1]} ang={i ? -60 : -120} abierta />)}
   </g></g>;
 };
 
@@ -523,7 +527,62 @@ const PruebaXeno = () => { const f = useCurrentFrame(), t = f / FPS; return <Abs
     <rect width={W} height={H} fill="url(#vinC)" />
     <Grano f={f} />
   </svg></AbsoluteFill>; };
+
+// ---------- Escena 1 de prueba (ficha de movimiento): 8 s en la sala navideña ----------
+const sm = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
+const enRango = (t, rs) => rs.some(([a, b]) => t >= a && t < b);
+const expEn = (t, lst) => { let e = lst[0][1]; for (const [a, v] of lst) if (t >= a) e = v; return e; };
+const TextoReac = ({ txt, x, y, t }) => { const s2 = pop(t, 0.22); if (s2 <= 0) return null; return <g transform={`translate(${x} ${y}) scale(${s2}) rotate(-6)`}>
+  <text textAnchor="middle" fontFamily={TIT3} fontSize="92" fill="#FF4F6E" stroke="#FFFFFF" strokeWidth="18" paintOrder="stroke" strokeLinejoin="round">{txt}</text>
+  <text textAnchor="middle" fontFamily={TIT3} fontSize="92" fill="#FF4F6E" stroke={OL} strokeWidth="5" paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>; };
+const Circulo = ({ x, y, r, t }) => { const k = sm(t / 0.35); if (k <= 0) return null; const L = 2 * Math.PI * r;
+  return <circle cx={x} cy={y} r={r} fill="none" stroke="#FFD23F" strokeWidth="12" strokeDasharray={`${L * k} ${L}`} strokeLinecap="round" transform={`rotate(-90 ${x} ${y})`} />; };
+const PJx = ({ c, t }) => { const g = c.gesto; const k = g ? sm((t - g[0]) / 0.35) : 0;
+  return <g transform={`translate(${c.x} ${c.y}) scale(${c.s})`}><Cuerpo who={c.who} t={t + (c.who === 'S' ? 0.7 : 0)} exp={expEn(t, c.exp)} look={c.look || 0} habla={enRango(t, c.habla || [])} pose={c.pose || 'abajo'} poseB={g ? g[1] : undefined} k={k} /></g>; };
+const PLANOS1 = [
+  { a: 0, b: 2.4, z: [1, 1.05], c: [960, 560], rot: 'SALA · 24 DIC · 11:58 P. M.', pj: [
+    { who: 'X', x: 760, y: 1040, s: 0.98, exp: [[0, 'sonrisa']], look: 0.8, habla: [[0.2, 1.7]], gesto: [0.35, 'saluda'] },
+    { who: 'S', x: 1180, y: 1040, s: 0.98, exp: [[0, 'normal'], [1.4, 'sonrisa']], look: -0.8, pose: 'abajo', gesto: [1.6, 'cadera'] }] },
+  { a: 2.4, b: 3.7, z: [1, 1.04], c: [960, 420], pj: [
+    { who: 'S', x: 960, y: 1640, s: 1.85, exp: [[0, 'sonrisa'], [3.25, 'feliz']], look: -0.4, habla: [[2.5, 3.5]] }] },
+  { a: 3.7, b: 4.5, z: [1.12, 1.0], punch: true, c: [960, 420], txt: ['¡¿A MÍ?!', 470, 330, 3.8], pj: [
+    { who: 'X', x: 960, y: 1700, s: 1.85, exp: [[0, 'sorprendido']], look: 0.3 }] },
+  { a: 4.5, b: 5.7, z: [1, 1.05], c: [960, 470], circ: [960, 790, 250, 4.95], pj: [
+    { who: 'X', x: 960, y: 1700, s: 1.7, exp: [[0, 'avergonzado']], look: 0.6, gesto: [4.65, 'cara'] }] },
+  { a: 5.7, b: 8.0, z: [1, 1.06], c: [960, 520], pj: [
+    { who: 'X', x: 740, y: 1270, s: 1.32, exp: [[0, 'avergonzado'], [7.0, 'feliz']], look: 0.8, gesto: [5.8, 'cara'], pose: 'cara' },
+    { who: 'S', x: 1190, y: 1270, s: 1.32, exp: [[0, 'feliz']], look: -0.8, habla: [[5.9, 6.9]], gesto: [6.0, 'senala'] }] },
+];
+const Escena1 = () => { const f = useCurrentFrame(), t = f / FPS;
+  const P = PLANOS1.find((p) => t >= p.a && t < p.b) || PLANOS1[PLANOS1.length - 1];
+  const u = (t - P.a) / (P.b - P.a);
+  const z = P.punch ? (t - P.a < 0.15 ? 1.0 + 0.12 * sm((t - P.a) / 0.15) : 1.12 - 0.06 * sm((t - P.a - 0.15) / 0.65)) : P.z[0] + (P.z[1] - P.z[0]) * sm(u);
+  const zf = 1 + (z - 1) * 0.6;
+  const flash = t > 7.7 ? sm((t - 7.7) / 0.3) : t < 0.25 ? 1 - sm(t / 0.25) : 0;
+  const [cx, cy] = P.c;
+  return <AbsoluteFill style={{ background: '#000' }}>
+    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
+      <g transform={`translate(${cx} ${cy}) scale(${zf * (P.pj[0].s > 1.8 ? 1.4 : P.pj[0].s > 1.5 ? 1.25 : P.pj[0].s > 1.2 ? 1.12 : 1)}) translate(${-cx} ${-cy})`}>
+        <g style={{ filter: `blur(${P.pj[0].s > 1.5 ? 4 : 2.5}px)` }}><SalaFondo t={t} /></g>
+        <g style={{ filter: `blur(${P.pj[0].s > 1.5 ? 3 : 1}px)` }}><Sofa /></g>
+      </g>
+      <defs><radialGradient id="calida1" cx="0.45" cy="0.4" r="0.7"><stop offset="0" stopColor="#FFC27A" stopOpacity="0.38" /><stop offset="1" stopColor="#FFC27A" stopOpacity="0" /></radialGradient></defs>
+      <rect width={W} height={H} fill="url(#calida1)" style={{ mixBlendMode: 'screen' }} />
+      <g transform={`translate(${cx} ${cy}) scale(${z}) translate(${-cx} ${-cy})`}>
+        {P.pj.map((c, i) => <PJx key={i} c={c} t={t} />)}
+        {P.circ && <Circulo x={P.circ[0]} y={P.circ[1]} r={P.circ[2]} t={t - P.circ[3]} />}
+      </g>
+      {P.pj[0].s < 1.2 && <g filter="url(#rim3)"><Regalo x={330} y={1050} w={230} h={180} c="#3E8A4A" cs="#2A6A38" moño="#F2D8DA" /><Regalo x={1600} y={1055} w={240} h={190} c="#D62839" cs="#9E1A28" cinta="#F2C23C" moño="#F2C23C" /></g>}
+      {P.txt && <TextoReac txt={P.txt[0]} x={P.txt[1]} y={P.txt[2]} t={t - P.txt[3]} />}
+      {Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={(rnd(i + 40) * W + t * 12 * (i % 3)) % W} cy={rnd(i + 70) * H * 0.9 - t * 8} r={10 + rnd(i) * 26} fill="#FFE2C8" opacity={0.12 + 0.1 * Math.sin(t * 2 + i)} style={{ mixBlendMode: 'screen' }} />)}
+      <defs><radialGradient id="vinC1" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#2A0E08" stopOpacity="0.6" /></radialGradient></defs>
+      <rect width={W} height={H} fill="url(#vinC1)" />
+      {P.rot && <Rotulo txt={P.rot} t={t - P.a} />}
+      <rect width={W} height={H} fill="#FFFFFF" opacity={flash} />
+      <Grano f={f} />
+    </svg></AbsoluteFill>; };
 registerRoot(() => <>
   <Composition id="DEMO-N4" component={Demo3} durationInFrames={DUR3 * TOMAS3.length} fps={FPS} width={W} height={H} />
+  <Composition id="ESCENA-1" component={Escena1} durationInFrames={480} fps={FPS} width={W} height={H} />
   <Composition id="PRUEBA-XENO" component={PruebaXeno} durationInFrames={240} fps={FPS} width={W} height={H} />
 </>);

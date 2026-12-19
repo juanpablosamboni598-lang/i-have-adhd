@@ -24,6 +24,8 @@ Prueba: del 20 nov al 9 dic la gente vio en promedio 64 s (17 %) de los videos l
 
 **FICHA DE ESTILO VIGENTE (19 dic 2026): `estilo-nuevo/FICHA_ESTILO_REFERENCIA.md`.** Copia la referencia de MasterBlox (Navidad) que mandó el dueño: contorno café #5A4446, halo crema, piel #FDFBF9, ojos con iris en degradado y 2 brillos, cuerpos robustos, fondos pintados y desenfocados con luz cálida, y personajes grandes en pantalla. Se aplica a todos los personajes y escenas. Prueba: `PRUEBA-XENO` en `remotion/src/nuevo/estiloN4.jsx`.
 
+**FICHA DE MOVIMIENTO VIGENTE (19 dic 2026): `estilo-nuevo/FICHA_MOVIMIENTO.md`.** Cómo se mueve la referencia (fotogramas cada 0,2 s): planos de 1,9 s en promedio, acercamientos lentos de 4–8 %, golpe de zoom en las reacciones, boca, parpadeo, cabeceo y un gesto por frase; nadie queda quieto. Se aplica a todo el video. Prueba: `ESCENA-1` en `remotion/src/nuevo/estiloN4.jsx`.
+
 **Regla del dueño (17 dic 2026): esta sesión NO sube Shorts. Los Shorts los publica otra sesión. Aquí solo los videos largos de jxseng (YouTube) y Quatoom (Facebook).**
 
 ## Cambios del análisis de virales (13 dic 2026, OBLIGATORIO desde v49 y sr06, en los dos canales)
