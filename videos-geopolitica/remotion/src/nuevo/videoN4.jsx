@@ -611,7 +611,7 @@ const Escena1 = () => { const f = useCurrentFrame(), t = f / FPS;
 const Rotulo2 = ({ txt, t }) => { if (t <= 0) return null; const n = Math.min(txt.length, Math.floor(t / 0.8 * txt.length)); const a = ez(t / 0.2);
   return <g opacity={a} transform={`translate(60 ${H - 140})`}><rect width={txt.length * 24 + 84} height="74" rx="37" fill="#1C2238" opacity="0.85" />
     <circle cx="38" cy="37" r="8" fill="#FFFFFF" /><text x="62" y="50" fontFamily={TIT3} fontSize="38" letterSpacing="1.5" fill="#FFFFFF">{txt.slice(0, n)}</text></g>; };
-const Impacto = ({ txt, x, y, t }) => { const s = pop(t, 0.18); if (s <= 0) return null; return <g transform={`translate(${x} ${y}) scale(${s}) rotate(-8)`}>
+const Impacto = ({ txt, x, y, t }) => { const s = pop(t, 0.18) * Math.min(1, 1250 / (txt.length * 96)); if (s <= 0) return null; return <g transform={`translate(${x} ${y}) scale(${s}) rotate(-8)`}>
   <text textAnchor="middle" fontFamily={TIT3} fontSize="170" fill="#F2506E" stroke="#2B1B24" strokeWidth="30" paintOrder="stroke" strokeLinejoin="round">{txt}</text>
   <text textAnchor="middle" fontFamily={TIT3} fontSize="170" fill="#F2506E" stroke="#F2506E" strokeWidth="2" paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>; };
 const Corazones = ({ t, n = 9 }) => <g>{Array.from({ length: n }).map((_, i) => { const y = H - ((t * (60 + rnd(i) * 50) + rnd(i + 9) * H) % (H + 100)); const x = 200 + rnd(i + 3) * 1500 + 30 * Math.sin(t * 2 + i); const s = 0.6 + rnd(i + 5) * 0.8;

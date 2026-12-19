@@ -67,7 +67,8 @@ for i, l in enumerate(L):
             if k == 0 and l['num'] != prev_num: P['numPop'] = True
         if k == n - 1 and l.get('kw'):
             ta = round(a + 0.12, 3)
-            P['kw'] = [l['kw'], 560 if base in ('pp', 'pm') else 960, 250 if base in ('pp', 'pm') else 200, ta]; P['golpe'] = ta
+            corto = len(l['kw']) <= 7
+            P['kw'] = [l['kw'], 560 if base in ('pp', 'pm') and corto else 960, 250 if base in ('pp', 'pm') and corto else 190, ta]; P['golpe'] = ta
         if k == 0 and l.get('etq'):
             txt, quien = l['etq']
             if quien == 'obj' or not P['pj']: tx, ty = 960, 420
