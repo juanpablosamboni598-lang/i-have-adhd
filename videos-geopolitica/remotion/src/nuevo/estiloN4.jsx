@@ -540,16 +540,16 @@ const Circulo = ({ x, y, r, t }) => { const k = sm(t / 0.35); if (k <= 0) return
 const PJx = ({ c, t }) => { const g = c.gesto; const k = g ? sm((t - g[0]) / 0.35) : 0;
   return <g transform={`translate(${c.x} ${c.y}) scale(${c.s})`}><Cuerpo who={c.who} t={t + (c.who === 'S' ? 0.7 : 0)} exp={expEn(t, c.exp)} look={c.look || 0} habla={enRango(t, c.habla || [])} pose={c.pose || 'abajo'} poseB={g ? g[1] : undefined} k={k} /></g>; };
 const PLANOS1 = [
-  { a: 0, b: 2.4, z: [1, 1.05], c: [960, 560], rot: 'SALA · 24 DIC · 11:58 P. M.', pj: [
+  { a: 0, b: 2.4, z: [1, 1.1], c: [960, 600], rot: 'SALA · 24 DIC · 11:58 P. M.', pj: [
     { who: 'X', x: 760, y: 1040, s: 0.98, exp: [[0, 'sonrisa']], look: 0.8, habla: [[0.2, 1.7]], gesto: [0.35, 'saluda'] },
     { who: 'S', x: 1180, y: 1040, s: 0.98, exp: [[0, 'normal'], [1.4, 'sonrisa']], look: -0.8, pose: 'abajo', gesto: [1.6, 'cadera'] }] },
-  { a: 2.4, b: 3.7, z: [1, 1.04], c: [960, 420], pj: [
+  { a: 2.4, b: 3.7, z: [1, 1.12], c: [960, 420], pj: [
     { who: 'S', x: 960, y: 1640, s: 1.85, exp: [[0, 'sonrisa'], [3.25, 'feliz']], look: -0.4, habla: [[2.5, 3.5]] }] },
   { a: 3.7, b: 4.5, z: [1.12, 1.0], punch: true, c: [960, 420], txt: ['¡¿A MÍ?!', 470, 330, 3.8], pj: [
     { who: 'X', x: 960, y: 1700, s: 1.85, exp: [[0, 'sorprendido']], look: 0.3 }] },
-  { a: 4.5, b: 5.7, z: [1, 1.05], c: [960, 470], circ: [960, 790, 250, 4.95], pj: [
+  { a: 4.5, b: 5.7, z: [1, 1.1], c: [960, 470], circ: [960, 790, 250, 4.95], pj: [
     { who: 'X', x: 960, y: 1700, s: 1.7, exp: [[0, 'avergonzado']], look: 0.6, gesto: [4.65, 'cara'] }] },
-  { a: 5.7, b: 8.0, z: [1, 1.06], c: [960, 520], pj: [
+  { a: 5.7, b: 8.0, z: [1, 1.2], c: [960, 560], pj: [
     { who: 'X', x: 740, y: 1270, s: 1.32, exp: [[0, 'avergonzado'], [7.0, 'feliz']], look: 0.8, gesto: [5.8, 'cara'], pose: 'cara' },
     { who: 'S', x: 1190, y: 1270, s: 1.32, exp: [[0, 'feliz']], look: -0.8, habla: [[5.9, 6.9]], gesto: [6.0, 'senala'] }] },
 ];
