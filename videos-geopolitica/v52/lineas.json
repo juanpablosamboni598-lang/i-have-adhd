@@ -1,0 +1,1524 @@
+[
+{
+"who": "N",
+"txt": "Son las once y cincuenta y ocho de la noche del veinticuatro. Tienes en las manos el regalo número doce.",
+"set": "plaza",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"rot": "PLAZA DEL PUEBLO · 24 DIC · 11:58 P. M.",
+"num": 12,
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Y todo el pueblo te está mirando.",
+"set": "plaza",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "gente",
+"kw": "¡TODO EL PUEBLO!"
+},
+{
+"who": "K",
+"txt": "¡Ábrelo! ¡Que lo abra!",
+"set": "plaza",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"etq": [
+"BRUNO",
+"K"
+]
+},
+{
+"who": "N",
+"txt": "Si dentro está lo que crees, mañana eres el chico más feliz del mundo. Si no, eres el chiste del colegio para siempre.",
+"set": "plaza",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.66,
+"pose": "abajo"
+}
+],
+"cartel": "EL CHISTE DEL COLEGIO"
+},
+{
+"who": "N",
+"txt": "Y todo empezó con una caja roja en tu casillero.",
+"set": "pasillo",
+"tipo": "obj",
+"pj": [],
+"obj": "regalo",
+"num": 1
+},
+{
+"who": "N",
+"txt": "Lunes, siete de la mañana. Abres el casillero siete y ahí está: un regalo con tu nombre. Sin remitente.",
+"set": "pasillo",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.45,
+"pose": "abajo"
+}
+],
+"rot": "PASILLO · 13 DIC · 7:02 A. M.",
+"num": 1
+},
+{
+"who": "N",
+"txt": "Adentro, una galleta de jengibre y una nota.",
+"set": "pasillo",
+"tipo": "obj",
+"pj": [],
+"nota": "Regalo 1 de 12. Adivina quién soy ♥"
+},
+{
+"who": "X",
+"txt": "¿Doce? ¿Doce regalos? ¿Para mí?",
+"set": "pasillo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¿12?"
+},
+{
+"who": "N",
+"txt": "Al fondo del pasillo, Sofía cierra su casillero, te mira… y sonríe de lado.",
+"set": "pasillo",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"etq": [
+"TU CRUSH",
+"S"
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Tu corazón hace algo que no debería hacer un corazón.",
+"set": "pasillo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "La regla está en la nota: un regalo por día, doce en total. El último se abre el veinticuatro a medianoche, en el árbol de la plaza.",
+"set": "pasillo",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Un regalo por día"
+],
+[
+"2",
+"El 12, el 24 a medianoche"
+]
+]
+},
+{
+"who": "N",
+"txt": "Frente a todo el pueblo. Once días. Once pistas. Y una sola pregunta: ¿es ella?",
+"set": "plaza",
+"tipo": "gp",
+"pj": [],
+"fx": "nieve",
+"kw": "¿ES ELLA?"
+},
+{
+"who": "MT",
+"txt": "Hermano, si es Sofía, yo me caso con la galleta de la emoción.",
+"set": "patio",
+"tipo": "dos",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.4,
+"pose": "arriba"
+},
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"etq": [
+"MATEO",
+"MT"
+],
+"rot": "PATIO · 13 DIC · 7:10 A. M.",
+"fx": "nieve"
+},
+{
+"who": "X",
+"txt": "Mateo, baja la voz. Nadie puede saberlo.",
+"set": "patio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "N",
+"txt": "Spoiler: a la hora del almuerzo, lo sabía todo el colegio.",
+"set": "cafe",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.35,
+"pose": "abajo"
+},
+{
+"who": "MT",
+"exp": "nervioso",
+"x": 0.6,
+"pose": "abajo"
+}
+],
+"rot": "CAFETERÍA · 12:30 P. M.",
+"fx": "gente",
+"cartel": "#ElDelCasillero7"
+},
+{
+"who": "N",
+"txt": "Martes. Regalo dos: un gorro tejido, verde, del color exacto de tu buzo.",
+"set": "cafe",
+"tipo": "obj",
+"pj": [],
+"num": 2,
+"obj": "gorro"
+},
+{
+"who": "N",
+"txt": "Quien sea, se fijó en ti. Mucho.",
+"set": "cafe",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "K",
+"txt": "Qué tierno. El perdedor del casillero tiene admiradora secreta.",
+"set": "cafe",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "cadera"
+}
+],
+"etq": [
+"BRUNO",
+"K"
+]
+},
+{
+"who": "N",
+"txt": "Bruno. El que una vez te escondió la mochila en el techo del gimnasio. En la primera semana. Dos veces.",
+"set": "cafe",
+"tipo": "dos",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.62,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "enojado",
+"x": 0.36,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "A mí me parece bonito que alguien regale cosas así.",
+"set": "cafe",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Lo dijo mirándote. ¿O mirando la ventana detrás de ti? Nunca lo sabrás.",
+"set": "cafe",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¿A MÍ?"
+},
+{
+"who": "N",
+"txt": "Miércoles. Regalo tres. Es raro: una puntita dorada, como de estrella, envuelta en papel de seda.",
+"set": "cuarto",
+"tipo": "obj",
+"pj": [],
+"num": 3,
+"obj": "puntita",
+"rot": "TU CUARTO · 15 DIC · 9:14 P. M."
+},
+{
+"who": "X",
+"txt": "¿Una punta de estrella? ¿Qué se supone que haga con esto?",
+"set": "cuarto",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "N",
+"txt": "Guárdala. Créeme, guárdala.",
+"set": "cuarto",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"etq": [
+"GUÁRDALA",
+"X"
+]
+},
+{
+"who": "N",
+"txt": "Esa noche, tú también estás haciendo un regalo: un globo de nieve con dos muñequitos y un árbol.",
+"set": "cuarto",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.42,
+"pose": "celu"
+}
+],
+"obj": "globo"
+},
+{
+"who": "N",
+"txt": "Es tu intento número cuatro. Los otros tres explotaron con pegamento.",
+"set": "cuarto",
+"tipo": "obj",
+"pj": [],
+"obj": "globoroto",
+"kw": "INTENTO 4"
+},
+{
+"who": "X",
+"txt": "Esta vez sí. Esta vez no se rompe.",
+"set": "cuarto",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Se rompió.",
+"set": "cuarto",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "susto"
+},
+{
+"who": "N",
+"txt": "Jueves. Ya no eres Xeno. Eres el del casillero siete. Hay gente esperando en el pasillo para verte abrirlo.",
+"set": "pasillo",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"num": 4,
+"fx": "gente",
+"rot": "PASILLO · 16 DIC · 7:00 A. M."
+},
+{
+"who": "N",
+"txt": "Regalo cuatro: una lista de canciones. Todas tus favoritas. Incluida la vergonzosa de dibujos animados que solo cantas en la ducha.",
+"set": "pasillo",
+"tipo": "obj",
+"pj": [],
+"obj": "celu",
+"nota": "Para cuando estés nervioso ♥"
+},
+{
+"who": "X",
+"txt": "¿Cómo sabe eso? ¡Nadie sabe eso!",
+"set": "pasillo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¡NADIE!"
+},
+{
+"who": "MT",
+"txt": "Bueno… yo sí. Y tu mamá. Y medio barrio, porque cantas fuerte.",
+"set": "pasillo",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Mira las notas. En todas, la letra i no tiene punto. Tiene un corazón chiquito.",
+"set": "pasillo",
+"tipo": "obj",
+"pj": [],
+"nota": "Regalo 4 de 12 ♥",
+"etq": [
+"¡UN CORAZÓN!",
+"obj"
+]
+},
+{
+"who": "N",
+"txt": "Anótalo. Eso también importa.",
+"set": "pasillo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Viernes, regalo cinco: chocolate caliente en un termo. Todavía caliente. A las siete de la mañana.",
+"set": "patio",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"num": 5,
+"rot": "PATIO · 17 DIC · 7:05 A. M.",
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "O sea, quien sea, llega al colegio antes que tú. Y tú llegas a las seis y media.",
+"set": "patio",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "6:30 A. M."
+},
+{
+"who": "N",
+"txt": "Hay una sola persona que llega antes: la que abre la biblioteca. Sofía.",
+"set": "patio",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"etq": [
+"¿SERÁ?",
+"S"
+]
+},
+{
+"who": "N",
+"txt": "Y aquí va algo real. En dos mil once, Gino y Flynn descubrieron que la gente valora más el regalo que pidió de lo que imagina quien lo da.",
+"set": "patio",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Gino y Flynn, 2011"
+]
+],
+"cartel": "DATO REAL"
+},
+{
+"who": "N",
+"txt": "Y tú nunca pediste nada en voz alta. O eso crees.",
+"set": "patio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Lunes. Regalo seis. Y Bruno se sube a una mesa de la cafetería.",
+"set": "cafe",
+"tipo": "gp",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"num": 6,
+"fx": "gente",
+"rot": "CAFETERÍA · 20 DIC · 12:31 P. M."
+},
+{
+"who": "K",
+"txt": "¡Atención! Los regalos del casillero siete… son míos. Todo es una broma. Y el veinticuatro, frente a todo el pueblo, el regalo doce va a decir: ¡caíste!",
+"set": "cafe",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"kw": "¡CAÍSTE!"
+},
+{
+"who": "N",
+"txt": "Silencio. Ochenta personas te miran. Alguien se ríe. Luego otro. Luego todos.",
+"set": "cafe",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "gente",
+"cartel": "80 PERSONAS"
+},
+{
+"who": "N",
+"txt": "Y Sofía… no se ríe. Se levanta y se va.",
+"set": "cafe",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "enojado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "Claro. Era obvio. ¿Quién me iba a regalar doce cosas a mí?",
+"set": "calle",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "CALLE DE TU CASA · 20 DIC · 5:40 P. M.",
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Caminas a casa con la nieve cayendo, como en las películas tristes. Solo falta la canción lenta.",
+"set": "calle",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "nieve"
+},
+{
+"who": "MT",
+"txt": "¡Espera! Te traje la canción lenta.",
+"set": "calle",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "X",
+"txt": "Mateo, no.",
+"set": "calle",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enojado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MT",
+"txt": "Escúchame: Bruno no sabe ni envolver un sándwich. ¿Tú lo has visto con un moño? Esto no lo hizo él.",
+"set": "calle",
+"tipo": "dos",
+"pj": [
+{
+"who": "MT",
+"exp": "decidido",
+"x": 0.4,
+"pose": "senala"
+},
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.64,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Tiene razón. Esa noche abres tu cuaderno. Tienes pistas.",
+"set": "cuarto",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.45,
+"pose": "celu"
+}
+],
+"rot": "TU CUARTO · 20 DIC · 10:02 P. M."
+},
+{
+"who": "N",
+"txt": "Pista uno: una punta de estrella. Pista dos: llega antes de las seis y media. Pista tres: un corazón en lugar del punto de la i.",
+"set": "cuarto",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Punta de estrella"
+],
+[
+"2",
+"Antes de las 6:30"
+],
+[
+"3",
+"Corazón en la i"
+]
+]
+},
+{
+"who": "N",
+"txt": "Y mañana vas a comprobar la pista tres.",
+"set": "cuarto",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "PISTA 3"
+},
+{
+"who": "N",
+"txt": "Martes. En clase de inglés, le pides a Bruno su cuaderno. Mira esas íes. Puntos. Normales. Aburridos.",
+"set": "salon",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "picaro",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "K",
+"exp": "nervioso",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"rot": "SALÓN 9B · 21 DIC · 8:10 A. M."
+},
+{
+"who": "X",
+"txt": "Bruno, ¿me escribes la palabra regalito? Para un trabajo.",
+"set": "salon",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "K",
+"txt": "Re… ga… li… to. ¿Contento?",
+"set": "salon",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "enojado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Ni un corazón. Bruno mintió. Los regalos no son suyos.",
+"set": "salon",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¡MINTIÓ!"
+},
+{
+"who": "N",
+"txt": "Regalo siete, esa misma tarde: un papel con un dibujo de dos muñequitos de nieve. Uno tiene gorro de Navidad. Como tú.",
+"set": "salon",
+"tipo": "obj",
+"pj": [],
+"num": 7,
+"obj": "dibujo"
+},
+{
+"who": "N",
+"txt": "Otro dato real. En dos mil ocho, Dunn, Aknin y Norton publicaron en Science que gastar en otros nos hace más felices que gastar en nosotros mismos.",
+"set": "patio",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Dunn, Aknin y Norton, 2008"
+]
+],
+"cartel": "DATO REAL"
+},
+{
+"who": "N",
+"txt": "O sea: quien te manda esto lo está disfrutando tanto como tú.",
+"set": "patio",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Esa noche, Mateo viene a tu casa a ayudarte con el globo de nieve. Intento número siete.",
+"set": "sala",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"rot": "TU SALA · 21 DIC · 7:45 P. M."
+},
+{
+"who": "MT",
+"txt": "Tranquilo. Yo he visto tutoriales. Tres. Bueno, uno. A la mitad.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "decidido",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
+"who": "N",
+"txt": "Mateo pone el agua. Mateo pone la brillantina. Mateo pone… demasiada brillantina.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"obj": "globo",
+"kw": "DEMASIADA"
+},
+{
+"who": "N",
+"txt": "Ahora tu sala parece una bola de disco. Y tu perro también.",
+"set": "sala",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "MT",
+"exp": "avergonzado",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"fx": "brillo"
+},
+{
+"who": "X",
+"txt": "Mateo… mi mamá llega en diez minutos.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "10 MINUTOS"
+},
+{
+"who": "MT",
+"txt": "Entonces tenemos nueve para inventar que fue el perro.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Barren, aspiran, esconden. Y mientras limpias, piensas en las notas. En el corazón de la i. En la punta de estrella.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "Mateo… ¿y si es ella? ¿Y si es Sofía de verdad? ¿Qué le digo?",
+"set": "sala",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "MT",
+"exp": "sonrisa",
+"x": 0.64,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MT",
+"txt": "Fácil. Le dices la verdad. Y le das un globo que no explote. Eso es lo difícil.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "El intento siete explotó a las once de la noche. Pero quedaba brillantina para tres intentos más.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"obj": "globoroto",
+"kw": "INTENTO 7"
+},
+{
+"who": "N",
+"txt": "Miércoles, regalo ocho: un mapa del pueblo con una equis en la plaza. Jueves, regalo nueve: una linterna.",
+"set": "pasillo",
+"tipo": "obj",
+"pj": [],
+"num": 9,
+"obj": "mapa"
+},
+{
+"who": "N",
+"txt": "Viernes, regalo diez: una foto vieja. Tú y una niña con un broche de estrella, en el kínder, haciendo un muñeco de nieve.",
+"set": "pasillo",
+"tipo": "obj",
+"pj": [],
+"num": 10,
+"obj": "foto"
+},
+{
+"who": "X",
+"txt": "Ese broche… Ese broche es de Sofía. ¡Conozco a Sofía desde el kínder!",
+"set": "pasillo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¡EL BROCHE!"
+},
+{
+"who": "N",
+"txt": "Y ahora te das cuenta de algo: a la estrella del broche de Sofía le falta una punta. Desde hace dos semanas.",
+"set": "biblio",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "normal",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "BIBLIOTECA · 23 DIC · 6:40 A. M.",
+"etq": [
+"LE FALTA UNA PUNTA",
+"S"
+]
+},
+{
+"who": "N",
+"txt": "La punta que tienes en tu bolsillo.",
+"set": "biblio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "S",
+"txt": "Llegas temprano. Nunca llegas temprano.",
+"set": "biblio",
+"tipo": "dos",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.62,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.38,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "Quería… ver la biblioteca. Por dentro. Los libros. Están muy… de libro.",
+"set": "biblio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "…DE LIBRO"
+},
+{
+"who": "N",
+"txt": "Excelente. Muy suave. Ella se ríe. Y por primera vez en once días, no sabes si de ti o contigo.",
+"set": "biblio",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Regalo once: una invitación. Plaza, veinticuatro, medianoche. Ven solo.",
+"set": "entrada",
+"tipo": "obj",
+"pj": [],
+"num": 11,
+"nota": "Plaza. 24. Medianoche. Ven solo ♥"
+},
+{
+"who": "N",
+"txt": "Pero Bruno no se rinde. Imprime cien carteles con tu cara y la palabra caíste, y los pega por todo el pueblo.",
+"set": "calle",
+"tipo": "gp",
+"pj": [],
+"fx": "nieve",
+"obj": "cartel",
+"rot": "CENTRO DEL PUEBLO · 24 DIC · 8:00 P. M."
+},
+{
+"who": "K",
+"txt": "A medianoche, el pueblo entero va a ver al del casillero siete llorando frente al árbol.",
+"set": "calle",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "cadera"
+}
+]
+},
+{
+"who": "N",
+"txt": "Ahora no solo está en juego tu corazón. Está en juego que te miren raro en la panadería hasta que cumplas cuarenta.",
+"set": "calle",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "HASTA LOS 40"
+},
+{
+"who": "X",
+"txt": "Si no voy, nunca sabré quién fue. Si voy y es Bruno, me muero.",
+"set": "entrada",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"rot": "TU CASA · 24 DIC · 11:30 P. M."
+},
+{
+"who": "N",
+"txt": "Agarras el globo de nieve. El intento número nueve. El único que no se rompió.",
+"set": "entrada",
+"tipo": "obj",
+"pj": [],
+"obj": "globo",
+"kw": "INTENTO 9"
+},
+{
+"who": "N",
+"txt": "Y sales a la nieve.",
+"set": "calle",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Once y cincuenta y ocho. Volvemos a donde empezamos. Doscientas personas en la plaza. Bruno, con su celular grabando.",
+"set": "plaza",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.4,
+"pose": "abajo"
+},
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.7,
+"pose": "celu"
+}
+],
+"rot": "PLAZA DEL PUEBLO · 24 DIC · 11:58 P. M.",
+"fx": "gente",
+"num": 12
+},
+{
+"who": "K",
+"txt": "¡Ábrelo! ¡Que lo vea todo el mundo!",
+"set": "plaza",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "N",
+"txt": "Abres el regalo doce.",
+"set": "plaza",
+"tipo": "obj",
+"pj": [],
+"obj": "regaloabierto",
+"fx": "susto"
+},
+{
+"who": "N",
+"txt": "Está vacío.",
+"set": "plaza",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¿VACÍO?"
+},
+{
+"who": "K",
+"txt": "¡Vacío! ¡Les dije! ¡Caíste!",
+"set": "plaza",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
+"who": "N",
+"txt": "Pero en el fondo de la caja hay una nota. Con un corazón en lugar del punto de la i.",
+"set": "plaza",
+"tipo": "obj",
+"pj": [],
+"nota": "Ahora te toca a ti ♥"
+},
+{
+"who": "N",
+"txt": "Ahora te toca a ti.",
+"set": "plaza",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "AHORA TE TOCA A TI"
+},
+{
+"who": "N",
+"txt": "Doce campanadas. Y entre la gente, alguien da un paso adelante. Con un broche de estrella al que le falta una punta.",
+"set": "plaza",
+"tipo": "gp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "nieve"
+},
+{
+"who": "S",
+"txt": "Te tardaste once días. Yo tardé seis años.",
+"set": "plaza",
+"tipo": "dos",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.62,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.38,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Sacas la puntita dorada. Se la pones al broche. Encaja perfecto.",
+"set": "plaza",
+"tipo": "obj",
+"pj": [],
+"obj": "broche",
+"kw": "¡ENCAJA!"
+},
+{
+"who": "N",
+"txt": "Y le das el globo de nieve. Dos muñequitos y un árbol. Como en la foto del kínder.",
+"set": "plaza",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"obj": "globo",
+"fx": "corazones"
+},
+{
+"who": "S",
+"txt": "¿Lo hiciste tú? Tiene pegamento por todos lados.",
+"set": "plaza",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "Nueve intentos. No preguntes por los otros ocho.",
+"set": "plaza",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Y Bruno sigue grabando. Pero ya no es un video de alguien llorando. Es el video más visto del pueblo. Con cuatro mil corazones.",
+"set": "plaza",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "triste",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"kw": "4.000 ♥"
+},
+{
+"who": "MT",
+"txt": "¡Lo sabía! ¡Me caso con la galleta!",
+"set": "plaza",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "N",
+"txt": "Y así termina la Navidad. O eso crees.",
+"set": "entrada",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "TU CASA · 25 DIC · 9:00 A. M.",
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Porque a la mañana siguiente, en la puerta de Mateo, aparece una caja roja. Regalo uno de doce.",
+"set": "entrada",
+"tipo": "obj",
+"pj": [],
+"obj": "regalo",
+"num": 1
+},
+{
+"who": "N",
+"txt": "Y la i… tiene una estrella.",
+"set": "entrada",
+"tipo": "obj",
+"pj": [],
+"nota": "Regalo 1 de 12 ★"
+},
+{
+"who": "MT",
+"txt": "¿Para mí? ¿Quién…?",
+"set": "entrada",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¿PARTE 2?"
+},
+{
+"who": "N",
+"txt": "¿Tú qué regalo le harías a tu crush? ¿Y quién crees que le escribe a Mateo? Te leo en los comentarios.",
+"set": "plaza",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+}
+]
