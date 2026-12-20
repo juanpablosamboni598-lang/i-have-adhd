@@ -13,16 +13,18 @@
       "animación",
       "shorts en español"
     ],
-    "estado": "programado",
+    "estado": "publicado",
     "post_id": "6b274db4a6b5e2549e681127",
-    "programado_utc": "2026-12-20T23:39"
+    "programado_utc": "2026-12-20T23:39",
+    "metadatos": "actualizados 2026-12-20 (tags, sintético, es/es)"
   },
   "facebook": {
     "pagina": "Quatoom",
     "prueba": "Gancho distinto en Facebook: pregunta directa y la frase más graciosa arriba (los 'Día N' anteriores tuvieron 200–500 de alcance).",
     "texto": "\"¡Recalcula tu abuela!\" 😂🚗\n¿Quién tiene un abuelo que le grita al GPS? Este terminó en otra ciudad yendo a la panadería… y le puso nombre al GPS.\n\nEtiqueta al abuelo de tu familia 👇\n\n#abuelo #gps #humor #reels #familia #historiasanimadas",
-    "estado": "programado",
+    "estado": "publicado",
     "buffer_id": "6b274dbdcdca2b4c2a58d5b6",
-    "programado_utc": "2026-12-20T23:40"
+    "programado_utc": "2026-12-20T23:40",
+    "url": "https://www.facebook.com/reel/1202458042204947/"
   }
 }
