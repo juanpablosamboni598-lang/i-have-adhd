@@ -1,0 +1,1254 @@
+{
+ "frames": 1616,
+ "dur": 53.85991666666666,
+ "lineas": [
+  {
+   "plano": "mama_cerca",
+   "p": "gancho",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 0.25,
+   "fin": 5.274,
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.25,
+     "fin": 0.37,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.37,
+     "fin": 0.53,
+     "kw": false
+    },
+    {
+     "w": "pueblo",
+     "ini": 0.53,
+     "fin": 0.77,
+     "kw": false
+    },
+    {
+     "w": "todos",
+     "ini": 0.77,
+     "fin": 1.11,
+     "kw": false
+    },
+    {
+     "w": "tenemos",
+     "ini": 1.11,
+     "fin": 1.45,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 1.45,
+     "fin": 1.71,
+     "kw": false
+    },
+    {
+     "w": "batería",
+     "ini": 1.71,
+     "fin": 2.11,
+     "kw": true
+    },
+    {
+     "w": "en",
+     "ini": 2.11,
+     "fin": 2.21,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 2.21,
+     "fin": 2.31,
+     "kw": false
+    },
+    {
+     "w": "frente.",
+     "ini": 2.31,
+     "fin": 2.63,
+     "kw": true
+    },
+    {
+     "w": "Si",
+     "ini": 2.85,
+     "fin": 3.23,
+     "kw": false
+    },
+    {
+     "w": "llega",
+     "ini": 3.23,
+     "fin": 3.47,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 3.47,
+     "fin": 3.65,
+     "kw": false
+    },
+    {
+     "w": "cero,",
+     "ini": 3.65,
+     "fin": 3.85,
+     "kw": true
+    },
+    {
+     "w": "te",
+     "ini": 4.03,
+     "fin": 4.21,
+     "kw": false
+    },
+    {
+     "w": "apagas",
+     "ini": 4.21,
+     "fin": 4.57,
+     "kw": true
+    },
+    {
+     "w": "donde",
+     "ini": 4.57,
+     "fin": 4.75,
+     "kw": false
+    },
+    {
+     "w": "estés.",
+     "ini": 4.75,
+     "fin": 5.11,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "En mi pueblo todos tenemos una batería en la frente. Si llega a cero, te apagas donde estés.",
+   "oido": "En mi pueblo todos tenemos una batería en la frente. Si llega a cero, te apagas donde estés."
+  },
+  {
+   "plano": "panaderia",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 5.424,
+   "fin": 9.032,
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 5.424,
+     "fin": 5.604,
+     "kw": false
+    },
+    {
+     "w": "panadero",
+     "ini": 5.604,
+     "fin": 6.064,
+     "kw": true
+    },
+    {
+     "w": "siempre",
+     "ini": 6.064,
+     "fin": 6.324,
+     "kw": false
+    },
+    {
+     "w": "anda",
+     "ini": 6.324,
+     "fin": 6.644,
+     "kw": false
+    },
+    {
+     "w": "al",
+     "ini": 6.644,
+     "fin": 6.804,
+     "kw": false
+    },
+    {
+     "w": "cien,",
+     "ini": 6.804,
+     "fin": 7.104,
+     "kw": true
+    },
+    {
+     "w": "porque",
+     "ini": 7.304,
+     "fin": 7.644,
+     "kw": false
+    },
+    {
+     "w": "duerme",
+     "ini": 7.644,
+     "fin": 7.984,
+     "kw": false
+    },
+    {
+     "w": "catorce",
+     "ini": 7.984,
+     "fin": 8.464,
+     "kw": true
+    },
+    {
+     "w": "horas.",
+     "ini": 8.464,
+     "fin": 8.744,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "El panadero siempre anda al cien, porque duerme catorce horas.",
+   "oido": "El panadero siempre anda al cien, porque duerme catorce horas."
+  },
+  {
+   "plano": "banco",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 9.181,
+   "fin": 12.906,
+   "palabras": [
+    {
+     "w": "Don",
+     "ini": 9.182,
+     "fin": 9.422,
+     "kw": false
+    },
+    {
+     "w": "Rubén",
+     "ini": 9.422,
+     "fin": 9.742,
+     "kw": true
+    },
+    {
+     "w": "se",
+     "ini": 9.742,
+     "fin": 9.902,
+     "kw": false
+    },
+    {
+     "w": "apagó",
+     "ini": 9.902,
+     "fin": 10.221,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 10.221,
+     "fin": 10.322,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 10.322,
+     "fin": 10.422,
+     "kw": false
+    },
+    {
+     "w": "fila",
+     "ini": 10.422,
+     "fin": 10.721,
+     "kw": false
+    },
+    {
+     "w": "del",
+     "ini": 10.721,
+     "fin": 10.822,
+     "kw": false
+    },
+    {
+     "w": "banco…",
+     "ini": 10.822,
+     "fin": 11.322,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 11.322,
+     "fin": 11.522,
+     "kw": false
+    },
+    {
+     "w": "nadie",
+     "ini": 11.522,
+     "fin": 11.762,
+     "kw": false
+    },
+    {
+     "w": "notó",
+     "ini": 11.762,
+     "fin": 12.082,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 12.082,
+     "fin": 12.182,
+     "kw": false
+    },
+    {
+     "w": "diferencia.",
+     "ini": 12.182,
+     "fin": 12.482,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Don Rubén se apagó en la fila del banco… y nadie notó la diferencia.",
+   "oido": "Don Rubén se apagó en la fila del banco… y nadie notó la diferencia."
+  },
+  {
+   "plano": "mercado",
+   "p": "problema",
+   "dia": null,
+   "emo": "susp",
+   "ini": 13.056,
+   "fin": 15.932,
+   "palabras": [
+    {
+     "w": "Un",
+     "ini": 13.056,
+     "fin": 13.196,
+     "kw": false
+    },
+    {
+     "w": "martes,",
+     "ini": 13.196,
+     "fin": 13.636,
+     "kw": true
+    },
+    {
+     "w": "mi",
+     "ini": 13.776,
+     "fin": 13.916,
+     "kw": false
+    },
+    {
+     "w": "mamá",
+     "ini": 13.916,
+     "fin": 14.176,
+     "kw": false
+    },
+    {
+     "w": "volvió",
+     "ini": 14.176,
+     "fin": 14.496,
+     "kw": false
+    },
+    {
+     "w": "del",
+     "ini": 14.496,
+     "fin": 14.616,
+     "kw": false
+    },
+    {
+     "w": "mercado",
+     "ini": 14.616,
+     "fin": 14.956,
+     "kw": true
+    },
+    {
+     "w": "con",
+     "ini": 14.956,
+     "fin": 15.136,
+     "kw": false
+    },
+    {
+     "w": "dos",
+     "ini": 15.136,
+     "fin": 15.296,
+     "kw": true
+    },
+    {
+     "w": "por",
+     "ini": 15.296,
+     "fin": 15.556,
+     "kw": false
+    },
+    {
+     "w": "ciento.",
+     "ini": 15.556,
+     "fin": 15.736,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Un martes, mi mamá volvió del mercado con dos por ciento.",
+   "oido": "Un martes, mi mamá volvió del mercado con dos por ciento."
+  },
+  {
+   "plano": "comedor",
+   "p": "problema",
+   "dia": null,
+   "emo": "narr",
+   "ini": 16.082,
+   "fin": 18.39,
+   "palabras": [
+    {
+     "w": "Ese",
+     "ini": 16.082,
+     "fin": 16.342,
+     "kw": false
+    },
+    {
+     "w": "día,",
+     "ini": 16.342,
+     "fin": 16.542,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 16.702,
+     "fin": 16.942,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 16.942,
+     "fin": 17.102,
+     "kw": false
+    },
+    {
+     "w": "casa",
+     "ini": 17.102,
+     "fin": 17.342,
+     "kw": false
+    },
+    {
+     "w": "nadie",
+     "ini": 17.342,
+     "fin": 17.662,
+     "kw": false
+    },
+    {
+     "w": "hizo",
+     "ini": 17.662,
+     "fin": 17.982,
+     "kw": false
+    },
+    {
+     "w": "ruido.",
+     "ini": 17.982,
+     "fin": 18.262,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Ese día, en mi casa nadie hizo ruido.",
+   "oido": "Ese día, en mi casa nadie hizo ruido."
+  },
+  {
+   "plano": "papa_tele",
+   "p": "problema",
+   "dia": null,
+   "emo": "burla",
+   "ini": 18.541,
+   "fin": 23.353,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 18.54,
+     "fin": 18.7,
+     "kw": false
+    },
+    {
+     "w": "papá",
+     "ini": 18.7,
+     "fin": 19.001,
+     "kw": false
+    },
+    {
+     "w": "escondió",
+     "ini": 19.001,
+     "fin": 19.461,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 19.461,
+     "fin": 19.58,
+     "kw": false
+    },
+    {
+     "w": "control",
+     "ini": 19.58,
+     "fin": 19.961,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 19.961,
+     "fin": 20.1,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 20.1,
+     "fin": 20.2,
+     "kw": false
+    },
+    {
+     "w": "tele.",
+     "ini": 20.2,
+     "fin": 20.461,
+     "kw": false
+    },
+    {
+     "w": "Mi",
+     "ini": 20.74,
+     "fin": 21.001,
+     "kw": false
+    },
+    {
+     "w": "hermana",
+     "ini": 21.001,
+     "fin": 21.281,
+     "kw": false
+    },
+    {
+     "w": "lavó",
+     "ini": 21.281,
+     "fin": 21.56,
+     "kw": false
+    },
+    {
+     "w": "los",
+     "ini": 21.56,
+     "fin": 21.7,
+     "kw": false
+    },
+    {
+     "w": "platos",
+     "ini": 21.7,
+     "fin": 22.06,
+     "kw": true
+    },
+    {
+     "w": "sin",
+     "ini": 22.06,
+     "fin": 22.22,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 22.22,
+     "fin": 22.38,
+     "kw": false
+    },
+    {
+     "w": "nadie",
+     "ini": 22.38,
+     "fin": 22.62,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 22.62,
+     "fin": 22.76,
+     "kw": false
+    },
+    {
+     "w": "lo",
+     "ini": 22.76,
+     "fin": 22.86,
+     "kw": false
+    },
+    {
+     "w": "pidiera.",
+     "ini": 22.86,
+     "fin": 23.24,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Mi papá escondió el control de la tele. Mi hermana lavó los platos sin que nadie se lo pidiera.",
+   "oido": "Mi papá escondió el control de la tele. Mi hermana lavó los platos sin que nadie se lo pidiera."
+  },
+  {
+   "plano": "cuarto",
+   "p": "problema",
+   "dia": null,
+   "emo": "burla",
+   "ini": 23.503,
+   "fin": 27.487,
+   "palabras": [
+    {
+     "w": "Yo",
+     "ini": 23.503,
+     "fin": 23.643,
+     "kw": false
+    },
+    {
+     "w": "hasta",
+     "ini": 23.643,
+     "fin": 23.843,
+     "kw": false
+    },
+    {
+     "w": "tendí",
+     "ini": 23.843,
+     "fin": 24.123,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 24.123,
+     "fin": 24.223,
+     "kw": false
+    },
+    {
+     "w": "cama.",
+     "ini": 24.223,
+     "fin": 24.483,
+     "kw": true
+    },
+    {
+     "w": "Mi",
+     "ini": 24.803,
+     "fin": 25.103,
+     "kw": false
+    },
+    {
+     "w": "mamá",
+     "ini": 25.103,
+     "fin": 25.343,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 25.343,
+     "fin": 25.463,
+     "kw": false
+    },
+    {
+     "w": "emocionó",
+     "ini": 25.463,
+     "fin": 25.943,
+     "kw": false
+    },
+    {
+     "w": "tanto…",
+     "ini": 25.943,
+     "fin": 26.523,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 26.523,
+     "fin": 26.723,
+     "kw": false
+    },
+    {
+     "w": "bajó",
+     "ini": 26.723,
+     "fin": 27.023,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 27.023,
+     "fin": 27.143,
+     "kw": false
+    },
+    {
+     "w": "uno.",
+     "ini": 27.143,
+     "fin": 27.303,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Yo hasta tendí la cama. Mi mamá se emocionó tanto… que bajó a uno.",
+   "oido": "Yo hasta tendí la cama. Mi mamá se emocionó tanto… que bajó a uno."
+  },
+  {
+   "plano": "noche_carga",
+   "p": "intento",
+   "dia": null,
+   "emo": "tension",
+   "ini": 27.637,
+   "fin": 32.385,
+   "palabras": [
+    {
+     "w": "Esa",
+     "ini": 27.637,
+     "fin": 27.857,
+     "kw": false
+    },
+    {
+     "w": "noche",
+     "ini": 27.857,
+     "fin": 28.037,
+     "kw": false
+    },
+    {
+     "w": "intentamos",
+     "ini": 28.037,
+     "fin": 28.557,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 28.557,
+     "fin": 28.697,
+     "kw": false
+    },
+    {
+     "w": "todo,",
+     "ini": 28.697,
+     "fin": 28.897,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 29.157,
+     "fin": 29.397,
+     "kw": false
+    },
+    {
+     "w": "cargador",
+     "ini": 29.397,
+     "fin": 29.837,
+     "kw": true
+    },
+    {
+     "w": "del",
+     "ini": 29.837,
+     "fin": 29.997,
+     "kw": false
+    },
+    {
+     "w": "celular,",
+     "ini": 29.997,
+     "fin": 30.377,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 30.657,
+     "fin": 30.857,
+     "kw": false
+    },
+    {
+     "w": "licuadora,",
+     "ini": 30.857,
+     "fin": 31.377,
+     "kw": true
+    },
+    {
+     "w": "un",
+     "ini": 31.637,
+     "fin": 31.877,
+     "kw": false
+    },
+    {
+     "w": "abrazo.",
+     "ini": 31.877,
+     "fin": 32.257,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Esa noche intentamos de todo: el cargador del celular, la licuadora, un abrazo.",
+   "oido": "Esa noche intentamos de todo, el cargador del celular, la licuadora, un abrazo."
+  },
+  {
+   "plano": "mama_uno",
+   "p": "intento",
+   "dia": null,
+   "emo": "susp",
+   "ini": 32.535,
+   "fin": 34.283,
+   "palabras": [
+    {
+     "w": "Nada.",
+     "ini": 32.535,
+     "fin": 32.855,
+     "kw": true
+    },
+    {
+     "w": "Seguía",
+     "ini": 33.395,
+     "fin": 33.875,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 33.875,
+     "fin": 34.015,
+     "kw": false
+    },
+    {
+     "w": "uno.",
+     "ini": 34.015,
+     "fin": 34.175,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Nada. Seguía en uno.",
+   "oido": "Nada. Seguía en uno."
+  },
+  {
+   "plano": "papa_sabe",
+   "p": "solucion",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 34.433,
+   "fin": 37.304,
+   "palabras": [
+    {
+     "w": "Entonces",
+     "ini": 34.433,
+     "fin": 34.773,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 34.773,
+     "fin": 35.013,
+     "kw": false
+    },
+    {
+     "w": "papá",
+     "ini": 35.013,
+     "fin": 35.233,
+     "kw": false
+    },
+    {
+     "w": "dijo,",
+     "ini": 35.233,
+     "fin": 35.513,
+     "kw": false
+    },
+    {
+     "w": "tranquilos,",
+     "ini": 35.713,
+     "fin": 36.373,
+     "kw": true
+    },
+    {
+     "w": "yo",
+     "ini": 36.533,
+     "fin": 36.713,
+     "kw": false
+    },
+    {
+     "w": "sé",
+     "ini": 36.713,
+     "fin": 36.853,
+     "kw": false
+    },
+    {
+     "w": "qué",
+     "ini": 36.853,
+     "fin": 36.953,
+     "kw": false
+    },
+    {
+     "w": "hacer.",
+     "ini": 36.953,
+     "fin": 37.173,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Entonces mi papá dijo: tranquilos, yo sé qué hacer.",
+   "oido": "Entonces mi papá dijo, tranquilos, yo sé qué hacer."
+  },
+  {
+   "plano": "cocina_cafe",
+   "p": "solucion",
+   "dia": null,
+   "emo": "narr",
+   "ini": 37.454,
+   "fin": 40.243,
+   "palabras": [
+    {
+     "w": "Puso",
+     "ini": 37.454,
+     "fin": 37.714,
+     "kw": false
+    },
+    {
+     "w": "agua",
+     "ini": 37.714,
+     "fin": 38.014,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 38.014,
+     "fin": 38.174,
+     "kw": false
+    },
+    {
+     "w": "hervir…",
+     "ini": 38.174,
+     "fin": 38.674,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 38.674,
+     "fin": 39.074,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 39.074,
+     "fin": 39.174,
+     "kw": false
+    },
+    {
+     "w": "sirvió",
+     "ini": 39.174,
+     "fin": 39.534,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 39.534,
+     "fin": 39.654,
+     "kw": false
+    },
+    {
+     "w": "cafecito.",
+     "ini": 39.654,
+     "fin": 40.114,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Puso agua a hervir… y le sirvió un cafecito.",
+   "oido": "Puso agua a hervir… y le sirvió un cafecito."
+  },
+  {
+   "plano": "mama_cien",
+   "p": "solucion",
+   "dia": null,
+   "emo": "burla",
+   "ini": 40.393,
+   "fin": 43.852,
+   "palabras": [
+    {
+     "w": "¡Cien",
+     "ini": 40.393,
+     "fin": 40.793,
+     "kw": true
+    },
+    {
+     "w": "por",
+     "ini": 40.793,
+     "fin": 41.093,
+     "kw": false
+    },
+    {
+     "w": "ciento!",
+     "ini": 41.093,
+     "fin": 41.373,
+     "kw": false
+    },
+    {
+     "w": "Y",
+     "ini": 41.633,
+     "fin": 41.893,
+     "kw": false
+    },
+    {
+     "w": "nos",
+     "ini": 41.893,
+     "fin": 42.093,
+     "kw": false
+    },
+    {
+     "w": "puso",
+     "ini": 42.093,
+     "fin": 42.393,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 42.393,
+     "fin": 42.493,
+     "kw": false
+    },
+    {
+     "w": "todos",
+     "ini": 42.493,
+     "fin": 42.713,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 42.713,
+     "fin": 42.853,
+     "kw": false
+    },
+    {
+     "w": "limpiar",
+     "ini": 42.853,
+     "fin": 43.233,
+     "kw": true
+    },
+    {
+     "w": "la",
+     "ini": 43.233,
+     "fin": 43.373,
+     "kw": false
+    },
+    {
+     "w": "casa.",
+     "ini": 43.373,
+     "fin": 43.653,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "¡Cien por ciento! Y nos puso a todos a limpiar la casa.",
+   "oido": "¡Cien por ciento! Y nos puso a todos a limpiar la casa."
+  },
+  {
+   "plano": "papa_gorra",
+   "p": "giro",
+   "dia": null,
+   "emo": "susp",
+   "ini": 44.002,
+   "fin": 46.456,
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 44.002,
+     "fin": 44.142,
+     "kw": false
+    },
+    {
+     "w": "raro",
+     "ini": 44.142,
+     "fin": 44.362,
+     "kw": false
+    },
+    {
+     "w": "es",
+     "ini": 44.362,
+     "fin": 44.482,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 44.482,
+     "fin": 44.582,
+     "kw": false
+    },
+    {
+     "w": "papá,",
+     "ini": 44.582,
+     "fin": 44.882,
+     "kw": false
+    },
+    {
+     "w": "nunca",
+     "ini": 45.102,
+     "fin": 45.642,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 45.642,
+     "fin": 45.862,
+     "kw": false
+    },
+    {
+     "w": "quita",
+     "ini": 45.862,
+     "fin": 46.022,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 46.022,
+     "fin": 46.142,
+     "kw": false
+    },
+    {
+     "w": "gorra.",
+     "ini": 46.142,
+     "fin": 46.422,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Lo raro es mi papá: nunca se quita la gorra.",
+   "oido": "Lo raro es mi papá, nunca se quita la gorra."
+  },
+  {
+   "plano": "gorra_vuela",
+   "p": "giro",
+   "dia": null,
+   "emo": "burla",
+   "ini": 46.606,
+   "fin": 49.986,
+   "palabras": [
+    {
+     "w": "Un",
+     "ini": 46.606,
+     "fin": 46.786,
+     "kw": false
+    },
+    {
+     "w": "día",
+     "ini": 46.786,
+     "fin": 46.966,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 46.966,
+     "fin": 47.146,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 47.146,
+     "fin": 47.226,
+     "kw": false
+    },
+    {
+     "w": "voló…",
+     "ini": 47.226,
+     "fin": 47.626,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 47.626,
+     "fin": 48.186,
+     "kw": false
+    },
+    {
+     "w": "lleva",
+     "ini": 48.186,
+     "fin": 48.386,
+     "kw": false
+    },
+    {
+     "w": "veinte",
+     "ini": 48.386,
+     "fin": 48.686,
+     "kw": true
+    },
+    {
+     "w": "años",
+     "ini": 48.686,
+     "fin": 49.006,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 49.006,
+     "fin": 49.206,
+     "kw": false
+    },
+    {
+     "w": "uno",
+     "ini": 49.206,
+     "fin": 49.366,
+     "kw": true
+    },
+    {
+     "w": "por",
+     "ini": 49.366,
+     "fin": 49.586,
+     "kw": false
+    },
+    {
+     "w": "ciento.",
+     "ini": 49.586,
+     "fin": 49.806,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Un día se le voló… y lleva veinte años en uno por ciento.",
+   "oido": "Un día se le voló… y lleva veinte años en uno por ciento."
+  },
+  {
+   "plano": "cierre",
+   "p": "cta",
+   "dia": null,
+   "emo": "narr",
+   "ini": 50.136,
+   "fin": 52.81,
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 50.136,
+     "fin": 50.736,
+     "kw": true
+    },
+    {
+     "w": "a",
+     "ini": 50.736,
+     "fin": 50.916,
+     "kw": false
+    },
+    {
+     "w": "alguien",
+     "ini": 50.916,
+     "fin": 51.236,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 51.236,
+     "fin": 51.436,
+     "kw": false
+    },
+    {
+     "w": "vive",
+     "ini": 51.436,
+     "fin": 51.696,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 51.696,
+     "fin": 51.956,
+     "kw": false
+    },
+    {
+     "w": "uno",
+     "ini": 51.956,
+     "fin": 52.116,
+     "kw": true
+    },
+    {
+     "w": "por",
+     "ini": 52.116,
+     "fin": 52.376,
+     "kw": false
+    },
+    {
+     "w": "ciento.",
+     "ini": 52.376,
+     "fin": 52.616,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Mándaselo a alguien que vive en uno por ciento.",
+   "oido": "Mándaselo a alguien que vive en uno por ciento."
+  }
+ ]
+}

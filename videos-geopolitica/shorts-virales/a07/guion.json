@@ -1,0 +1,22 @@
+{
+ "titulo": "En mi pueblo todos tenemos una batería en la frente",
+ "referencia": "Fórmula 'mundo con una regla' de un Short viral 3D de bloques (0PHB51Fsis0, 910 mil vistas con 4,86 mil suscriptores, analizado con Gemini el 20 dic). Se copia la fórmula y el estilo (3D de bloques, caras dibujadas, número en la frente, cortes secos, subtítulos con palabra clave). Premisa, guion y personajes propios: Santi, su mamá Carmen, su papá Óscar, su hermana Vale, el panadero y don Rubén.",
+ "kw": ["batería","frente","cero","apagas","panadero","cien","catorce","rubén","banco","diferencia","martes","mercado","dos","ruido","control","platos","cama","uno","cargador","licuadora","abrazo","nada","tranquilos","cafecito","limpiar","gorra","voló","veinte","mándaselo"],
+ "lineas": [
+  {"p":"gancho","plano":"mama_cerca","t":"En mi pueblo todos tenemos una batería en la frente. Si llega a cero, te apagas donde estés.","emo":"intriga"},
+  {"p":"regla","plano":"panaderia","t":"El panadero siempre anda al cien, porque duerme catorce horas.","emo":"burla"},
+  {"p":"regla","plano":"banco","t":"Don Rubén se apagó en la fila del banco… y nadie notó la diferencia.","emo":"burla"},
+  {"p":"problema","plano":"mercado","t":"Un martes, mi mamá volvió del mercado con dos por ciento.","emo":"susp"},
+  {"p":"problema","plano":"comedor","t":"Ese día, en mi casa nadie hizo ruido.","emo":"narr"},
+  {"p":"problema","plano":"papa_tele","t":"Mi papá escondió el control de la tele. Mi hermana lavó los platos sin que nadie se lo pidiera.","emo":"burla"},
+  {"p":"problema","plano":"cuarto","t":"Yo hasta tendí la cama. Mi mamá se emocionó tanto… que bajó a uno.","emo":"burla"},
+  {"p":"intento","plano":"noche_carga","t":"Esa noche intentamos de todo: el cargador del celular, la licuadora, un abrazo.","emo":"tension"},
+  {"p":"intento","plano":"mama_uno","t":"Nada. Seguía en uno.","emo":"susp"},
+  {"p":"solucion","plano":"papa_sabe","t":"Entonces mi papá dijo: tranquilos, yo sé qué hacer.","emo":"intriga"},
+  {"p":"solucion","plano":"cocina_cafe","t":"Puso agua a hervir… y le sirvió un cafecito.","emo":"narr"},
+  {"p":"solucion","plano":"mama_cien","t":"¡Cien por ciento! Y nos puso a todos a limpiar la casa.","emo":"burla"},
+  {"p":"giro","plano":"papa_gorra","t":"Lo raro es mi papá: nunca se quita la gorra.","emo":"susp"},
+  {"p":"giro","plano":"gorra_vuela","t":"Un día se le voló… y lleva veinte años en uno por ciento.","emo":"burla"},
+  {"p":"cta","plano":"cierre","t":"Mándaselo a alguien que vive en uno por ciento.","emo":"narr"}
+ ]
+}
