@@ -614,9 +614,9 @@ const Carta = ({ t }) => <g transform={`translate(1450 400) rotate(${-8 + Math.s
   <path d="M0 40 C-24 18 -16 -6 0 6 C16 -6 24 18 0 40Z" fill="#FF4F7B" stroke={OUT} strokeWidth="4" /></g>;
 const Niebla = ({ t }) => <g pointerEvents="none"><rect width={W} height={H} fill="#DDE4E6" opacity="0.18" />{Array.from({ length: 9 }).map((_, k) => { const x = ((t * (26 + k * 7) + rnd(k) * 2400) % 2600) - 340, y = 640 + (k % 3) * 140 + Math.sin(t * 0.5 + k) * 20;
   return <ellipse key={k} cx={x} cy={y} rx={380 + (k % 4) * 60} ry={110 + (k % 3) * 30} fill="#F4F8F8" opacity={0.32 + (k % 3) * 0.08} style={{ filter: 'blur(28px)' }} />; })}</g>;
-const Inunda = ({ t }) => { const top = 830; const ola = (o, a, f) => { let d = `M0 ${H}`; for (let x = 0; x <= W; x += 60) d += ` L${x} ${top + o + Math.sin(x / 140 * f + t * 1.6 + o) * a}`; return d + ` L${W} ${H}Z`; };
-  return <g pointerEvents="none"><path d={ola(0, 14, 1)} fill="#7A5A32" opacity="0.88" /><path d={ola(22, 10, 1.4)} fill="#5E4426" opacity="0.6" />
-    {Array.from({ length: 8 }).map((_, k) => <path key={k} d={`M${((t * (30 + k * 6) + k * 260) % 2200) - 140} ${top + 30 + (k % 3) * 60} q30 -8 60 0`} stroke="#C8A878" strokeWidth="5" fill="none" opacity="0.6" />)}
+const Inunda = ({ t }) => { const top = 965; const ola = (o, a, f) => { let d = `M0 ${H}`; for (let x = 0; x <= W; x += 60) d += ` L${x} ${top + o + Math.sin(x / 140 * f + t * 1.6 + o) * a}`; return d + ` L${W} ${H}Z`; };
+  return <g pointerEvents="none"><path d={ola(0, 12, 1)} fill="#7A5A32" opacity="0.62" /><path d={ola(18, 8, 1.4)} fill="#5E4426" opacity="0.45" />
+    {Array.from({ length: 8 }).map((_, k) => <path key={k} d={`M${((t * (30 + k * 6) + k * 260) % 2200) - 140} ${top + 20 + (k % 3) * 30} q30 -8 60 0`} stroke="#C8A878" strokeWidth="5" fill="none" opacity="0.6" />)}
     {[0, 1, 2].map((k) => { const x = ((t * (24 + k * 9) + k * 700) % 2300) - 200, y = top + 6 + Math.sin(t * 2 + k) * 8; return <g key={`fl${k}`} transform={`translate(${x} ${y}) rotate(${Math.sin(t + k) * 12})`}>
       {k === 0 && <><rect x="-14" y="-36" width="28" height="50" rx="8" fill="#BFE8FF" stroke={OUT} strokeWidth="4" opacity="0.9" /><rect x="-8" y="-46" width="16" height="12" fill="#2E7DD7" stroke={OUT} strokeWidth="3" /></>}
       {k === 1 && <path d="M-40 0 Q0 -30 40 0 Q0 10 -40 0Z" fill="#4A9A3A" stroke={OUT} strokeWidth="4" />}
