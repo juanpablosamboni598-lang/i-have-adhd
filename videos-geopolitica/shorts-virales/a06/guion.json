@@ -1,0 +1,23 @@
+{
+ "titulo": "Día 1 de mi abuelo descubriendo el GPS",
+ "referencia": "Fórmula 'Día N' (Zost, ceuHCv9OVQs) con el motor a05 y el movimiento analizado por Gemini el 20 dic (boca cada 0,125 s, saltitos al hablar, parpadeo de 2–3 cuadros, poses de brazos de golpe, salto de sorpresa, zoom lento de ~12 %, entradas deslizando). Personajes propios: Mateo, su abuelo Tito y la abuela Rosa.",
+ "kw": ["uno","gps","panadería","dos","ciudad","tres","derecha","rotonda","siete","discutir","abuela","doce","margarita","buenos","celosa","veinte","barrio","perdón","treinta","memoria","él","recalculando","discute"],
+ "lineas": [
+  {"p":"gancho","plano":"mateo_cel","dia":1,"t":"Día uno de mi abuelo descubriendo el GPS.","emo":"burla"},
+  {"p":"d1","plano":"cel_mapa","dia":1,"t":"Se lo puse para ir a la panadería, a dos cuadras.","emo":"narr"},
+  {"p":"d1","plano":"auto","dia":1,"t":"Lo siguió al pie de la letra… y terminó en otra ciudad.","emo":"burla"},
+  {"p":"d3","plano":"auto","dia":3,"t":"Día tres. El GPS dijo: gire a la derecha.","emo":"narr"},
+  {"p":"d3","plano":"rotonda","dia":3,"t":"Y giró. En la rotonda. Tres veces seguidas.","emo":"burla"},
+  {"p":"d7","plano":"auto","dia":7,"t":"Día siete. Empezó a discutir con la voz del GPS.","emo":"susp"},
+  {"p":"d7","plano":"auto_grita","dia":7,"t":"Recalculando. ¡Recalcula tu abuela!","emo":"tension"},
+  {"p":"d12","plano":"cel_margarita","dia":12,"t":"Día doce. Le puso nombre: Doña Margarita.","emo":"burla"},
+  {"p":"d12","plano":"auto","dia":12,"t":"Ahora le da los buenos días antes de arrancar.","emo":"narr"},
+  {"p":"d12","plano":"abuela","dia":12,"t":"Y mi abuela ya está celosa.","emo":"burla"},
+  {"p":"d20","plano":"mesa","dia":20,"t":"Día veinte. Le quité el GPS para ver si se ubicaba solo.","emo":"narr"},
+  {"p":"d20","plano":"perdido","dia":20,"t":"Se perdió en su propio barrio… y le pidió perdón al GPS.","emo":"burla"},
+  {"p":"d30","plano":"mateo_cel","dia":30,"t":"Día treinta. Ahora mi abuelo maneja sin GPS…","emo":"susp"},
+  {"p":"d30","plano":"mapa_memoria","dia":30,"t":"porque se aprendió todas las rutas de memoria.","emo":"intriga"},
+  {"p":"giro","plano":"abuelo_tel","dia":30,"t":"Y cuando alguien de la familia se pierde, lo llaman a él… y él contesta: recalculando.","emo":"burla"},
+  {"p":"cta","plano":"mateo_cierre","dia":30,"t":"Mándaselo a quien todavía discute con el GPS.","emo":"narr"}
+ ]
+}

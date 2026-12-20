@@ -1,0 +1,1118 @@
+{
+ "frames": 3066,
+ "dur": 51.08979166666666,
+ "lineas": [
+  {
+   "plano": "mateo_cel",
+   "p": "gancho",
+   "dia": 1,
+   "emo": "burla",
+   "ini": 0.25,
+   "fin": 2.612,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 0.25,
+     "fin": 0.59,
+     "kw": false
+    },
+    {
+     "w": "uno",
+     "ini": 0.59,
+     "fin": 0.77,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 0.77,
+     "fin": 0.89,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.89,
+     "fin": 1.01,
+     "kw": false
+    },
+    {
+     "w": "abuelo",
+     "ini": 1.01,
+     "fin": 1.35,
+     "kw": false
+    },
+    {
+     "w": "descubriendo",
+     "ini": 1.35,
+     "fin": 1.85,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 1.85,
+     "fin": 1.97,
+     "kw": false
+    },
+    {
+     "w": "GPS.",
+     "ini": 1.97,
+     "fin": 2.21,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día uno de mi abuelo descubriendo el GPS.",
+   "oido": "Día uno de mi abuelo descubriendo el GPS."
+  },
+  {
+   "plano": "cel_mapa",
+   "p": "d1",
+   "dia": 1,
+   "emo": "narr",
+   "ini": 2.762,
+   "fin": 5.233,
+   "palabras": [
+    {
+     "w": "Se",
+     "ini": 2.762,
+     "fin": 2.882,
+     "kw": false
+    },
+    {
+     "w": "lo",
+     "ini": 2.882,
+     "fin": 2.982,
+     "kw": false
+    },
+    {
+     "w": "puse",
+     "ini": 2.982,
+     "fin": 3.242,
+     "kw": false
+    },
+    {
+     "w": "para",
+     "ini": 3.242,
+     "fin": 3.382,
+     "kw": false
+    },
+    {
+     "w": "ir",
+     "ini": 3.382,
+     "fin": 3.562,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 3.562,
+     "fin": 3.622,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 3.622,
+     "fin": 3.702,
+     "kw": false
+    },
+    {
+     "w": "panadería,",
+     "ini": 3.702,
+     "fin": 4.182,
+     "kw": true
+    },
+    {
+     "w": "a",
+     "ini": 4.342,
+     "fin": 4.542,
+     "kw": false
+    },
+    {
+     "w": "dos",
+     "ini": 4.542,
+     "fin": 4.702,
+     "kw": true
+    },
+    {
+     "w": "cuadras.",
+     "ini": 4.702,
+     "fin": 5.102,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Se lo puse para ir a la panadería, a dos cuadras.",
+   "oido": "Se lo puse para ir a la panadería, a dos cuadras."
+  },
+  {
+   "plano": "auto",
+   "p": "d1",
+   "dia": 1,
+   "emo": "burla",
+   "ini": 5.383,
+   "fin": 8.629,
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 5.383,
+     "fin": 5.603,
+     "kw": false
+    },
+    {
+     "w": "siguió",
+     "ini": 5.603,
+     "fin": 5.963,
+     "kw": false
+    },
+    {
+     "w": "al",
+     "ini": 5.963,
+     "fin": 6.083,
+     "kw": false
+    },
+    {
+     "w": "pie",
+     "ini": 6.083,
+     "fin": 6.243,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 6.243,
+     "fin": 6.363,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 6.363,
+     "fin": 6.463,
+     "kw": false
+    },
+    {
+     "w": "letra…",
+     "ini": 6.463,
+     "fin": 6.963,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 6.963,
+     "fin": 7.323,
+     "kw": false
+    },
+    {
+     "w": "terminó",
+     "ini": 7.323,
+     "fin": 7.763,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 7.763,
+     "fin": 7.903,
+     "kw": false
+    },
+    {
+     "w": "otra",
+     "ini": 7.903,
+     "fin": 8.143,
+     "kw": false
+    },
+    {
+     "w": "ciudad.",
+     "ini": 8.143,
+     "fin": 8.423,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Lo siguió al pie de la letra… y terminó en otra ciudad.",
+   "oido": "Lo siguió al pie de la letra… y terminó en otra ciudad."
+  },
+  {
+   "plano": "auto",
+   "p": "d3",
+   "dia": 3,
+   "emo": "narr",
+   "ini": 8.779,
+   "fin": 12.233,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 8.779,
+     "fin": 9.119,
+     "kw": false
+    },
+    {
+     "w": "tres.",
+     "ini": 9.119,
+     "fin": 9.399,
+     "kw": true
+    },
+    {
+     "w": "El",
+     "ini": 9.719,
+     "fin": 9.999,
+     "kw": false
+    },
+    {
+     "w": "GPS",
+     "ini": 9.999,
+     "fin": 10.319,
+     "kw": true
+    },
+    {
+     "w": "dijo,",
+     "ini": 10.319,
+     "fin": 10.739,
+     "kw": false
+    },
+    {
+     "w": "gire",
+     "ini": 10.979,
+     "fin": 11.499,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 11.499,
+     "fin": 11.659,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 11.659,
+     "fin": 11.739,
+     "kw": false
+    },
+    {
+     "w": "derecha.",
+     "ini": 11.739,
+     "fin": 12.119,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día tres. El GPS dijo: gire a la derecha.",
+   "oido": "Día tres. El GPS dijo, gire a la derecha."
+  },
+  {
+   "plano": "rotonda",
+   "p": "d3",
+   "dia": 3,
+   "emo": "burla",
+   "ini": 12.383,
+   "fin": 15.777,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 12.383,
+     "fin": 12.543,
+     "kw": false
+    },
+    {
+     "w": "giró.",
+     "ini": 12.543,
+     "fin": 12.923,
+     "kw": false
+    },
+    {
+     "w": "En",
+     "ini": 13.063,
+     "fin": 13.343,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 13.343,
+     "fin": 13.483,
+     "kw": false
+    },
+    {
+     "w": "rotonda.",
+     "ini": 13.483,
+     "fin": 13.963,
+     "kw": true
+    },
+    {
+     "w": "Tres",
+     "ini": 14.283,
+     "fin": 14.783,
+     "kw": true
+    },
+    {
+     "w": "veces",
+     "ini": 14.783,
+     "fin": 15.083,
+     "kw": false
+    },
+    {
+     "w": "seguidas.",
+     "ini": 15.083,
+     "fin": 15.583,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y giró. En la rotonda. Tres veces seguidas.",
+   "oido": "Y giró. En la rotonda. Tres veces seguidas."
+  },
+  {
+   "plano": "auto",
+   "p": "d7",
+   "dia": 7,
+   "emo": "susp",
+   "ini": 15.927,
+   "fin": 18.877,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 15.927,
+     "fin": 16.207,
+     "kw": false
+    },
+    {
+     "w": "siete.",
+     "ini": 16.207,
+     "fin": 16.487,
+     "kw": true
+    },
+    {
+     "w": "Empezó",
+     "ini": 16.847,
+     "fin": 17.347,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 17.347,
+     "fin": 17.407,
+     "kw": false
+    },
+    {
+     "w": "discutir",
+     "ini": 17.407,
+     "fin": 17.807,
+     "kw": true
+    },
+    {
+     "w": "con",
+     "ini": 17.807,
+     "fin": 17.947,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 17.947,
+     "fin": 18.047,
+     "kw": false
+    },
+    {
+     "w": "voz",
+     "ini": 18.047,
+     "fin": 18.187,
+     "kw": false
+    },
+    {
+     "w": "del",
+     "ini": 18.187,
+     "fin": 18.307,
+     "kw": false
+    },
+    {
+     "w": "GPS.",
+     "ini": 18.307,
+     "fin": 18.547,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día siete. Empezó a discutir con la voz del GPS.",
+   "oido": "Día siete. Empezó a discutir con la voz del GPS."
+  },
+  {
+   "plano": "auto_grita",
+   "p": "d7",
+   "dia": 7,
+   "emo": "tension",
+   "ini": 19.027,
+   "fin": 21.169,
+   "palabras": [
+    {
+     "w": "Recalculando.",
+     "ini": 19.027,
+     "fin": 19.727,
+     "kw": true
+    },
+    {
+     "w": "¡Recalcula",
+     "ini": 20.187,
+     "fin": 20.647,
+     "kw": false
+    },
+    {
+     "w": "tu",
+     "ini": 20.647,
+     "fin": 20.747,
+     "kw": false
+    },
+    {
+     "w": "abuela!",
+     "ini": 20.747,
+     "fin": 21.027,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Recalculando. ¡Recalcula tu abuela!",
+   "oido": "Recalculando. ¡Recalcula tu abuela!"
+  },
+  {
+   "plano": "cel_margarita",
+   "p": "d12",
+   "dia": 12,
+   "emo": "burla",
+   "ini": 21.319,
+   "fin": 24.949,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 21.319,
+     "fin": 21.679,
+     "kw": false
+    },
+    {
+     "w": "doce.",
+     "ini": 21.679,
+     "fin": 22.059,
+     "kw": true
+    },
+    {
+     "w": "Le",
+     "ini": 22.279,
+     "fin": 22.659,
+     "kw": false
+    },
+    {
+     "w": "puso",
+     "ini": 22.659,
+     "fin": 22.999,
+     "kw": false
+    },
+    {
+     "w": "nombre",
+     "ini": 22.999,
+     "fin": 23.359,
+     "kw": false
+    },
+    {
+     "w": "Doña",
+     "ini": 23.359,
+     "fin": 24.259,
+     "kw": false
+    },
+    {
+     "w": "Margarita.",
+     "ini": 24.259,
+     "fin": 24.839,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día doce. Le puso nombre: Doña Margarita.",
+   "oido": "Día doce. Le puso nombre Doña Margarita."
+  },
+  {
+   "plano": "auto",
+   "p": "d12",
+   "dia": 12,
+   "emo": "narr",
+   "ini": 25.099,
+   "fin": 27.354,
+   "palabras": [
+    {
+     "w": "Ahora",
+     "ini": 25.099,
+     "fin": 25.419,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 25.419,
+     "fin": 25.559,
+     "kw": false
+    },
+    {
+     "w": "da",
+     "ini": 25.559,
+     "fin": 25.659,
+     "kw": false
+    },
+    {
+     "w": "los",
+     "ini": 25.659,
+     "fin": 25.859,
+     "kw": false
+    },
+    {
+     "w": "buenos",
+     "ini": 25.859,
+     "fin": 26.119,
+     "kw": true
+    },
+    {
+     "w": "días",
+     "ini": 26.119,
+     "fin": 26.399,
+     "kw": false
+    },
+    {
+     "w": "antes",
+     "ini": 26.399,
+     "fin": 26.679,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 26.679,
+     "fin": 26.839,
+     "kw": false
+    },
+    {
+     "w": "arrancar.",
+     "ini": 26.839,
+     "fin": 27.259,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Ahora le da los buenos días antes de arrancar.",
+   "oido": "Ahora le da los buenos días antes de arrancar."
+  },
+  {
+   "plano": "abuela",
+   "p": "d12",
+   "dia": 12,
+   "emo": "burla",
+   "ini": 27.504,
+   "fin": 29.129,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 27.504,
+     "fin": 27.604,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 27.604,
+     "fin": 27.744,
+     "kw": false
+    },
+    {
+     "w": "abuela",
+     "ini": 27.744,
+     "fin": 28.084,
+     "kw": true
+    },
+    {
+     "w": "ya",
+     "ini": 28.084,
+     "fin": 28.304,
+     "kw": false
+    },
+    {
+     "w": "está",
+     "ini": 28.304,
+     "fin": 28.544,
+     "kw": false
+    },
+    {
+     "w": "celosa.",
+     "ini": 28.544,
+     "fin": 28.984,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Y mi abuela ya está celosa.",
+   "oido": "Y mi abuela ya está celosa."
+  },
+  {
+   "plano": "mesa",
+   "p": "d20",
+   "dia": 20,
+   "emo": "narr",
+   "ini": 29.279,
+   "fin": 32.902,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 29.279,
+     "fin": 29.599,
+     "kw": false
+    },
+    {
+     "w": "veinte.",
+     "ini": 29.599,
+     "fin": 29.959,
+     "kw": true
+    },
+    {
+     "w": "Le",
+     "ini": 30.239,
+     "fin": 30.679,
+     "kw": false
+    },
+    {
+     "w": "quité",
+     "ini": 30.679,
+     "fin": 30.939,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 30.939,
+     "fin": 31.079,
+     "kw": false
+    },
+    {
+     "w": "GPS",
+     "ini": 31.079,
+     "fin": 31.299,
+     "kw": true
+    },
+    {
+     "w": "para",
+     "ini": 31.299,
+     "fin": 31.679,
+     "kw": false
+    },
+    {
+     "w": "ver",
+     "ini": 31.679,
+     "fin": 31.839,
+     "kw": false
+    },
+    {
+     "w": "si",
+     "ini": 31.839,
+     "fin": 31.979,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 31.979,
+     "fin": 32.119,
+     "kw": false
+    },
+    {
+     "w": "ubicaba",
+     "ini": 32.119,
+     "fin": 32.499,
+     "kw": false
+    },
+    {
+     "w": "solo.",
+     "ini": 32.499,
+     "fin": 32.739,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Día veinte. Le quité el GPS para ver si se ubicaba solo.",
+   "oido": "Día veinte. Le quité el GPS para ver si se ubicaba solo."
+  },
+  {
+   "plano": "perdido",
+   "p": "d20",
+   "dia": 20,
+   "emo": "burla",
+   "ini": 33.052,
+   "fin": 36.297,
+   "palabras": [
+    {
+     "w": "Se",
+     "ini": 33.052,
+     "fin": 33.232,
+     "kw": false
+    },
+    {
+     "w": "perdió",
+     "ini": 33.232,
+     "fin": 33.572,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 33.572,
+     "fin": 33.672,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 33.672,
+     "fin": 33.792,
+     "kw": false
+    },
+    {
+     "w": "propio",
+     "ini": 33.792,
+     "fin": 34.092,
+     "kw": false
+    },
+    {
+     "w": "barrio…",
+     "ini": 34.092,
+     "fin": 34.612,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 34.612,
+     "fin": 34.812,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 34.812,
+     "fin": 34.932,
+     "kw": false
+    },
+    {
+     "w": "pidió",
+     "ini": 34.932,
+     "fin": 35.192,
+     "kw": false
+    },
+    {
+     "w": "perdón",
+     "ini": 35.192,
+     "fin": 35.532,
+     "kw": true
+    },
+    {
+     "w": "al",
+     "ini": 35.532,
+     "fin": 35.652,
+     "kw": false
+    },
+    {
+     "w": "GPS.",
+     "ini": 35.652,
+     "fin": 35.872,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Se perdió en su propio barrio… y le pidió perdón al GPS.",
+   "oido": "Se perdió en su propio barrio… y le pidió perdón al GPS."
+  },
+  {
+   "plano": "mateo_cel",
+   "p": "d30",
+   "dia": 30,
+   "emo": "susp",
+   "ini": 36.447,
+   "fin": 39.254,
+   "palabras": [
+    {
+     "w": "Día",
+     "ini": 36.447,
+     "fin": 36.707,
+     "kw": false
+    },
+    {
+     "w": "treinta.",
+     "ini": 36.707,
+     "fin": 37.067,
+     "kw": true
+    },
+    {
+     "w": "Ahora",
+     "ini": 37.327,
+     "fin": 37.807,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 37.807,
+     "fin": 37.927,
+     "kw": false
+    },
+    {
+     "w": "abuelo",
+     "ini": 37.927,
+     "fin": 38.227,
+     "kw": false
+    },
+    {
+     "w": "maneja",
+     "ini": 38.227,
+     "fin": 38.507,
+     "kw": false
+    },
+    {
+     "w": "sin",
+     "ini": 38.507,
+     "fin": 38.687,
+     "kw": false
+    },
+    {
+     "w": "GPS…",
+     "ini": 38.687,
+     "fin": 39.227,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Día treinta. Ahora mi abuelo maneja sin GPS…",
+   "oido": "Día treinta. Ahora mi abuelo maneja sin GPS…"
+  },
+  {
+   "plano": "mapa_memoria",
+   "p": "d30",
+   "dia": 30,
+   "emo": "intriga",
+   "ini": 39.404,
+   "fin": 41.441,
+   "palabras": [
+    {
+     "w": "Porque",
+     "ini": 39.404,
+     "fin": 39.584,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 39.584,
+     "fin": 39.744,
+     "kw": false
+    },
+    {
+     "w": "aprendió",
+     "ini": 39.744,
+     "fin": 40.124,
+     "kw": false
+    },
+    {
+     "w": "todas",
+     "ini": 40.124,
+     "fin": 40.404,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 40.404,
+     "fin": 40.684,
+     "kw": false
+    },
+    {
+     "w": "rutas",
+     "ini": 40.684,
+     "fin": 40.984,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 40.984,
+     "fin": 41.084,
+     "kw": false
+    },
+    {
+     "w": "memoria.",
+     "ini": 41.084,
+     "fin": 41.404,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "porque se aprendió todas las rutas de memoria.",
+   "oido": "Porque se aprendió todas las rutas de memoria."
+  },
+  {
+   "plano": "abuelo_tel",
+   "p": "giro",
+   "dia": 30,
+   "emo": "burla",
+   "ini": 41.591,
+   "fin": 47.102,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 41.591,
+     "fin": 41.711,
+     "kw": false
+    },
+    {
+     "w": "cuando",
+     "ini": 41.711,
+     "fin": 41.951,
+     "kw": false
+    },
+    {
+     "w": "alguien",
+     "ini": 41.951,
+     "fin": 42.291,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 42.291,
+     "fin": 42.411,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 42.411,
+     "fin": 42.511,
+     "kw": false
+    },
+    {
+     "w": "familia",
+     "ini": 42.511,
+     "fin": 42.851,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 42.851,
+     "fin": 43.051,
+     "kw": false
+    },
+    {
+     "w": "pierde,",
+     "ini": 43.051,
+     "fin": 43.431,
+     "kw": false
+    },
+    {
+     "w": "lo",
+     "ini": 43.651,
+     "fin": 43.951,
+     "kw": false
+    },
+    {
+     "w": "llaman",
+     "ini": 43.951,
+     "fin": 44.231,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 44.231,
+     "fin": 44.351,
+     "kw": false
+    },
+    {
+     "w": "él…",
+     "ini": 44.351,
+     "fin": 44.731,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 44.731,
+     "fin": 45.071,
+     "kw": false
+    },
+    {
+     "w": "él",
+     "ini": 45.071,
+     "fin": 45.211,
+     "kw": true
+    },
+    {
+     "w": "contesta,",
+     "ini": 45.211,
+     "fin": 45.751,
+     "kw": false
+    },
+    {
+     "w": "recalculando.",
+     "ini": 46.091,
+     "fin": 46.931,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Y cuando alguien de la familia se pierde, lo llaman a él… y él contesta: recalculando.",
+   "oido": "Y cuando alguien de la familia se pierde, lo llaman a él… y él contesta, recalculando."
+  },
+  {
+   "plano": "mateo_cierre",
+   "p": "cta",
+   "dia": 30,
+   "emo": "narr",
+   "ini": 47.252,
+   "fin": 50.04,
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 47.252,
+     "fin": 47.832,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 47.832,
+     "fin": 47.992,
+     "kw": false
+    },
+    {
+     "w": "quien",
+     "ini": 47.992,
+     "fin": 48.212,
+     "kw": false
+    },
+    {
+     "w": "todavía",
+     "ini": 48.212,
+     "fin": 48.552,
+     "kw": false
+    },
+    {
+     "w": "discute",
+     "ini": 48.552,
+     "fin": 49.092,
+     "kw": true
+    },
+    {
+     "w": "con",
+     "ini": 49.092,
+     "fin": 49.272,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 49.272,
+     "fin": 49.392,
+     "kw": false
+    },
+    {
+     "w": "GPS.",
+     "ini": 49.392,
+     "fin": 49.652,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Mándaselo a quien todavía discute con el GPS.",
+   "oido": "Mándaselo a quien todavía discute con el GPS."
+  }
+ ]
+}
