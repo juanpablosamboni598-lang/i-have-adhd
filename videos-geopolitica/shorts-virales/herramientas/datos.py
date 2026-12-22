@@ -33,7 +33,7 @@ for i, l in enumerate(G['lineas']):
     print(i, round(d, 2), '|', l['t'][:50], '\n   ->', oido[:80], flush=True)
     gp = float(l.get('pausa', GAP)); total += [a, np.zeros(int(SR * gp), np.float32)]
     t += d + gp
-total.append(np.zeros(int(SR * 0.9), np.float32))
+total.append(np.zeros(int(SR * float(os.environ.get('TAIL', '0.9'))), np.float32))
 v = np.concatenate(total); sf.write(os.path.join(F, 'voz_total.wav'), v, SR)
 dur = len(v) / SR
 json.dump(dict(frames=int(np.ceil(dur * FPS)), dur=dur, lineas=lineas), open(f'/home/user/vg/videos-geopolitica/remotion/src/data{ID}.json', 'w'), ensure_ascii=False, indent=1)

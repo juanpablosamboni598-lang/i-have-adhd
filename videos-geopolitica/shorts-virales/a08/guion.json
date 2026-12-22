@@ -1,0 +1,116 @@
+{
+ "titulo": "En mi pueblo, si mientes, la verdad te sale en la frente",
+ "referencia": "Misma fórmula 'mundo con una regla' y mismo estilo 3D de bloques que a07. Premisa, guion y personajes propios (Santi, mamá Carmen, Vale, papá Óscar, la abuela). Cambios por la retención medida el 22 dic: primer chiste desde el cuadro 1 (a03-a05 pierden gente entre los segundos 4 y 8), sin frase de cierre 'mándaselo a' (ahí la retención cae de 69 % a 37 %), 35-40 s, giro emotivo que se comparte y final que enlaza con el principio.",
+ "kw": [
+  "mientes",
+  "verdad",
+  "frente",
+  "llegando",
+  "cama",
+  "bebé",
+  "papa",
+  "brava",
+  "corran",
+  "favorito",
+  "santi",
+  "miente",
+  "pan",
+  "hambre",
+  "comido",
+  "tampoco",
+  "mentira",
+  "tres",
+  "llorando",
+  "felicidad"
+ ],
+ "lineas": [
+  {
+   "p": "gancho",
+   "plano": "amigo",
+   "t": "En mi pueblo, si mientes, la verdad te sale en la frente.",
+   "emo": "intriga"
+  },
+  {
+   "p": "regla",
+   "plano": "amigo2",
+   "t": "Mi amigo dice: ¡ya voy llegando! Y sigue en la cama.",
+   "emo": "burla"
+  },
+  {
+   "p": "regla",
+   "plano": "vecina",
+   "t": "La vecina dice: ¡qué lindo bebé! Y le sale: parece una papa.",
+   "emo": "burla"
+  },
+  {
+   "p": "regla",
+   "plano": "mama_brava",
+   "t": "Mi mamá dice: no estoy brava. Y le sale: corran.",
+   "emo": "burla",
+   "pausa": 0.75
+  },
+  {
+   "p": "regla",
+   "plano": "abuela",
+   "t": "Y mi abuela jura que no tiene nieto favorito… y le sale: Santi.",
+   "emo": "burla",
+   "pausa": 0.45
+  },
+  {
+   "p": "problema",
+   "plano": "mesa",
+   "t": "Por eso en mi casa ya nadie miente.",
+   "emo": "narr"
+  },
+  {
+   "p": "problema",
+   "plano": "pan",
+   "t": "Hasta que una noche solo quedaba un pan.",
+   "emo": "susp"
+  },
+  {
+   "p": "problema",
+   "plano": "mama_da",
+   "t": "Mi mamá nos lo dio y dijo: yo no tengo hambre.",
+   "emo": "narr"
+  },
+  {
+   "p": "golpe",
+   "plano": "mama_frente",
+   "t": "Y en la frente le salió: no he comido en todo el día.",
+   "emo": "susp",
+   "pausa": 0.5
+  },
+  {
+   "p": "giro",
+   "plano": "vale",
+   "t": "Mi hermana la miró y dijo: yo tampoco tengo hambre.",
+   "emo": "narr"
+  },
+  {
+   "p": "giro",
+   "plano": "santi",
+   "t": "Y yo dije: ni yo.",
+   "emo": "narr"
+  },
+  {
+   "p": "giro",
+   "plano": "dos",
+   "t": "A los dos nos salió: mentira.",
+   "emo": "burla",
+   "pausa": 0.4
+  },
+  {
+   "p": "final",
+   "plano": "tres",
+   "t": "Partimos el pan en tres. Y mi mamá dijo: no estoy llorando.",
+   "emo": "narr"
+  },
+  {
+   "p": "final",
+   "plano": "felicidad",
+   "t": "Y le salió: es de felicidad.",
+   "emo": "narr"
+  }
+ ]
+}
