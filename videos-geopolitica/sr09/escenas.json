@@ -1,0 +1,654 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "El volcán de la montaña acaba de explotar. Una columna negra sube hasta las nubes. Y empieza a llover ceniza sobre el hotel. Don Ramiro, el vigilante del hotel que te regaña por correr en los pasillos, cierra las puertas de vidrio y apaga el aire. ¡Adentro, muchacho! Esa ceniza es como vidrio molido. Te raspa los pulmones. Tu celular vibra una sola vez: alerta volcánica. Carreteras cerradas. La ceniza puede caer durante treinta días. Después, sin señal. Treinta días. Tú, un vigilante gruñón y Manolo, el maniquí de la tienda de regalos, con su sombrero de turista. Y una regla: ventanas cerradas, nadie sale sin máscara y nadie toma agua de la llave. Y en el techo, algo acaba de crujir.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "azotea;N=asustado@0.5;gp;fx:ceniza;kw:¡EXPLOTÓ!;sh",
+    "f": "El volcán de la montaña acaba de explotar. Una columna negra sube hasta las nubes. Y empieza a llover ceniza sobre el hotel."
+   },
+   {
+    "v": "entrada;G=asustado@0.5;low;et:G=CONFIANZA 0%#r",
+    "f": "Don Ramiro, el vigilante del hotel que te regaña por correr en los pasillos, cierra las puertas de vidrio y apaga el aire."
+   },
+   {
+    "v": "entrada;G=enojado@0.5;pp;kw:¡ADENTRO, YA!",
+    "f": "¡Adentro, muchacho! Esa ceniza es como vidrio molido. Te raspa los pulmones.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;N=asustado@0.5;pp;obj:celu",
+    "f": "Tu celular vibra una sola vez: alerta volcánica. Carreteras cerradas. La ceniza puede caer durante treinta días. Después, sin señal."
+   },
+   {
+    "v": "comedor;N=preocupado@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Treinta días. Tú, un vigilante gruñón y Manolo, el maniquí de la tienda de regalos, con su sombrero de turista."
+   },
+   {
+    "v": "comedor;G=enojado@0.5;pp",
+    "f": "Y una regla: ventanas cerradas, nadie sale sin máscara y nadie toma agua de la llave.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "azotea;N=asustado@0.5;pp;fx:ceniza;kw:¡CRAC!;sh",
+    "f": "Y en el techo, algo acaba de crujir."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.209,
+    "ding"
+   ],
+   [
+    0.387,
+    "impacto"
+   ],
+   [
+    0.495,
+    "pop"
+   ],
+   [
+    0.659,
+    "ding"
+   ],
+   [
+    0.944,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día uno. En la cocina del hotel: treinta y seis botellas de medio litro. Dieciocho litros de agua. Una persona necesita unos dos litros al día para tomar. Ustedes son dos. Nueve días de agua. Y faltan treinta. Pasta, frijoles, avena y una torta de cumpleaños de un huésped que se fue corriendo. Diez días, si comemos poquito. En la bodega: una linterna, cinta, dos palas y una caja de máscaras de polvo. Solo tres. Las máscaras se cuidan como oro. Una por semana. ¿Y Manolo? Porque ya le puse la suya. Nueve días de agua. Diez de comida. Tres máscaras. Y cinco centímetros de ceniza en el techo, que sigue cayendo.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "cocina;N=pensando@0.5;gp;ui:AGUA 18 L",
+    "f": "Día uno. En la cocina del hotel: treinta y seis botellas de medio litro. Dieciocho litros de agua."
+   },
+   {
+    "v": "cocina;N=preocupado@0.5;pp;nota:2 litros al día|por persona",
+    "f": "Una persona necesita unos dos litros al día para tomar. Ustedes son dos. Nueve días de agua. Y faltan treinta."
+   },
+   {
+    "v": "cocina;G=sorprendido@0.5;pp;ui:COMIDA: 10 DÍAS",
+    "f": "Pasta, frijoles, avena y una torta de cumpleaños de un huésped que se fue corriendo. Diez días, si comemos poquito.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=decidido@0.5;pm;obj:linterna",
+    "f": "En la bodega: una linterna, cinta, dos palas y una caja de máscaras de polvo. Solo tres."
+   },
+   {
+    "v": "conserje;G=pensando@0.5;pp;et:G=CONFIANZA 10%#r",
+    "f": "Las máscaras se cuidan como oro. Una por semana.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=picaro@0.5;MQ=normal@0.72;pp",
+    "f": "¿Y Manolo? Porque ya le puse la suya.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "azotea;N=preocupado@0.5;gp;fx:ceniza;ui:CENIZA: 5 CM",
+    "f": "Nueve días de agua. Diez de comida. Tres máscaras. Y cinco centímetros de ceniza en el techo, que sigue cayendo."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.181,
+    "pop"
+   ],
+   [
+    0.359,
+    "pop"
+   ],
+   [
+    0.538,
+    "pop"
+   ],
+   [
+    0.69,
+    "ding"
+   ],
+   [
+    0.841,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día cuatro. Doce centímetros de ceniza. Y el techo del comedor ya se dobla como una hamaca. La ceniza mojada pesa muchísimo. Con unos diez centímetros encima, un techo débil puede venirse abajo. Suben con palas y máscaras. Tres horas tirando ceniza por el borde, como si fuera nieve gris. Muchacho, tú paleas como si te pagaran. Usted me paga en torta. Ya me debe tres pedazos. Pero el agua baja. Nueve litros. Y el tanque del techo está lleno de ceniza. Con tela, arena y carbón haces un filtro. Después la hierves un minuto. Así ya se puede tomar. Sesenta litros. El agua, resuelta. Por ahora.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "azotea;N=asustado@0.5;gp;ui:CENIZA: 12 CM",
+    "f": "Día cuatro. Doce centímetros de ceniza. Y el techo del comedor ya se dobla como una hamaca."
+   },
+   {
+    "v": "comedor;gp;nota:Ceniza mojada|tumba techos",
+    "f": "La ceniza mojada pesa muchísimo. Con unos diez centímetros encima, un techo débil puede venirse abajo."
+   },
+   {
+    "v": "azotea;N=decidido@0.5;pm;kw:¡A PALEAR!",
+    "f": "Suben con palas y máscaras. Tres horas tirando ceniza por el borde, como si fuera nieve gris."
+   },
+   {
+    "v": "azotea;G=sorprendido@0.5;pp;et:G=CONFIANZA 35%#d",
+    "f": "Muchacho, tú paleas como si te pagaran.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "azotea;N=picaro@0.5;pp",
+    "f": "Usted me paga en torta. Ya me debe tres pedazos.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "cocina;N=pensando@0.5;pp;ui:AGUA 9 L",
+    "f": "Pero el agua baja. Nueve litros. Y el tanque del techo está lleno de ceniza."
+   },
+   {
+    "v": "cocina;N=decidido@0.5;pp;nota:Filtrar y hervir|1 minuto",
+    "f": "Con tela, arena y carbón haces un filtro. Después la hierves un minuto. Así ya se puede tomar."
+   },
+   {
+    "v": "cocina;N=sonrisa@0.42;MQ=normal@0.62;pm;ui:AGUA 60 L",
+    "f": "Sesenta litros. El agua, resuelta. Por ahora."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "4",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.179,
+    "pop"
+   ],
+   [
+    0.318,
+    "impacto"
+   ],
+   [
+    0.487,
+    "ding"
+   ],
+   [
+    0.646,
+    "pop"
+   ],
+   [
+    0.786,
+    "pop"
+   ],
+   [
+    0.955,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día nueve. Al mediodía está oscuro como de noche. La nube tapó el sol. Y en la sala de lectura, el tragaluz empieza a rajarse. Debajo están las cajas de comida. Si el techo cae, se pierde todo. Ya sé. Manolo es de fibra de vidrio. Aguanta. Paran a Manolo debajo de la viga, con los brazos arriba, como una columna. Y sacan las cajas una por una. Un minuto después, el tragaluz cae. Y Manolo sigue de pie. Con ceniza en el sombrero, pero de pie. Ese maniquí trabaja más que todo el personal del hotel. Pero la mitad de las cajas se llenaron de ceniza. Quedan dos días de comida. Y faltan veintiuno.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "biblio;nite;N=asustado@0.5;gp;fx:ceniza;kw:¡MEDIODÍA NEGRO!",
+    "f": "Día nueve. Al mediodía está oscuro como de noche. La nube tapó el sol. Y en la sala de lectura, el tragaluz empieza a rajarse."
+   },
+   {
+    "v": "biblio;nite;N=asustado@0.42;G=asustado@0.58;pm",
+    "f": "Debajo están las cajas de comida. Si el techo cae, se pierde todo."
+   },
+   {
+    "v": "biblio;nite;N=decidido@0.5;MQ=normal@0.72;pp;kw:PLAN MANOLO",
+    "f": "Ya sé. Manolo es de fibra de vidrio. Aguanta.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "biblio;nite;MQ=normal@0.5;gp;kw:¡AGUANTA, MANOLO!",
+    "f": "Paran a Manolo debajo de la viga, con los brazos arriba, como una columna. Y sacan las cajas una por una."
+   },
+   {
+    "v": "conserje;nite;N=riendo@0.5;pp",
+    "f": "Un minuto después, el tragaluz cae. Y Manolo sigue de pie. Con ceniza en el sombrero, pero de pie."
+   },
+   {
+    "v": "conserje;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 60%#d",
+    "f": "Ese maniquí trabaja más que todo el personal del hotel.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;N=preocupado@0.5;pm;ui:COMIDA: 2 DÍAS",
+    "f": "Pero la mitad de las cajas se llenaron de ceniza. Quedan dos días de comida. Y faltan veintiuno."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "9",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.34,
+    "impacto"
+   ],
+   [
+    0.419,
+    "impacto"
+   ],
+   [
+    0.777,
+    "ding"
+   ],
+   [
+    0.863,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día catorce. Desde el balcón ves el invernadero del hotel, al otro lado del jardín. El techo de plástico aguantó. Y adentro hay verde. Cincuenta metros de ceniza hasta las rodillas. Te pones la última máscara buena, gafas de piscina y una cuerda a la cintura. Si tiras tres veces, te jalo. Y no te quites las gafas. Cada paso levanta una nube gris. No ves el hotel detrás de ti. Solo sientes la cuerda. Y cuentas: cuarenta, cuarenta y cinco, cincuenta. Tomates, lechugas, papas y fresas. Catorce días de comida. Y una gallina que se escondió ahí desde el primer día. En la enfermería del hotel, Don Ramiro te lava los ojos rojos. Despacio. Como un abuelo. Mi papá vivió lo del ochenta y cinco. Siempre decía: al volcán se le respeta. Y el vigilante que te regañaba por correr en los pasillos ahora te guarda las fresas.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "balcon;N=pensando@0.5;gp;obj:plano",
+    "f": "Día catorce. Desde el balcón ves el invernadero del hotel, al otro lado del jardín. El techo de plástico aguantó. Y adentro hay verde."
+   },
+   {
+    "v": "patio;N=decidido@0.5;gp;fx:ceniza;kw:50 METROS",
+    "f": "Cincuenta metros de ceniza hasta las rodillas. Te pones la última máscara buena, gafas de piscina y una cuerda a la cintura."
+   },
+   {
+    "v": "patio;G=asustado@0.5;pp;kw:¡TRES TIRONES!",
+    "f": "Si tiras tres veces, te jalo. Y no te quites las gafas.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "patio;N=asustado@0.5;pp;fx:ceniza",
+    "f": "Cada paso levanta una nube gris. No ves el hotel detrás de ti. Solo sientes la cuerda. Y cuentas: cuarenta, cuarenta y cinco, cincuenta."
+   },
+   {
+    "v": "patio;N=sonrisa@0.5;pm;ui:COMIDA: 14 DÍAS",
+    "f": "Tomates, lechugas, papas y fresas. Catorce días de comida. Y una gallina que se escondió ahí desde el primer día."
+   },
+   {
+    "v": "enfermeria;G=preocupado@0.5;pp;et:G=CONFIANZA 90%#v",
+    "f": "En la enfermería del hotel, Don Ramiro te lava los ojos rojos. Despacio. Como un abuelo."
+   },
+   {
+    "v": "enfermeria;G=triste@0.5;pp",
+    "f": "Mi papá vivió lo del ochenta y cinco. Siempre decía: al volcán se le respeta.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "enfermeria;N=sonrojado@0.5;pp;et:N=80%#v",
+    "f": "Y el vigilante que te regañaba por correr en los pasillos ahora te guarda las fresas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "14",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.171,
+    "impacto"
+   ],
+   [
+    0.319,
+    "impacto"
+   ],
+   [
+    0.57,
+    "pop"
+   ],
+   [
+    0.705,
+    "ding"
+   ],
+   [
+    0.913,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día dieciocho. En el salón de eventos, entre sillas doradas y un piano, Don Ramiro arregla la radio de la recepción. Una hora después: crrr… y una voz entre el ruido. Atención, sobrevivientes. Los helicópteros llegarán el día treinta, cuando baje la ceniza. Marquen S O S en los techos. Y el papá de Don Ramiro tenía razón: en mil novecientos ochenta y cinco, el volcán Nevado del Ruiz, en Colombia, derritió su hielo y una avalancha de lodo sepultó el pueblo de Armero. Murieron unas veintitrés mil personas. Don Ramiro te abraza tan fuerte que se le cae la gorra. Manolo, con su sombrero de turista, parece que aplaude. Doce días. Solo hay que aguantar doce días más.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "musica;nite;N=pensando@0.5;gp;et:N=50%#d",
+    "f": "Día dieciocho. En el salón de eventos, entre sillas doradas y un piano, Don Ramiro arregla la radio de la recepción."
+   },
+   {
+    "v": "musica;nite;G=decidido@0.5;pp;kw:¡SEÑAL!",
+    "f": "Una hora después: crrr… y una voz entre el ruido."
+   },
+   {
+    "v": "musica;nite;N=sorprendido@0.5;pp;nota:Rescate: día 30|S.O.S. en techos",
+    "f": "Atención, sobrevivientes. Los helicópteros llegarán el día treinta, cuando baje la ceniza. Marquen S O S en los techos."
+   },
+   {
+    "v": "calle;gp;nota:Armero, 1985|unas 23.000 víctimas",
+    "f": "Y el papá de Don Ramiro tenía razón: en mil novecientos ochenta y cinco, el volcán Nevado del Ruiz, en Colombia, derritió su hielo y una avalancha de lodo sepultó el pueblo de Armero. Murieron unas veintitrés mil personas."
+   },
+   {
+    "v": "musica;nite;G=sonrisa@0.42;N=riendo@0.58;pm;et:G=CONFIANZA 95%#v",
+    "f": "Don Ramiro te abraza tan fuerte que se le cae la gorra. Manolo, con su sombrero de turista, parece que aplaude."
+   },
+   {
+    "v": "balcon;N=decidido@0.5;gp;ui:FALTAN 12 DÍAS",
+    "f": "Doce días. Solo hay que aguantar doce días más."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "18",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.186,
+    "impacto"
+   ],
+   [
+    0.281,
+    "pop"
+   ],
+   [
+    0.44,
+    "pop"
+   ],
+   [
+    0.768,
+    "ding"
+   ],
+   [
+    0.944,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veinticuatro. Una segunda explosión sacude el hotel. Los vidrios tiemblan. Y empieza a caer ceniza más gruesa, como granizo gris. Suben con las palas a la azotea. Don Ramiro con la linterna. Tú con la última máscara. Si el techo cruje, te bajas corriendo y no miras atrás. ¿Entendido? Solo si usted baja conmigo. Toda la noche paleando. La ceniza cae más rápido de lo que la tiran. El techo cruje. Y cruje. Hasta que amanece. La ceniza para. Y por primera vez en tres semanas, sale el sol. Aguantaron la peor noche.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "comedor;nite;N=asustado@0.5;gp;fx:rayo;kw:¡OTRA VEZ!",
+    "f": "Día veinticuatro. Una segunda explosión sacude el hotel. Los vidrios tiemblan. Y empieza a caer ceniza más gruesa, como granizo gris."
+   },
+   {
+    "v": "escalera;nite;N=decidido@0.42;G=decidido@0.58;pm;obj:linterna",
+    "f": "Suben con las palas a la azotea. Don Ramiro con la linterna. Tú con la última máscara."
+   },
+   {
+    "v": "escalera;nite;G=enojado@0.5;low",
+    "f": "Si el techo cruje, te bajas corriendo y no miras atrás. ¿Entendido?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=preocupado@0.5;pp;et:N=30%#r",
+    "f": "Solo si usted baja conmigo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "azotea;nite;N=asustado@0.5;pm;fx:ceniza;kw:¡PALEA!",
+    "f": "Toda la noche paleando. La ceniza cae más rápido de lo que la tiran. El techo cruje. Y cruje."
+   },
+   {
+    "v": "azotea;N=sonrisa@0.5;G=sonrisa@0.62;pm;fx:brillo",
+    "f": "Hasta que amanece. La ceniza para. Y por primera vez en tres semanas, sale el sol. Aguantaron la peor noche."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "24",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.243,
+    "pop"
+   ],
+   [
+    0.552,
+    "ding"
+   ],
+   [
+    0.595,
+    "impacto"
+   ],
+   [
+    0.807,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día treinta. Al amanecer se oye un motor. Un helicóptero de rescate da vueltas sobre el hotel. Justo como dijo la radio. Escribes S O S con sábanas del hotel sobre la ceniza del techo. Manolo agita su sombrero. Lo logramos, muchacho. Treinta días. Pero mientras el helicóptero baja, ves algo en la ladera del volcán: una luz encendida. Una ventana. Alguien vive allá arriba. Y el piloto dice por la radio: en esa montaña no hay ninguna casa.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=sorprendido@0.5;gp;fx:reflectores;kw:¡AQUÍ!",
+    "f": "Día treinta. Al amanecer se oye un motor. Un helicóptero de rescate da vueltas sobre el hotel. Justo como dijo la radio."
+   },
+   {
+    "v": "azotea;N=decidido@0.5;MQ=normal@0.72;pm;kw:S.O.S.",
+    "f": "Escribes S O S con sábanas del hotel sobre la ceniza del techo. Manolo agita su sombrero."
+   },
+   {
+    "v": "azotea;G=sonrisa@0.5;pp;et:G=CONFIANZA 100%#v",
+    "f": "Lo logramos, muchacho. Treinta días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;N=asustado@0.5;gp;fx:ceniza;kw:¿UNA LUZ?",
+    "f": "Pero mientras el helicóptero baja, ves algo en la ladera del volcán: una luz encendida. Una ventana. Alguien vive allá arriba."
+   },
+   {
+    "v": "azotea;N=pensando@0.5;pp;kw:¿PARTE 2?",
+    "f": "Y el piloto dice por la radio: en esa montaña no hay ninguna casa."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.288,
+    "impacto"
+   ],
+   [
+    0.514,
+    "ding"
+   ],
+   [
+    0.567,
+    "impacto"
+   ],
+   [
+    0.833,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ahora dime tú: ¿te subes al helicóptero o vas a ver quién vive en el volcán? ¿Y cuántos días habrías aguantado tú? Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=pensando@0.36;G=sonrisa@0.64;pm;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿te subes al helicóptero o vas a ver quién vive en el volcán? ¿Y cuántos días habrías aguantado tú?"
+   },
+   {
+    "v": "azotea;N=picaro@0.5;MQ=normal@0.72;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.547,
+    "impacto"
+   ]
+  ]
+ }
+]
