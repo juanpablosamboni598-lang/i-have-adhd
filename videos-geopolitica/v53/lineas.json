@@ -461,6 +461,102 @@
 },
 {
 "who": "N",
+"txt": "Ocho en punto. Cena. Y tu mamá, con toda la calma del mundo, hace la pregunta prohibida.",
+"set": "comedor",
+"tipo": "gp",
+"pj": [
+{
+"who": "MA",
+"exp": "picaro",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"rot": "COMEDOR · 8:00 P. M.",
+"reloj": "8:00"
+},
+{
+"who": "MA",
+"txt": "Sofía, ¿y a ti te gusta algún muchacho del colegio?",
+"set": "comedor",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"kw": "¿¡MAMÁ!?"
+},
+{
+"who": "N",
+"txt": "Te atragantas con el arroz. Toses tan fuerte que el perro sale corriendo.",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"fx": "susto"
+},
+{
+"who": "S",
+"txt": "Hay uno. Pero es medio despistado. Todavía no se da cuenta.",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "MA",
+"txt": "Ay, qué pena por ese muchacho. ¿Verdad, hijo?",
+"set": "comedor",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Tu mamá te mira. Sofía te mira. Y tú miras el arroz como si fuera lo más interesante del universo.",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "EL ARROZ"
+},
+{
+"who": "N",
 "txt": "Ocho y media. La cena. Y suena tu celular. Es Mateo.",
 "set": "comedor",
 "tipo": "gp",

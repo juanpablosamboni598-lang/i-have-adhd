@@ -66,6 +66,12 @@ L = [
  ('N', 'Alguien que hace bien las cosas cae mejor después de un error torpe. O sea: la vergüenza, a veces, te hace más querible.', 'sala pp | X:pensando@.5 | kw=MÁS QUERIBLE'),
  ('X', 'Eso dice la ciencia. Yo digo que me muero.', 'sala pp | X:avergonzado@.5'),
  # --- 8:30 cena y Mateo ---
+ ('N', 'Ocho en punto. Cena. Y tu mamá, con toda la calma del mundo, hace la pregunta prohibida.', 'comedor gp | MA:picaro@.36 S:sonrisa@.64 | rot=COMEDOR · 8:00 P. M.; reloj=8:00'),
+ ('MA', 'Sofía, ¿y a ti te gusta algún muchacho del colegio?', 'comedor pm | MA:picaro@.5!senala | kw=¿¡MAMÁ!?'),
+ ('N', 'Te atragantas con el arroz. Toses tan fuerte que el perro sale corriendo.', 'comedor pp | X:asustado@.5!cara | fx=susto'),
+ ('S', 'Hay uno. Pero es medio despistado. Todavía no se da cuenta.', 'comedor pp | S:picaro@.5 | fx=corazones'),
+ ('MA', 'Ay, qué pena por ese muchacho. ¿Verdad, hijo?', 'comedor pm | MA:picaro@.5'),
+ ('N', 'Tu mamá te mira. Sofía te mira. Y tú miras el arroz como si fuera lo más interesante del universo.', 'comedor pp | X:avergonzado@.5 | kw=EL ARROZ'),
  ('N', 'Ocho y media. La cena. Y suena tu celular. Es Mateo.', 'comedor gp | X:nervioso@.36 S:sonrisa@.64 | rot=COMEDOR · 8:30 P. M.; reloj=8:30'),
  ('MT', 'Hermano, Bruno está afuera de tu casa. Con una cámara. Dice que va a transmitir tu Nochebuena con tu crush.', 'calle pm | MT:asustado@.5!celu | etq=MATEO>MT; fx=nieve'),
  ('N', 'Y entiendes por qué. El viernes, en el colegio, Bruno perdió su apuesta de los doce regalos frente a todos.', 'pasillo gp | K:enojado@.5 | rot=PASILLO · 18 DIC · 7:05 A. M.; fx=gente'),
