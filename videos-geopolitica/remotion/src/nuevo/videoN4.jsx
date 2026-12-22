@@ -993,7 +993,26 @@ const Thumb52 = () => { const t = 1.2; return <AbsoluteFill style={{ background:
     <g transform="translate(960 1010) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">12 REGALOS</text>
       <text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#FFD84A" strokeWidth="2">12 REGALOS</text></g>
   </svg></AbsoluteFill>; };
+// Miniatura v53 (regla 9): mismo dibujo; Xeno en pánico, Sofía con su maleta en tu sala, TÚ / TU CRUSH, "¿EN MI CASA?".
+const Thumb53 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
+    <g transform="translate(960 540) scale(1.2) translate(-960 -540)" style={{ filter: 'blur(3px)' }}><SalaFondo t={t} /><Sofa /></g>
+    <rect width={W} height={H} fill="#2A0E08" opacity="0.3" />
+    <circle cx="1380" cy="430" r="520" fill="#FF7AB0" opacity="0.2" style={{ mixBlendMode: 'screen' }} />
+    <circle cx="520" cy="480" r="460" fill="#FFC86A" opacity="0.2" style={{ mixBlendMode: 'screen' }} />
+    <g transform="translate(560 1560) scale(1.75)"><Cuerpo who="X" exp="asustado" t={t} look={0.6} pose="cara" /></g>
+    <g transform="translate(1400 1560) scale(1.75)"><Cuerpo who="S" exp="sonrisa" t={t} look={-0.7} pose="saluda" /></g>
+    <g transform="translate(1690 900) rotate(6)" filter="url(#rim3)"><rect x="-110" y="-150" width="220" height="280" rx="24" fill="#7C5BD6" stroke={OL} strokeWidth="6" /><rect x="-50" y="-200" width="100" height="60" rx="20" fill="none" stroke={OL} strokeWidth="14" /><path d="M-110 -40 L110 -40" stroke="#5A3FAE" strokeWidth="10" /><circle cx="-60" cy="60" r="16" fill="#FFD84A" stroke={OL} strokeWidth="3" /></g>
+    <Corazones t={1.7} n={8} /><Nieve t={2} n={40} />
+    <defs><radialGradient id="vinT3" cx="0.5" cy="0.5" r="0.72"><stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#160608" stopOpacity="0.75" /></radialGradient></defs>
+    <rect width={W} height={H} fill="url(#vinT3)" />
+    {[['TÚ', 330, 150, '#5CE8FF'], ['TU CRUSH', 1580, 150, '#FF6FD8']].map(([txt, x, y, c]) => <g key={txt} transform={`translate(${x} ${y})`}>
+      <text textAnchor="middle" fontFamily={TIT3} fontSize="96" fill={c} stroke="#14101E" strokeWidth="16" paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>)}
+    <g transform="translate(960 1010) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="180" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">¿EN MI CASA?</text>
+      <text textAnchor="middle" fontFamily={TIT3} fontSize="180" fill="#FFD84A" stroke="#FFD84A" strokeWidth="2">¿EN MI CASA?</text></g>
+  </svg></AbsoluteFill>; };
 registerRoot(() => <>
+  <Composition id="THUMB53" component={Thumb53} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="THUMB52" component={Thumb52} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="V52" component={VideoN4} durationInFrames={Math.ceil(TL.dur * FPSV)} fps={FPSV} width={W} height={H} />
   <Composition id="V53" component={Video53} durationInFrames={Math.ceil(TL53.dur * FPSV)} fps={FPSV} width={W} height={H} />
