@@ -1,0 +1,97 @@
+"""v53 · mezcla: plan_audio.json + audio/lNNN.wav -> v52/mezcla.wav (44,1 kHz estéreo).
+- Voz: misma cadena que ensamblar_cartoon.sh (paso alto 80 Hz, -2 dB en 250 Hz, +3 dB en 3,2 kHz, compresor 3:1, limitador).
+- Música: original, hecha aquí con numpy (sin derechos): campanitas, celesta y pizzicato navideño, suave y constante,
+  como el fondo de la referencia (STYLE_GUIDE §10). Va 11 dB por debajo de la voz (MUSDB) con ducking bajo la voz.
+- Efectos: assets/sfx (CC0, ver MANIFEST.csv), bajos y con ducking: nunca tapan la voz.
+- Final: loudnorm a -15,5 LUFS (lo medido en la referencia), pico -1,5 dB.
+Uso: python3 mezcla52.py
+"""
+import json, os, subprocess
+import numpy as np
+here = os.path.dirname(os.path.abspath(__file__)); raiz = os.path.dirname(os.path.dirname(here))
+SR = 44100
+plan = json.load(open(os.path.join(here, 'plan_audio.json')))
+N = int(plan['dur'] * SR)
+
+def lee(f, sr=SR):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(sr), '-f', 'f32le', '-'], capture_output=True).stdout
+    return np.frombuffer(raw, np.float32).copy()
+def escribe(f, a):
+    a = np.asarray(a, np.float32)
+    if a.ndim == 1: a = np.stack([a, a], 1)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', f], input=a.tobytes(), check=True)
+
+# ---------- voz ----------
+voz = np.zeros(N, np.float32)
+for v in plan['voces']:
+    a = lee(os.path.join(here, 'audio', f"l{v['i']:03d}.wav"))
+    i0 = int(v['a'] * SR); voz[i0:i0 + len(a)] += a[:max(0, N - i0)]
+escribe(os.path.join(here, 'voz_cruda.wav'), voz)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(here, 'voz_cruda.wav'), '-af',
+                'highpass=f=80,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3,acompressor=threshold=0.08:ratio=3:attack=5:release=90:makeup=2,alimiter=limit=0.95',
+                os.path.join(here, 'voz.wav')], check=True)
+
+# ---------- música navideña original ----------
+rng = np.random.default_rng(52); t = np.arange(N) / SR
+bpm = 104; beat = 60 / bpm
+def hz(m): return 440 * 2 ** ((m - 69) / 12)
+PROG = [[60, 64, 67], [57, 60, 64], [53, 57, 60], [55, 59, 62]]   # Do - lam - Fa - Sol (progresión común, melodía propia)
+MEL = [76, 74, 72, 74, 76, 76, 79, 76, 77, 76, 74, 72, 74, 72, 71, 67]   # 16 corcheas por compás x 4 compases, propia
+mus = np.zeros(N, np.float32)
+def nota(f0, dur, timbre):
+    n = int(dur * SR); tt = np.arange(n) / SR
+    if timbre == 'piz':  e = np.exp(-tt * 9); w = np.sin(2 * np.pi * f0 * tt) + 0.35 * np.sin(4 * np.pi * f0 * tt)
+    elif timbre == 'cel': e = np.exp(-tt * 3.5); w = np.sin(2 * np.pi * f0 * tt) + 0.25 * np.sin(2 * np.pi * 4 * f0 * tt) * np.exp(-tt * 8)
+    else: e = np.minimum(1, tt / 0.3) * np.exp(-tt * 0.6); w = np.sin(2 * np.pi * f0 * tt) + 0.2 * np.sin(2 * np.pi * 2.01 * f0 * tt)
+    return (w * e).astype(np.float32)
+def pon(a, s):
+    i0 = int(s * SR)
+    if i0 < N: mus[i0:i0 + len(a)] += a[:N - i0]
+compas = beat * 4; k = 0; s = 0.0
+while s < plan['dur']:
+    ch = PROG[k % 4]
+    for b in range(4):   # pizzicato en el bajo, en cada tiempo
+        pon(0.22 * nota(hz(ch[0] - 12 if b % 2 == 0 else ch[2] - 12), beat * 0.9, 'piz'), s + b * beat)
+    for j, m in enumerate(ch): pon(0.05 * nota(hz(m), compas * 1.1, 'pad'), s)
+    if (k // 4) % 2 == 1:   # la melodía de celesta entra cada 4 compases y descansa otros 4 (no cansa bajo la voz)
+        for j in range(4): pon(0.09 * nota(hz(MEL[(k % 4) * 4 + j]), beat * 1.2, 'cel'), s + j * beat)
+    else:
+        for j in range(8): pon(0.05 * nota(hz(ch[j % 3] + 12), beat * 0.6, 'cel'), s + j * beat / 2)
+    k += 1; s += compas
+# campanitas de trineo (ruido agudo en corcheas)
+camp = rng.standard_normal(N).astype(np.float32)
+camp = np.diff(np.concatenate([[0], camp])).astype(np.float32)   # paso alto simple
+env = np.zeros(N, np.float32); paso = beat / 2
+for i in range(int(plan['dur'] / paso)):
+    i0 = int(i * paso * SR); n = int(0.09 * SR); env[i0:i0 + n] += (0.5 if i % 2 else 1.0) * np.exp(-np.arange(min(n, N - i0)) / SR * 40)
+mus += 0.018 * camp * env
+mus = np.convolve(mus, np.ones(3) / 3, 'same').astype(np.float32)
+escribe(os.path.join(here, 'musica.wav'), mus)
+
+# ---------- efectos ----------
+SFX = {'pop': ('cartoon-comedia/cartoon-pop-01.mp3', 0.5), 'golpe': ('cartoon-comedia/cartoon-bonk-01.mp3', 0.45),
+       'boing': ('cartoon-comedia/cartoon-boing-01.mp3', 0.5), 'whoosh': ('transiciones-whoosh/short-video-whoosh-01.mp3', 0.35),
+       'brillo': ('magia-scifi/owner-2026-09-22-short-magic-sparkle.mp3', 0.3), 'ding': ('instrumentos/instrument-chime-bar-36.mp3', 0.35),
+       'papel': ('papel-tela/paper-fabric-card-flip-06.mp3', 0.45), 'pasos': ('pasos/footsteps-concrete-03.mp3', 0.25)}
+cache = {}; fx = np.zeros(N, np.float32)
+for nom, ts in plan['sfx']:
+    if nom not in SFX: continue
+    f, g = SFX[nom]
+    if nom not in cache:
+        a = lee(os.path.join(raiz, 'assets', 'sfx', f)); a = a[:int(1.2 * SR)]; a = a / (np.abs(a).max() + 1e-6)
+        a[-int(0.05 * SR):] *= np.linspace(1, 0, int(0.05 * SR)); cache[nom] = a
+    a = cache[nom] * g; i0 = int(ts * SR)
+    if i0 < N: fx[i0:i0 + len(a)] += a[:N - i0]
+escribe(os.path.join(here, 'sfx.wav'), fx * 0.5)
+
+# ---------- mezcla final: música 11 dB bajo la voz (en LUFS) con ducking; efectos con ducking suave ----------
+def lufs(f):
+    o = subprocess.run(['ffmpeg', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return float([l for l in o.splitlines() if l.strip().startswith('I:')][-1].split()[1])
+gm = 10 ** (((lufs(os.path.join(here, 'voz.wav')) - float(os.environ.get('MUSDB', 11))) - lufs(os.path.join(here, 'musica.wav'))) / 20)
+fc = (f"[0:a]asplit=3[v][sc][sc2];[1:a]volume={gm:.4f}[m];[m][sc]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=450[md];"
+      f"[2:a][sc2]sidechaincompress=threshold=0.05:ratio=3:attack=10:release=300[fxd];[v][md][fxd]amix=inputs=3:normalize=0:duration=first,"
+      f"loudnorm=I=-15.5:TP=-1.5:LRA=11[a]")
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(here, 'voz.wav'), '-i', os.path.join(here, 'musica.wav'), '-i', os.path.join(here, 'sfx.wav'),
+                '-filter_complex', fc, '-map', '[a]', '-ar', str(SR), os.path.join(here, 'mezcla.wav')], check=True)
+print('mezcla lista:', round(N / SR, 1), 's; música x', round(gm, 3), '; efectos', len(plan['sfx']))

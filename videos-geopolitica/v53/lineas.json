@@ -1,0 +1,1282 @@
+[
+{
+"who": "N",
+"txt": "Son las once y cincuenta y nueve de la Nochebuena. Tu mamá acaba de darle play al video más vergonzoso de tu vida. Y la chica que te gusta está sentada en tu sofá.",
+"set": "sala",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.36,
+"pose": "cara"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"rot": "TU SALA · 24 DIC · 11:59 P. M.",
+"reloj": "11:59"
+},
+{
+"who": "MA",
+"txt": "¡Miren! ¡Aquí tenía cinco años!",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"etq": [
+"TU MAMÁ",
+"MA"
+]
+},
+{
+"who": "X",
+"txt": "¡Mamá, no! ¡Ese no!",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"kw": "¡ESE NO!",
+"fx": "susto"
+},
+{
+"who": "N",
+"txt": "Y afuera, pegado a la ventana, Bruno está transmitiendo todo en vivo. Para todo el colegio.",
+"set": "calle",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"cartel": "EN VIVO · 212 VIENDO",
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Seis horas antes, todo parecía una Nochebuena normal.",
+"set": "entrada",
+"tipo": "gp",
+"pj": [],
+"rot": "TU CASA · 24 DIC · 6:00 P. M.",
+"reloj": "6:00",
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Seis de la tarde. Suena el timbre. Abres la puerta. Y es Sofía. Con una maleta y la nariz roja del frío.",
+"set": "entrada",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"etq": [
+"TU CRUSH",
+"S"
+],
+"fx": "nieve",
+"reloj": "6:00"
+},
+{
+"who": "S",
+"txt": "Se fue la luz en todo mi edificio. Y mis papás quedaron atrapados en el aeropuerto por la nieve.",
+"set": "entrada",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MA",
+"txt": "¡Pues te quedas aquí! ¡En esta casa nadie pasa la Nochebuena solo!",
+"set": "entrada",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "N",
+"txt": "Tu mamá dijo eso mirándote a ti. Con esa sonrisa. La sonrisa de quien ya tiene un plan.",
+"set": "entrada",
+"tipo": "pp",
+"pj": [
+{
+"who": "MA",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Y el plan está en la mesa del comedor: una caja de cartón que dice, en letras rojas, NO ABRIR.",
+"set": "comedor",
+"tipo": "obj",
+"pj": [],
+"obj": "caja",
+"nota": "NO ABRIR · Videos de Xeno"
+},
+{
+"who": "MA",
+"txt": "A medianoche, como cada año, vemos los videos de cuando eras chiquito. ¡Le va a encantar a Sofía!",
+"set": "comedor",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
+"who": "N",
+"txt": "Seis horas. Una caja. Y adentro, todo lo que juraste que nadie vería jamás.",
+"set": "comedor",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"6 horas hasta medianoche"
+],
+[
+"2",
+"Esconder la caja"
+]
+]
+},
+{
+"who": "N",
+"txt": "Tu misión es simple: esconder esa caja antes de las doce. Sin que nadie se dé cuenta.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "MISIÓN",
+"reloj": "6:20"
+},
+{
+"who": "N",
+"txt": "Seis y media. Cocina. Tu mamá pone a Sofía a hacer galletas contigo.",
+"set": "cocina",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"rot": "COCINA · 6:30 P. M.",
+"reloj": "6:30"
+},
+{
+"who": "S",
+"txt": "Te advierto: a mí las galletas siempre se me queman. Siempre.",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "Tranquila. Yo me sé la receta de mi abuela. Nunca falla.",
+"set": "cocina",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
+"who": "N",
+"txt": "Falló. En dos minutos hay harina en el techo, en tu pelo y, por alguna razón, en el perro.",
+"set": "cocina",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"fx": "brillo",
+"kw": "¡HARINA!"
+},
+{
+"who": "N",
+"txt": "Y Sofía se ríe. No de ti. Contigo. Y por un segundo se te olvida la caja.",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "MA",
+"txt": "Hijo, ¡te llegó un paquete de la abuela!",
+"set": "cocina",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Es un suéter navideño. Tejido a mano. Con tu cara en el centro. Tu cara de bebé.",
+"set": "cocina",
+"tipo": "obj",
+"pj": [],
+"obj": "sueter",
+"kw": "¿MI CARA?"
+},
+{
+"who": "S",
+"txt": "Ay, no. Es lo más bonito que he visto en mi vida.",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "X",
+"txt": "Es lo más horrible que he visto en mi vida.",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Guárdalo. Ese suéter va a volver.",
+"set": "cocina",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"etq": [
+"GUÁRDALO",
+"X"
+]
+},
+{
+"who": "N",
+"txt": "Siete y media. Primer intento. Mientras todos ponen la mesa, agarras la caja y subes a tu cuarto.",
+"set": "comedor",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.4,
+"pose": "celu"
+}
+],
+"rot": "COMEDOR · 7:30 P. M.",
+"reloj": "7:30"
+},
+{
+"who": "N",
+"txt": "La metes debajo de la cama. Detrás de los zapatos. Debajo de tres cobijas.",
+"set": "cuarto",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "TU CUARTO · 7:34 P. M."
+},
+{
+"who": "MA",
+"txt": "¡Hijo! ¡Encontré la caja debajo de tu cama! ¡Qué raro, la bajo otra vez!",
+"set": "cuarto",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"kw": "¡NOOO!"
+},
+{
+"who": "N",
+"txt": "Tu mamá tiene un radar para tus secretos. Desde que naciste.",
+"set": "cuarto",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Pero aquí va algo real. En mil novecientos sesenta y seis, Aronson, Willerman y Floyd descubrieron el efecto del tropiezo.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Aronson, Willerman y Floyd, 1966"
+]
+],
+"cartel": "DATO REAL"
+},
+{
+"who": "N",
+"txt": "Alguien que hace bien las cosas cae mejor después de un error torpe. O sea: la vergüenza, a veces, te hace más querible.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "MÁS QUERIBLE"
+},
+{
+"who": "X",
+"txt": "Eso dice la ciencia. Yo digo que me muero.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Ocho y media. La cena. Y suena tu celular. Es Mateo.",
+"set": "comedor",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"rot": "COMEDOR · 8:30 P. M.",
+"reloj": "8:30"
+},
+{
+"who": "MT",
+"txt": "Hermano, Bruno está afuera de tu casa. Con una cámara. Dice que va a transmitir tu Nochebuena con tu crush.",
+"set": "calle",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"etq": [
+"MATEO",
+"MT"
+],
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Y entiendes por qué. El viernes, en el colegio, Bruno perdió su apuesta de los doce regalos frente a todos.",
+"set": "pasillo",
+"tipo": "gp",
+"pj": [
+{
+"who": "K",
+"exp": "enojado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "PASILLO · 18 DIC · 7:05 A. M.",
+"fx": "gente"
+},
+{
+"who": "K",
+"txt": "Esto no se queda así, casillero siete. En Navidad me las cobro.",
+"set": "pasillo",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "enojado",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"kw": "¡ME LAS COBRO!"
+},
+{
+"who": "N",
+"txt": "Lo dijo con la boca llena de galleta. Pero lo dijo en serio.",
+"set": "pasillo",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Te asomas. Bruno está en la acera, con un gorro de Santa y un aro de luz.",
+"set": "calle",
+"tipo": "gp",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"fx": "nieve",
+"rot": "TU CALLE · 8:34 P. M."
+},
+{
+"who": "K",
+"txt": "¡Buenas noches, colegio! Hoy, en exclusiva: el del casillero siete y su Nochebuena romántica.",
+"set": "calle",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"cartel": "EN VIVO · 38 VIENDO"
+},
+{
+"who": "N",
+"txt": "Treinta y ocho personas viendo. Ahora cincuenta. Ahora ochenta.",
+"set": "calle",
+"tipo": "obj",
+"pj": [],
+"obj": "celu",
+"kw": "80 VIENDO"
+},
+{
+"who": "N",
+"txt": "Ahora no es solo tu mamá. Si esa caja se abre, la va a ver todo el colegio.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "TODO EL COLEGIO"
+},
+{
+"who": "N",
+"txt": "Nueve en punto. Tu mamá saca el juego de mímica. Tradición familiar. Nadie puede negarse.",
+"set": "sala",
+"tipo": "gp",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.38,
+"pose": "arriba"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"rot": "TU SALA · 9:00 P. M.",
+"reloj": "9:00"
+},
+{
+"who": "MA",
+"txt": "Hijo, te toca. ¡Tienes que actuar una película romántica!",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"kw": "¿ROMÁNTICA?"
+},
+{
+"who": "N",
+"txt": "Actúas la única que se te ocurre. Mueves los brazos como un barco que se hunde.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "S",
+"txt": "¡El barco que se hunde! ¿La del barco? ¡La del barco que se hunde y él no cabe en la puerta!",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Adivinó en cuatro segundos. Récord familiar. Tu mamá aplaude. Y tú te pones rojo hasta las orejas.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "RÉCORD"
+},
+{
+"who": "MA",
+"txt": "Ustedes dos hacen buen equipo, ¿eh?",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Y por la ventana, el contador de Bruno sube a ciento veinte personas viendo.",
+"set": "calle",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"cartel": "EN VIVO · 120 VIENDO"
+},
+{
+"who": "N",
+"txt": "Nueve y media. Segundo intento. Plan nuevo: enterrar la caja en la nieve del patio.",
+"set": "patio",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "PATIO DE TU CASA · 9:30 P. M.",
+"reloj": "9:30",
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Cavas con una cuchara de la cena. Porque las palas estaban en el garaje y el garaje lo vigila tu mamá.",
+"set": "patio",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"fx": "nieve"
+},
+{
+"who": "S",
+"txt": "¿Qué haces cavando en la nieve con una cuchara?",
+"set": "patio",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "nieve"
+},
+{
+"who": "X",
+"txt": "Yo… busco… lombrices. Navideñas.",
+"set": "patio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¿LOMBRICES?"
+},
+{
+"who": "N",
+"txt": "Lombrices navideñas. Brillante. Ella te mira raro. Y luego te tira una bola de nieve en la cara.",
+"set": "patio",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"fx": "nieve",
+"kw": "¡PUM!"
+},
+{
+"who": "N",
+"txt": "Guerra de nieve. Cinco minutos. Y cuando vuelves a mirar, la caja ya no está.",
+"set": "patio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "susto"
+},
+{
+"who": "MA",
+"txt": "¡Hijo! ¡La caja estaba en la nieve! ¡Se iba a mojar! ¡Ya la entré!",
+"set": "entrada",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Otro dato real. En mil novecientos sesenta y ocho, Robert Zajonc describió el efecto de mera exposición.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Zajonc, 1968"
+]
+],
+"cartel": "DATO REAL"
+},
+{
+"who": "N",
+"txt": "Lo que vemos más seguido nos termina gustando más. Seis horas en la misma casa cuentan. Mucho.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Diez y media. Encuentras a Sofía sola en la sala. Con la caja abierta en las piernas.",
+"set": "sala",
+"tipo": "gp",
+"pj": [
+{
+"who": "S",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "TU SALA · 10:30 P. M.",
+"reloj": "10:30"
+},
+{
+"who": "X",
+"txt": "¡No! ¡No mires eso!",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"kw": "¡NO MIRES!"
+},
+{
+"who": "S",
+"txt": "Tranquilo. No vi nada. Solo estaba leyendo los nombres de las cintas.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Hay una que dice: Acto del kínder. Las ovejas. Y Sofía la está mirando con una sonrisa que no entiendes.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"obj": "cinta",
+"nota": "Acto del kínder · Las ovejas"
+},
+{
+"who": "N",
+"txt": "Luego cierra la caja. Y la pone otra vez en la mesa. Como si nada.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Once y media. Último intento. Esperas a que todos estén en la cocina, agarras la caja y corres a la calle.",
+"set": "calle",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"rot": "TU CALLE · 11:30 P. M.",
+"reloj": "11:30",
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Y chocas con Bruno. La caja vuela. Las cintas caen en la nieve. Y la cámara lo graba todo.",
+"set": "calle",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"fx": "susto",
+"cartel": "EN VIVO · 212 VIENDO"
+},
+{
+"who": "K",
+"txt": "¡Doscientas doce personas! ¡Gracias, colegio!",
+"set": "calle",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "MA",
+"txt": "¡Ay, qué bien! ¡Las trajiste justo a tiempo! ¡Ya casi es medianoche!",
+"set": "entrada",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Doscientas doce personas mirando. Tu mamá con la cinta del kínder en la mano. Y el reloj marcando las once y cincuenta y nueve.",
+"set": "sala",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"reloj": "11:59",
+"kw": "11:59"
+},
+{
+"who": "N",
+"txt": "Volvemos a donde empezamos. Play.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"obj": "tele",
+"fx": "flash"
+},
+{
+"who": "N",
+"txt": "En la pantalla: un escenario de kínder. Tú, a los cinco años, disfrazado de oveja. Llorando. Porque se te olvidó la canción.",
+"set": "escenario",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "ACTO DEL KÍNDER · 2017"
+},
+{
+"who": "N",
+"txt": "Y a tu lado, otra oveja. Más chiquita. Que te agarra la mano y canta por los dos.",
+"set": "escenario",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Esa oveja tiene un broche de estrella.",
+"set": "escenario",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¡EL BROCHE!"
+},
+{
+"who": "X",
+"txt": "Esa… ¿eres tú?",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¿ERES TÚ?"
+},
+{
+"who": "S",
+"txt": "Por eso me sonreí con la caja. Yo también tengo esa cinta. Y la traje. Para que estemos a mano.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Y saca de su maleta otra cinta. Su versión. Donde la oveja que llora eres tú, pero la que se cae del escenario es ella.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"obj": "cinta",
+"nota": "Sofía · Kínder · No abrir"
+},
+{
+"who": "N",
+"txt": "En la transmisión de Bruno, los comentarios cambian. Ya no dicen jajaja. Dicen: qué tiernos.",
+"set": "calle",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "triste",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"cartel": "QUÉ TIERNOS · 412 VIENDO"
+},
+{
+"who": "N",
+"txt": "Y Sofía se pone el suéter de la abuela. El de tu cara de bebé.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"obj": "sueter",
+"fx": "corazones"
+},
+{
+"who": "S",
+"txt": "¿Qué? Te dije que era lo más bonito que he visto.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Doce campanadas. Afuera estallan los fuegos artificiales sobre la plaza.",
+"set": "plaza",
+"tipo": "gp",
+"pj": [],
+"rot": "PLAZA DEL PUEBLO · 25 DIC · 12:00 A. M.",
+"reloj": "12:00",
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Y tu mamá trae la última bandeja de galletas. Las que hicieron ustedes. Ni una quemada.",
+"set": "comedor",
+"tipo": "obj",
+"pj": [],
+"obj": "galletas",
+"kw": "¡NI UNA QUEMADA!"
+},
+{
+"who": "S",
+"txt": "Es la primera vez que no se me queman.",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "X",
+"txt": "Es que esta vez no las hiciste sola.",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "MA",
+"txt": "Bueno, ¿y ahora vemos el video de cuando te hiciste pipí en la piscina?",
+"set": "comedor",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"kw": "¡MAMÁ!"
+},
+{
+"who": "N",
+"txt": "Y así terminó la Nochebuena. O eso crees.",
+"set": "entrada",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"rot": "TU CASA · 25 DIC · 9:00 A. M.",
+"fx": "nieve"
+},
+{
+"who": "N",
+"txt": "Porque a la mañana siguiente, Mateo te manda un mensaje.",
+"set": "cuarto",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "MT",
+"txt": "Hermano, emergencia. Mi mamá vio la transmisión. Y acaba de invitar a Bruno a pasar el Año Nuevo en mi casa.",
+"set": "calle",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"kw": "¿PARTE 2?"
+},
+{
+"who": "N",
+"txt": "¿Tú qué video de tu infancia jamás dejarías que vieran? ¿Y quién crees que sobrevive al Año Nuevo con Bruno? Te leo en los comentarios.",
+"set": "sala",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+}
+]
