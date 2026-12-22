@@ -1,0 +1,114 @@
+{
+ "titulo": "En mi pueblo, si te da vergüenza, te haces chiquito",
+ "referencia": "Fórmula 'mundo con una regla' en 3D de bloques. Premisa, guion y personajes propios. Chiste visible desde el cuadro 1, sin frase de cierre, giro emotivo.",
+ "kw": [
+  "vergüenza",
+  "chiquito",
+  "mamá",
+  "maestra",
+  "buscando",
+  "saludó",
+  "taza",
+  "papá",
+  "bailó",
+  "encogió",
+  "nosotros",
+  "fiesta",
+  "escuela",
+  "escoba",
+  "rieron",
+  "vio",
+  "entendió",
+  "primera",
+  "corrí",
+  "ese",
+  "crecimos",
+  "altos"
+ ],
+ "lineas": [
+  {
+   "p": "linea",
+   "plano": "gancho",
+   "t": "En mi pueblo, si te da vergüenza, te haces chiquito.",
+   "emo": "intriga"
+  },
+  {
+   "p": "linea",
+   "plano": "maestra",
+   "t": "Mi amigo le dijo mamá a la maestra… todavía lo estamos buscando.",
+   "emo": "burla"
+  },
+  {
+   "p": "linea",
+   "plano": "taza",
+   "t": "Mi hermana saludó a uno que no la saludaba a ella. Ahora cabe en una taza.",
+   "emo": "burla"
+  },
+  {
+   "p": "linea",
+   "plano": "boda",
+   "t": "Mi papá, en cambio, bailó en la boda de mi tía… y no se encogió.",
+   "emo": "burla"
+  },
+  {
+   "p": "linea",
+   "plano": "nosotros",
+   "t": "Nos encogimos nosotros.",
+   "emo": "burla",
+   "pausa": 0.35
+  },
+  {
+   "p": "linea",
+   "plano": "escuela",
+   "t": "Pero un día hubo fiesta en mi escuela.",
+   "emo": "intriga"
+  },
+  {
+   "p": "linea",
+   "plano": "escoba",
+   "t": "Y mi papá llegó directo del trabajo, con su escoba.",
+   "emo": "narr"
+  },
+  {
+   "p": "linea",
+   "plano": "risas",
+   "t": "Todos se rieron. Y yo me hice chiquito.",
+   "emo": "narr",
+   "pausa": 0.3
+  },
+  {
+   "p": "linea",
+   "plano": "vio",
+   "t": "Él me vio. Y entendió por qué.",
+   "emo": "narr",
+   "pausa": 0.4
+  },
+  {
+   "p": "linea",
+   "plano": "encoge",
+   "t": "Y por primera vez, mi papá se hizo chiquito.",
+   "emo": "narr",
+   "pausa": 0.55
+  },
+  {
+   "p": "linea",
+   "plano": "grita",
+   "t": "Entonces corrí, y grité: ¡ese es mi papá!",
+   "emo": "intriga",
+   "pausa": 0.2
+  },
+  {
+   "p": "linea",
+   "plano": "crecen",
+   "t": "Y los dos crecimos…",
+   "emo": "narr",
+   "pausa": 0.2
+  },
+  {
+   "p": "linea",
+   "plano": "altos",
+   "t": "más altos que la escuela.",
+   "emo": "narr"
+  }
+ ]
+}

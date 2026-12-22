@@ -1,0 +1,104 @@
+{
+ "titulo": "En mi pueblo, en Nochebuena, si pones una silla de más, vuelve quien más extrañas",
+ "referencia": "Fórmula 'mundo con una regla' en 3D de bloques. Premisa, guion y personajes propios. Chiste visible desde el cuadro 1, sin frase de cierre, giro emotivo. Pieza de Nochebuena.",
+ "kw": [
+  "nochebuena",
+  "silla",
+  "vuelve",
+  "extrañas",
+  "siete",
+  "gatos",
+  "suegra",
+  "papá",
+  "sal",
+  "doce",
+  "nunca",
+  "olvidado",
+  "abuelo",
+  "puse",
+  "nadie",
+  "vino",
+  "ido",
+  "mecedora",
+  "movió"
+ ],
+ "lineas": [
+  {
+   "p": "linea",
+   "plano": "gancho",
+   "t": "En mi pueblo, en Nochebuena, si pones una silla de más, vuelve quien más extrañas.",
+   "emo": "intriga"
+  },
+  {
+   "p": "linea",
+   "plano": "gatos",
+   "t": "La vecina puso siete. Le volvieron los siete gatos.",
+   "emo": "burla"
+  },
+  {
+   "p": "linea",
+   "plano": "suegra",
+   "t": "Rubén puso una por error… y le volvió la suegra.",
+   "emo": "burla"
+  },
+  {
+   "p": "linea",
+   "plano": "pan",
+   "t": "Al panadero le volvió su papá, y lo primero que dijo fue: a este pan le falta sal.",
+   "emo": "burla",
+   "pausa": 0.3
+  },
+  {
+   "p": "linea",
+   "plano": "abuela",
+   "t": "Pero mi abuela nunca pone la silla.",
+   "emo": "intriga"
+  },
+  {
+   "p": "linea",
+   "plano": "olvido",
+   "t": "Yo pensé que ya había olvidado a mi abuelo.",
+   "emo": "narr"
+  },
+  {
+   "p": "linea",
+   "plano": "puse",
+   "t": "Así que este año la puse yo.",
+   "emo": "narr",
+   "pausa": 0.3
+  },
+  {
+   "p": "linea",
+   "plano": "doce",
+   "t": "Dieron las doce… y no llegó nadie.",
+   "emo": "narr",
+   "pausa": 0.45
+  },
+  {
+   "p": "linea",
+   "plano": "novino",
+   "t": "Le dije: abuela, no vino.",
+   "emo": "narr"
+  },
+  {
+   "p": "linea",
+   "plano": "rio",
+   "t": "Y ella se rió: ¿cómo va a venir, mi amor…",
+   "emo": "narr",
+   "pausa": 0.25
+  },
+  {
+   "p": "linea",
+   "plano": "ido",
+   "t": "si nunca se ha ido?",
+   "emo": "narr",
+   "pausa": 0.5
+  },
+  {
+   "p": "linea",
+   "plano": "mecedora",
+   "t": "Y detrás de ella, la mecedora se movió.",
+   "emo": "narr"
+  }
+ ]
+}
