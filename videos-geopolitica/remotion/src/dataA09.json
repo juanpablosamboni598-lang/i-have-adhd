@@ -1,0 +1,1006 @@
+{
+ "frames": 1318,
+ "dur": 43.900333333333336,
+ "lineas": [
+  {
+   "plano": "santi",
+   "p": "gancho",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 0.25,
+   "fin": 4.096,
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.25,
+     "fin": 0.37,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.37,
+     "fin": 0.51,
+     "kw": false
+    },
+    {
+     "w": "pueblo,",
+     "ini": 0.51,
+     "fin": 0.81,
+     "kw": false
+    },
+    {
+     "w": "si",
+     "ini": 1.05,
+     "fin": 1.27,
+     "kw": false
+    },
+    {
+     "w": "alguien",
+     "ini": 1.27,
+     "fin": 1.53,
+     "kw": true
+    },
+    {
+     "w": "piensa",
+     "ini": 1.53,
+     "fin": 1.87,
+     "kw": true
+    },
+    {
+     "w": "en",
+     "ini": 1.87,
+     "fin": 2.03,
+     "kw": false
+    },
+    {
+     "w": "ti,",
+     "ini": 2.03,
+     "fin": 2.15,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 2.51,
+     "fin": 2.61,
+     "kw": false
+    },
+    {
+     "w": "te",
+     "ini": 2.61,
+     "fin": 2.71,
+     "kw": false
+    },
+    {
+     "w": "prende",
+     "ini": 2.71,
+     "fin": 3.01,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 3.01,
+     "fin": 3.13,
+     "kw": false
+    },
+    {
+     "w": "foco",
+     "ini": 3.13,
+     "fin": 3.43,
+     "kw": true
+    },
+    {
+     "w": "en",
+     "ini": 3.43,
+     "fin": 3.53,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 3.53,
+     "fin": 3.61,
+     "kw": false
+    },
+    {
+     "w": "cabeza.",
+     "ini": 3.61,
+     "fin": 3.89,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "En mi pueblo, si alguien piensa en ti, se te prende un foco en la cabeza.",
+   "oido": "En mi pueblo, si alguien piensa en ti, se te prende un foco en la cabeza."
+  },
+  {
+   "plano": "ruben",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 4.196,
+   "fin": 8.227,
+   "palabras": [
+    {
+     "w": "Rubén",
+     "ini": 4.196,
+     "fin": 4.616,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 4.616,
+     "fin": 4.716,
+     "kw": false
+    },
+    {
+     "w": "debe",
+     "ini": 4.716,
+     "fin": 4.876,
+     "kw": true
+    },
+    {
+     "w": "dinero",
+     "ini": 4.876,
+     "fin": 5.176,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 5.176,
+     "fin": 5.336,
+     "kw": false
+    },
+    {
+     "w": "todo",
+     "ini": 5.336,
+     "fin": 5.496,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 5.496,
+     "fin": 5.636,
+     "kw": false
+    },
+    {
+     "w": "pueblo…",
+     "ini": 5.636,
+     "fin": 6.276,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 6.276,
+     "fin": 6.676,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 6.676,
+     "fin": 6.836,
+     "kw": false
+    },
+    {
+     "w": "suyo",
+     "ini": 6.836,
+     "fin": 7.196,
+     "kw": false
+    },
+    {
+     "w": "parece",
+     "ini": 7.196,
+     "fin": 7.496,
+     "kw": false
+    },
+    {
+     "w": "discoteca.",
+     "ini": 7.496,
+     "fin": 8.116,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Rubén le debe dinero a todo el pueblo… y el suyo parece discoteca.",
+   "oido": "Rubén le debe dinero a todo el pueblo… y el suyo parece discoteca."
+  },
+  {
+   "plano": "ex",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 8.327,
+   "fin": 12.205,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 8.327,
+     "fin": 8.467,
+     "kw": false
+    },
+    {
+     "w": "amigo",
+     "ini": 8.467,
+     "fin": 8.687,
+     "kw": false
+    },
+    {
+     "w": "dijo,",
+     "ini": 8.687,
+     "fin": 8.967,
+     "kw": false
+    },
+    {
+     "w": "ya",
+     "ini": 9.207,
+     "fin": 9.667,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 9.667,
+     "fin": 9.887,
+     "kw": false
+    },
+    {
+     "w": "olvidé.",
+     "ini": 9.887,
+     "fin": 10.387,
+     "kw": true
+    },
+    {
+     "w": "Y",
+     "ini": 10.467,
+     "fin": 10.727,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 10.727,
+     "fin": 10.867,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 10.867,
+     "fin": 11.047,
+     "kw": false
+    },
+    {
+     "w": "ex",
+     "ini": 11.047,
+     "fin": 11.287,
+     "kw": true
+    },
+    {
+     "w": "se",
+     "ini": 11.287,
+     "fin": 11.587,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 11.587,
+     "fin": 11.707,
+     "kw": false
+    },
+    {
+     "w": "prendió.",
+     "ini": 11.707,
+     "fin": 12.067,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Mi amigo dijo: ya la olvidé. Y a su ex se le prendió.",
+   "oido": "Mi amigo dijo, ya la olvidé. Y a su ex se le prendió."
+  },
+  {
+   "plano": "profe",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 12.305,
+   "fin": 15.691,
+   "palabras": [
+    {
+     "w": "Al",
+     "ini": 12.305,
+     "fin": 12.505,
+     "kw": false
+    },
+    {
+     "w": "profesor,",
+     "ini": 12.505,
+     "fin": 13.105,
+     "kw": true
+    },
+    {
+     "w": "los",
+     "ini": 13.385,
+     "fin": 13.485,
+     "kw": false
+    },
+    {
+     "w": "domingos",
+     "ini": 13.485,
+     "fin": 13.965,
+     "kw": true
+    },
+    {
+     "w": "en",
+     "ini": 13.965,
+     "fin": 14.085,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 14.085,
+     "fin": 14.185,
+     "kw": false
+    },
+    {
+     "w": "noche,",
+     "ini": 14.185,
+     "fin": 14.485,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 14.645,
+     "fin": 14.905,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 14.905,
+     "fin": 15.045,
+     "kw": false
+    },
+    {
+     "w": "revienta.",
+     "ini": 15.045,
+     "fin": 15.605,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Al profesor, los domingos en la noche… se le revienta.",
+   "oido": "Al profesor, los domingos en la noche, se le revienta."
+  },
+  {
+   "plano": "cena",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 16.241,
+   "fin": 20.086,
+   "palabras": [
+    {
+     "w": "A",
+     "ini": 16.241,
+     "fin": 16.361,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 16.361,
+     "fin": 16.461,
+     "kw": false
+    },
+    {
+     "w": "hermana",
+     "ini": 16.461,
+     "fin": 16.741,
+     "kw": true
+    },
+    {
+     "w": "se",
+     "ini": 16.741,
+     "fin": 16.901,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 16.901,
+     "fin": 16.981,
+     "kw": false
+    },
+    {
+     "w": "prendió",
+     "ini": 16.981,
+     "fin": 17.301,
+     "kw": true
+    },
+    {
+     "w": "cenando.",
+     "ini": 17.301,
+     "fin": 17.761,
+     "kw": false
+    },
+    {
+     "w": "Y",
+     "ini": 17.881,
+     "fin": 18.141,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 18.141,
+     "fin": 18.261,
+     "kw": false
+    },
+    {
+     "w": "papá",
+     "ini": 18.261,
+     "fin": 18.501,
+     "kw": false
+    },
+    {
+     "w": "preguntó,",
+     "ini": 18.501,
+     "fin": 19.061,
+     "kw": false
+    },
+    {
+     "w": "¿quién",
+     "ini": 19.181,
+     "fin": 19.761,
+     "kw": true
+    },
+    {
+     "w": "es?",
+     "ini": 19.761,
+     "fin": 19.981,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "A mi hermana se le prendió cenando. Y mi papá preguntó: ¿quién es?",
+   "oido": "A mi hermana se le prendió cenando. Y mi papá preguntó, ¿quién es?"
+  },
+  {
+   "plano": "santi2",
+   "p": "giro",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 20.486,
+   "fin": 22.138,
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 20.486,
+     "fin": 20.646,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 20.646,
+     "fin": 20.826,
+     "kw": false
+    },
+    {
+     "w": "mío",
+     "ini": 20.826,
+     "fin": 21.086,
+     "kw": false
+    },
+    {
+     "w": "nunca",
+     "ini": 21.086,
+     "fin": 21.526,
+     "kw": true
+    },
+    {
+     "w": "se",
+     "ini": 21.526,
+     "fin": 21.706,
+     "kw": false
+    },
+    {
+     "w": "apaga.",
+     "ini": 21.706,
+     "fin": 22.006,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Pero el mío nunca se apaga.",
+   "oido": "Pero el mío nunca se apaga."
+  },
+  {
+   "plano": "cama",
+   "p": "giro",
+   "dia": null,
+   "emo": "narr",
+   "ini": 22.238,
+   "fin": 24.871,
+   "palabras": [
+    {
+     "w": "Ni",
+     "ini": 22.238,
+     "fin": 22.538,
+     "kw": false
+    },
+    {
+     "w": "dormido.",
+     "ini": 22.538,
+     "fin": 23.058,
+     "kw": true
+    },
+    {
+     "w": "Ni",
+     "ini": 23.358,
+     "fin": 23.718,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 23.718,
+     "fin": 23.858,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 23.858,
+     "fin": 24.038,
+     "kw": false
+    },
+    {
+     "w": "tres",
+     "ini": 24.038,
+     "fin": 24.178,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 24.178,
+     "fin": 24.338,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 24.338,
+     "fin": 24.418,
+     "kw": false
+    },
+    {
+     "w": "mañana.",
+     "ini": 24.418,
+     "fin": 24.658,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Ni dormido. Ni a las tres de la mañana.",
+   "oido": "Ni dormido. Ni a las tres de la mañana."
+  },
+  {
+   "plano": "pasillo",
+   "p": "giro",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 24.971,
+   "fin": 26.696,
+   "palabras": [
+    {
+     "w": "Una",
+     "ini": 24.971,
+     "fin": 25.171,
+     "kw": false
+    },
+    {
+     "w": "noche",
+     "ini": 25.171,
+     "fin": 25.391,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 25.391,
+     "fin": 25.551,
+     "kw": false
+    },
+    {
+     "w": "levanté",
+     "ini": 25.551,
+     "fin": 25.911,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 25.911,
+     "fin": 25.991,
+     "kw": false
+    },
+    {
+     "w": "ver",
+     "ini": 25.991,
+     "fin": 26.151,
+     "kw": false
+    },
+    {
+     "w": "quién",
+     "ini": 26.151,
+     "fin": 26.391,
+     "kw": true
+    },
+    {
+     "w": "era.",
+     "ini": 26.391,
+     "fin": 26.591,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Una noche me levanté a ver quién era.",
+   "oido": "Una noche me levanté a ver quién era."
+  },
+  {
+   "plano": "cocina",
+   "p": "giro",
+   "dia": null,
+   "emo": "narr",
+   "ini": 26.796,
+   "fin": 29.091,
+   "palabras": [
+    {
+     "w": "Era",
+     "ini": 26.796,
+     "fin": 26.956,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 26.956,
+     "fin": 27.096,
+     "kw": false
+    },
+    {
+     "w": "mamá,",
+     "ini": 27.096,
+     "fin": 27.416,
+     "kw": true
+    },
+    {
+     "w": "cosiendo",
+     "ini": 27.896,
+     "fin": 28.396,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 28.396,
+     "fin": 28.536,
+     "kw": false
+    },
+    {
+     "w": "uniforme.",
+     "ini": 28.536,
+     "fin": 29.016,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Era mi mamá, cosiendo mi uniforme.",
+   "oido": "Era mi mamá, cosiendo mi uniforme."
+  },
+  {
+   "plano": "apagado",
+   "p": "giro",
+   "dia": null,
+   "emo": "narr",
+   "ini": 29.391,
+   "fin": 32.4,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 29.391,
+     "fin": 29.511,
+     "kw": false
+    },
+    {
+     "w": "entonces",
+     "ini": 29.511,
+     "fin": 29.871,
+     "kw": false
+    },
+    {
+     "w": "vi",
+     "ini": 29.871,
+     "fin": 30.611,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 30.611,
+     "fin": 30.791,
+     "kw": false
+    },
+    {
+     "w": "foco.",
+     "ini": 30.791,
+     "fin": 31.111,
+     "kw": true
+    },
+    {
+     "w": "Apagado.",
+     "ini": 31.731,
+     "fin": 32.291,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Y entonces vi su foco. Apagado.",
+   "oido": "Y entonces vi su foco. Apagado."
+  },
+  {
+   "plano": "fuerza",
+   "p": "final",
+   "dia": null,
+   "emo": "narr",
+   "ini": 32.9,
+   "fin": 36.554,
+   "palabras": [
+    {
+     "w": "Me",
+     "ini": 32.9,
+     "fin": 33.1,
+     "kw": false
+    },
+    {
+     "w": "senté",
+     "ini": 33.1,
+     "fin": 33.4,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 33.4,
+     "fin": 33.48,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 33.48,
+     "fin": 33.6,
+     "kw": false
+    },
+    {
+     "w": "lado",
+     "ini": 33.6,
+     "fin": 33.78,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 33.78,
+     "fin": 34.18,
+     "kw": false
+    },
+    {
+     "w": "pensé",
+     "ini": 34.18,
+     "fin": 34.58,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 34.58,
+     "fin": 34.7,
+     "kw": false
+    },
+    {
+     "w": "ella,",
+     "ini": 34.7,
+     "fin": 34.9,
+     "kw": true
+    },
+    {
+     "w": "con",
+     "ini": 35.06,
+     "fin": 35.44,
+     "kw": false
+    },
+    {
+     "w": "todas",
+     "ini": 35.44,
+     "fin": 35.72,
+     "kw": false
+    },
+    {
+     "w": "mis",
+     "ini": 35.72,
+     "fin": 35.94,
+     "kw": false
+    },
+    {
+     "w": "fuerzas.",
+     "ini": 35.94,
+     "fin": 36.34,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Me senté a su lado y pensé en ella, con todas mis fuerzas.",
+   "oido": "Me senté a su lado y pensé en ella, con todas mis fuerzas."
+  },
+  {
+   "plano": "prende",
+   "p": "final",
+   "dia": null,
+   "emo": "narr",
+   "ini": 36.854,
+   "fin": 37.576,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 36.854,
+     "fin": 36.934,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 36.934,
+     "fin": 37.054,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 37.054,
+     "fin": 37.154,
+     "kw": false
+    },
+    {
+     "w": "prendió.",
+     "ini": 37.154,
+     "fin": 37.494,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y se le prendió.",
+   "oido": "Y se le prendió."
+  },
+  {
+   "plano": "sera",
+   "p": "final",
+   "dia": null,
+   "emo": "narr",
+   "ini": 38.176,
+   "fin": 40.264,
+   "palabras": [
+    {
+     "w": "Ella",
+     "ini": 38.176,
+     "fin": 38.376,
+     "kw": true
+    },
+    {
+     "w": "lo",
+     "ini": 38.376,
+     "fin": 38.556,
+     "kw": false
+    },
+    {
+     "w": "miró",
+     "ini": 38.556,
+     "fin": 38.776,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 38.776,
+     "fin": 38.896,
+     "kw": false
+    },
+    {
+     "w": "dijo,",
+     "ini": 38.896,
+     "fin": 39.176,
+     "kw": false
+    },
+    {
+     "w": "¿y",
+     "ini": 39.336,
+     "fin": 39.636,
+     "kw": false
+    },
+    {
+     "w": "quién",
+     "ini": 39.636,
+     "fin": 39.816,
+     "kw": true
+    },
+    {
+     "w": "será?",
+     "ini": 39.816,
+     "fin": 40.076,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Ella lo miró y dijo: ¿y quién será?",
+   "oido": "Ella lo miró y dijo, ¿y quién será?"
+  },
+  {
+   "plano": "dos",
+   "p": "final",
+   "dia": null,
+   "emo": "narr",
+   "ini": 40.614,
+   "fin": 43.45,
+   "palabras": [
+    {
+     "w": "Desde",
+     "ini": 40.614,
+     "fin": 40.914,
+     "kw": false
+    },
+    {
+     "w": "esa",
+     "ini": 40.914,
+     "fin": 41.194,
+     "kw": false
+    },
+    {
+     "w": "noche,",
+     "ini": 41.194,
+     "fin": 41.474,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 41.734,
+     "fin": 42.074,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 42.074,
+     "fin": 42.194,
+     "kw": false
+    },
+    {
+     "w": "ella",
+     "ini": 42.194,
+     "fin": 42.414,
+     "kw": true
+    },
+    {
+     "w": "tampoco",
+     "ini": 42.414,
+     "fin": 42.694,
+     "kw": true
+    },
+    {
+     "w": "se",
+     "ini": 42.694,
+     "fin": 43.014,
+     "kw": false
+    },
+    {
+     "w": "apaga.",
+     "ini": 43.014,
+     "fin": 43.334,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Desde esa noche, el de ella tampoco se apaga.",
+   "oido": "Desde esa noche, el de ella tampoco se apaga."
+  }
+ ]
+}

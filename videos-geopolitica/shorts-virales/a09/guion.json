@@ -1,0 +1,124 @@
+{
+ "titulo": "En mi pueblo, si alguien piensa en ti, se te prende un foco en la cabeza",
+ "referencia": "Misma fórmula 'mundo con una regla' y mismo estilo 3D de bloques que a07 y a08. Premisa, guion y personajes propios. Chiste visible desde el cuadro 1, sin frase de cierre, giro emotivo y final que enlaza con el principio.",
+ "kw": [
+  "alguien",
+  "piensa",
+  "foco",
+  "cabeza",
+  "debe",
+  "discoteca",
+  "olvidé",
+  "ex",
+  "prendió",
+  "profesor",
+  "domingos",
+  "revienta",
+  "hermana",
+  "quién",
+  "nunca",
+  "dormido",
+  "mañana",
+  "mamá",
+  "uniforme",
+  "apagado",
+  "ella",
+  "fuerzas",
+  "será",
+  "tampoco",
+  "apaga"
+ ],
+ "lineas": [
+  {
+   "p": "gancho",
+   "plano": "santi",
+   "t": "En mi pueblo, si alguien piensa en ti, se te prende un foco en la cabeza.",
+   "emo": "intriga"
+  },
+  {
+   "p": "regla",
+   "plano": "ruben",
+   "t": "Rubén le debe dinero a todo el pueblo… y el suyo parece discoteca.",
+   "emo": "burla"
+  },
+  {
+   "p": "regla",
+   "plano": "ex",
+   "t": "Mi amigo dijo: ya la olvidé. Y a su ex se le prendió.",
+   "emo": "burla"
+  },
+  {
+   "p": "regla",
+   "plano": "profe",
+   "t": "Al profesor, los domingos en la noche… se le revienta.",
+   "emo": "burla",
+   "pausa": 0.55
+  },
+  {
+   "p": "regla",
+   "plano": "cena",
+   "t": "A mi hermana se le prendió cenando. Y mi papá preguntó: ¿quién es?",
+   "emo": "burla",
+   "pausa": 0.4
+  },
+  {
+   "p": "giro",
+   "plano": "santi2",
+   "t": "Pero el mío nunca se apaga.",
+   "emo": "intriga"
+  },
+  {
+   "p": "giro",
+   "plano": "cama",
+   "t": "Ni dormido. Ni a las tres de la mañana.",
+   "emo": "narr"
+  },
+  {
+   "p": "giro",
+   "plano": "pasillo",
+   "t": "Una noche me levanté a ver quién era.",
+   "emo": "intriga"
+  },
+  {
+   "p": "giro",
+   "plano": "cocina",
+   "t": "Era mi mamá, cosiendo mi uniforme.",
+   "emo": "narr",
+   "pausa": 0.3
+  },
+  {
+   "p": "giro",
+   "plano": "apagado",
+   "t": "Y entonces vi su foco. Apagado.",
+   "emo": "narr",
+   "pausa": 0.5
+  },
+  {
+   "p": "final",
+   "plano": "fuerza",
+   "t": "Me senté a su lado y pensé en ella, con todas mis fuerzas.",
+   "emo": "narr",
+   "pausa": 0.3
+  },
+  {
+   "p": "final",
+   "plano": "prende",
+   "t": "Y se le prendió.",
+   "emo": "narr",
+   "pausa": 0.6
+  },
+  {
+   "p": "final",
+   "plano": "sera",
+   "t": "Ella lo miró y dijo: ¿y quién será?",
+   "emo": "narr",
+   "pausa": 0.35
+  },
+  {
+   "p": "final",
+   "plano": "dos",
+   "t": "Desde esa noche, el de ella tampoco se apaga.",
+   "emo": "narr"
+  }
+ ]
+}
