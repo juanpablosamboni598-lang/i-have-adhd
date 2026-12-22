@@ -33,3 +33,28 @@
   - El formato "DÍA N" rinde poco (200–500 de alcance).
   - a01 y a02 llegaron a 5–6,5k.
   - Facebook prefiere los formatos anteriores, o le falta otro gancho. Vale probar en Facebook un texto y una portada distintos.
+
+## Corte del 21 dic 2026, 22:28 UTC (Zernio/YouTube) y 12:18 UTC (Buffer/Facebook)
+
+| Video | YouTube vistas (likes) | Facebook alcance / impresiones / reacciones |
+| --- | --- | --- |
+| a03 Abuela | 7.139 (58) | 499 / 582 / 11 |
+| a05 Papá videollamadas | 6.318 (47) a los 3 días | 221 / 244 / 1 |
+| a04 Mamá reenviar | 1.967 (19) | 212 / 225 / 0 |
+| a06 Abuelo GPS | 1.257 (14) a las 23 h | 254 / 275 / 1 (gancho de texto distinto: no cambió nada) |
+
+**Retención en YouTube (primera vez que se mide, `analytics_get_you_tube_video_retention`; 1,00 = 100 %, pasa de 1 por las repeticiones):**
+
+| Video | Inicio | 8 % (~4 s) | 14 % (~7 s) | 50 % | 90 % | 100 % | Primer remate |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a03 | 1,27 | 1,17 | 1,07 | 0,81 | 0,70 | 0,37 | 4,7 s |
+| a05 | 1,30 | 1,19 | 1,06 | 0,81 | 0,67 | 0,36 | 6,1 s |
+| a04 | 1,29 | 1,22 | 0,98 | 0,71 | 0,53 | 0,35 | 7,8 s |
+
+**Lectura:**
+- La fuga grande está entre los segundos 4 y 8. El video con el primer remate más tardío (a04) es el que más pierde y el de menos vistas. Son solo 3 videos: es un indicio, no una prueba.
+- La frase de cierre "Mándaselo a…" coincide con la segunda caída (de ~0,65 a ~0,36 en los últimos 3 s).
+- Casi no hay comentarios (0-1 por video): falta algo que responder.
+- Público: 25-44 años (62 %); México, Perú, Argentina, Colombia, España.
+
+**Fórmula del a08:** mundo con una regla en 3D de bloques; primer chiste visible en el cuadro 1; remate cada 3 s; 35-45 s; giro emotivo; sin frase de cierre; final que enlaza con el inicio; pregunta fácil de responder en la descripción.
