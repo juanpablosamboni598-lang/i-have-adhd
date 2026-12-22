@@ -13,13 +13,16 @@
       "mundo con una regla",
       "shorts en español"
     ],
-    "estado": "render en curso",
-    "fecha_utc": "2026-12-22T23:40Z"
+    "estado": "programado",
+    "fecha_utc": "2026-12-22T23:39Z",
+    "post_id": "6b29d285d27863d976a5d3fa"
   },
   "facebook": {
     "pagina": "Quatoom",
     "texto": "En mi pueblo, si mientes, la verdad te sale en la frente 😳\nUna noche mi mamá dijo \"yo no tengo hambre\"… y todos leímos la verdad 💛\n\n¿Qué te saldría a ti en la frente hoy? 👇\n\n#humor #animacion #reels #familia #historiasanimadas",
-    "estado": "render en curso",
-    "fecha_utc": "2026-12-22T23:41Z"
-  }
+    "estado": "programado",
+    "fecha_utc": "2026-12-22T23:41Z",
+    "buffer_post_id": "6b29f74c8ce2727aa11c9f3a"
+  },
+  "media_url": "https://media.zernio.com/temp/1797902964432_d5850594a22ffa0c_a08_frente.mp4"
 }

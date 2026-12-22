@@ -562,7 +562,7 @@ const SH = [
       <Muneco id="v4" p={[0.65, 0, 0]} ry={-0.35} t={t} exp="feliz" pose="brinda" />
       <Muneco id="bebe" p={[0.42, 0.82, 0.62]} ry={-0.2} esc={0.42} t={t} exp="normal" />
     </> },
-  { t0: WS(2, 'le', 0.62) - 0.05, set: 'plaza', cam: { p0: [-0.35, 1.62, 1.9], p1: [-0.35, 1.62, 1.6], tg0: [-0.35, 1.62, 0], tg1: [-0.35, 1.64, 0], fov: 34, snap: true, m: 1.75 },
+  { t0: WS(2, 'le', 0.62) - 0.05, set: 'plaza', cam: { p0: [-0.35, 1.62, 1.9], p1: [-0.35, 1.62, 1.6], tg0: [-0.35, 1.62, 0], tg1: [-0.35, 1.64, 0], fov: 34, snap: true, m: 2.5 },
     chars: (t) => <Muneco id="v2" p={[-0.35, 0, 0]} t={t} exp={t < V.papa ? 'feliz' : 'sorpresa'} verdad="PARECE|UNA PAPA" tv={V.papa} pose="abajo" /> },
   { t0: Math.max(V.papa + 0.55, WS(2, 'papa', 0.9) - 0.08), set: 'plaza', cam: { p0: [0, 1.28, 1.6], p1: [0, 1.27, 1.35], tg0: [0, 1.4, 0.2], tg1: [0, 1.4, 0.2], fov: 34, snap: true, m: 0.95 },
     chars: (t) => <><Muneco id="v4" p={[0, 0, -0.35]} t={t} exp="enojo" pose="brinda" /><Muneco id="bebe" p={[0, 0.78, 0.25]} esc={0.42} t={t} exp="normal" boca="O" /></> },
