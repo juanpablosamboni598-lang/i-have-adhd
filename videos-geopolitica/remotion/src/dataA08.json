@@ -1,0 +1,1024 @@
+{
+ "frames": 1314,
+ "dur": 43.78125,
+ "lineas": [
+  {
+   "plano": "amigo",
+   "p": "gancho",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 0.25,
+   "fin": 3.49,
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.25,
+     "fin": 0.39,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.39,
+     "fin": 0.51,
+     "kw": false
+    },
+    {
+     "w": "pueblo,",
+     "ini": 0.51,
+     "fin": 0.79,
+     "kw": false
+    },
+    {
+     "w": "si",
+     "ini": 1.07,
+     "fin": 1.25,
+     "kw": false
+    },
+    {
+     "w": "mientes,",
+     "ini": 1.25,
+     "fin": 1.59,
+     "kw": true
+    },
+    {
+     "w": "la",
+     "ini": 1.89,
+     "fin": 2.09,
+     "kw": false
+    },
+    {
+     "w": "verdad",
+     "ini": 2.09,
+     "fin": 2.39,
+     "kw": true
+    },
+    {
+     "w": "te",
+     "ini": 2.39,
+     "fin": 2.61,
+     "kw": false
+    },
+    {
+     "w": "sale",
+     "ini": 2.61,
+     "fin": 2.81,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 2.81,
+     "fin": 2.93,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 2.93,
+     "fin": 3.01,
+     "kw": false
+    },
+    {
+     "w": "frente.",
+     "ini": 3.01,
+     "fin": 3.27,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "En mi pueblo, si mientes, la verdad te sale en la frente.",
+   "oido": "En mi pueblo, si mientes, la verdad te sale en la frente."
+  },
+  {
+   "plano": "amigo2",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 3.59,
+   "fin": 6.773,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 3.59,
+     "fin": 3.73,
+     "kw": false
+    },
+    {
+     "w": "amigo",
+     "ini": 3.73,
+     "fin": 3.99,
+     "kw": false
+    },
+    {
+     "w": "dice,",
+     "ini": 3.99,
+     "fin": 4.31,
+     "kw": false
+    },
+    {
+     "w": "¡ya",
+     "ini": 4.49,
+     "fin": 4.77,
+     "kw": false
+    },
+    {
+     "w": "voy",
+     "ini": 4.77,
+     "fin": 4.95,
+     "kw": false
+    },
+    {
+     "w": "llegando!",
+     "ini": 4.95,
+     "fin": 5.41,
+     "kw": true
+    },
+    {
+     "w": "Y",
+     "ini": 5.59,
+     "fin": 5.89,
+     "kw": false
+    },
+    {
+     "w": "sigue",
+     "ini": 5.89,
+     "fin": 6.17,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 6.17,
+     "fin": 6.29,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 6.29,
+     "fin": 6.37,
+     "kw": false
+    },
+    {
+     "w": "cama.",
+     "ini": 6.37,
+     "fin": 6.63,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Mi amigo dice: ¡ya voy llegando! Y sigue en la cama.",
+   "oido": "Mi amigo dice, ¡ya voy llegando! Y sigue en la cama."
+  },
+  {
+   "plano": "vecina",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 6.873,
+   "fin": 11.215,
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 6.873,
+     "fin": 7.013,
+     "kw": false
+    },
+    {
+     "w": "vecina",
+     "ini": 7.013,
+     "fin": 7.433,
+     "kw": false
+    },
+    {
+     "w": "dice,",
+     "ini": 7.433,
+     "fin": 7.773,
+     "kw": false
+    },
+    {
+     "w": "¡qué",
+     "ini": 8.013,
+     "fin": 8.333,
+     "kw": false
+    },
+    {
+     "w": "lindo",
+     "ini": 8.333,
+     "fin": 8.653,
+     "kw": false
+    },
+    {
+     "w": "bebé!",
+     "ini": 8.653,
+     "fin": 9.053,
+     "kw": true
+    },
+    {
+     "w": "Y",
+     "ini": 9.173,
+     "fin": 9.313,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 9.313,
+     "fin": 9.453,
+     "kw": false
+    },
+    {
+     "w": "sale,",
+     "ini": 9.453,
+     "fin": 9.813,
+     "kw": false
+    },
+    {
+     "w": "parece",
+     "ini": 9.973,
+     "fin": 10.393,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 10.393,
+     "fin": 10.653,
+     "kw": false
+    },
+    {
+     "w": "papa.",
+     "ini": 10.653,
+     "fin": 10.953,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "La vecina dice: ¡qué lindo bebé! Y le sale: parece una papa.",
+   "oido": "La vecina dice, ¡qué lindo bebé! Y le sale, parece una papa."
+  },
+  {
+   "plano": "mama_brava",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 11.315,
+   "fin": 15.151,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 11.315,
+     "fin": 11.475,
+     "kw": false
+    },
+    {
+     "w": "mamá",
+     "ini": 11.475,
+     "fin": 11.775,
+     "kw": false
+    },
+    {
+     "w": "dice,",
+     "ini": 11.775,
+     "fin": 12.035,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 12.195,
+     "fin": 12.635,
+     "kw": false
+    },
+    {
+     "w": "estoy",
+     "ini": 12.635,
+     "fin": 12.975,
+     "kw": false
+    },
+    {
+     "w": "brava.",
+     "ini": 12.975,
+     "fin": 13.395,
+     "kw": true
+    },
+    {
+     "w": "Y",
+     "ini": 13.555,
+     "fin": 13.795,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 13.795,
+     "fin": 13.935,
+     "kw": false
+    },
+    {
+     "w": "sale,",
+     "ini": 13.935,
+     "fin": 14.295,
+     "kw": false
+    },
+    {
+     "w": "corran.",
+     "ini": 14.495,
+     "fin": 15.015,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Mi mamá dice: no estoy brava. Y le sale: corran.",
+   "oido": "Mi mamá dice, no estoy brava. Y le sale, corran."
+  },
+  {
+   "plano": "abuela",
+   "p": "regla",
+   "dia": null,
+   "emo": "burla",
+   "ini": 15.901,
+   "fin": 19.864,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 15.901,
+     "fin": 16.021,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 16.021,
+     "fin": 16.161,
+     "kw": false
+    },
+    {
+     "w": "abuela",
+     "ini": 16.161,
+     "fin": 16.501,
+     "kw": false
+    },
+    {
+     "w": "jura",
+     "ini": 16.501,
+     "fin": 16.821,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 16.821,
+     "fin": 16.981,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 16.981,
+     "fin": 17.101,
+     "kw": false
+    },
+    {
+     "w": "tiene",
+     "ini": 17.101,
+     "fin": 17.381,
+     "kw": false
+    },
+    {
+     "w": "nieto",
+     "ini": 17.381,
+     "fin": 17.661,
+     "kw": false
+    },
+    {
+     "w": "favorito…",
+     "ini": 17.661,
+     "fin": 18.301,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 18.301,
+     "fin": 18.541,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 18.541,
+     "fin": 18.681,
+     "kw": false
+    },
+    {
+     "w": "sale…",
+     "ini": 18.681,
+     "fin": 19.181,
+     "kw": false
+    },
+    {
+     "w": "Santi.",
+     "ini": 19.181,
+     "fin": 19.581,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y mi abuela jura que no tiene nieto favorito… y le sale: Santi.",
+   "oido": "Y mi abuela jura que no tiene nieto favorito… y le sale… Santi."
+  },
+  {
+   "plano": "mesa",
+   "p": "problema",
+   "dia": null,
+   "emo": "narr",
+   "ini": 20.314,
+   "fin": 22.041,
+   "palabras": [
+    {
+     "w": "Por",
+     "ini": 20.314,
+     "fin": 20.514,
+     "kw": false
+    },
+    {
+     "w": "eso",
+     "ini": 20.514,
+     "fin": 20.674,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 20.674,
+     "fin": 20.794,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 20.794,
+     "fin": 20.914,
+     "kw": false
+    },
+    {
+     "w": "casa",
+     "ini": 20.914,
+     "fin": 21.134,
+     "kw": false
+    },
+    {
+     "w": "ya",
+     "ini": 21.134,
+     "fin": 21.334,
+     "kw": false
+    },
+    {
+     "w": "nadie",
+     "ini": 21.334,
+     "fin": 21.594,
+     "kw": false
+    },
+    {
+     "w": "miente.",
+     "ini": 21.594,
+     "fin": 21.914,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Por eso en mi casa ya nadie miente.",
+   "oido": "Por eso en mi casa ya nadie miente."
+  },
+  {
+   "plano": "pan",
+   "p": "problema",
+   "dia": null,
+   "emo": "susp",
+   "ini": 22.141,
+   "fin": 23.907,
+   "palabras": [
+    {
+     "w": "Hasta",
+     "ini": 22.141,
+     "fin": 22.321,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 22.321,
+     "fin": 22.461,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 22.461,
+     "fin": 22.621,
+     "kw": false
+    },
+    {
+     "w": "noche",
+     "ini": 22.621,
+     "fin": 22.841,
+     "kw": false
+    },
+    {
+     "w": "solo",
+     "ini": 22.841,
+     "fin": 23.061,
+     "kw": false
+    },
+    {
+     "w": "quedaba",
+     "ini": 23.061,
+     "fin": 23.401,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 23.401,
+     "fin": 23.541,
+     "kw": false
+    },
+    {
+     "w": "pan.",
+     "ini": 23.541,
+     "fin": 23.761,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Hasta que una noche solo quedaba un pan.",
+   "oido": "Hasta que una noche solo quedaba un pan."
+  },
+  {
+   "plano": "mama_da",
+   "p": "problema",
+   "dia": null,
+   "emo": "narr",
+   "ini": 24.007,
+   "fin": 26.568,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 24.007,
+     "fin": 24.127,
+     "kw": false
+    },
+    {
+     "w": "mamá",
+     "ini": 24.127,
+     "fin": 24.387,
+     "kw": false
+    },
+    {
+     "w": "nos",
+     "ini": 24.387,
+     "fin": 24.507,
+     "kw": false
+    },
+    {
+     "w": "lo",
+     "ini": 24.507,
+     "fin": 24.627,
+     "kw": false
+    },
+    {
+     "w": "dio",
+     "ini": 24.627,
+     "fin": 24.787,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 24.787,
+     "fin": 24.907,
+     "kw": false
+    },
+    {
+     "w": "dijo,",
+     "ini": 24.907,
+     "fin": 25.167,
+     "kw": false
+    },
+    {
+     "w": "yo",
+     "ini": 25.387,
+     "fin": 25.807,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 25.807,
+     "fin": 25.927,
+     "kw": false
+    },
+    {
+     "w": "tengo",
+     "ini": 25.927,
+     "fin": 26.167,
+     "kw": false
+    },
+    {
+     "w": "hambre.",
+     "ini": 26.167,
+     "fin": 26.447,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Mi mamá nos lo dio y dijo: yo no tengo hambre.",
+   "oido": "Mi mamá nos lo dio y dijo, yo no tengo hambre."
+  },
+  {
+   "plano": "mama_frente",
+   "p": "golpe",
+   "dia": null,
+   "emo": "susp",
+   "ini": 26.668,
+   "fin": 29.724,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 26.668,
+     "fin": 26.748,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 26.748,
+     "fin": 26.828,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 26.828,
+     "fin": 26.908,
+     "kw": false
+    },
+    {
+     "w": "frente",
+     "ini": 26.908,
+     "fin": 27.228,
+     "kw": true
+    },
+    {
+     "w": "le",
+     "ini": 27.228,
+     "fin": 27.568,
+     "kw": false
+    },
+    {
+     "w": "salió,",
+     "ini": 27.568,
+     "fin": 27.888,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 28.168,
+     "fin": 28.588,
+     "kw": false
+    },
+    {
+     "w": "he",
+     "ini": 28.588,
+     "fin": 28.728,
+     "kw": false
+    },
+    {
+     "w": "comido",
+     "ini": 28.728,
+     "fin": 28.988,
+     "kw": true
+    },
+    {
+     "w": "en",
+     "ini": 28.988,
+     "fin": 29.148,
+     "kw": false
+    },
+    {
+     "w": "todo",
+     "ini": 29.148,
+     "fin": 29.268,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 29.268,
+     "fin": 29.428,
+     "kw": false
+    },
+    {
+     "w": "día.",
+     "ini": 29.428,
+     "fin": 29.548,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y en la frente le salió: no he comido en todo el día.",
+   "oido": "Y en la frente le salió, no he comido en todo el día."
+  },
+  {
+   "plano": "vale",
+   "p": "giro",
+   "dia": null,
+   "emo": "narr",
+   "ini": 30.224,
+   "fin": 33.171,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 30.224,
+     "fin": 30.384,
+     "kw": false
+    },
+    {
+     "w": "hermana",
+     "ini": 30.384,
+     "fin": 30.664,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 30.664,
+     "fin": 30.784,
+     "kw": false
+    },
+    {
+     "w": "miró",
+     "ini": 30.784,
+     "fin": 31.044,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 31.044,
+     "fin": 31.144,
+     "kw": false
+    },
+    {
+     "w": "dijo,",
+     "ini": 31.144,
+     "fin": 31.424,
+     "kw": false
+    },
+    {
+     "w": "yo",
+     "ini": 31.684,
+     "fin": 32.184,
+     "kw": false
+    },
+    {
+     "w": "tampoco",
+     "ini": 32.184,
+     "fin": 32.404,
+     "kw": true
+    },
+    {
+     "w": "tengo",
+     "ini": 32.404,
+     "fin": 32.744,
+     "kw": false
+    },
+    {
+     "w": "hambre.",
+     "ini": 32.744,
+     "fin": 33.024,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Mi hermana la miró y dijo: yo tampoco tengo hambre.",
+   "oido": "Mi hermana la miró y dijo, yo tampoco tengo hambre."
+  },
+  {
+   "plano": "santi",
+   "p": "giro",
+   "dia": null,
+   "emo": "narr",
+   "ini": 33.271,
+   "fin": 34.834,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 33.271,
+     "fin": 33.391,
+     "kw": false
+    },
+    {
+     "w": "yo",
+     "ini": 33.391,
+     "fin": 33.531,
+     "kw": false
+    },
+    {
+     "w": "dije,",
+     "ini": 33.531,
+     "fin": 33.811,
+     "kw": false
+    },
+    {
+     "w": "ni",
+     "ini": 34.091,
+     "fin": 34.491,
+     "kw": false
+    },
+    {
+     "w": "yo.",
+     "ini": 34.491,
+     "fin": 34.711,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y yo dije: ni yo.",
+   "oido": "Y yo dije, ni yo."
+  },
+  {
+   "plano": "dos",
+   "p": "giro",
+   "dia": null,
+   "emo": "burla",
+   "ini": 34.934,
+   "fin": 36.755,
+   "palabras": [
+    {
+     "w": "A",
+     "ini": 34.934,
+     "fin": 35.034,
+     "kw": false
+    },
+    {
+     "w": "los",
+     "ini": 35.034,
+     "fin": 35.214,
+     "kw": false
+    },
+    {
+     "w": "dos",
+     "ini": 35.214,
+     "fin": 35.374,
+     "kw": false
+    },
+    {
+     "w": "nos",
+     "ini": 35.374,
+     "fin": 35.574,
+     "kw": false
+    },
+    {
+     "w": "salió,",
+     "ini": 35.574,
+     "fin": 35.974,
+     "kw": false
+    },
+    {
+     "w": "mentira.",
+     "ini": 36.114,
+     "fin": 36.614,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "A los dos nos salió: mentira.",
+   "oido": "A los dos nos salió, mentira."
+  },
+  {
+   "plano": "tres",
+   "p": "final",
+   "dia": null,
+   "emo": "narr",
+   "ini": 37.155,
+   "fin": 41.156,
+   "palabras": [
+    {
+     "w": "Partimos",
+     "ini": 37.155,
+     "fin": 37.555,
+     "kw": false
+    },
+    {
+     "w": "el",
+     "ini": 37.555,
+     "fin": 37.735,
+     "kw": false
+    },
+    {
+     "w": "pan",
+     "ini": 37.735,
+     "fin": 37.895,
+     "kw": true
+    },
+    {
+     "w": "en",
+     "ini": 37.895,
+     "fin": 38.055,
+     "kw": false
+    },
+    {
+     "w": "tres.",
+     "ini": 38.055,
+     "fin": 38.235,
+     "kw": true
+    },
+    {
+     "w": "Y",
+     "ini": 38.695,
+     "fin": 39.135,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 39.135,
+     "fin": 39.275,
+     "kw": false
+    },
+    {
+     "w": "mamá",
+     "ini": 39.275,
+     "fin": 39.495,
+     "kw": false
+    },
+    {
+     "w": "dijo,",
+     "ini": 39.495,
+     "fin": 39.755,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 40.035,
+     "fin": 40.475,
+     "kw": false
+    },
+    {
+     "w": "estoy",
+     "ini": 40.475,
+     "fin": 40.675,
+     "kw": false
+    },
+    {
+     "w": "llorando.",
+     "ini": 40.675,
+     "fin": 41.035,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Partimos el pan en tres. Y mi mamá dijo: no estoy llorando.",
+   "oido": "Partimos el pan en tres. Y mi mamá dijo, no estoy llorando."
+  },
+  {
+   "plano": "felicidad",
+   "p": "final",
+   "dia": null,
+   "emo": "narr",
+   "ini": 41.256,
+   "fin": 43.331,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 41.256,
+     "fin": 41.356,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 41.356,
+     "fin": 41.476,
+     "kw": false
+    },
+    {
+     "w": "salió,",
+     "ini": 41.476,
+     "fin": 41.836,
+     "kw": false
+    },
+    {
+     "w": "es",
+     "ini": 42.356,
+     "fin": 42.596,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 42.596,
+     "fin": 42.696,
+     "kw": false
+    },
+    {
+     "w": "felicidad.",
+     "ini": 42.696,
+     "fin": 43.176,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y le salió: es de felicidad.",
+   "oido": "Y le salió, es de felicidad."
+  }
+ ]
+}

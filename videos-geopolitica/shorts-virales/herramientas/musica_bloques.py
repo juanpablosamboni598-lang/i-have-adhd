@@ -52,6 +52,12 @@ for (t0, modo), (t1, _) in zip(secs[:-1], secs[1:]):
             m = MELm[b % 8]
             if m: add(marimba(hz(m)), t + B / 2, 0.3, 0.12)
             add(bloque(), t, -0.3, 0.07); continue
+        if modo == 'tierno':   # arpegio lento y cálido, para el golpe emotivo
+            ch = [[53, 57, 60], [48, 52, 55], [50, 53, 57], [46, 50, 53]][(b // 4) % 4]
+            if b % 4 == 0: add(pizz(hz(ch[0] - 12), 0.9, 0.2), t, -0.1, 0.45)
+            add(marimba(hz(ch[[0, 1, 2, 1][b % 4]] + 12), 0.9), t, 0.2, 0.2)
+            if b % 4 == 2: add(marimba(hz([72, 67, 69, 65][(b // 4) % 4] + 12), 1.1), t + B / 2, 0.35, 0.1)
+            continue
         ch = MAJ[(b // 4) % 4]
         add(pizz(hz(ch[0] - 12), 0.4, 0.4), t, -0.15, 0.5)                  # bajo pizz en cada tiempo
         add(pizz(hz(ch[2] - 12), 0.3, 0.4), t + B / 2, -0.1, 0.22)
