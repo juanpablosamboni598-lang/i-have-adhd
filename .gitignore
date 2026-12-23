@@ -61,3 +61,11 @@ videos-geopolitica/v53/partes.txt
 videos-geopolitica/v53/miniatura_v53.png
 videos-geopolitica/v53/qc_tl.json
 videos-geopolitica/v53/pipeline.log
+videos-geopolitica/v54/audio/
+videos-geopolitica/v54/*.log
+videos-geopolitica/v54/partes/
+videos-geopolitica/v54/bundle54/
+videos-geopolitica/v54/partes.txt
+videos-geopolitica/v54/miniatura_v54.png
+videos-geopolitica/v54/qc_tl.json
+videos-geopolitica/v54/pipeline.log
