@@ -8,7 +8,7 @@ import React from 'react';
 export const PJE = {
   X: { nombre: 'XENO', w: 96, alto: 1, cara: 1, pelo: '#27477F', peloL: '#5E8BD0', peloS: '#152A52', ceja: '#1B3260', iris: '#D9932B', irisS: '#7A4A0E',
     ropa: '#EFB02E', ropaS: '#B87A12', manga: '#F6EBD6', mangaS: '#CDB894', pant: '#3C4152', pantS: '#262A38', zap: '#F4F1EA', suela: '#28C0B4', acc: '#28C0B4' },
-  S: { nombre: 'SOFÍA', w: 82, alto: 0.95, cara: 1, fem: true, pelo: '#D9622B', peloL: '#FFA15E', peloS: '#97380F', ceja: '#7A2C0C', iris: '#3FAE6A', irisS: '#17603A',
+  S: { nombre: 'SOFÍA', w: 82, alto: 0.95, cara: 1, fem: true, pelo: '#25232E', peloL: '#55536A', peloS: '#0F0D15', ceja: '#25232E', iris: '#3FAE6A', irisS: '#17603A',
     ropa: '#1F8F92', ropaS: '#12595F', manga: '#FFF3E2', mangaS: '#D8BFA2', raya: '#F0647A', pant: '#1F8F92', pantS: '#12595F', zap: '#FFD04A', suela: '#FFF6E0', acc: '#F0C030' },
   MT: { nombre: 'MATEO', w: 128, alto: 0.95, cara: 1.07, pelo: '#4A2C20', peloL: '#8A5A42', peloS: '#2B1710', ceja: '#3A2017', iris: '#8C5A34', irisS: '#4A2A12',
     ropa: '#6FC3EE', ropaS: '#3A86B8', manga: '#6FC3EE', mangaS: '#3A86B8', pant: '#C9A877', pantS: '#8F7146', zap: '#E4574C', suela: '#FFFFFF', acc: '#7E4FC0', accL: '#AE84E6', accS: '#512C88' },
@@ -99,8 +99,8 @@ const Borde = ({ d, w = 4 }) => <path d={d} fill="none" stroke={OL} strokeWidth=
 const Puntos = ({ l, c }) => <g fill={c}>{l.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="5.5" />)}</g>;
 const PeloAtras = ({ who }) => { const p = PJE[who];
   if (who === 'X') return <g filter="url(#bisel)"><path d="M-112 -96 C-152 -92 -166 -70 -176 -46 C-164 -52 -156 -50 -152 -44 C-164 -26 -166 -8 -164 10 C-156 0 -148 0 -142 6 C-146 20 -144 32 -138 44 C-124 34 -114 22 -108 6 L108 6 C114 22 124 34 138 44 C144 32 146 20 142 6 C148 0 156 0 164 10 C166 -8 164 -26 152 -44 C156 -50 164 -52 176 -46 C166 -70 152 -92 112 -96Z" fill={p.pelo} /></g>;
-  if (who === 'S') return <g><g filter="url(#bisel)" fill={p.pelo}>{rizos([[-112, -70, 46], [-142, -26, 44], [-154, 24, 42], [-146, 72, 42], [-118, 108, 38], [112, -70, 46], [142, -26, 44], [154, 24, 42], [146, 72, 42], [118, 108, 38], [-74, 112, 34], [74, 112, 34], [-60, -112, 50], [0, -126, 52], [60, -112, 50]])}<rect x="-120" y="-90" width="240" height="200" /></g>
-    {[[-152, 20, 19], [-142, 70, 18], [152, 20, 19], [142, 70, 18], [-138, -30, 18], [138, -30, 18]].map(([x, y, r], i) => <Espi key={i} x={x} y={y} r={r} c={p.peloS} />)}</g>;
+  if (who === 'S') return <g><g filter="url(#bisel)"><path d="M-114 -92 C-152 -56 -152 20 -156 116 Q-118 136 -78 126 L-70 60 L70 60 L78 126 Q118 136 156 116 C152 20 152 -56 114 -92Z" fill={p.pelo} /></g>
+    <Mech d="M140 -10 C143 40 142 74 143 108 M124 40 C127 70 126 94 126 116 M-140 -10 C-143 40 -142 74 -143 108" c={p.peloL} w={4.5} o={0.8} /></g>;
   if (who === 'MT') return <g filter="url(#bisel)" fill={p.pelo}>{rizos([[-122, -22, 28], [-132, 14, 26], [-124, 44, 22], [122, -22, 28], [132, 14, 26], [124, 44, 22]])}</g>;
   if (who === 'MA') return <g><g filter="url(#bisel)"><path d="M-104 -92 C-160 -66 -158 -10 -146 22 C-168 52 -166 86 -146 104 C-158 126 -150 150 -122 156 C-104 172 -76 160 -72 140 L72 140 C76 160 104 172 122 156 C150 150 158 126 146 104 C166 86 168 52 146 22 C158 -10 160 -66 104 -92Z" fill={p.pelo} /></g>
     <Mech d="M-132 -20 C-144 30 -148 60 -130 92 C-140 120 -132 136 -116 142" c={p.peloS} /><Mech d="M132 -20 C144 30 148 60 130 92 C140 120 132 136 116 142" c={p.peloS} /><Mech d="M-112 40 C-122 76 -108 96 -110 128 M112 40 C122 76 108 96 110 128" c={p.peloL} o={0.55} w={6} /></g>;
@@ -113,13 +113,12 @@ const PeloFrente = ({ who }) => { const p = PJE[who];
     <Mech d="M-104 -124 C-84 -146 -62 -154 -40 -152" c="#FFFFFF" w={9} o={0.32} /><Mech d="M22 -128 C28 -142 36 -150 44 -154" c="#FFFFFF" w={6} o={0.55} />
     <Borde d="M-124 26 C-122 6 -116 -8 -106 -22 C-86 -16 -66 -30 -58 -48 C-36 -56 -18 -80 -14 -106 C0 -100 8 -96 16 -88 C28 -62 54 -42 74 -48 C80 -32 94 -18 110 -24 C118 -10 122 2 124 26" /></g>;
   if (who === 'S') return <g>
-    <g filter="url(#bisel)"><path d="M-122 22 C-142 -30 -138 -120 -70 -150 C-20 -176 60 -170 100 -132 C140 -98 140 -30 122 22 C116 -6 108 -26 96 -40 C86 -30 66 -34 56 -50 C44 -36 18 -40 8 -58 C-8 -40 -34 -42 -44 -58 C-54 -40 -78 -32 -94 -40 C-108 -24 -116 -4 -122 22Z" fill={p.pelo} /></g>
-    {[[-70, -66, 17], [-20, -72, 18], [32, -70, 17], [76, -62, 15]].map(([x, y, r], i) => <Espi key={i} x={x} y={y} r={r} c={p.peloS} />)}
-    <Borde d="M-122 22 C-116 -4 -108 -24 -94 -40 C-78 -32 -54 -40 -44 -58 C-34 -42 -8 -40 8 -58 C18 -40 44 -36 56 -50 C66 -34 86 -30 96 -40 C108 -26 116 -6 122 22" />
-    <g filter="url(#bisel)"><path d="M-140 -46 C-120 -120 -60 -146 0 -146 C60 -146 120 -120 140 -46 L128 -78 C132 -70 122 -84 116 -88 C90 -108 50 -114 0 -114 C-50 -114 -90 -108 -116 -84 C-126 -74 -134 -60 -140 -46Z" fill={p.ropa} />
-      <path d="M46 -140 C30 -190 58 -214 80 -196 C92 -184 84 -158 66 -138Z M66 -138 C92 -174 128 -178 134 -154 C136 -136 104 -124 70 -126Z" fill={p.ropa} /><circle cx="64" cy="-134" r="15" fill={p.ropaS} /></g>
-    <Puntos c={p.manga} l={[[-104, -84], [-70, -114], [-28, -129], [16, -130], [104, -88], [64, -180], [110, -154]]} />
-    <Mech d="M-92 -112 C-70 -134 -40 -140 -10 -140" c="#FFFFFF" w={6} o={0.35} /></g>;
+    <g filter="url(#bisel)"><path d="M-104 126 C-116 74 -116 10 -100 -36 C-70 -46 -46 -66 -36 -96 C-4 -58 52 -36 106 -32 C114 -14 120 4 124 26 C146 -30 144 -98 104 -138 C60 -174 -20 -178 -70 -156 C-138 -128 -150 -50 -152 20 C-152 60 -154 96 -156 128 Q-128 138 -104 126Z" fill={p.pelo} /></g>
+    <Mech d="M-24 -104 C10 -72 56 -56 104 -52 M-6 -112 C24 -90 70 -78 114 -78 M-54 -102 C-68 -78 -92 -66 -116 -56 M-124 -30 C-136 16 -132 66 -134 112 M-108 0 C-118 40 -114 84 -114 116" c={p.peloL} w={4.5} o={0.85} />
+    <Borde d="M-104 126 C-116 74 -116 10 -100 -36 C-70 -46 -46 -66 -36 -96 C-4 -58 52 -36 106 -32 C114 -14 120 4 124 26" />
+    <g filter="url(#bisel)"><path d="M-146 -46 C-128 -122 -62 -150 0 -150 C62 -150 124 -122 142 -46 C132 -72 122 -84 114 -92 C88 -112 50 -120 0 -120 C-50 -120 -92 -110 -118 -86 C-130 -74 -140 -60 -146 -46Z" fill={p.ropa} /></g>
+    <Puntos c={p.manga} l={[[-108, -86], [-74, -115], [-34, -131], [8, -135], [50, -130], [90, -109], [118, -80]]} />
+    <Mech d="M-92 -114 C-70 -136 -40 -143 -10 -143" c="#FFFFFF" w={5} o={0.35} /></g>;
   if (who === 'MT') return <g>
     <g filter="url(#bisel)" fill={p.pelo}>{rizos([[-100, -48, 24], [-64, -58, 25], [-24, -56, 24], [16, -60, 25], [56, -56, 24], [96, -48, 24]])}</g>
     {[[-64, -54, 12], [-22, -52, 12], [18, -56, 12], [58, -52, 12]].map(([x, y, r], i) => <Espi key={i} x={x} y={y} r={r} c={p.peloS} w={4} />)}
@@ -143,13 +142,12 @@ const PeloFrente = ({ who }) => { const p = PJE[who];
     <Mech d="M-92 -122 C-66 -148 -34 -156 0 -158" c="#FFFFFF" w={9} o={0.3} />
     <Borde d="M-126 40 C-120 6 -110 -22 -92 -42 C-40 -50 10 -72 42 -108 C48 -78 66 -56 94 -46 C114 -26 122 6 126 40" /></g>; };
 
-const SUBE = { X: 0, S: -13, MT: -20, K: -22, MA: -4 };   // sube el flequillo para que se vean las cejas
+const SUBE = { X: 0, S: -8, MT: -20, K: -22, MA: -4 };   // sube el flequillo para que se vean las cejas
 const Rubor = ({ x, exp }) => { const f = ['avergonzado', 'enamorado'].includes(exp), k = f ? 1 : exp === 'nervioso' ? 0.8 : 0.6;
   return <g><ellipse cx={x} cy="34" rx={f ? 27 : 21} ry={f ? 14 : 11} fill="#F98C98" opacity={k * 0.75} filter="url(#blandoE)" />{f && [-10, 0, 10].map((d) => <path key={d} d={`M${x + d + 4} 27 l-7 14`} stroke="#E0506C" strokeWidth="3.4" strokeLinecap="round" />)}</g>; };
 const Gota = ({ t, x = 104 }) => <path transform={`translate(${x} ${-24 + (t * 30) % 26})`} d="M0 -17 Q12 4 0 12 Q-12 4 0 -17Z" fill="#9AD8FA" stroke="#4A8DB8" strokeWidth="2.6" />;
-// Señas propias de cada cara: pecas (Sofía), curita (Bruno), lunar (mamá)
-const Senas = ({ who }) => who === 'S' ? <g fill="#DE8A5E">{[[-72, 20], [-60, 27], [-78, 31], [72, 20], [60, 27], [78, 31], [-8, 33], [9, 34]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="3.1" />)}</g>
-  : who === 'K' ? <g transform="translate(66 46) rotate(-24)"><rect x="-25" y="-9.5" width="50" height="19" rx="9" fill="#F2C9A4" stroke={OL} strokeWidth="2.8" /><rect x="-9" y="-9.5" width="18" height="19" fill="#E0A97C" /><path d="M-4 -3 v0.1 M4 -3 v0.1 M-4 3 v0.1 M4 3 v0.1" stroke={OL} strokeWidth="3" strokeLinecap="round" /></g>
+// Señas propias de cada cara: curita (Bruno), lunar (mamá)
+const Senas = ({ who }) => who === 'K' ? <g transform="translate(66 46) rotate(-24)"><rect x="-25" y="-9.5" width="50" height="19" rx="9" fill="#F2C9A4" stroke={OL} strokeWidth="2.8" /><rect x="-9" y="-9.5" width="18" height="19" fill="#E0A97C" /><path d="M-4 -3 v0.1 M4 -3 v0.1 M-4 3 v0.1 M4 3 v0.1" stroke={OL} strokeWidth="3" strokeLinecap="round" /></g>
   : who === 'MA' ? <circle cx="34" cy="50" r="3.8" fill="#6A3B2C" /> : null;
 const Oreja = ({ s, who }) => { const p = PJE[who]; return <g transform={`translate(${s * 122} 12)`}><ellipse rx="17" ry="24" fill="#E6DEE4" stroke={OS} strokeWidth="3" /><path d={`M${s * 6} -10 Q${-s * 8} 0 ${s * 3} 11`} fill="none" stroke={OS} strokeWidth="3" strokeLinecap="round" />
   {who === 'MA' && <circle cy="38" r="13" fill="none" stroke="#E8B53A" strokeWidth="5.5" />}{who === 'S' && <path transform="translate(0 36)" d="M5 -12 A13 13 0 1 0 5 12 A9 11 0 1 1 5 -12Z" fill={p.acc} stroke={OL} strokeWidth="2.2" />}{who === 'K' && s < 0 && <circle cy="22" r="6.5" fill={p.acc} stroke={OL} strokeWidth="2.4" />}</g>; };
@@ -176,10 +174,10 @@ export const CabezaE = ({ who, exp = 'normal', t = 0, look = 0, habla, capa }) =
 const PerfilPelo = ({ who }) => { const p = PJE[who];
   if (who === 'X') return <g><g filter="url(#bisel)"><path d="M118 -40 C130 -100 96 -170 30 -174 C-20 -196 -100 -172 -124 -118 C-150 -108 -166 -88 -172 -62 C-162 -66 -154 -62 -150 -56 C-160 -34 -164 -14 -160 6 C-152 0 -144 2 -140 8 C-144 26 -140 42 -130 56 C-120 48 -108 48 -96 56 C-84 40 -70 30 -44 30 C-40 6 -38 -8 -26 -18 C-10 -12 10 -26 18 -44 C34 -28 54 -30 64 -46 C82 -30 104 -30 118 -40Z" fill={p.pelo} /><path d="M118 -40 C126 -84 112 -122 84 -148 C74 -112 72 -74 64 -46 C82 -30 104 -30 118 -40Z" fill={p.acc} /></g>
     <Mech d="M20 -152 C-10 -120 -10 -80 10 -56 M-30 -156 C-70 -120 -74 -60 -50 -20 M-100 -118 C-126 -80 -124 -30 -108 14 M60 -150 C46 -116 46 -84 56 -62" c={p.peloS} /><Mech d="M-70 -150 C-46 -166 -14 -168 10 -160" c="#FFFFFF" w={9} o={0.3} /><Borde d="M-96 56 C-84 40 -70 30 -44 30 C-40 6 -38 -8 -26 -18 C-10 -12 10 -26 18 -44 C34 -28 54 -30 64 -46 C82 -30 104 -30 118 -40" /></g>;
-  if (who === 'S') return <g><g filter="url(#bisel)" fill={p.pelo}>{rizos([[-60, -110, 52], [0, -122, 50], [56, -104, 44], [-108, -66, 48], [-134, -14, 46], [-136, 40, 44], [-112, 86, 42], [-68, 104, 38], [-30, 88, 30], [-70, 20, 60], [-20, -70, 50], [94, -70, 28], [44, -68, 28], [-52, -34, 44]])}</g>
-    {[[-120, -10, 20], [-116, 44, 20], [-70, 60, 18], [-70, 0, 20], [36, -58, 14], [84, -58, 13], [-22, -44, 17]].map(([x, y, r], i) => <Espi key={i} x={x} y={y} r={r} c={p.peloS} />)}
-    <g filter="url(#bisel)"><path d="M100 -116 C60 -168 -50 -178 -104 -136 C-130 -112 -146 -80 -150 -46 C-120 -96 -80 -128 -30 -132 C20 -134 66 -122 94 -96 C104 -96 106 -108 100 -116Z" fill={p.ropa} /><path d="M-22 -160 C-46 -204 -18 -226 4 -210 C16 -198 10 -176 -4 -156Z M-4 -156 C22 -192 56 -194 62 -170 C62 -154 34 -144 0 -146Z" fill={p.ropa} /></g>
-    <Puntos c={p.manga} l={[[-116, -98], [-78, -134], [-34, -148], [26, -146], [-6, -190], [38, -170]]} /></g>;
+  if (who === 'S') return <g><g filter="url(#bisel)"><path d="M110 -68 C112 -120 78 -172 10 -174 C-70 -178 -138 -128 -144 -50 C-150 10 -148 70 -154 122 Q-92 142 -22 128 C-12 84 -20 32 -6 -8 C30 -22 78 -42 110 -68Z" fill={p.pelo} /></g>
+    <Mech d="M88 -80 C48 -56 6 -46 -26 -30 C-44 10 -34 70 -46 116 M56 -104 C10 -82 -40 -56 -62 -20 C-78 24 -66 74 -78 120 M-108 -60 C-124 -10 -108 60 -120 116" c={p.peloL} w={4.5} o={0.85} /><Borde d="M-22 128 C-12 84 -20 32 -6 -8 C30 -22 78 -42 110 -68" />
+    <g filter="url(#bisel)"><path d="M34 -171 C14 -176 -8 -178 -24 -170 C-54 -130 -58 -70 -44 -14 L-20 -22 C-32 -74 -22 -124 10 -152 C20 -160 28 -166 34 -171Z" fill={p.ropa} /></g>
+    <Puntos c={p.manga} l={[[8, -164], [-16, -146], [-34, -116], [-41, -82], [-39, -46]]} /></g>;
   if (who === 'MT') return <g><g filter="url(#bisel)" fill={p.pelo}>{rizos([[-104, -20, 30], [-116, 18, 28], [-100, 50, 24], [-62, -30, 28], [-20, -44, 25], [20, -54, 24], [60, -56, 24], [98, -48, 22]])}</g>{[[-100, 16, 14], [-60, -22, 13], [-18, -38, 12], [60, -50, 12]].map(([x, y, r], i) => <Espi key={i} x={x} y={y} r={r} c={p.peloS} w={4} />)}
     <g filter="url(#bisel)"><path d="M-138 -50 C-160 -140 -98 -206 -14 -208 C76 -208 128 -152 128 -76Z" fill={p.acc} /></g><Mech d="M-90 -86 C-98 -130 -82 -166 -54 -190 M-28 -96 C-36 -140 -32 -176 -20 -202 M40 -100 C38 -140 28 -172 6 -200" c={p.accS} w={5} o={0.75} />
     <g filter="url(#bisel)"><path d="M-150 -78 Q-10 -126 134 -104 Q142 -82 132 -58 Q-10 -80 -140 -30 Q-156 -52 -150 -78Z" fill={p.accL} /></g>{Array.from({ length: 12 }).map((_, i) => { const x = -130 + i * 22, y = -66 - 34 * Math.sin((i + 1) / 13 * 2.2); return <path key={i} d={`M${x} ${y} l3 25`} stroke={p.accS} strokeWidth="4" opacity="0.6" strokeLinecap="round" />; })}</g>;
@@ -191,7 +189,7 @@ const PerfilPelo = ({ who }) => { const p = PJE[who];
 export const CabezaLado = ({ who, exp = 'normal', t = 0, habla }) => { const blink = (t + 1) % 3.7 > 3.58; const orejaV = who !== 'S' && who !== 'MA';
   return <g>
     <path d="M0 -122 C64 -122 108 -86 116 -34 C118 -14 120 0 124 12 C132 20 132 30 118 32 C112 84 66 122 0 122 A122 122 0 0 1 0 -122Z" fill="url(#caraE)" stroke={OS} strokeWidth="2.6" />
-    <g transform="translate(0 11)"><Rubor x={40} exp={exp} />{who === 'S' && <g fill="#DE8A5E">{[[34, 20], [46, 28], [30, 32]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="3.1" />)}</g>}{who === 'K' && <g transform="translate(-34 -6)"><Senas who="K" /></g>}{who === 'MA' && <circle cx="58" cy="54" r="3.8" fill="#6A3B2C" />}
+    <g transform="translate(0 11)"><Rubor x={40} exp={exp} />{who === 'K' && <g transform="translate(-34 -6)"><Senas who="K" /></g>}{who === 'MA' && <circle cx="58" cy="54" r="3.8" fill="#6A3B2C" />}
     <Ojo x={74} s={1} who={who} exp={exp} look={0.8} blink={blink} esc={0.74} />
     <g transform="translate(84 4) scale(0.72 1)"><Boca who={who} exp={exp} habla={habla} t={t} /></g></g>
     <g transform={`translate(0 ${SUBE[who] * 0.8 + (who === 'X' ? -8 : 0)})`}><PerfilPelo who={who} /></g>
