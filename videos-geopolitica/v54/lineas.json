@@ -1,0 +1,1337 @@
+[
+{
+"who": "N",
+"txt": "Son las once y cincuenta y nueve del treinta y uno. Bruno tiene en la mano la lista de deseos de la chica que te gusta. Y acaba de leer en voz alta el deseo número doce. Tu nombre.",
+"set": "pationo",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.3,
+"pose": "cara"
+},
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+},
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.72,
+"pose": "senala"
+}
+],
+"rot": "CASA DE MATEO · 31 DIC · 11:59 P. M.",
+"reloj": "11:59",
+"fx": "brillo"
+},
+{
+"who": "K",
+"txt": "¡Deseo número doce! ¡Que Xeno…! Uy, se rompió el papel justo aquí.",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"kw": "¿QUE XENO QUÉ?"
+},
+{
+"who": "X",
+"txt": "¿Que Xeno qué? ¡Termina de leer!",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"fx": "susto"
+},
+{
+"who": "N",
+"txt": "Y frente a ti, en un plato, te esperan doce uvas. Una por cada campanada. Te quedan doce segundos.",
+"set": "comedor",
+"tipo": "obj",
+"pj": [],
+"num": 12,
+"nota": "12 uvas · 12 deseos · 12 segundos"
+},
+{
+"who": "N",
+"txt": "Seis horas antes, solo querías sobrevivir a un Año Nuevo con Bruno.",
+"set": "calle",
+"tipo": "gp",
+"pj": [],
+"rot": "CASA DE MATEO · 31 DIC · 6:00 P. M.",
+"reloj": "6:00",
+"fx": "brillo"
+},
+{
+"who": "N",
+"txt": "Seis de la tarde. ¿Te acuerdas de la transmisión de Nochebuena? La mamá de Mateo la vio entera. Y le encantó Bruno.",
+"set": "entrada",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"etq": [
+"MATEO",
+"MT"
+]
+},
+{
+"who": "MT",
+"txt": "Hermano, mi mamá dice que Bruno es un chico muy creativo. ¡Creativo! Lo invitó a cenar. Y a quedarse hasta las doce.",
+"set": "entrada",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"kw": "¡CREATIVO!"
+},
+{
+"who": "N",
+"txt": "Suena el timbre. Y en la puerta está Bruno. Con una bolsa de uvas, un gorro de fiesta y el celular ya grabando.",
+"set": "entrada",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"etq": [
+"BRUNO",
+"K"
+],
+"cartel": "EN VIVO · 90 VIENDO"
+},
+{
+"who": "K",
+"txt": "¡Feliz Año Nuevo, familia! Traje uvas. Y traje a toda mi audiencia.",
+"set": "entrada",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "N",
+"txt": "Detrás de él viene tu mamá con la ensalada. Y detrás de tu mamá, con una bufanda amarilla, Sofía.",
+"set": "entrada",
+"tipo": "gp",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"etq": [
+"TU CRUSH",
+"S"
+]
+},
+{
+"who": "S",
+"txt": "Hola. Mi mamá dice que el amarillo trae suerte en Año Nuevo. No me pregunten para qué.",
+"set": "entrada",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MT",
+"txt": "Toma. Medias amarillas. Para la suerte en el amor. Son de mi papá, pero están lavadas.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"kw": "¿PARA EL AMOR?"
+},
+{
+"who": "X",
+"txt": "¿Por qué las tienes en el bolsillo?",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MT",
+"txt": "Porque te conozco.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Y en la mesa de la sala, la mamá de Mateo dejó papelitos y lápices. Su tradición de cada año.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"nota": "Mis 12 deseos para el año nuevo"
+},
+{
+"who": "N",
+"txt": "Cada uno escribe doce deseos. Uno por cada uva. A medianoche, se comen las uvas y se guardan las listas debajo del plato.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Escribir 12 deseos"
+],
+[
+"2",
+"12 uvas a medianoche"
+],
+[
+"3",
+"La lista va debajo del plato"
+]
+]
+},
+{
+"who": "K",
+"txt": "Y este año, yo leo todas las listas en vivo. Para mis seguidores. Es mi deseo número uno.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"cartel": "EN VIVO · 140 VIENDO"
+},
+{
+"who": "N",
+"txt": "Así que el plan es simple. Seis horas. Una lista. La tuya, donde en el número doce escribiste algo que nadie puede leer.",
+"set": "sala",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"lista": [
+[
+"1",
+"6 horas hasta medianoche"
+],
+[
+"2",
+"Que Bruno no lea tu lista"
+]
+]
+},
+{
+"who": "N",
+"txt": "Bueno, no escribiste nada. Llevas veinte minutos mirando el número doce. Y la línea sigue vacía.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"nota": "12. ..."
+},
+{
+"who": "N",
+"txt": "Y entonces la ves. Sofía, en la esquina, escribiendo rapidísimo. Tapando el papel con el brazo. Y mirándote.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Doblado, en la parte de arriba, alcanzas a leer una sola palabra del final. Xeno.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"nota": "12. Que Xeno...",
+"kw": "¿YO?"
+},
+{
+"who": "N",
+"txt": "Siete de la noche. La mamá de Mateo pone a todos a contar uvas en la cocina. Doce por persona.",
+"set": "cocina",
+"tipo": "gp",
+"pj": [
+{
+"who": "MT",
+"exp": "normal",
+"x": 0.3,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.55,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.78,
+"pose": "abajo"
+}
+],
+"rot": "COCINA · 7:00 P. M.",
+"reloj": "7:00"
+},
+{
+"who": "S",
+"txt": "Yo cuento las mías aparte. Siempre me atoro con la séptima. Todos los años. No sé por qué.",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"num": 7
+},
+{
+"who": "X",
+"txt": "¿La séptima? ¿Siempre la séptima?",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Es una maldición. El año pasado mi abuelo tuvo que darme palmaditas en la espalda mientras todos se abrazaban.",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¡LA MALDICIÓN!"
+},
+{
+"who": "N",
+"txt": "Te lo guardas. Uva siete. Por si acaso.",
+"set": "cocina",
+"tipo": "obj",
+"pj": [],
+"num": 7,
+"kw": "UVA 7"
+},
+{
+"who": "N",
+"txt": "Siete y media. Primer intento. Si Sofía escribió tu nombre, tienes que saber qué dice el resto antes que Bruno.",
+"set": "sala",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "SALA · 7:30 P. M.",
+"reloj": "7:30"
+},
+{
+"who": "N",
+"txt": "Su lista está en el bolsillo de su abrigo. El abrigo está en el perchero. Y el perchero está junto a Bruno.",
+"set": "entrada",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "pensando",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "N",
+"txt": "Te acercas despacio. Metes la mano. Sacas un papel. Lo abres.",
+"set": "entrada",
+"tipo": "obj",
+"pj": [],
+"nota": "Lista del súper · Leche · Pan · Uvas"
+},
+{
+"who": "N",
+"txt": "Es la lista del súper de la mamá de Mateo. Y ella está parada justo detrás de ti.",
+"set": "entrada",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"fx": "susto",
+"kw": "¡LA LISTA DEL SÚPER!"
+},
+{
+"who": "MA",
+"txt": "Hijo, ¿qué haces en el abrigo de la señora?",
+"set": "entrada",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "enojado",
+"x": 0.5,
+"pose": "cadera"
+}
+]
+},
+{
+"who": "X",
+"txt": "Ehh… ¿buscando la suerte?",
+"set": "entrada",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Y en el celular de Bruno, alguien comenta: este se roba listas del súper.",
+"set": "calle",
+"tipo": "obj",
+"pj": [],
+"obj": "celu",
+"cartel": "EN VIVO · 210 VIENDO"
+},
+{
+"who": "N",
+"txt": "Pero aquí va algo real. En dos mil catorce, Dai, Milkman y Riis estudiaron el efecto del nuevo comienzo.",
+"set": "biblio",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Dai, Milkman y Riis, 2014"
+]
+],
+"cartel": "DATO REAL"
+},
+{
+"who": "N",
+"txt": "Las fechas que se sienten como un inicio, como el Año Nuevo o un cumpleaños, nos dan más ganas de ir por lo que queremos.",
+"set": "biblio",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Año Nuevo"
+],
+[
+"2",
+"Cumpleaños"
+],
+[
+"3",
+"Empezar una semana"
+]
+]
+},
+{
+"who": "N",
+"txt": "Como si el calendario nos diera permiso de ser otra persona. Una más valiente.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "MÁS VALIENTE"
+},
+{
+"who": "N",
+"txt": "Nueve de la noche. La cena. Y Bruno propone un juego: verdad o reto, versión Año Nuevo.",
+"set": "comedor",
+"tipo": "gp",
+"pj": [
+{
+"who": "MT",
+"exp": "nervioso",
+"x": 0.3,
+"pose": "abajo"
+},
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "arriba"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.72,
+"pose": "abajo"
+}
+],
+"rot": "COMEDOR · 9:00 P. M.",
+"reloj": "9:00"
+},
+{
+"who": "K",
+"txt": "Sofía. Verdad. ¿Hay alguien en esta mesa que esté en tu lista de deseos?",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"cartel": "EN VIVO · 300 VIENDO"
+},
+{
+"who": "N",
+"txt": "Silencio. Tu mamá deja de servir. La mamá de Mateo deja de masticar. Mateo deja de respirar.",
+"set": "comedor",
+"tipo": "gp",
+"pj": [
+{
+"who": "MA",
+"exp": "sorprendido",
+"x": 0.3,
+"pose": "abajo"
+},
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.72,
+"pose": "abajo"
+}
+],
+"kw": "SILENCIO"
+},
+{
+"who": "S",
+"txt": "Sí. Mateo. Le deseo que apruebe matemáticas.",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¡MATEMÁTICAS!"
+},
+{
+"who": "MT",
+"txt": "¿Por qué me metes en esto?",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "enojado",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "N",
+"txt": "Todos se ríen. Pero cuando vuelves a mirarla, ella ya te estaba mirando a ti. Y se pone roja hasta las orejas.",
+"set": "comedor",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "K",
+"txt": "Xeno. Reto. Lee tu deseo número doce. En voz alta.",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"kw": "¡EL NÚMERO DOCE!"
+},
+{
+"who": "X",
+"txt": "Ehh… ¡Que Mateo apruebe matemáticas!",
+"set": "comedor",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MT",
+"txt": "¡Ustedes dos son unos traidores!",
+"set": "comedor",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "enojado",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "N",
+"txt": "Diez de la noche. Segundo intento. Si no puedes leer la lista de Sofía, por lo menos que Bruno no lea la tuya.",
+"set": "cuarto",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "CUARTO DE MATEO · 10:00 P. M.",
+"reloj": "10:00"
+},
+{
+"who": "N",
+"txt": "La escondes en el lugar más seguro de la casa. Adentro de una de las medias amarillas de la suerte.",
+"set": "cuarto",
+"tipo": "obj",
+"pj": [],
+"nota": "Mis 12 deseos · Xeno",
+"kw": "ESCONDIDA"
+},
+{
+"who": "N",
+"txt": "Y bajas tranquilo. Hasta que ves a Mateo, en la sala, poniéndose las medias amarillas.",
+"set": "sala",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¡LAS MEDIAS!"
+},
+{
+"who": "MT",
+"txt": "¿Qué? Me dio frío. Y yo también necesito suerte.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Tu lista está ahora en el pie de Mateo. Y Mateo no se quita las medias ni para dormir.",
+"set": "sala",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Lista de Xeno: en el pie de Mateo"
+]
+],
+"kw": "¡EN EL PIE!"
+},
+{
+"who": "N",
+"txt": "Otro dato real. En dos mil dos, Norcross, Mrykalo y Blagys siguieron durante seis meses a personas que querían cambiar algo.",
+"set": "cafe",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Norcross, Mrykalo y Blagys, 2002"
+]
+],
+"cartel": "DATO REAL"
+},
+{
+"who": "N",
+"txt": "De los que hicieron propósitos de Año Nuevo, cuarenta y seis de cada cien seguían cumpliéndolos. De los que solo lo pensaron, apenas cuatro.",
+"set": "cafe",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Con propósito: 46 %"
+],
+[
+"2",
+"Solo pensándolo: 4 %"
+]
+]
+},
+{
+"who": "N",
+"txt": "Escribirlo cuenta. Decirlo cuenta todavía más. Y tú llevas seis horas sin escribir el número doce.",
+"set": "sala",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "DECIRLO CUENTA"
+},
+{
+"who": "N",
+"txt": "Once y media. Todos salen al patio para ver los fuegos. Y Bruno pasa recogiendo las listas en una bolsa.",
+"set": "pationo",
+"tipo": "gp",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"rot": "PATIO · 11:30 P. M.",
+"reloj": "11:30",
+"fx": "brillo"
+},
+{
+"who": "K",
+"txt": "¡Doscientas listas! Bueno, siete. Pero mis seguidores quieren drama.",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"cartel": "EN VIVO · 500 VIENDO"
+},
+{
+"who": "N",
+"txt": "La de Sofía, la de tu mamá, la de la mamá de Mateo. Y la tuya, que Mateo le entregó con media y todo.",
+"set": "pationo",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Sofía"
+],
+[
+"2",
+"Tu mamá"
+],
+[
+"3",
+"Xeno (con media)"
+]
+]
+},
+{
+"who": "X",
+"txt": "¡Mateo! ¿Le diste mi media?",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "MT",
+"txt": "¡Me dijo que era para un concurso de medias!",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Once y cuarenta. Último intento. Bruno deja la bolsa en una silla para servirse sidra de manzana. Es ahora o nunca.",
+"set": "pationo",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.4,
+"pose": "abajo"
+},
+{
+"who": "K",
+"exp": "normal",
+"x": 0.72,
+"pose": "abajo"
+}
+],
+"reloj": "11:40",
+"fx": "brillo"
+},
+{
+"who": "N",
+"txt": "Corres. Agarras la bolsa. Y te estrellas con Sofía, que venía corriendo exactamente por lo mismo.",
+"set": "pationo",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"fx": "susto",
+"kw": "¡TÚ TAMBIÉN!"
+},
+{
+"who": "S",
+"txt": "¿Tú también querías rescatar tu lista?",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "Yo… sí. ¿Y tú por qué quieres rescatar la tuya?",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Porque hay algo escrito que te quería decir yo. No Bruno.",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Y en ese momento, la bolsa se rompe. Siete listas vuelan por todo el patio. Y caen en la mano de Bruno.",
+"set": "pationo",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"fx": "susto",
+"cartel": "EN VIVO · 900 VIENDO"
+},
+{
+"who": "N",
+"txt": "Volvemos a donde empezamos. Once y cincuenta y nueve.",
+"set": "pationo",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.3,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+},
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.72,
+"pose": "senala"
+}
+],
+"reloj": "11:59",
+"fx": "brillo"
+},
+{
+"who": "K",
+"txt": "¡Deseo número doce! ¡Que Xeno…! Uy, se rompió el papel justo aquí.",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
+"who": "N",
+"txt": "Arranca la primera campanada. Una uva. Dos. Tres. Y Bruno no puede leer lo que sigue.",
+"set": "comedor",
+"tipo": "obj",
+"pj": [],
+"num": 3,
+"kw": "¡DONG!"
+},
+{
+"who": "N",
+"txt": "Cuatro. Cinco. Seis. Y Sofía se queda quieta con la séptima uva en la mano. La maldición.",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"num": 7
+},
+{
+"who": "N",
+"txt": "Pero tú ya lo sabías. Te guardaste la séptima. Pelada. Y sin semillas. Se la cambias.",
+"set": "pationo",
+"tipo": "obj",
+"pj": [],
+"num": 7,
+"kw": "UVA 7"
+},
+{
+"who": "N",
+"txt": "Siete. Ocho. Nueve. Por primera vez en su vida, Sofía pasa la séptima uva.",
+"set": "pationo",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"num": 9,
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Diez. Once. Y tú tienes la última uva en la mano. Y el número doce de tu lista, todavía vacío.",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"num": 11
+},
+{
+"who": "N",
+"txt": "Así que no lo escribes. Lo dices.",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "LO DICES"
+},
+{
+"who": "X",
+"txt": "Mi deseo número doce es pasar el próximo Año Nuevo contigo. Y el siguiente. Si quieres.",
+"set": "pationo",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"num": 12,
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Doce. Los fuegos explotan. Y Sofía te enseña el pedazo que Bruno no pudo leer.",
+"set": "pationo",
+"tipo": "obj",
+"pj": [],
+"fx": "brillo",
+"nota": "12. Que Xeno se atreva a decirme algo antes de las doce"
+},
+{
+"who": "S",
+"txt": "Llegaste justo a tiempo. Bueno, en la campanada doce. Pero cuenta.",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Y se baja la bufanda amarilla para que veas que trae puestas, igual que tú, unas medias amarillas.",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¡AMARILLAS!"
+},
+{
+"who": "N",
+"txt": "En la transmisión de Bruno, los comentarios ya no dicen jajaja. Dicen: por fin.",
+"set": "pationo",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "triste",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"cartel": "¡POR FIN! · 1.200 VIENDO"
+},
+{
+"who": "MA",
+"txt": "Bruno, mijo, ya leíste todas. Falta una. La tuya.",
+"set": "pationo",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
+"who": "N",
+"txt": "Y la mamá de Mateo la lee en voz alta. Deseo número uno de Bruno: que me vuelvan a invitar.",
+"set": "pationo",
+"tipo": "obj",
+"pj": [],
+"nota": "1. Que me vuelvan a invitar",
+"kw": "¡AWW!"
+},
+{
+"who": "K",
+"txt": "¡Eso era privado!",
+"set": "pationo",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"fx": "susto"
+},
+{
+"who": "MT",
+"txt": "Bienvenido al club, hermano.",
+"set": "pationo",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "N",
+"txt": "Y así empezó tu año. Con una uva pelada y una frase que tardaste seis horas en decir.",
+"set": "plaza",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"rot": "1 DE ENERO · 12:05 A. M.",
+"fx": "brillo"
+},
+{
+"who": "N",
+"txt": "Pero el seis de enero, Sofía te manda un mensaje.",
+"set": "cuarto",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "S",
+"txt": "Mi familia parte la Rosca de Reyes el sábado. Al que le salga el muñequito, le toca hacer los tamales. Y adivina quién va a venir.",
+"set": "cuarto",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"kw": "¿PARTE 2?"
+},
+{
+"who": "N",
+"txt": "¿Tú qué escribirías en tu deseo número doce? ¿Y quién crees que encuentra el muñequito en la rosca? Te leo en los comentarios.",
+"set": "plaza",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+}
+]
