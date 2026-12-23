@@ -3,10 +3,10 @@ Los capítulos se calculan desde plan_audio.json (tiempos reales de la voz)."""
 import json, os
 here = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(here, 'lineas.json'))); V = json.load(open(os.path.join(here, 'plan_audio.json')))['voces']
-CAP = [('Son las once y cincuenta y nueve', 'Las 11:59 del 31: el deseo número 12'), ('Seis de la tarde', '6:00 p. m.: Bruno llega a la fiesta'),
-       ('Y en la mesa de la sala', 'Los 12 deseos y las 12 uvas'), ('Siete de la noche', 'La maldición de la uva 7'),
-       ('Siete y media. Primer intento', 'Primer intento: el abrigo equivocado'), ('Nueve de la noche', 'Verdad o reto en la cena'),
-       ('Diez de la noche', 'Segundo intento: las medias de la suerte'), ('Once y media', 'Bruno recoge las listas'),
+CAP = [('¡Atención, familia!', 'Las 11:59 del 31: el deseo número 12'), ('Seis horas antes', '6:00 p. m.: Bruno llega a la fiesta'),
+       ('Bueno, muchachos', 'Los 12 deseos y las 12 uvas'), ('¡A la cocina!', 'La maldición de la uva 7'),
+       ('Siete y media. Primer intento', 'Primer intento: el abrigo equivocado'), ('Nueve de la noche. Verdad', 'Verdad o reto en la cena'),
+       ('Diez de la noche', 'Segundo intento: las medias de la suerte'), ('¡Once y media!', 'Bruno recoge las listas'),
        ('Once y cuarenta', 'Último intento'), ('Volvemos a donde empezamos', 'Las 12 campanadas'),
        ('Y así empezó tu año', '¿Parte 2?')]
 def t(pref):
