@@ -1,0 +1,878 @@
+{
+ "frames": 1104,
+ "dur": 36.79295833333333,
+ "lineas": [
+  {
+   "plano": "gancho",
+   "p": "linea",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 0.25,
+   "fin": 2.906,
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.25,
+     "fin": 0.37,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.37,
+     "fin": 0.49,
+     "kw": false
+    },
+    {
+     "w": "pueblo,",
+     "ini": 0.49,
+     "fin": 0.73,
+     "kw": false
+    },
+    {
+     "w": "si",
+     "ini": 0.93,
+     "fin": 1.01,
+     "kw": false
+    },
+    {
+     "w": "te",
+     "ini": 1.01,
+     "fin": 1.11,
+     "kw": false
+    },
+    {
+     "w": "da",
+     "ini": 1.11,
+     "fin": 1.21,
+     "kw": false
+    },
+    {
+     "w": "vergüenza,",
+     "ini": 1.21,
+     "fin": 1.71,
+     "kw": true
+    },
+    {
+     "w": "te",
+     "ini": 1.87,
+     "fin": 2.13,
+     "kw": false
+    },
+    {
+     "w": "haces",
+     "ini": 2.13,
+     "fin": 2.39,
+     "kw": false
+    },
+    {
+     "w": "chiquito.",
+     "ini": 2.39,
+     "fin": 2.81,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "En mi pueblo, si te da vergüenza, te haces chiquito.",
+   "oido": "En mi pueblo, si te da vergüenza, te haces chiquito."
+  },
+  {
+   "plano": "maestra",
+   "p": "linea",
+   "dia": null,
+   "emo": "burla",
+   "ini": 3.006,
+   "fin": 6.294,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 3.006,
+     "fin": 3.146,
+     "kw": false
+    },
+    {
+     "w": "amigo",
+     "ini": 3.146,
+     "fin": 3.366,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 3.366,
+     "fin": 3.506,
+     "kw": false
+    },
+    {
+     "w": "dijo",
+     "ini": 3.506,
+     "fin": 3.706,
+     "kw": false
+    },
+    {
+     "w": "mamá",
+     "ini": 3.706,
+     "fin": 3.986,
+     "kw": true
+    },
+    {
+     "w": "a",
+     "ini": 3.986,
+     "fin": 4.086,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 4.086,
+     "fin": 4.186,
+     "kw": false
+    },
+    {
+     "w": "maestra…",
+     "ini": 4.186,
+     "fin": 4.806,
+     "kw": true
+    },
+    {
+     "w": "todavía",
+     "ini": 4.806,
+     "fin": 5.106,
+     "kw": false
+    },
+    {
+     "w": "lo",
+     "ini": 5.106,
+     "fin": 5.366,
+     "kw": false
+    },
+    {
+     "w": "estamos",
+     "ini": 5.366,
+     "fin": 5.586,
+     "kw": false
+    },
+    {
+     "w": "buscando.",
+     "ini": 5.586,
+     "fin": 6.046,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Mi amigo le dijo mamá a la maestra… todavía lo estamos buscando.",
+   "oido": "Mi amigo le dijo mamá a la maestra… todavía lo estamos buscando."
+  },
+  {
+   "plano": "taza",
+   "p": "linea",
+   "dia": null,
+   "emo": "burla",
+   "ini": 6.394,
+   "fin": 10.881,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 6.394,
+     "fin": 6.574,
+     "kw": false
+    },
+    {
+     "w": "hermana",
+     "ini": 6.574,
+     "fin": 6.874,
+     "kw": false
+    },
+    {
+     "w": "saludó",
+     "ini": 6.874,
+     "fin": 7.314,
+     "kw": true
+    },
+    {
+     "w": "a",
+     "ini": 7.314,
+     "fin": 7.434,
+     "kw": false
+    },
+    {
+     "w": "uno",
+     "ini": 7.434,
+     "fin": 7.614,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 7.614,
+     "fin": 7.794,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 7.794,
+     "fin": 7.974,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 7.974,
+     "fin": 8.094,
+     "kw": false
+    },
+    {
+     "w": "saludaba",
+     "ini": 8.094,
+     "fin": 8.574,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 8.574,
+     "fin": 8.694,
+     "kw": false
+    },
+    {
+     "w": "ella.",
+     "ini": 8.694,
+     "fin": 8.954,
+     "kw": false
+    },
+    {
+     "w": "Ahora",
+     "ini": 9.474,
+     "fin": 9.834,
+     "kw": false
+    },
+    {
+     "w": "cabe",
+     "ini": 9.834,
+     "fin": 10.114,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 10.114,
+     "fin": 10.254,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 10.254,
+     "fin": 10.394,
+     "kw": false
+    },
+    {
+     "w": "taza.",
+     "ini": 10.394,
+     "fin": 10.714,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": true,
+   "texto": "Mi hermana saludó a uno que no la saludaba a ella. Ahora cabe en una taza.",
+   "oido": "Mi hermana saludó a uno que no la saludaba a ella. Ahora cabe en una taza."
+  },
+  {
+   "plano": "boda",
+   "p": "linea",
+   "dia": null,
+   "emo": "burla",
+   "ini": 10.981,
+   "fin": 15.394,
+   "palabras": [
+    {
+     "w": "Mi",
+     "ini": 10.981,
+     "fin": 11.121,
+     "kw": false
+    },
+    {
+     "w": "papá,",
+     "ini": 11.121,
+     "fin": 11.481,
+     "kw": true
+    },
+    {
+     "w": "en",
+     "ini": 11.621,
+     "fin": 11.841,
+     "kw": false
+    },
+    {
+     "w": "cambio,",
+     "ini": 11.841,
+     "fin": 12.161,
+     "kw": false
+    },
+    {
+     "w": "bailó",
+     "ini": 12.741,
+     "fin": 13.041,
+     "kw": true
+    },
+    {
+     "w": "en",
+     "ini": 13.041,
+     "fin": 13.141,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 13.141,
+     "fin": 13.221,
+     "kw": false
+    },
+    {
+     "w": "boda",
+     "ini": 13.221,
+     "fin": 13.441,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 13.441,
+     "fin": 13.541,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 13.541,
+     "fin": 13.701,
+     "kw": false
+    },
+    {
+     "w": "tía…",
+     "ini": 13.701,
+     "fin": 14.141,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 14.141,
+     "fin": 14.541,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 14.541,
+     "fin": 14.701,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 14.701,
+     "fin": 14.861,
+     "kw": false
+    },
+    {
+     "w": "encogió.",
+     "ini": 14.861,
+     "fin": 15.261,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Mi papá, en cambio, bailó en la boda de mi tía… y no se encogió.",
+   "oido": "Mi papá, en cambio, bailó en la boda de mi tía… y no se encogió."
+  },
+  {
+   "plano": "nosotros",
+   "p": "linea",
+   "dia": null,
+   "emo": "burla",
+   "ini": 15.494,
+   "fin": 16.999,
+   "palabras": [
+    {
+     "w": "Nos",
+     "ini": 15.494,
+     "fin": 15.714,
+     "kw": false
+    },
+    {
+     "w": "encogimos",
+     "ini": 15.714,
+     "fin": 16.294,
+     "kw": false
+    },
+    {
+     "w": "nosotros.",
+     "ini": 16.294,
+     "fin": 16.714,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Nos encogimos nosotros.",
+   "oido": "Nos encogimos nosotros."
+  },
+  {
+   "plano": "escuela",
+   "p": "linea",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 17.349,
+   "fin": 19.303,
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 17.349,
+     "fin": 17.489,
+     "kw": false
+    },
+    {
+     "w": "un",
+     "ini": 17.489,
+     "fin": 17.669,
+     "kw": false
+    },
+    {
+     "w": "día",
+     "ini": 17.669,
+     "fin": 17.849,
+     "kw": false
+    },
+    {
+     "w": "hubo",
+     "ini": 17.849,
+     "fin": 18.189,
+     "kw": false
+    },
+    {
+     "w": "fiesta",
+     "ini": 18.189,
+     "fin": 18.509,
+     "kw": true
+    },
+    {
+     "w": "en",
+     "ini": 18.509,
+     "fin": 18.689,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 18.689,
+     "fin": 18.809,
+     "kw": false
+    },
+    {
+     "w": "escuela.",
+     "ini": 18.809,
+     "fin": 19.129,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Pero un día hubo fiesta en mi escuela.",
+   "oido": "Pero un día hubo fiesta en mi escuela."
+  },
+  {
+   "plano": "escoba",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 19.403,
+   "fin": 22.505,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 19.403,
+     "fin": 19.503,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 19.503,
+     "fin": 19.623,
+     "kw": false
+    },
+    {
+     "w": "papá",
+     "ini": 19.623,
+     "fin": 19.903,
+     "kw": true
+    },
+    {
+     "w": "llegó",
+     "ini": 19.903,
+     "fin": 20.123,
+     "kw": false
+    },
+    {
+     "w": "directo",
+     "ini": 20.123,
+     "fin": 20.563,
+     "kw": false
+    },
+    {
+     "w": "del",
+     "ini": 20.563,
+     "fin": 20.663,
+     "kw": false
+    },
+    {
+     "w": "trabajo,",
+     "ini": 20.663,
+     "fin": 21.043,
+     "kw": false
+    },
+    {
+     "w": "con",
+     "ini": 21.283,
+     "fin": 21.783,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 21.783,
+     "fin": 21.983,
+     "kw": false
+    },
+    {
+     "w": "escoba.",
+     "ini": 21.983,
+     "fin": 22.383,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Y mi papá llegó directo del trabajo, con su escoba.",
+   "oido": "Y mi papá llegó directo del trabajo, con su escoba."
+  },
+  {
+   "plano": "risas",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 22.605,
+   "fin": 24.958,
+   "palabras": [
+    {
+     "w": "Todos",
+     "ini": 22.605,
+     "fin": 22.865,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 22.865,
+     "fin": 23.085,
+     "kw": false
+    },
+    {
+     "w": "rieron.",
+     "ini": 23.085,
+     "fin": 23.405,
+     "kw": true
+    },
+    {
+     "w": "Y",
+     "ini": 23.605,
+     "fin": 23.945,
+     "kw": false
+    },
+    {
+     "w": "yo",
+     "ini": 23.945,
+     "fin": 24.085,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 24.085,
+     "fin": 24.205,
+     "kw": false
+    },
+    {
+     "w": "hice",
+     "ini": 24.205,
+     "fin": 24.405,
+     "kw": false
+    },
+    {
+     "w": "chiquito.",
+     "ini": 24.405,
+     "fin": 24.825,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Todos se rieron. Y yo me hice chiquito.",
+   "oido": "Todos se rieron. Y yo me hice chiquito."
+  },
+  {
+   "plano": "vio",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 25.258,
+   "fin": 26.93,
+   "palabras": [
+    {
+     "w": "Él",
+     "ini": 25.258,
+     "fin": 25.418,
+     "kw": false
+    },
+    {
+     "w": "me",
+     "ini": 25.418,
+     "fin": 25.578,
+     "kw": false
+    },
+    {
+     "w": "vio.",
+     "ini": 25.578,
+     "fin": 25.758,
+     "kw": true
+    },
+    {
+     "w": "Y",
+     "ini": 25.858,
+     "fin": 26.098,
+     "kw": false
+    },
+    {
+     "w": "entendió",
+     "ini": 26.098,
+     "fin": 26.498,
+     "kw": true
+    },
+    {
+     "w": "por",
+     "ini": 26.498,
+     "fin": 26.698,
+     "kw": false
+    },
+    {
+     "w": "qué.",
+     "ini": 26.698,
+     "fin": 26.798,
+     "kw": false
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Él me vio. Y entendió por qué.",
+   "oido": "Él me vio. Y entendió por qué."
+  },
+  {
+   "plano": "encoge",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 27.33,
+   "fin": 29.861,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 27.33,
+     "fin": 27.43,
+     "kw": false
+    },
+    {
+     "w": "por",
+     "ini": 27.43,
+     "fin": 27.57,
+     "kw": false
+    },
+    {
+     "w": "primera",
+     "ini": 27.57,
+     "fin": 27.85,
+     "kw": true
+    },
+    {
+     "w": "vez,",
+     "ini": 27.85,
+     "fin": 28.13,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 28.31,
+     "fin": 28.69,
+     "kw": false
+    },
+    {
+     "w": "papá",
+     "ini": 28.69,
+     "fin": 28.97,
+     "kw": true
+    },
+    {
+     "w": "se",
+     "ini": 28.97,
+     "fin": 29.11,
+     "kw": false
+    },
+    {
+     "w": "hizo",
+     "ini": 29.11,
+     "fin": 29.33,
+     "kw": false
+    },
+    {
+     "w": "chiquito.",
+     "ini": 29.33,
+     "fin": 29.75,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Y por primera vez, mi papá se hizo chiquito.",
+   "oido": "Y por primera vez, mi papá se hizo chiquito."
+  },
+  {
+   "plano": "grita",
+   "p": "linea",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 30.411,
+   "fin": 33.195,
+   "palabras": [
+    {
+     "w": "Entonces",
+     "ini": 30.411,
+     "fin": 30.731,
+     "kw": false
+    },
+    {
+     "w": "corrí,",
+     "ini": 30.731,
+     "fin": 31.191,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 31.291,
+     "fin": 31.491,
+     "kw": false
+    },
+    {
+     "w": "grité,",
+     "ini": 31.491,
+     "fin": 31.791,
+     "kw": false
+    },
+    {
+     "w": "¡ese",
+     "ini": 32.111,
+     "fin": 32.471,
+     "kw": true
+    },
+    {
+     "w": "es",
+     "ini": 32.471,
+     "fin": 32.671,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 32.671,
+     "fin": 32.771,
+     "kw": false
+    },
+    {
+     "w": "papá!",
+     "ini": 32.771,
+     "fin": 33.091,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Entonces corrí, y grité: ¡ese es mi papá!",
+   "oido": "Entonces corrí, y grité, ¡ese es mi papá!"
+  },
+  {
+   "plano": "crecen",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 33.395,
+   "fin": 34.517,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 33.395,
+     "fin": 33.495,
+     "kw": false
+    },
+    {
+     "w": "los",
+     "ini": 33.495,
+     "fin": 33.655,
+     "kw": false
+    },
+    {
+     "w": "dos",
+     "ini": 33.655,
+     "fin": 33.795,
+     "kw": false
+    },
+    {
+     "w": "crecimos…",
+     "ini": 33.795,
+     "fin": 34.495,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y los dos crecimos…",
+   "oido": "Y los dos crecimos…"
+  },
+  {
+   "plano": "altos",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 34.717,
+   "fin": 36.343,
+   "palabras": [
+    {
+     "w": "Más",
+     "ini": 34.717,
+     "fin": 35.137,
+     "kw": false
+    },
+    {
+     "w": "altos",
+     "ini": 35.137,
+     "fin": 35.637,
+     "kw": true
+    },
+    {
+     "w": "que",
+     "ini": 35.637,
+     "fin": 35.777,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 35.777,
+     "fin": 35.877,
+     "kw": false
+    },
+    {
+     "w": "escuela.",
+     "ini": 35.877,
+     "fin": 36.137,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "más altos que la escuela.",
+   "oido": "Más altos que la escuela."
+  }
+ ]
+}
