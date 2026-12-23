@@ -294,8 +294,9 @@ const Gloss = ({ x, y, w = 160, h = 160, o = 0.32 }) => <g transform={`translate
 const Destellos = ({ t }) => <g style={{ mixBlendMode: 'screen' }}>{[0, 1].map((i) => { const x = ((t * 60 + i * 900) % 2600) - 400;
   return <path key={i} d={`M${x} -40 L${x + 160} -40 L${x - 340} ${H + 40} L${x - 500} ${H + 40}Z`} fill="#FFFFFF" opacity="0.07" />; })}</g>;
 const Etiqueta = ({ txt, x, y, t, fx, fy }) => { const s = pop(t); const w = txt.length * 16 + 44; return <g transform={`translate(${x} ${y}) scale(${s})`}>
-  {fx !== undefined && <path d={`M0 30 Q${fx * 0.2} ${fy * 0.6} ${fx} ${fy}`} fill="none" stroke={INK} strokeWidth="7" strokeLinecap="round" />}
-  {fx !== undefined && <path transform={`translate(${fx} ${fy}) rotate(${Math.atan2(fy - fy * 0.6, fx - fx * 0.2) * 57.3})`} d="M0 0 L-22 -12 L-22 12Z" fill={INK} />}
+  {fx !== undefined && <path d={`M0 30 Q${fx * 0.2} ${fy * 0.6} ${fx} ${fy}`} fill="none" stroke={INK} strokeWidth="13" strokeLinecap="round" />}
+  {fx !== undefined && <path d={`M0 30 Q${fx * 0.2} ${fy * 0.6} ${fx} ${fy}`} fill="none" stroke="#FFD23F" strokeWidth="6" strokeLinecap="round" />}
+  {fx !== undefined && <path transform={`translate(${fx} ${fy}) rotate(${Math.atan2(fy - fy * 0.6, fx - fx * 0.2) * 57.3})`} d="M4 0 L-26 -16 L-26 16Z" fill="#FFD23F" stroke={INK} strokeWidth="5" strokeLinejoin="round" />}
   <rect x={-w / 2} y="-32" width={w} height="64" rx="14" fill="#FFD23F" stroke={INK} strokeWidth="6" />
   <text textAnchor="middle" y="12" fontFamily={TIT3} fontSize="34" fill={INK}>{txt}</text></g>; };
 const Titulo = ({ txt, t, y = 160, c = '#86F25E' }) => { const s = pop(t); return <g transform={`translate(960 ${y}) scale(${s}) rotate(-3)`}>
@@ -916,10 +917,30 @@ const Gente = ({ t }) => <g opacity="0.95">{Array.from({ length: 16 }).map((_, i
 const Brillo = ({ t }) => <g>{Array.from({ length: 50 }).map((_, i) => { const x = rnd(i) * W, y = rnd(i + 7) * H, o = Math.max(0, Math.sin(t * 6 + i * 2.1));
   return <path key={i} transform={`translate(${x} ${y}) scale(${0.6 + o})`} d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3Z" fill={['#FFD84A', '#FF8AE0', '#8AE0FF', '#FFFFFF'][i % 4]} opacity={o} />; })}</g>;
 
+// ======================= piezas de la ficha Blox (23 dic): líneas de movimiento, sello, píldora, burbuja y cartel de regla =======================
+const Mov = ({ t, y = -560, d = 250 }) => <g stroke={OL} strokeWidth="7" strokeLinecap="round" fill="none">{[-1, 1].map((sd) => [0, 1, 2].map((i) => { const j = Math.sin(t * 22 + i) * 6;
+  return <path key={sd + '' + i} d={`M${sd * (d + i * 26 + j)} ${y - 40 + i * 6} Q${sd * (d + 18 + i * 26 + j)} ${y} ${sd * (d + i * 26 + j)} ${y + 40 - i * 6}`} />; }))}</g>;
+const Sello = ({ txt, t }) => { if (t < 0) return null; const k = t < 0.12 ? 2.2 - 1.2 * (t / 0.12) : 1 + 0.04 * Math.max(0, 1 - (t - 0.12) / 0.2) * Math.sin((t - 0.12) * 40); const w = txt.length * 62 + 80;
+  return <g transform={`translate(960 330) rotate(-8) scale(${k})`} opacity={Math.min(1, t / 0.06)}>
+    <rect x={-w / 2} y="-66" width={w} height="132" rx="14" fill="none" stroke="#D8242E" strokeWidth="12" />
+    <text textAnchor="middle" y="38" fontFamily={TIT3} fontSize="112" fill="#D8242E" letterSpacing="4">{txt}</text></g>; };
+const Pildora = ({ txt, t, c = '#E0408A' }) => { const s = pop(t, 0.25); if (s <= 0) return null; const w = txt.length * 30 + 90;
+  return <g transform={`translate(960 985) scale(${s})`}><rect x={-w / 2} y="-42" width={w} height="84" rx="42" fill={c} stroke="#FFFFFF" strokeWidth="5" />
+    <text textAnchor="middle" y="16" fontFamily={TIT3} fontSize="48" fill="#FFFFFF">{txt}</text></g>; };
+const Burbuja = ({ txt, x, y, t }) => { const s = pop(t, 0.3); if (s <= 0) return null; const w = txt.length * 26 + 80;
+  return <g transform={`translate(${x} ${y}) scale(${s})`}><circle cx={-w / 2 + 30} cy="70" r="14" fill="#FFFFFF" stroke={OL} strokeWidth="4" /><circle cx={-w / 2 + 6} cy="102" r="8" fill="#FFFFFF" stroke={OL} strokeWidth="4" />
+    <rect x={-w / 2} y="-46" width={w} height="92" rx="46" fill="#FFFFFF" stroke={OL} strokeWidth="5" />
+    <text textAnchor="middle" y="14" fontFamily={TIT3} fontSize="42" fill="#2B1B24">{txt}</text></g>; };
+const Regla = ({ n, txt, t }) => { const k = ez(t / 0.35); if (k <= 0) return null; const w = txt.length * 26 + 160;
+  return <g transform={`translate(960 ${-60 + 150 * k})`}><rect x={-w / 2} y="-44" width={w} height="88" rx="12" fill="#7A4A2A" stroke={OL} strokeWidth="5" />
+    <circle cx={-w / 2 + 54} r="32" fill="#D8242E" stroke={OL} strokeWidth="4" /><text x={-w / 2 + 54} y="14" textAnchor="middle" fontFamily={TIT3} fontSize="40" fill="#FFF">{n}</text>
+    <text x={-w / 2 + 100} y="14" fontFamily={TIT3} fontSize="40" fill="#FFFFFF">{txt}</text></g>; };
+
 // ======================= reproductor de planos (lee el timeline de v52) =======================
 import TL from './v52tl.json';
 import TL53 from './v53tl.json';
 import TL54 from './v54tl.json';
+import TLP from './pruebaBlox.json';
 const FPSV = 30;
 const Oveja = ({ t }) => <g><ellipse cx="0" cy="-330" rx="190" ry="150" fill="#F4F4F8" stroke={OL} strokeWidth="5" />
   {Array.from({ length: 14 }).map((_, i) => { const a = (i / 14) * Math.PI * 2; return <circle key={i} cx={Math.cos(a) * 170} cy={-330 + Math.sin(a) * 135} r="46" fill="#FFFFFF" stroke={OL} strokeWidth="4" />; })}</g>;
@@ -931,11 +952,11 @@ const OvejaCapucha = ({ t }) => <g transform="translate(0 -560) scale(1.2)">
 const PJv = ({ c, t, ta }) => { const g = c.gesto; const k = g ? sm((t - g[0]) / 0.35) : 0; const habla = (c.habla || []).some(([a, b]) => t >= a && t < b);
   const ent = c.entra ? 1 - ez((t - ta) / 0.9) : 0;   // entra caminando desde un lado en los planos abiertos
   const pasos = c.entra && ent > 0 ? Math.abs(Math.sin((t - ta) * 9)) * 14 : 0;
-  return <g transform={`translate(${c.x + ent * (c.entra || 0) * 320} ${c.y - pasos}) scale(${c.s})`}>{c.oveja && <Oveja t={t} />}<Cuerpo who={c.who} t={t + (c.who === 'S' ? 0.7 : c.who === 'K' ? 1.3 : c.who === 'MT' ? 2.1 : 0)} exp={c.exp} look={c.look || 0} habla={habla} pose={c.pose || 'abajo'} poseB={g ? g[1] : undefined} k={k} />{c.oveja && <OvejaCapucha t={t} />}</g>; };
+  return <g transform={`translate(${c.x + ent * (c.entra || 0) * 320} ${c.y - pasos}) scale(${c.s})`}>{c.oveja && <Oveja t={t} />}<Cuerpo who={c.who} t={t + (c.who === 'S' ? 0.7 : c.who === 'K' ? 1.3 : c.who === 'MT' ? 2.1 : 0)} exp={c.exp} look={c.look || 0} habla={habla} pose={c.pose || 'abajo'} poseB={g ? g[1] : undefined} k={k} />{c.oveja && <OvejaCapucha t={t} />}{c.mov && <Mov t={t} y={c.mov[0]} d={c.mov[1]} />}</g>; };
 const VideoTL = ({ TL }) => { const f = useCurrentFrame(), t = f / FPSV;
   const P = TL.planos.find((p) => t >= p.a && t < p.b) || TL.planos[TL.planos.length - 1];
   const u = (t - P.a) / (P.b - P.a), tl = t - P.a;
-  let z = P.z0 + (P.z1 - P.z0) * sm(u);
+  let z = P.z0 + (P.z1 - P.z0) * sm(u); const panX = P.pan ? P.pan * (sm(u) - 0.5) : 0; const wb = P.barrido && tl < 0.28 ? 1 - ez(tl / 0.28) : 0;
   if (P.golpe !== undefined && t >= P.golpe) z += 0.08 * Math.max(0, 1 - (t - P.golpe) / 0.35) * Math.sin(Math.min(1, (t - P.golpe) / 0.12) * Math.PI / 2);
   const ts = P.susto !== undefined ? t - P.susto : -1; const sh = ts >= 0 && ts < 0.25 ? 9 * (1 - ts / 0.25) * Math.sin(ts * 2 * Math.PI * 12) : 0;
   const Set = SETS[P.set] || SETS.sala; const [tc, to] = TINTE[P.set] || ['#000', 0];
@@ -943,7 +964,7 @@ const VideoTL = ({ TL }) => { const f = useCurrentFrame(), t = f / FPSV;
   const esObj = P.view === 'obj';
   return <AbsoluteFill style={{ background: '#000' }}>
     <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
-      <g transform={`translate(${sh} ${sh * 0.3})`}>
+      <g transform={`translate(${sh - panX - wb * 260} ${sh * 0.3})`} style={wb > 0 ? { filter: `blur(${wb * 16}px)` } : undefined}>
         <g transform={`translate(${P.cx} ${P.cy}) scale(${z * P.bgS}) translate(${-P.cx} ${-P.cy})`}>
           <g style={{ filter: `blur(${P.blur}px)` }}><Set t={t} carteles={P.carteles} /></g>
         </g>
@@ -971,13 +992,19 @@ const VideoTL = ({ TL }) => { const f = useCurrentFrame(), t = f / FPSV;
       {P.cartel && <Cartel txt={P.cartel} t={tl - 0.2} />}
       {P.num && <Contador n={P.num} t={P.numPop ? tl : 1} />}
       {P.reloj && <Reloj h={P.reloj} t={P.relojPop ? tl : 1} />}
-      {P.rot && <Rotulo2 txt={P.rot} t={tl} />}
+      {P.rot && <Rotulo2 txt={P.rot} t={P.rotA !== undefined ? t - P.rotA : tl} />}
+      {P.piensa && <Burbuja txt={P.piensa[0]} x={P.piensa[1]} y={P.piensa[2]} t={t - P.piensa[3]} />}
+      {P.pildora && <Pildora txt={P.pildora[0]} t={t - P.pildora[1]} c={P.pildora[2]} />}
+      {P.regla && <Regla n={P.regla[0]} txt={P.regla[1]} t={tl} />}
+      {P.sello && <Sello txt={P.sello[0]} t={t - P.sello[1]} />}
       {P.flash && <rect width={W} height={H} fill="#FFFFFF" opacity={Math.max(0, 1 - tl / 0.2)} />}
+      {P.fadeIn && <rect width={W} height={H} fill="#000" opacity={Math.max(0, 1 - tl / 0.3)} />}
       <Grano f={f} />
     </svg></AbsoluteFill>; };
 const VideoN4 = () => <VideoTL TL={TL} />;
 const Video53 = () => <VideoTL TL={TL53} />;
 const Video54 = () => <VideoTL TL={TL54} />;
+const PruebaBlox = () => <VideoTL TL={TLP} />;
 // Miniatura v52 (regla 9 del 13 dic): el mismo dibujo del video, 2 personajes grandes, 2 etiquetas y 2 palabras.
 const Thumb52 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
   <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
@@ -1042,5 +1069,6 @@ registerRoot(() => <>
   <Composition id="THUMB52" component={Thumb52} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="V52" component={VideoN4} durationInFrames={Math.ceil(TL.dur * FPSV)} fps={FPSV} width={W} height={H} />
   <Composition id="V53" component={Video53} durationInFrames={Math.ceil(TL53.dur * FPSV)} fps={FPSV} width={W} height={H} />
+  <Composition id="PRUEBA-BLOX" component={PruebaBlox} durationInFrames={Math.ceil(TLP.dur * FPSV)} fps={FPSV} width={W} height={H} />
   <Composition id="V54" component={Video54} durationInFrames={Math.ceil(TL54.dur * FPSV)} fps={FPSV} width={W} height={H} />
 </>);
