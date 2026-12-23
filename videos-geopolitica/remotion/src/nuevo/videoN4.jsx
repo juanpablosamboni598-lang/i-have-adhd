@@ -821,10 +821,11 @@ const SETS = {
   sala: ({ t }) => <g><SalaFondo t={t} /><Sofa /></g>, cuarto: ({ t }) => <Cuarto t={t} noche />, salon: Salon,
   cocina: Cocina, comedor: Comedor, escenario: Escenario,
   pasillo: Pasillo, patio: Patio, cafe: Cafe, plaza: Plaza, calle: Calle, biblio: Biblio, entrada: Entrada,
+  pationo: ({ t }) => <g><Patio t={t} /><rect width={W} height={H} fill="#0E1640" opacity="0.5" style={{ mixBlendMode: 'multiply' }} /></g>,   // v54: patio de noche (Año Nuevo)
 };
 // tinte de luz por decorado (una luz por escena: ficha de estilo)
 const TINTE = { cocina: ['#FFE0B0', 0.06], comedor: ['#6A2A18', 0.2], escenario: ['#3A2A6A', 0.1], plaza: ['#1A2A6A', 0.22], calle: ['#3A2A6A', 0.18], cuarto: ['#2A3C8C', 0.3], patio: ['#FFFFFF', 0], pasillo: ['#FFE0B0', 0.08],
-  cafe: ['#6A2A18', 0.12], biblio: ['#6A2A18', 0.18], sala: ['#6A2A18', 0.28], salon: ['#FFE0B0', 0.06], entrada: ['#FFE0B0', 0.06] };
+  cafe: ['#6A2A18', 0.12], biblio: ['#6A2A18', 0.18], sala: ['#6A2A18', 0.28], salon: ['#FFE0B0', 0.06], entrada: ['#FFE0B0', 0.06], pationo: ['#2A2A7A', 0.25] };
 
 // ======================= objetos (planos "obj": el objeto grande sobre el decorado desenfocado) =======================
 const Caja = ({ abierta, t }) => <g>
@@ -918,6 +919,7 @@ const Brillo = ({ t }) => <g>{Array.from({ length: 50 }).map((_, i) => { const x
 // ======================= reproductor de planos (lee el timeline de v52) =======================
 import TL from './v52tl.json';
 import TL53 from './v53tl.json';
+import TL54 from './v54tl.json';
 const FPSV = 30;
 const Oveja = ({ t }) => <g><ellipse cx="0" cy="-330" rx="190" ry="150" fill="#F4F4F8" stroke={OL} strokeWidth="5" />
   {Array.from({ length: 14 }).map((_, i) => { const a = (i / 14) * Math.PI * 2; return <circle key={i} cx={Math.cos(a) * 170} cy={-330 + Math.sin(a) * 135} r="46" fill="#FFFFFF" stroke={OL} strokeWidth="4" />; })}</g>;
@@ -975,6 +977,7 @@ const VideoTL = ({ TL }) => { const f = useCurrentFrame(), t = f / FPSV;
     </svg></AbsoluteFill>; };
 const VideoN4 = () => <VideoTL TL={TL} />;
 const Video53 = () => <VideoTL TL={TL53} />;
+const Video54 = () => <VideoTL TL={TL54} />;
 // Miniatura v52 (regla 9 del 13 dic): el mismo dibujo del video, 2 personajes grandes, 2 etiquetas y 2 palabras.
 const Thumb52 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
   <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
@@ -1011,9 +1014,33 @@ const Thumb53 = () => { const t = 1.2; return <AbsoluteFill style={{ background:
     <g transform="translate(960 1010) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="180" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">¿EN MI CASA?</text>
       <text textAnchor="middle" fontFamily={TIT3} fontSize="180" fill="#FFD84A" stroke="#FFD84A" strokeWidth="2">¿EN MI CASA?</text></g>
   </svg></AbsoluteFill>; };
+// Miniatura v54 (regla 9): mismo dibujo; patio de noche con fuegos, Xeno en shock, Sofía con su lista, TÚ / TU CRUSH, "DESEO #12".
+const Thumb54 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
+    <g transform="translate(960 540) scale(1.2) translate(-960 -540)" style={{ filter: 'blur(3px)' }}>{SETS.pationo({ t })}</g>
+    <rect width={W} height={H} fill="#0A0A30" opacity="0.3" />
+    <circle cx="1380" cy="430" r="520" fill="#FF7AB0" opacity="0.22" style={{ mixBlendMode: 'screen' }} />
+    <circle cx="520" cy="480" r="460" fill="#7AC8FF" opacity="0.2" style={{ mixBlendMode: 'screen' }} />
+    <Brillo t={0.9} />
+    <g transform="translate(560 1560) scale(1.75)"><Cuerpo who="X" exp="sorprendido" t={t} look={0.6} pose="cara" /></g>
+    <g transform="translate(1400 1560) scale(1.75)"><Cuerpo who="S" exp="avergonzado" t={t} look={-0.7} pose="celu" /></g>
+    <g transform="translate(1000 520) rotate(-6)" filter="url(#rim3)"><rect x="-190" y="-230" width="380" height="460" rx="10" fill="#FFFDF2" stroke={OL} strokeWidth="6" />
+      {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M-160 ${-150 + i * 70} L160 ${-150 + i * 70}`} stroke="#BFD6EE" strokeWidth="4" />)}
+      <text y="150" textAnchor="middle" fontFamily={TXT3} fontWeight="700" fontSize="64" fill="#D62839">12. Xeno</text>
+      <path d="M-170 175 L170 175" stroke="#D62839" strokeWidth="6" /></g>
+    <Corazones t={1.7} n={8} />
+    <defs><radialGradient id="vinT4" cx="0.5" cy="0.5" r="0.72"><stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#060616" stopOpacity="0.75" /></radialGradient></defs>
+    <rect width={W} height={H} fill="url(#vinT4)" />
+    {[['TÚ', 330, 150, '#5CE8FF'], ['TU CRUSH', 1580, 150, '#FF6FD8']].map(([txt, x, y, c]) => <g key={txt} transform={`translate(${x} ${y})`}>
+      <text textAnchor="middle" fontFamily={TIT3} fontSize="96" fill={c} stroke="#14101E" strokeWidth="16" paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>)}
+    <g transform="translate(960 1010) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">DESEO #12</text>
+      <text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#FFD84A" strokeWidth="2">DESEO #12</text></g>
+  </svg></AbsoluteFill>; };
 registerRoot(() => <>
+  <Composition id="THUMB54" component={Thumb54} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="THUMB53" component={Thumb53} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="THUMB52" component={Thumb52} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="V52" component={VideoN4} durationInFrames={Math.ceil(TL.dur * FPSV)} fps={FPSV} width={W} height={H} />
   <Composition id="V53" component={Video53} durationInFrames={Math.ceil(TL53.dur * FPSV)} fps={FPSV} width={W} height={H} />
+  <Composition id="V54" component={Video54} durationInFrames={Math.ceil(TL54.dur * FPSV)} fps={FPSV} width={W} height={H} />
 </>);
