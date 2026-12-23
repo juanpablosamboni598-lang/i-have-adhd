@@ -1,0 +1,834 @@
+{
+ "frames": 1049,
+ "dur": 34.947375,
+ "lineas": [
+  {
+   "plano": "gancho",
+   "p": "linea",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 0.25,
+   "fin": 5.1,
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.25,
+     "fin": 0.39,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 0.39,
+     "fin": 0.51,
+     "kw": false
+    },
+    {
+     "w": "pueblo,",
+     "ini": 0.51,
+     "fin": 0.85,
+     "kw": false
+    },
+    {
+     "w": "en",
+     "ini": 1.07,
+     "fin": 1.25,
+     "kw": false
+    },
+    {
+     "w": "Nochebuena,",
+     "ini": 1.25,
+     "fin": 1.77,
+     "kw": true
+    },
+    {
+     "w": "si",
+     "ini": 2.03,
+     "fin": 2.27,
+     "kw": false
+    },
+    {
+     "w": "pones",
+     "ini": 2.27,
+     "fin": 2.55,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 2.55,
+     "fin": 2.71,
+     "kw": false
+    },
+    {
+     "w": "silla",
+     "ini": 2.71,
+     "fin": 2.93,
+     "kw": true
+    },
+    {
+     "w": "de",
+     "ini": 2.93,
+     "fin": 3.09,
+     "kw": false
+    },
+    {
+     "w": "más,",
+     "ini": 3.09,
+     "fin": 3.27,
+     "kw": false
+    },
+    {
+     "w": "vuelve",
+     "ini": 3.47,
+     "fin": 3.91,
+     "kw": true
+    },
+    {
+     "w": "quien",
+     "ini": 3.91,
+     "fin": 4.07,
+     "kw": false
+    },
+    {
+     "w": "más",
+     "ini": 4.07,
+     "fin": 4.37,
+     "kw": false
+    },
+    {
+     "w": "extrañas.",
+     "ini": 4.37,
+     "fin": 4.87,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "En mi pueblo, en Nochebuena, si pones una silla de más, vuelve quien más extrañas.",
+   "oido": "En mi pueblo, en Nochebuena, si pones una silla de más, vuelve quien más extrañas."
+  },
+  {
+   "plano": "gatos",
+   "p": "linea",
+   "dia": null,
+   "emo": "burla",
+   "ini": 5.2,
+   "fin": 8.303,
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 5.2,
+     "fin": 5.34,
+     "kw": false
+    },
+    {
+     "w": "vecina",
+     "ini": 5.34,
+     "fin": 5.68,
+     "kw": false
+    },
+    {
+     "w": "puso",
+     "ini": 5.68,
+     "fin": 6.04,
+     "kw": false
+    },
+    {
+     "w": "siete.",
+     "ini": 6.04,
+     "fin": 6.4,
+     "kw": true
+    },
+    {
+     "w": "Le",
+     "ini": 6.68,
+     "fin": 6.96,
+     "kw": false
+    },
+    {
+     "w": "volvieron",
+     "ini": 6.96,
+     "fin": 7.34,
+     "kw": false
+    },
+    {
+     "w": "los",
+     "ini": 7.34,
+     "fin": 7.52,
+     "kw": false
+    },
+    {
+     "w": "siete",
+     "ini": 7.52,
+     "fin": 7.74,
+     "kw": true
+    },
+    {
+     "w": "gatos.",
+     "ini": 7.74,
+     "fin": 8.12,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "La vecina puso siete. Le volvieron los siete gatos.",
+   "oido": "La vecina puso siete. Le volvieron los siete gatos."
+  },
+  {
+   "plano": "suegra",
+   "p": "linea",
+   "dia": null,
+   "emo": "burla",
+   "ini": 8.403,
+   "fin": 11.433,
+   "palabras": [
+    {
+     "w": "Rubén",
+     "ini": 8.403,
+     "fin": 8.883,
+     "kw": false
+    },
+    {
+     "w": "puso",
+     "ini": 8.883,
+     "fin": 9.263,
+     "kw": false
+    },
+    {
+     "w": "una",
+     "ini": 9.263,
+     "fin": 9.483,
+     "kw": false
+    },
+    {
+     "w": "por",
+     "ini": 9.483,
+     "fin": 9.703,
+     "kw": false
+    },
+    {
+     "w": "error…",
+     "ini": 9.703,
+     "fin": 10.143,
+     "kw": false
+    },
+    {
+     "w": "y",
+     "ini": 10.143,
+     "fin": 10.383,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 10.383,
+     "fin": 10.503,
+     "kw": false
+    },
+    {
+     "w": "volvió",
+     "ini": 10.503,
+     "fin": 10.823,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 10.823,
+     "fin": 10.943,
+     "kw": false
+    },
+    {
+     "w": "suegra.",
+     "ini": 10.943,
+     "fin": 11.323,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Rubén puso una por error… y le volvió la suegra.",
+   "oido": "Rubén puso una por error… y le volvió la suegra."
+  },
+  {
+   "plano": "pan",
+   "p": "linea",
+   "dia": null,
+   "emo": "burla",
+   "ini": 11.533,
+   "fin": 16.439,
+   "palabras": [
+    {
+     "w": "Al",
+     "ini": 11.533,
+     "fin": 11.713,
+     "kw": false
+    },
+    {
+     "w": "panadero",
+     "ini": 11.713,
+     "fin": 12.173,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 12.173,
+     "fin": 12.313,
+     "kw": false
+    },
+    {
+     "w": "volvió",
+     "ini": 12.313,
+     "fin": 12.633,
+     "kw": false
+    },
+    {
+     "w": "su",
+     "ini": 12.633,
+     "fin": 12.773,
+     "kw": false
+    },
+    {
+     "w": "papá,",
+     "ini": 12.773,
+     "fin": 13.153,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 13.213,
+     "fin": 13.513,
+     "kw": false
+    },
+    {
+     "w": "lo",
+     "ini": 13.513,
+     "fin": 13.633,
+     "kw": false
+    },
+    {
+     "w": "primero",
+     "ini": 13.633,
+     "fin": 13.933,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 13.933,
+     "fin": 14.073,
+     "kw": false
+    },
+    {
+     "w": "dijo",
+     "ini": 14.073,
+     "fin": 14.293,
+     "kw": false
+    },
+    {
+     "w": "fue,",
+     "ini": 14.293,
+     "fin": 14.573,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 14.793,
+     "fin": 15.153,
+     "kw": false
+    },
+    {
+     "w": "este",
+     "ini": 15.153,
+     "fin": 15.393,
+     "kw": false
+    },
+    {
+     "w": "pan",
+     "ini": 15.393,
+     "fin": 15.593,
+     "kw": false
+    },
+    {
+     "w": "le",
+     "ini": 15.593,
+     "fin": 15.733,
+     "kw": false
+    },
+    {
+     "w": "falta",
+     "ini": 15.733,
+     "fin": 16.013,
+     "kw": false
+    },
+    {
+     "w": "sal.",
+     "ini": 16.013,
+     "fin": 16.333,
+     "kw": true
+    }
+   ],
+   "trans": "barrido",
+   "punch": true,
+   "texto": "Al panadero le volvió su papá, y lo primero que dijo fue: a este pan le falta sal.",
+   "oido": "Al panadero le volvió su papá, y lo primero que dijo fue, a este pan le falta sal."
+  },
+  {
+   "plano": "abuela",
+   "p": "linea",
+   "dia": null,
+   "emo": "intriga",
+   "ini": 16.739,
+   "fin": 18.518,
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 16.739,
+     "fin": 16.879,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 16.879,
+     "fin": 16.999,
+     "kw": false
+    },
+    {
+     "w": "abuela",
+     "ini": 16.999,
+     "fin": 17.299,
+     "kw": false
+    },
+    {
+     "w": "nunca",
+     "ini": 17.299,
+     "fin": 17.619,
+     "kw": true
+    },
+    {
+     "w": "pone",
+     "ini": 17.619,
+     "fin": 17.919,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 17.919,
+     "fin": 18.039,
+     "kw": false
+    },
+    {
+     "w": "silla.",
+     "ini": 18.039,
+     "fin": 18.339,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Pero mi abuela nunca pone la silla.",
+   "oido": "Pero mi abuela nunca pone la silla."
+  },
+  {
+   "plano": "olvido",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 18.618,
+   "fin": 20.509,
+   "palabras": [
+    {
+     "w": "Yo",
+     "ini": 18.618,
+     "fin": 18.758,
+     "kw": false
+    },
+    {
+     "w": "pensé",
+     "ini": 18.758,
+     "fin": 19.038,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 19.038,
+     "fin": 19.138,
+     "kw": false
+    },
+    {
+     "w": "ya",
+     "ini": 19.138,
+     "fin": 19.278,
+     "kw": false
+    },
+    {
+     "w": "había",
+     "ini": 19.278,
+     "fin": 19.438,
+     "kw": false
+    },
+    {
+     "w": "olvidado",
+     "ini": 19.438,
+     "fin": 19.878,
+     "kw": true
+    },
+    {
+     "w": "a",
+     "ini": 19.878,
+     "fin": 19.978,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 19.978,
+     "fin": 20.098,
+     "kw": false
+    },
+    {
+     "w": "abuelo.",
+     "ini": 20.098,
+     "fin": 20.478,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Yo pensé que ya había olvidado a mi abuelo.",
+   "oido": "Yo pensé que ya había olvidado a mi abuelo."
+  },
+  {
+   "plano": "puse",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 20.609,
+   "fin": 22.043,
+   "palabras": [
+    {
+     "w": "Así",
+     "ini": 20.609,
+     "fin": 20.809,
+     "kw": false
+    },
+    {
+     "w": "que",
+     "ini": 20.809,
+     "fin": 20.969,
+     "kw": false
+    },
+    {
+     "w": "este",
+     "ini": 20.969,
+     "fin": 21.189,
+     "kw": false
+    },
+    {
+     "w": "año",
+     "ini": 21.189,
+     "fin": 21.389,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 21.389,
+     "fin": 21.549,
+     "kw": false
+    },
+    {
+     "w": "puse",
+     "ini": 21.549,
+     "fin": 21.809,
+     "kw": true
+    },
+    {
+     "w": "yo.",
+     "ini": 21.809,
+     "fin": 21.969,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Así que este año la puse yo.",
+   "oido": "Así que este año la puse yo."
+  },
+  {
+   "plano": "doce",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 22.343,
+   "fin": 24.546,
+   "palabras": [
+    {
+     "w": "Dieron",
+     "ini": 22.343,
+     "fin": 22.623,
+     "kw": false
+    },
+    {
+     "w": "las",
+     "ini": 22.623,
+     "fin": 22.803,
+     "kw": false
+    },
+    {
+     "w": "doce…",
+     "ini": 22.803,
+     "fin": 23.363,
+     "kw": true
+    },
+    {
+     "w": "y",
+     "ini": 23.363,
+     "fin": 23.743,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 23.743,
+     "fin": 23.883,
+     "kw": false
+    },
+    {
+     "w": "llegó",
+     "ini": 23.883,
+     "fin": 24.103,
+     "kw": false
+    },
+    {
+     "w": "nadie.",
+     "ini": 24.103,
+     "fin": 24.363,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Dieron las doce… y no llegó nadie.",
+   "oido": "Dieron las doce… y no llegó nadie."
+  },
+  {
+   "plano": "novino",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 24.996,
+   "fin": 27.76,
+   "palabras": [
+    {
+     "w": "Le",
+     "ini": 24.996,
+     "fin": 25.196,
+     "kw": false
+    },
+    {
+     "w": "dije,",
+     "ini": 25.196,
+     "fin": 25.456,
+     "kw": false
+    },
+    {
+     "w": "abuela,",
+     "ini": 25.956,
+     "fin": 26.516,
+     "kw": false
+    },
+    {
+     "w": "no",
+     "ini": 26.816,
+     "fin": 27.356,
+     "kw": false
+    },
+    {
+     "w": "vino.",
+     "ini": 27.356,
+     "fin": 27.536,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Le dije: abuela, no vino.",
+   "oido": "Le dije, abuela, no vino."
+  },
+  {
+   "plano": "rio",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 27.86,
+   "fin": 30.77,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 27.86,
+     "fin": 27.98,
+     "kw": false
+    },
+    {
+     "w": "ella",
+     "ini": 27.98,
+     "fin": 28.14,
+     "kw": false
+    },
+    {
+     "w": "se",
+     "ini": 28.14,
+     "fin": 28.34,
+     "kw": false
+    },
+    {
+     "w": "rió,",
+     "ini": 28.34,
+     "fin": 28.56,
+     "kw": false
+    },
+    {
+     "w": "¿cómo",
+     "ini": 28.88,
+     "fin": 29.5,
+     "kw": false
+    },
+    {
+     "w": "va",
+     "ini": 29.5,
+     "fin": 29.64,
+     "kw": false
+    },
+    {
+     "w": "a",
+     "ini": 29.64,
+     "fin": 29.7,
+     "kw": false
+    },
+    {
+     "w": "venir,",
+     "ini": 29.7,
+     "fin": 29.96,
+     "kw": false
+    },
+    {
+     "w": "mi",
+     "ini": 30.28,
+     "fin": 30.38,
+     "kw": false
+    },
+    {
+     "w": "amor?",
+     "ini": 30.38,
+     "fin": 30.66,
+     "kw": false
+    }
+   ],
+   "trans": "barrido",
+   "punch": false,
+   "texto": "Y ella se rió: ¿cómo va a venir, mi amor…",
+   "oido": "Y ella se rió, ¿cómo va a venir, mi amor?"
+  },
+  {
+   "plano": "ido",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 31.02,
+   "fin": 31.912,
+   "palabras": [
+    {
+     "w": "si",
+     "ini": 31.02,
+     "fin": 31.18,
+     "kw": false
+    },
+    {
+     "w": "nunca",
+     "ini": 31.18,
+     "fin": 31.4,
+     "kw": true
+    },
+    {
+     "w": "se",
+     "ini": 31.4,
+     "fin": 31.54,
+     "kw": false
+    },
+    {
+     "w": "ha",
+     "ini": 31.54,
+     "fin": 31.62,
+     "kw": false
+    },
+    {
+     "w": "ido?",
+     "ini": 31.62,
+     "fin": 31.74,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "si nunca se ha ido?",
+   "oido": "si nunca se ha ido?"
+  },
+  {
+   "plano": "mecedora",
+   "p": "linea",
+   "dia": null,
+   "emo": "narr",
+   "ini": 32.412,
+   "fin": 34.497,
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 32.412,
+     "fin": 32.512,
+     "kw": false
+    },
+    {
+     "w": "detrás",
+     "ini": 32.512,
+     "fin": 32.792,
+     "kw": false
+    },
+    {
+     "w": "de",
+     "ini": 32.792,
+     "fin": 32.912,
+     "kw": false
+    },
+    {
+     "w": "ella,",
+     "ini": 32.912,
+     "fin": 33.152,
+     "kw": false
+    },
+    {
+     "w": "la",
+     "ini": 33.312,
+     "fin": 33.552,
+     "kw": false
+    },
+    {
+     "w": "mecedora",
+     "ini": 33.552,
+     "fin": 33.972,
+     "kw": true
+    },
+    {
+     "w": "se",
+     "ini": 33.972,
+     "fin": 34.112,
+     "kw": false
+    },
+    {
+     "w": "movió.",
+     "ini": 34.112,
+     "fin": 34.392,
+     "kw": true
+    }
+   ],
+   "trans": "corte",
+   "punch": false,
+   "texto": "Y detrás de ella, la mecedora se movió.",
+   "oido": "Y detrás de ella, la mecedora se movió."
+  }
+ ]
+}

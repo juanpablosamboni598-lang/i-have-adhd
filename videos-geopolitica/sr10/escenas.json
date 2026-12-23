@@ -1,0 +1,672 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "El termómetro de la calle marca cincuenta grados. El asfalto se derrite bajo tus tenis. Y la ciudad entera se queda sin luz. Todos corren a la única sombra que queda: la estación del metro. Bajo tierra, el calor no llega igual. Don Ramiro, el guardia de la estación que te regaña por saltarte el torniquete, baja la reja de la entrada. ¡Nadie sube, muchacho! Allá afuera te cocinas en una hora. Tu celular vibra una sola vez: ola de calor extrema. Treinta días. Quédese bajo techo. Después, sin señal. Treinta días. Tú, un guardia gruñón y Manolo, el maniquí de la tienda de la estación, con sus gafas de sol. Y una regla: nadie sube a la calle de día y nadie toma el agua del túnel sin hervir. Y desde el túnel oscuro, algo acaba de soplar aire frío.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "calle;N=asustado@0.5;gp;fx:calor;kw:¡50 GRADOS!",
+    "f": "El termómetro de la calle marca cincuenta grados. El asfalto se derrite bajo tus tenis. Y la ciudad entera se queda sin luz."
+   },
+   {
+    "v": "escalera;N=asustado@0.5;pm;gente",
+    "f": "Todos corren a la única sombra que queda: la estación del metro. Bajo tierra, el calor no llega igual."
+   },
+   {
+    "v": "metro;G=enojado@0.5;low;et:G=CONFIANZA 0%#r",
+    "f": "Don Ramiro, el guardia de la estación que te regaña por saltarte el torniquete, baja la reja de la entrada."
+   },
+   {
+    "v": "metro;G=enojado@0.5;pp;kw:¡NADIE SUBE!",
+    "f": "¡Nadie sube, muchacho! Allá afuera te cocinas en una hora.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cajas;N=preocupado@0.5;pp;obj:celu",
+    "f": "Tu celular vibra una sola vez: ola de calor extrema. Treinta días. Quédese bajo techo. Después, sin señal."
+   },
+   {
+    "v": "metro;N=preocupado@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Treinta días. Tú, un guardia gruñón y Manolo, el maniquí de la tienda de la estación, con sus gafas de sol."
+   },
+   {
+    "v": "metro;G=enojado@0.5;pp",
+    "f": "Y una regla: nadie sube a la calle de día y nadie toma el agua del túnel sin hervir.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.5;gp;kw:¿QUÉ FUE ESO?;sh",
+    "f": "Y desde el túnel oscuro, algo acaba de soplar aire frío."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.318,
+    "ding"
+   ],
+   [
+    0.45,
+    "impacto"
+   ],
+   [
+    0.531,
+    "pop"
+   ],
+   [
+    0.658,
+    "ding"
+   ],
+   [
+    0.932,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día uno. En el kiosco de la estación: cuarenta botellas de medio litro. Veinte litros de agua. Con este calor, una persona necesita unos tres litros al día, estimado. Ustedes son dos. Tres días de agua. Y faltan treinta. Papas fritas, galletas, maní y cuarenta chocolates derretidos. Ocho días, si comemos poquito. En el cuarto del guardia: una linterna, una radio rota, cinta y un mapa viejo de los túneles. Ese mapa es de mil novecientos setenta. Hay túneles que ya ni existen. ¿Y Manolo? Porque él ya se puso cómodo. Tres días de agua. Ocho de comida. Y en el andén ya hace treinta y ocho grados. Y sube.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "super;N=pensando@0.5;gp;ui:AGUA 20 L",
+    "f": "Día uno. En el kiosco de la estación: cuarenta botellas de medio litro. Veinte litros de agua."
+   },
+   {
+    "v": "super;N=preocupado@0.5;pp;nota:Con calor extremo|3 litros al día",
+    "f": "Con este calor, una persona necesita unos tres litros al día, estimado. Ustedes son dos. Tres días de agua. Y faltan treinta."
+   },
+   {
+    "v": "super;G=sorprendido@0.5;pp;ui:COMIDA: 8 DÍAS",
+    "f": "Papas fritas, galletas, maní y cuarenta chocolates derretidos. Ocho días, si comemos poquito.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=decidido@0.5;pm;obj:linterna",
+    "f": "En el cuarto del guardia: una linterna, una radio rota, cinta y un mapa viejo de los túneles."
+   },
+   {
+    "v": "conserje;G=pensando@0.5;pp;et:G=CONFIANZA 10%#r",
+    "f": "Ese mapa es de mil novecientos setenta. Hay túneles que ya ni existen.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=picaro@0.5;MQ=normal@0.72;pp",
+    "f": "¿Y Manolo? Porque él ya se puso cómodo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "metro;N=preocupado@0.5;gp;fx:calor;ui:ANDÉN: 38 °C",
+    "f": "Tres días de agua. Ocho de comida. Y en el andén ya hace treinta y ocho grados. Y sube."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.175,
+    "pop"
+   ],
+   [
+    0.375,
+    "pop"
+   ],
+   [
+    0.493,
+    "pop"
+   ],
+   [
+    0.656,
+    "ding"
+   ],
+   [
+    0.847,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día cuatro. Quedan cuatro litros. El sudor te pega la camiseta a la espalda. Y Don Ramiro ya no regaña: jadea. Pero cada noche, desde el túnel, vuelve ese soplo de aire frío. Y el aire frío viene de algún lado. Bajas a las vías con la linterna. Cien metros adentro, el suelo está mojado. Y hay un goteo. Un tubo viejo que gotea. Agua de la tierra, fresca. Un balde cada hora. Esa agua no se toma así. Se hierve un minuto en la estufa de la cafetería. Cuarenta litros. Y con una tela mojada en el cuello, el calor se aguanta. El agua, resuelta. Por ahora. Muchacho, eres más útil que el aire acondicionado de esta estación. Ese aire nunca sirvió, Don Ramiro.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "metro;N=asustado@0.5;gp;fx:calor;ui:AGUA 4 L",
+    "f": "Día cuatro. Quedan cuatro litros. El sudor te pega la camiseta a la espalda. Y Don Ramiro ya no regaña: jadea."
+   },
+   {
+    "v": "metro;N=pensando@0.5;pp;kw:EL AIRE FRÍO",
+    "f": "Pero cada noche, desde el túnel, vuelve ese soplo de aire frío. Y el aire frío viene de algún lado."
+   },
+   {
+    "v": "pasillo;nite;N=decidido@0.5;pm;obj:linterna",
+    "f": "Bajas a las vías con la linterna. Cien metros adentro, el suelo está mojado. Y hay un goteo."
+   },
+   {
+    "v": "pasillo;nite;N=sorprendido@0.5;pp;kw:¡AGUA!",
+    "f": "Un tubo viejo que gotea. Agua de la tierra, fresca. Un balde cada hora."
+   },
+   {
+    "v": "cocina;G=pensando@0.5;pp;nota:Hervir el agua|1 minuto",
+    "f": "Esa agua no se toma así. Se hierve un minuto en la estufa de la cafetería.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;N=sonrisa@0.42;G=sonrisa@0.58;pm;ui:AGUA 40 L",
+    "f": "Cuarenta litros. Y con una tela mojada en el cuello, el calor se aguanta. El agua, resuelta. Por ahora."
+   },
+   {
+    "v": "cocina;G=sorprendido@0.5;pp;et:G=CONFIANZA 35%#d",
+    "f": "Muchacho, eres más útil que el aire acondicionado de esta estación.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;N=picaro@0.5;pp",
+    "f": "Ese aire nunca sirvió, Don Ramiro.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "4",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.178,
+    "impacto"
+   ],
+   [
+    0.348,
+    "pop"
+   ],
+   [
+    0.482,
+    "impacto"
+   ],
+   [
+    0.604,
+    "pop"
+   ],
+   [
+    0.732,
+    "pop"
+   ],
+   [
+    0.884,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día nueve. La calle llega a cincuenta y dos grados. Y el calor baja por las escaleras hasta el andén. Don Ramiro se queda callado a mitad de una frase. Se pone rojo. Ya no suda. Y se cae sentado. Eso es un golpe de calor: el cuerpo llega a cuarenta grados o más y deja de enfriarse solo. Es una emergencia. Manolo es duro y plano. Manolo es camilla. Lo acuestan sobre Manolo y lo arrastran a la sombra más fresca, junto al túnel. Toallas mojadas en el cuello, en las axilas, en la frente. Una hora después, Don Ramiro abre los ojos. Lo primero que ve son las gafas de sol de Manolo. Ese maniquí me salvó la vida. Y tú también, muchacho. Pero el kiosco se quedó vacío. Quedan dos días de comida. Y faltan veintiuno.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "metro;N=asustado@0.5;gp;fx:calor;kw:¡52 GRADOS!",
+    "f": "Día nueve. La calle llega a cincuenta y dos grados. Y el calor baja por las escaleras hasta el andén."
+   },
+   {
+    "v": "metro;G=asustado@0.5;low;kw:¡DON RAMIRO!",
+    "f": "Don Ramiro se queda callado a mitad de una frase. Se pone rojo. Ya no suda. Y se cae sentado."
+   },
+   {
+    "v": "enfermeria;gp;nota:Golpe de calor|40 °C o más",
+    "f": "Eso es un golpe de calor: el cuerpo llega a cuarenta grados o más y deja de enfriarse solo. Es una emergencia."
+   },
+   {
+    "v": "enfermeria;N=decidido@0.5;MQ=normal@0.72;pp;kw:PLAN MANOLO",
+    "f": "Manolo es duro y plano. Manolo es camilla.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "enfermeria;MQ=normal@0.5;pm;kw:¡AGUANTA, MANOLO!",
+    "f": "Lo acuestan sobre Manolo y lo arrastran a la sombra más fresca, junto al túnel. Toallas mojadas en el cuello, en las axilas, en la frente."
+   },
+   {
+    "v": "enfermeria;G=triste@0.5;pp",
+    "f": "Una hora después, Don Ramiro abre los ojos. Lo primero que ve son las gafas de sol de Manolo."
+   },
+   {
+    "v": "enfermeria;G=sonrisa@0.5;pp;et:G=CONFIANZA 60%#d",
+    "f": "Ese maniquí me salvó la vida. Y tú también, muchacho.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "super;N=preocupado@0.5;pm;ui:COMIDA: 2 DÍAS",
+    "f": "Pero el kiosco se quedó vacío. Quedan dos días de comida. Y faltan veintiuno."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "9",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.154,
+    "impacto"
+   ],
+   [
+    0.308,
+    "pop"
+   ],
+   [
+    0.456,
+    "impacto"
+   ],
+   [
+    0.514,
+    "impacto"
+   ],
+   [
+    0.847,
+    "ding"
+   ],
+   [
+    0.919,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día catorce. En el mapa de mil novecientos setenta hay una estación que ya no sale en ningún letrero. La estación fantasma. A ochocientos metros. Ochocientos metros de túnel a oscuras. Linterna, dos botellas y una cuerda a la cintura. Si tiras tres veces, te jalo. Y si ves luces, te devuelves. Solo se oye el goteo. Tus pasos. Y la cuerda que se estira. Seiscientos, setecientos, ochocientos. La estación fantasma. Una máquina de dulces cerrada hace años, llena. Latas de atún, galletas y avena. Quince días de comida. Cuando vuelves, Don Ramiro te espera en la entrada del túnel. Te abraza sin decir nada. Yo tenía un hijo de tu edad. Hace mucho que no hablamos. Si salimos de esta, lo llamo. Y el guardia que te regañaba por saltarte el torniquete ahora te guarda el último chocolate.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "conserje;nite;N=pensando@0.5;gp;obj:plano",
+    "f": "Día catorce. En el mapa de mil novecientos setenta hay una estación que ya no sale en ningún letrero. La estación fantasma. A ochocientos metros."
+   },
+   {
+    "v": "pasillo;nite;N=decidido@0.5;gp;kw:800 METROS",
+    "f": "Ochocientos metros de túnel a oscuras. Linterna, dos botellas y una cuerda a la cintura."
+   },
+   {
+    "v": "pasillo;nite;G=asustado@0.5;pp;kw:¡TRES TIRONES!",
+    "f": "Si tiras tres veces, te jalo. Y si ves luces, te devuelves.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.5;pp",
+    "f": "Solo se oye el goteo. Tus pasos. Y la cuerda que se estira. Seiscientos, setecientos, ochocientos."
+   },
+   {
+    "v": "cajas;nite;N=sonrisa@0.5;pm;ui:COMIDA: 15 DÍAS",
+    "f": "La estación fantasma. Una máquina de dulces cerrada hace años, llena. Latas de atún, galletas y avena. Quince días de comida."
+   },
+   {
+    "v": "enfermeria;G=preocupado@0.5;pp;et:G=CONFIANZA 90%#v",
+    "f": "Cuando vuelves, Don Ramiro te espera en la entrada del túnel. Te abraza sin decir nada."
+   },
+   {
+    "v": "enfermeria;G=triste@0.5;pp",
+    "f": "Yo tenía un hijo de tu edad. Hace mucho que no hablamos. Si salimos de esta, lo llamo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "enfermeria;N=sonrojado@0.5;pp;et:N=80%#v",
+    "f": "Y el guardia que te regañaba por saltarte el torniquete ahora te guarda el último chocolate."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "14",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.19,
+    "impacto"
+   ],
+   [
+    0.298,
+    "impacto"
+   ],
+   [
+    0.509,
+    "pop"
+   ],
+   [
+    0.66,
+    "ding"
+   ],
+   [
+    0.905,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día dieciocho. En la sala de descanso de los conductores, Don Ramiro arregla la radio con la cinta y una pila del kiosco. Una hora después: crrr… y una voz entre el ruido. Atención, sobrevivientes. Viene una tormenta que va a bajar el calor. Los rescates empiezan el día treinta. No salgan antes. Y el calor no es un juego: en el verano de dos mil tres, una ola de calor en Europa causó unas setenta mil muertes, estimado. Muchas, de personas solas en casa. Don Ramiro baila con la radio en la mano. Manolo, con sus gafas de sol, parece que también. Doce días. Solo hay que aguantar doce días más.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "musica;nite;N=pensando@0.5;gp;et:N=50%#d",
+    "f": "Día dieciocho. En la sala de descanso de los conductores, Don Ramiro arregla la radio con la cinta y una pila del kiosco."
+   },
+   {
+    "v": "musica;nite;G=decidido@0.5;pp;kw:¡SEÑAL!",
+    "f": "Una hora después: crrr… y una voz entre el ruido."
+   },
+   {
+    "v": "musica;nite;N=sorprendido@0.5;pp;nota:Rescate: día 30|Viene una tormenta",
+    "f": "Atención, sobrevivientes. Viene una tormenta que va a bajar el calor. Los rescates empiezan el día treinta. No salgan antes."
+   },
+   {
+    "v": "calle;gp;nota:Europa, 2003|unas 70.000 víctimas",
+    "f": "Y el calor no es un juego: en el verano de dos mil tres, una ola de calor en Europa causó unas setenta mil muertes, estimado. Muchas, de personas solas en casa."
+   },
+   {
+    "v": "musica;nite;G=sonrisa@0.42;N=riendo@0.58;pm;et:G=CONFIANZA 95%#v",
+    "f": "Don Ramiro baila con la radio en la mano. Manolo, con sus gafas de sol, parece que también."
+   },
+   {
+    "v": "metro;N=decidido@0.5;gp;ui:FALTAN 12 DÍAS",
+    "f": "Doce días. Solo hay que aguantar doce días más."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "18",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "ding"
+   ],
+   [
+    0.215,
+    "impacto"
+   ],
+   [
+    0.315,
+    "pop"
+   ],
+   [
+    0.493,
+    "pop"
+   ],
+   [
+    0.779,
+    "ding"
+   ],
+   [
+    0.94,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veinticuatro. Arriba, en la calle, un carro se incendia con el calor. Y el humo empieza a bajar por las escaleras. Tapan la reja con lonas mojadas. Don Ramiro con la linterna. Tú con el balde. Si el humo pasa, te vas al túnel y no miras atrás. ¿Entendido? Solo si usted viene conmigo. El humo pasa. Corren al túnel con Manolo a cuestas. Toda la noche junto al goteo, respirando por una tela mojada. Hasta que amanece. El humo se va. Y por primera vez en tres semanas, se oye un trueno. Aguantaron la peor noche.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "calle;nite;N=asustado@0.5;gp;fx:calor;kw:¡FUEGO!",
+    "f": "Día veinticuatro. Arriba, en la calle, un carro se incendia con el calor. Y el humo empieza a bajar por las escaleras."
+   },
+   {
+    "v": "escalera;nite;N=decidido@0.42;G=decidido@0.58;pm;obj:linterna",
+    "f": "Tapan la reja con lonas mojadas. Don Ramiro con la linterna. Tú con el balde."
+   },
+   {
+    "v": "escalera;nite;G=enojado@0.5;low",
+    "f": "Si el humo pasa, te vas al túnel y no miras atrás. ¿Entendido?",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=preocupado@0.5;pp;et:N=30%#r",
+    "f": "Solo si usted viene conmigo.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.5;pm;kw:¡AL TÚNEL!",
+    "f": "El humo pasa. Corren al túnel con Manolo a cuestas. Toda la noche junto al goteo, respirando por una tela mojada."
+   },
+   {
+    "v": "metro;N=sonrisa@0.5;G=sonrisa@0.62;pm;fx:brillo",
+    "f": "Hasta que amanece. El humo se va. Y por primera vez en tres semanas, se oye un trueno. Aguantaron la peor noche."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "24",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.244,
+    "pop"
+   ],
+   [
+    0.53,
+    "ding"
+   ],
+   [
+    0.571,
+    "impacto"
+   ],
+   [
+    0.796,
+    "brillo"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día treinta. Llueve. El asfalto echa vapor. Y arriba se oye una sirena de rescate. Justo como dijo la radio. Subes la reja y gritas. Manolo levanta sus gafas de sol, como saludando. Lo logramos, muchacho. Treinta días. Pero mientras suben, ves algo en el túnel: dos luces. Se acercan. Se oye un motor. Y Don Ramiro dice muy bajito: no hay luz desde hace treinta días. Ningún tren se puede mover.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "calle;N=sorprendido@0.5;gp;fx:lluvia;kw:¡LLUVIA!",
+    "f": "Día treinta. Llueve. El asfalto echa vapor. Y arriba se oye una sirena de rescate. Justo como dijo la radio."
+   },
+   {
+    "v": "escalera;N=decidido@0.5;MQ=normal@0.72;pm;kw:¡AQUÍ ABAJO!",
+    "f": "Subes la reja y gritas. Manolo levanta sus gafas de sol, como saludando."
+   },
+   {
+    "v": "escalera;G=sonrisa@0.5;pp;et:G=CONFIANZA 100%#v",
+    "f": "Lo logramos, muchacho. Treinta días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.5;gp;fx:reflectores;kw:¿UN TREN?",
+    "f": "Pero mientras suben, ves algo en el túnel: dos luces. Se acercan. Se oye un motor."
+   },
+   {
+    "v": "metro;N=pensando@0.5;pp;kw:¿PARTE 2?",
+    "f": "Y Don Ramiro dice muy bajito: no hay luz desde hace treinta días. Ningún tren se puede mover."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.288,
+    "impacto"
+   ],
+   [
+    0.478,
+    "ding"
+   ],
+   [
+    0.538,
+    "impacto"
+   ],
+   [
+    0.76,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ahora dime tú: ¿subes con el rescate o te quedas a ver qué viene por el túnel? ¿Y cuántos días habrías aguantado tú? Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "escalera;N=pensando@0.36;G=sonrisa@0.64;gp;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿subes con el rescate o te quedas a ver qué viene por el túnel? ¿Y cuántos días habrías aguantado tú?"
+   },
+   {
+    "v": "escalera;N=picaro@0.5;MQ=normal@0.72;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.558,
+    "impacto"
+   ]
+  ]
+ }
+]

@@ -58,3 +58,16 @@
 - Público: 25-44 años (62 %); México, Perú, Argentina, Colombia, España.
 
 **Fórmula del a08:** mundo con una regla en 3D de bloques; primer chiste visible en el cuadro 1; remate cada 3 s; 35-45 s; giro emotivo; sin frase de cierre; final que enlaza con el inicio; pregunta fácil de responder en la descripción.
+
+## Corte del 22 dic 2026, 20:23 UTC (Zernio/YouTube)
+
+| Video | Vistas | Likes | Horas publicado |
+| --- | --- | --- | --- |
+| a07 Batería, subida manual (45Fgci1B7UU, solo hashtags como título) | 27.404 | 711 | ~22 |
+| a07 Batería, programada (_mws6zerA08) | 23.095 | 479 | ~21 |
+| a06 Abuelo GPS (2D) | 1.286 | 15 | ~45 |
+
+**Lectura:**
+- El mismo video está dos veces en jxseng (miniaturas públicas idénticas): suma ~50.500 vistas. Cada copia superó por sí sola 3 veces al mejor anterior (a03, 7.139).
+- Es el primer video en 3D de bloques con "mundo con una regla". Un solo guion no prueba la fórmula, pero es la señal más fuerte hasta ahora: seguir con a08-a11 en el mismo mundo.
+- La copia con solo hashtags no fue peor que la del título trabajado; no se puede separar del efecto de haber salido 54 min antes.
