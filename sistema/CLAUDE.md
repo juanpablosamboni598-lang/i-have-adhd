@@ -35,3 +35,18 @@ Mejor rendimiento del canal: 12:00-15:00 hora de Nueva York (posts de 875-1769 v
 2. git archive origin/videos-tiktok sistema | tar -x -C /home/user/tiktok-marcas ; mover sistema/engine, sistema/fonts y sistema/musica a /home/user/tiktok-marcas/{engine,fonts,musica}
 3. Beats Robbero: curl -A "Mozilla/5.0" -e https://ccmixter.org/ https://ccmixter.org/content/Robbero/<archivo>.mp3
 4. Flujo de un video: voz (ElevenLabs flow/nodo de arriba, generations_count 1) → faster-whisper (audio a f32le 16 kHz) para tiempos de palabras → clips Pixabay (API videos, $PIXABAY_KEY) a .webm VP8 B/N → recortes rembg → video_src.json → engine/centrar.py → check_safe.js hasta OK → engine/render.js → engine/sfx_synth.py → mezcla ffmpeg (voz loudnorm, beat 0.19 con sidechain, SFX 0.5, loudnorm -14, crf 23 maxrate 4M) → push a tiktok/<marca>.mp4 en rama videos-tiktok → Buffer.
+
+## EDICIÓN PROFESIONAL (desde 17/12/2026)
+- Motor: engine/editor.py + EDL JSON (backup sistema/engine, ejemplo sistema/edl/28-frio.json). Notas y reglas: sistema/NOTAS_EDICION.md.
+- Cada plano con motivo, 1.2-2.5 s, encuadres variados, J/L-cuts, punch-in 8-12% en frases clave, rampas, blur solo en cortes de impacto.
+- Subtítulos 1-4 palabras por sentido, palabra a palabra, clave en azul, fijos al 64%; frases fuertes a pantalla completa.
+- Color unificado (exposición normalizada por clip). Silencio antes de la frase fuerte, golpe de cierre, ducking automático, LRA ≥5, -14 LUFS.
+- Antes de entregar: hoja de fotogramas antes/después en los mismos segundos.
+- Fichas de referencia (cómo editan los clips de ejemplo): sistema/referencias/FICHAS_REFERENCIA.md. Usarlas en cada video: texto armado al centro (serif itálica + negrita azul con brillo), nada quieto más de 1.5 s, collage, corchetes, ráfagas.
+
+## ESTILO DOCUMENTAL RÁPIDO (desde 23/12/2026) — VIGENTE PARA VIDEOS NUEVOS
+- Guía completa: sistema/referencias/GUIA_DOCUMENTAL.md (rama videos-tiktok). Leerla ENTERA antes de hacer un video. Donde choque con el Estándar v3 o las fichas anteriores, manda la guía.
+- Formato por defecto: A (historia documental): plano mediano 0.5-0.8 s, subtítulo acumulado por palabra (Inter Bold 54 px, sin contorno), destellos sobreexpuestos en giros y cifras, planos vacíos gris o negro, protagonista a color con el resto en B/N.
+- Siguen mandando siempre: voz Will, zona segura, cierre sin "síguenos", música CC BY con crédito, horario y no repetir marcas.
+- Lo propio: historia y guion. Nunca usar imágenes, clips, música ni efectos de las referencias, ni subirlas al repo (es público).
+- Antes de entregar: comparar fotogramas con las referencias en los mismos momentos (sistema/herramientas/hoja.py) y pasar la lista de la sección 8. Si faltan los videos de referencia, pedirlos al usuario.
