@@ -10,6 +10,7 @@
 // primeros planos con ojos grandes y brillantes, insertos en vacío morado, rótulo de tiempo y palabra grande.
 import React from 'react';
 import { registerRoot, Composition, useCurrentFrame, AbsoluteFill, staticFile, delayRender, continueRender } from 'remotion';
+import { CuerpoE, DefsElenco } from './elenco.jsx';
 const TIT3 = "'Lilita One', 'Fredoka', sans-serif", TXT3 = "'Fredoka', sans-serif";
 if (typeof document !== 'undefined') {
   const hf = delayRender('fuentes');
@@ -949,12 +950,13 @@ const OvejaCapucha = ({ t }) => <g transform="translate(0 -560) scale(1.2)">
   {[-1, 1].map((sd) => <ellipse key={sd} cx={sd * 205} cy="-30" rx="56" ry="26" fill="#F2E6E0" stroke={OL} strokeWidth="4" transform={`rotate(${sd * (24 + 4 * Math.sin(t * 3))} ${sd * 205} -30)`} />)}
   {Array.from({ length: 13 }).map((_, i) => { const a = Math.PI * (0.96 + i * 1.1 / 12); return <circle key={i} cx={Math.cos(a) * 190} cy={-40 + Math.sin(a) * 220} r="46" fill="#FFFFFF" stroke={OL} strokeWidth="4" />; })}
   {Array.from({ length: 13 }).map((_, i) => { const a = Math.PI * (0.96 + i * 1.1 / 12); return <circle key={'b' + i} cx={Math.cos(a) * 184} cy={-44 + Math.sin(a) * 214} r="40" fill="#FFFFFF" />; })}</g>;
-const PJv = ({ c, t, ta }) => { const g = c.gesto; const k = g ? sm((t - g[0]) / 0.35) : 0; const habla = (c.habla || []).some(([a, b]) => t >= a && t < b);
+// elenco: usa los personajes propios (elenco.jsx); v52 y v53 siguen con los viejos. Al entrar caminan de perfil.
+const PJv = ({ c, t, ta, elenco }) => { const g = c.gesto; const k = g ? sm((t - g[0]) / 0.35) : 0; const habla = (c.habla || []).some(([a, b]) => t >= a && t < b);
   const ent = c.entra ? 1 - ez((t - ta) / 0.9) : 0;   // entra caminando desde un lado en los planos abiertos
-  const pasos = c.entra && ent > 0 ? Math.abs(Math.sin((t - ta) * 9)) * 14 : 0;
-  return <g transform={`translate(${c.x + ent * (c.entra || 0) * 320} ${c.y - pasos}) scale(${c.s})`}>{c.oveja && <Oveja t={t} />}<Cuerpo who={c.who} t={t + (c.who === 'S' ? 0.7 : c.who === 'K' ? 1.3 : c.who === 'MT' ? 2.1 : 0)} exp={c.exp} look={c.look || 0} habla={habla} pose={c.pose || 'abajo'} poseB={g ? g[1] : undefined} k={k} />{c.oveja && <OvejaCapucha t={t} />}{c.mov && <Mov t={t} y={c.mov[0]} d={c.mov[1]} />}</g>; };
-const VideoTL = ({ TL }) => { const f = useCurrentFrame(), t = f / FPSV;
-  const P = TL.planos.find((p) => t >= p.a && t < p.b) || TL.planos[TL.planos.length - 1];
+  const pasos = c.entra && ent > 0 ? Math.abs(Math.sin((t - ta) * 9)) * 14 : 0; const Cue = elenco ? CuerpoE : Cuerpo;
+  return <g transform={`translate(${c.x + ent * (c.entra || 0) * 320} ${c.y - pasos}) scale(${c.s})`}>{c.oveja && <Oveja t={t} />}{elenco && c.entra && ent > 0.06 ? <CuerpoE who={c.who} t={t} exp={c.exp} habla={habla} vista="lado" anda dir={-Math.sign(c.entra)} /> : <Cue who={c.who} t={t + (c.who === 'S' ? 0.7 : c.who === 'K' ? 1.3 : c.who === 'MT' ? 2.1 : 0)} exp={c.exp} look={c.look || 0} habla={habla} pose={c.pose || 'abajo'} poseB={g ? g[1] : undefined} k={k} />}{c.oveja && <OvejaCapucha t={t} />}{c.mov && <Mov t={t} y={c.mov[0]} d={c.mov[1]} />}</g>; };
+const VideoTL = ({ TL, elenco }) => { const f = useCurrentFrame(), t = f / FPSV;
+  const P = TL.planos.find((p) => t >= p.a && t < p.b) || TL.planos[t < TL.planos[0].a ? 0 : TL.planos.length - 1];
   const u = (t - P.a) / (P.b - P.a), tl = t - P.a;
   let z = P.z0 + (P.z1 - P.z0) * sm(u); const panX = P.pan ? P.pan * (sm(u) - 0.5) : 0; const wb = P.barrido && tl < 0.28 ? 1 - ez(tl / 0.28) : 0;
   if (P.golpe !== undefined && t >= P.golpe) z += 0.08 * Math.max(0, 1 - (t - P.golpe) / 0.35) * Math.sin(Math.min(1, (t - P.golpe) / 0.12) * Math.PI / 2);
@@ -963,16 +965,16 @@ const VideoTL = ({ TL }) => { const f = useCurrentFrame(), t = f / FPSV;
   const fx = P.fx || [];
   const esObj = P.view === 'obj';
   return <AbsoluteFill style={{ background: '#000' }}>
-    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
+    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />{elenco && <DefsElenco />}
       <g transform={`translate(${sh - panX - wb * 260} ${sh * 0.3})`} style={wb > 0 ? { filter: `blur(${wb * 16}px)` } : undefined}>
-        <g transform={`translate(${P.cx} ${P.cy}) scale(${z * P.bgS}) translate(${-P.cx} ${-P.cy})`}>
+        <g transform={`translate(${P.cx} ${P.cy}) scale(${z * P.bgS * (elenco ? 1 + Math.abs(P.pan || 0) / 1500 + wb * 0.3 : 1)}) translate(${-P.cx} ${-P.cy})`}>
           <g style={{ filter: `blur(${P.blur}px)` }}><Set t={t} carteles={P.carteles} /></g>
         </g>
         <rect width={W} height={H} fill={tc} opacity={to} style={{ mixBlendMode: 'multiply' }} />
         {esObj && <rect width={W} height={H} fill="#140C1C" opacity="0.35" />}
         {fx.includes('corazones') && <Corazones t={t} n={11} />}
         <g transform={`translate(${P.cx} ${P.cy}) scale(${z}) translate(${-P.cx} ${-P.cy})`}>
-          {P.pj.map((c, i) => <PJv key={i} c={c} t={t} ta={P.a} />)}
+          {P.pj.map((c, i) => <PJv key={i} c={c} t={t} ta={P.a} elenco={elenco} />)}
           {esObj && P.obj && OBJ[P.obj] && <g transform={`translate(960 ${P.objY || 540}) scale(${P.objS || 1.25})`} filter="url(#rim3)">
             <circle r="330" fill="#FFE6B0" opacity="0.18" style={{ mixBlendMode: 'screen' }} />{OBJ[P.obj]({ t: tl })}</g>}
           {!esObj && P.obj && OBJ[P.obj] && <g transform={`translate(${P.objX || 1360} 760) scale(0.55)`} filter="url(#rim3)">{OBJ[P.obj]({ t: tl })}</g>}
@@ -1003,8 +1005,8 @@ const VideoTL = ({ TL }) => { const f = useCurrentFrame(), t = f / FPSV;
     </svg></AbsoluteFill>; };
 const VideoN4 = () => <VideoTL TL={TL} />;
 const Video53 = () => <VideoTL TL={TL53} />;
-const Video54 = () => <VideoTL TL={TL54} />;
-const PruebaBlox = () => <VideoTL TL={TLP} />;
+const Video54 = () => <VideoTL TL={TL54} elenco />;
+const PruebaBlox = () => <VideoTL TL={TLP} elenco />;
 // Miniatura v52 (regla 9 del 13 dic): el mismo dibujo del video, 2 personajes grandes, 2 etiquetas y 2 palabras.
 const Thumb52 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
   <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
@@ -1043,14 +1045,14 @@ const Thumb53 = () => { const t = 1.2; return <AbsoluteFill style={{ background:
   </svg></AbsoluteFill>; };
 // Miniatura v54 (regla 9): mismo dibujo; patio de noche con fuegos, Xeno en shock, Sofía con su lista, TÚ / TU CRUSH, "DESEO #12".
 const Thumb54 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
-  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
-    <g transform="translate(960 540) scale(1.2) translate(-960 -540)" style={{ filter: 'blur(3px)' }}>{SETS.pationo({ t })}</g>
-    <rect width={W} height={H} fill="#0A0A30" opacity="0.3" />
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ /><DefsElenco />
+    <g transform="translate(960 540) scale(1.2) translate(-960 -540)" style={{ filter: 'blur(3px)' }}>{SETS.sala({ t })}</g>
+    <rect width={W} height={H} fill="#1A0A30" opacity="0.28" />
     <circle cx="1380" cy="430" r="520" fill="#FF7AB0" opacity="0.22" style={{ mixBlendMode: 'screen' }} />
     <circle cx="520" cy="480" r="460" fill="#7AC8FF" opacity="0.2" style={{ mixBlendMode: 'screen' }} />
     <Brillo t={0.9} />
-    <g transform="translate(560 1560) scale(1.75)"><Cuerpo who="X" exp="sorprendido" t={t} look={0.6} pose="cara" /></g>
-    <g transform="translate(1400 1560) scale(1.75)"><Cuerpo who="S" exp="avergonzado" t={t} look={-0.7} pose="celu" /></g>
+    <g transform="translate(560 1560) scale(1.75)"><CuerpoE who="X" exp="sorprendido" t={t} look={0.6} pose="cara" /></g>
+    <g transform="translate(1440 1560) scale(1.75)"><CuerpoE who="S" exp="avergonzado" t={t} look={-0.7} pose="celu" /></g>
     <g transform="translate(1000 520) rotate(-6)" filter="url(#rim3)"><rect x="-190" y="-230" width="380" height="460" rx="10" fill="#FFFDF2" stroke={OL} strokeWidth="6" />
       {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M-160 ${-150 + i * 70} L160 ${-150 + i * 70}`} stroke="#BFD6EE" strokeWidth="4" />)}
       <text y="150" textAnchor="middle" fontFamily={TXT3} fontWeight="700" fontSize="64" fill="#D62839">12. Xeno</text>

@@ -7,9 +7,9 @@ import React from 'react';
 
 export const PJE = {
   X: { nombre: 'XENO', w: 96, alto: 1, cara: 1, pelo: '#27477F', peloL: '#5E8BD0', peloS: '#152A52', ceja: '#1B3260', iris: '#D9932B', irisS: '#7A4A0E',
-    ropa: '#EFB02E', ropaS: '#B87A12', manga: '#F6EBD6', mangaS: '#CDB894', pant: '#3C4152', pantS: '#262A38', zap: '#F4F1EA', suela: '#28C0B4', acc: '#28C0B4' },
+    ropa: '#2FAE5A', ropaS: '#1A7A3E', manga: '#2FAE5A', mangaS: '#1A7A3E', pant: '#3A4A78', pantS: '#26325A', zap: '#F4F1EA', suela: '#2FAE5A', acc: '#28C0B4' },
   S: { nombre: 'SOFÍA', w: 82, alto: 0.95, cara: 1, fem: true, pelo: '#25232E', peloL: '#55536A', peloS: '#0F0D15', ceja: '#25232E', iris: '#3FAE6A', irisS: '#17603A',
-    ropa: '#FF8C6E', ropaS: '#CF5A44', manga: '#FF8C6E', mangaS: '#CF5A44', pant: '#4A4358', pantS: '#352F42', falda: '#6E93C8', faldaS: '#47689C', zap: '#FBF8F2', suela: '#FF8C6E', acc: '#F0C030', vin: '#1F9A9C' },
+    ropa: '#AE90E6', ropaS: '#7A5DBB', manga: '#AE90E6', mangaS: '#7A5DBB', pant: '#46609A', pantS: '#2E4272', zap: '#4A3A52', suela: '#F4EEF8', acc: '#FFD23F' },
   MT: { nombre: 'MATEO', w: 128, alto: 0.95, cara: 1.07, pelo: '#4A2C20', peloL: '#8A5A42', peloS: '#2B1710', ceja: '#3A2017', iris: '#8C5A34', irisS: '#4A2A12',
     ropa: '#6FC3EE', ropaS: '#3A86B8', manga: '#6FC3EE', mangaS: '#3A86B8', pant: '#C9A877', pantS: '#8F7146', zap: '#E4574C', suela: '#FFFFFF', acc: '#7E4FC0', accL: '#AE84E6', accS: '#512C88' },
   K: { nombre: 'BRUNO', w: 104, alto: 1.05, cara: 1, pelo: '#A3174C', peloL: '#F0558A', peloS: '#5E0A2B', ceja: '#4A0B24', iris: '#8FA3B5', irisS: '#46586A',
@@ -96,7 +96,17 @@ const Mech = ({ d, c, w = 5, o = 0.9 }) => <path d={d} fill="none" stroke={c} st
 const rizos = (l) => l.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} />);
 const Espi = ({ x, y, r, c, w = 4.5 }) => <path d={`M${x - r} ${y + r * 0.3} A${r} ${r} 0 1 1 ${x + r * 0.5} ${y + r * 0.8} A${r * 0.6} ${r * 0.6} 0 0 1 ${x - r * 0.3} ${y + r * 0.1}`} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" />;
 const Borde = ({ d, w = 4 }) => <path d={d} fill="none" stroke={OL} strokeWidth={w} strokeLinejoin="round" strokeLinecap="round" />;
-const Puntos = ({ l, c }) => <g fill={c}>{l.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="5.5" />)}</g>;
+const Estrella = ({ x, y }) => <g transform={`translate(${x} ${y}) rotate(14) scale(1.12)`}><path d="M0 -26 L7.5 -9 L26 -8 L12 4 L17 23 L0 13 L-17 23 L-12 4 L-26 -8 L-7.5 -9Z" fill="#FFD23F" stroke={OL} strokeWidth="3.6" strokeLinejoin="round" /><path d="M-3 -14 L0 -20 L3 -10Z M-15 -5 L-6 -6 L-9 1Z" fill="#FFFFFF" opacity="0.85" /><path d="M0 13 L17 23 L12 4Z" fill="#E09A14" opacity="0.55" /></g>;
+const GORRA = '#2A2833', GORRAS = '#0F0D16', VISERA = '#F7C325', VISERAS = '#B98206';
+const Gorra = () => <g><g filter="url(#bisel)"><path d="M-150 -58 C-158 -152 -96 -206 0 -208 C96 -206 158 -152 150 -58 Q0 -104 -150 -58Z" fill={GORRA} /></g>
+  <Mech d="M-58 -88 C-66 -136 -42 -182 -8 -204 M58 -88 C66 -136 42 -182 8 -204" c={GORRAS} w={4.5} /><Mech d="M-122 -126 C-104 -160 -74 -182 -44 -190" c="#FFFFFF" w={9} o={0.28} /><ellipse cy="-208" rx="15" ry="8" fill={VISERA} stroke={OL} strokeWidth="3" />
+  <text x="0" y="-116" textAnchor="middle" fontFamily={TIT} fontSize="84" fill={VISERA} stroke={GORRAS} strokeWidth="3">?</text>
+  <path d="M-122 -52 Q0 -80 122 -52 Q104 -34 0 -52 Q-104 -34 -122 -52Z" fill="#4A4058" opacity="0.3" />
+  <g filter="url(#bisel)"><path d="M-126 -78 Q0 -132 126 -78 Q140 -56 124 -46 Q0 -90 -124 -46 Q-140 -56 -126 -78Z" fill={VISERA} /></g><Borde d="M-124 -46 Q0 -90 124 -46" w={3.6} /><path d="M-112 -72 Q0 -116 112 -72" fill="none" stroke={VISERAS} strokeWidth="3" strokeDasharray="9 7" /></g>;
+const GorraLado = () => <g><g filter="url(#bisel)"><path d="M-146 -40 C-160 -146 -92 -206 -4 -208 C80 -208 128 -156 124 -74 Q-10 -84 -146 -40Z" fill={GORRA} /></g>
+  <Mech d="M-60 -70 C-74 -124 -48 -176 -10 -204 M44 -82 C48 -130 34 -176 2 -204" c={GORRAS} w={4.5} /><Mech d="M-116 -122 C-98 -160 -66 -184 -34 -192" c="#FFFFFF" w={9} o={0.28} /><ellipse cx="-4" cy="-208" rx="15" ry="8" fill={VISERA} stroke={OL} strokeWidth="3" />
+  <text transform="translate(84 -106) scale(0.62 1)" textAnchor="middle" fontFamily={TIT} fontSize="76" fill={VISERA} stroke={GORRAS} strokeWidth="3">?</text>
+  <g filter="url(#bisel)"><path d="M44 -90 C108 -102 178 -92 204 -58 C208 -46 194 -42 182 -47 C142 -62 96 -64 48 -58Z" fill={VISERA} /></g><Borde d="M48 -58 C96 -64 142 -62 182 -47" w={3.6} /></g>;
 const PeloAtras = ({ who }) => { const p = PJE[who];
   if (who === 'X') return <g filter="url(#bisel)"><path d="M-112 -96 C-152 -92 -166 -70 -176 -46 C-164 -52 -156 -50 -152 -44 C-164 -26 -166 -8 -164 10 C-156 0 -148 0 -142 6 C-146 20 -144 32 -138 44 C-124 34 -114 22 -108 6 L108 6 C114 22 124 34 138 44 C144 32 146 20 142 6 C148 0 156 0 164 10 C166 -8 164 -26 152 -44 C156 -50 164 -52 176 -46 C166 -70 152 -92 112 -96Z" fill={p.pelo} /></g>;
   if (who === 'S') return <g><g filter="url(#bisel)"><path d="M-114 -92 C-154 -56 -152 40 -158 226 Q-150 246 -122 242 Q-92 246 -74 232 L-66 60 L66 60 L74 232 Q92 246 122 242 Q150 246 158 226 C152 40 154 -56 114 -92Z" fill={p.pelo} /></g>
@@ -111,14 +121,14 @@ const PeloFrente = ({ who }) => { const p = PJE[who];
       <path d="M-14 -106 C-4 -140 20 -164 60 -166 C38 -146 26 -116 30 -88 C40 -72 56 -58 74 -48 C54 -42 28 -62 16 -88 C8 -96 0 -100 -14 -106Z" fill={p.acc} /></g>
     <Mech d="M-20 -118 C-34 -88 -62 -72 -92 -64 M-30 -142 C-58 -118 -92 -108 -120 -76 M-126 -58 C-134 -36 -130 -16 -124 -4" c={p.peloS} /><Mech d="M46 -112 C58 -88 84 -76 108 -66 M70 -146 C92 -124 112 -108 126 -84 M130 -56 C136 -36 132 -18 126 -6" c={p.peloS} />
     <Mech d="M-104 -124 C-84 -146 -62 -154 -40 -152" c="#FFFFFF" w={9} o={0.32} /><Mech d="M22 -128 C28 -142 36 -150 44 -154" c="#FFFFFF" w={6} o={0.55} />
-    <Borde d="M-124 26 C-122 6 -116 -8 -106 -22 C-86 -16 -66 -30 -58 -48 C-36 -56 -18 -80 -14 -106 C0 -100 8 -96 16 -88 C28 -62 54 -42 74 -48 C80 -32 94 -18 110 -24 C118 -10 122 2 124 26" /></g>;
+    <Borde d="M-124 26 C-122 6 -116 -8 -106 -22 C-86 -16 -66 -30 -58 -48 C-36 -56 -18 -80 -14 -106 C0 -100 8 -96 16 -88 C28 -62 54 -42 74 -48 C80 -32 94 -18 110 -24 C118 -10 122 2 124 26" /><g transform="translate(0 -2)"><Gorra /></g></g>;
   if (who === 'S') return <g>
     <g filter="url(#bisel)"><path d="M-92 222 C-104 150 -118 60 -100 -36 C-70 -46 -46 -66 -36 -96 C-4 -58 52 -36 106 -32 C114 -14 120 4 124 26 C146 -30 144 -98 104 -138 C60 -174 -20 -178 -70 -156 C-138 -128 -152 -50 -154 30 C-154 100 -158 170 -162 226 Q-150 246 -128 240 Q-104 244 -92 222Z" fill={p.pelo} /></g>
     <Mech d="M-24 -104 C10 -72 56 -56 104 -52 M-6 -112 C24 -90 70 -78 114 -78 M-54 -102 C-68 -78 -92 -66 -116 -56 M-126 -30 C-140 40 -134 130 -142 220 M-110 10 C-122 90 -112 160 -116 226" c={p.peloL} w={4.5} o={0.85} />
     <Borde d="M-92 222 C-104 150 -118 60 -100 -36 C-70 -46 -46 -66 -36 -96 C-4 -58 52 -36 106 -32 C114 -14 120 4 124 26" />
-    <g filter="url(#bisel)"><path d="M-146 -46 C-128 -122 -62 -150 0 -150 C62 -150 124 -122 142 -46 C132 -72 122 -84 114 -92 C88 -112 50 -120 0 -120 C-50 -120 -92 -110 -118 -86 C-130 -74 -140 -60 -146 -46Z" fill={p.vin} /></g>
-    <Puntos c="#FFF3E2" l={[[-108, -86], [-74, -115], [-34, -131], [8, -135], [50, -130], [90, -109], [118, -80]]} />
-    <Mech d="M-92 -114 C-70 -136 -40 -143 -10 -143" c="#FFFFFF" w={5} o={0.35} /></g>;
+    <Mech d="M-30 -128 C-10 -148 20 -156 52 -152 M-58 -124 C-92 -106 -122 -84 -134 -50" c={p.peloL} w={4.5} o={0.7} />
+    <Estrella x={84} y={-92} />
+    <Mech d="M-102 -108 C-82 -134 -54 -148 -24 -152" c="#FFFFFF" w={9} o={0.26} /></g>;
   if (who === 'MT') return <g>
     <g filter="url(#bisel)" fill={p.pelo}>{rizos([[-100, -48, 24], [-64, -58, 25], [-24, -56, 24], [16, -60, 25], [56, -56, 24], [96, -48, 24]])}</g>
     {[[-64, -54, 12], [-22, -52, 12], [18, -56, 12], [58, -52, 12]].map(([x, y, r], i) => <Espi key={i} x={x} y={y} r={r} c={p.peloS} w={4} />)}
@@ -150,7 +160,7 @@ const Gota = ({ t, x = 104 }) => <path transform={`translate(${x} ${-24 + (t * 3
 const Senas = ({ who }) => who === 'K' ? <g transform="translate(66 46) rotate(-24)"><rect x="-25" y="-9.5" width="50" height="19" rx="9" fill="#F2C9A4" stroke={OL} strokeWidth="2.8" /><rect x="-9" y="-9.5" width="18" height="19" fill="#E0A97C" /><path d="M-4 -3 v0.1 M4 -3 v0.1 M-4 3 v0.1 M4 3 v0.1" stroke={OL} strokeWidth="3" strokeLinecap="round" /></g>
   : who === 'MA' ? <circle cx="34" cy="50" r="3.8" fill="#6A3B2C" /> : null;
 const Oreja = ({ s, who }) => { const p = PJE[who]; return <g transform={`translate(${s * 122} 12)`}><ellipse rx="17" ry="24" fill="#E6DEE4" stroke={OS} strokeWidth="3" /><path d={`M${s * 6} -10 Q${-s * 8} 0 ${s * 3} 11`} fill="none" stroke={OS} strokeWidth="3" strokeLinecap="round" />
-  {who === 'MA' && <circle cy="38" r="13" fill="none" stroke="#E8B53A" strokeWidth="5.5" />}{who === 'S' && <path transform="translate(0 36)" d="M5 -12 A13 13 0 1 0 5 12 A9 11 0 1 1 5 -12Z" fill={p.acc} stroke={OL} strokeWidth="2.2" />}{who === 'K' && s < 0 && <circle cy="22" r="6.5" fill={p.acc} stroke={OL} strokeWidth="2.4" />}</g>; };
+  {who === 'MA' && <circle cy="38" r="13" fill="none" stroke="#E8B53A" strokeWidth="5.5" />}{who === 'K' && s < 0 && <circle cy="22" r="6.5" fill={p.acc} stroke={OL} strokeWidth="2.4" />}</g>; };
 
 export const CabezaE = ({ who, exp = 'normal', t = 0, look = 0, habla, capa }) => { const p = PJE[who];
   const blink = (t + who.charCodeAt(0) * 0.37) % 3.7 > 3.58; const lk = exp === 'avergonzado' ? -0.9 : look;
@@ -173,11 +183,10 @@ export const CabezaE = ({ who, exp = 'normal', t = 0, look = 0, habla, capa }) =
 // ---------- Cabeza de lado (mira a la derecha) ----------
 const PerfilPelo = ({ who }) => { const p = PJE[who];
   if (who === 'X') return <g><g filter="url(#bisel)"><path d="M118 -40 C130 -100 96 -170 30 -174 C-20 -196 -100 -172 -124 -118 C-150 -108 -166 -88 -172 -62 C-162 -66 -154 -62 -150 -56 C-160 -34 -164 -14 -160 6 C-152 0 -144 2 -140 8 C-144 26 -140 42 -130 56 C-120 48 -108 48 -96 56 C-84 40 -70 30 -44 30 C-40 6 -38 -8 -26 -18 C-10 -12 10 -26 18 -44 C34 -28 54 -30 64 -46 C82 -30 104 -30 118 -40Z" fill={p.pelo} /><path d="M118 -40 C126 -84 112 -122 84 -148 C74 -112 72 -74 64 -46 C82 -30 104 -30 118 -40Z" fill={p.acc} /></g>
-    <Mech d="M20 -152 C-10 -120 -10 -80 10 -56 M-30 -156 C-70 -120 -74 -60 -50 -20 M-100 -118 C-126 -80 -124 -30 -108 14 M60 -150 C46 -116 46 -84 56 -62" c={p.peloS} /><Mech d="M-70 -150 C-46 -166 -14 -168 10 -160" c="#FFFFFF" w={9} o={0.3} /><Borde d="M-96 56 C-84 40 -70 30 -44 30 C-40 6 -38 -8 -26 -18 C-10 -12 10 -26 18 -44 C34 -28 54 -30 64 -46 C82 -30 104 -30 118 -40" /></g>;
+    <Mech d="M20 -152 C-10 -120 -10 -80 10 -56 M-30 -156 C-70 -120 -74 -60 -50 -20 M-100 -118 C-126 -80 -124 -30 -108 14 M60 -150 C46 -116 46 -84 56 -62" c={p.peloS} /><Mech d="M-70 -150 C-46 -166 -14 -168 10 -160" c="#FFFFFF" w={9} o={0.3} /><Borde d="M-96 56 C-84 40 -70 30 -44 30 C-40 6 -38 -8 -26 -18 C-10 -12 10 -26 18 -44 C34 -28 54 -30 64 -46 C82 -30 104 -30 118 -40" /><GorraLado /></g>;
   if (who === 'S') return <g><g filter="url(#bisel)"><path d="M110 -68 C112 -120 78 -172 10 -174 C-70 -178 -138 -128 -144 -50 C-152 30 -150 130 -160 224 Q-146 246 -110 240 Q-66 248 -34 226 C-10 150 -26 50 -6 -8 C30 -22 78 -42 110 -68Z" fill={p.pelo} /></g>
     <Mech d="M88 -80 C48 -56 6 -46 -26 -30 C-48 40 -36 140 -56 220 M56 -104 C10 -82 -40 -56 -62 -20 C-84 60 -70 140 -88 224 M-108 -60 C-132 20 -114 130 -128 222" c={p.peloL} w={4.5} o={0.85} /><Borde d="M-34 226 C-10 150 -26 50 -6 -8 C30 -22 78 -42 110 -68" />
-    <g filter="url(#bisel)"><path d="M34 -171 C14 -176 -8 -178 -24 -170 C-54 -130 -58 -70 -44 -14 L-20 -22 C-32 -74 -22 -124 10 -152 C20 -160 28 -166 34 -171Z" fill={p.vin} /></g>
-    <Puntos c="#FFF3E2" l={[[8, -164], [-16, -146], [-34, -116], [-41, -82], [-39, -46]]} /></g>;
+    <Mech d="M-92 -122 C-66 -148 -36 -156 -4 -156" c="#FFFFFF" w={9} o={0.24} /><Estrella x={34} y={-104} /></g>;
   if (who === 'MT') return <g><g filter="url(#bisel)" fill={p.pelo}>{rizos([[-104, -20, 30], [-116, 18, 28], [-100, 50, 24], [-62, -30, 28], [-20, -44, 25], [20, -54, 24], [60, -56, 24], [98, -48, 22]])}</g>{[[-100, 16, 14], [-60, -22, 13], [-18, -38, 12], [60, -50, 12]].map(([x, y, r], i) => <Espi key={i} x={x} y={y} r={r} c={p.peloS} w={4} />)}
     <g filter="url(#bisel)"><path d="M-138 -50 C-160 -140 -98 -206 -14 -208 C76 -208 128 -152 128 -76Z" fill={p.acc} /></g><Mech d="M-90 -86 C-98 -130 -82 -166 -54 -190 M-28 -96 C-36 -140 -32 -176 -20 -202 M40 -100 C38 -140 28 -172 6 -200" c={p.accS} w={5} o={0.75} />
     <g filter="url(#bisel)"><path d="M-150 -78 Q-10 -126 134 -104 Q142 -82 132 -58 Q-10 -80 -140 -30 Q-156 -52 -150 -78Z" fill={p.accL} /></g>{Array.from({ length: 12 }).map((_, i) => { const x = -130 + i * 22, y = -66 - 34 * Math.sin((i + 1) / 13 * 2.2); return <path key={i} d={`M${x} ${y} l3 25`} stroke={p.accS} strokeWidth="4" opacity="0.6" strokeLinecap="round" />; })}</g>;
@@ -218,7 +227,7 @@ const BrazoE = ({ s, sh, el, ha, who, tipo }) => { const p = PJE[who], g = p.fem
   const d = `M${sh[0]} ${sh[1]} L${el[0]} ${el[1]} L${ha[0]} ${ha[1]}`; const en = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k], at = (k) => en(el, ha, k); const c0 = at(0.74), c1 = at(0.92), ang = Math.atan2(ha[1] - el[1], ha[0] - el[0]) * 57.3;
   const L = { fill: 'none', strokeLinecap: 'round', strokeLinejoin: 'round' }, seg = (a, b) => `M${a[0]} ${a[1]} L${b[0]} ${b[1]}`;
   return <g><g filter="url(#biselB)"><path d={d} {...L} stroke={OS} strokeWidth={g + 5} /><path d={d} {...L} stroke={p.manga} strokeWidth={g} />
-      <path d={seg(c0, c1)} stroke={who === 'X' ? p.ropa : p.mangaS} strokeWidth={g + 6} /></g>
+      <path d={seg(c0, c1)} stroke={p.mangaS} strokeWidth={g + 6} /></g>
     <path d={d} transform={`translate(${s * g * 0.2} 2)`} {...L} stroke={p.mangaS} strokeOpacity="0.5" strokeWidth={g * 0.26} />
     <path d={`M${el[0] - g * 0.3} ${el[1] - 3} q${g * 0.3} 9 ${g * 0.6} 1`} {...L} stroke={p.mangaS} strokeWidth="3.4" />
     <Guante x={ha[0]} y={ha[1]} ang={ang} tipo={tipo} s={s} sc={p.fem ? 0.86 : 1} /></g>; };
@@ -226,27 +235,27 @@ const torso = (w) => `M-36 -430 C${-w * 0.72} -428 ${-w} -412 ${-w} -374 L${-w -
 const PESP = { fill: 'none', stroke: '#FFFFFF', strokeOpacity: 0.55, strokeWidth: 2.6, strokeDasharray: '8 6' };
 // Dibujo de la prenda (sin recortar): se recorta con la silueta del torso de frente o de lado
 const Tela = ({ who }) => { const p = PJE[who];
-  if (who === 'X') return <><rect x="-140" y="-440" width="280" height="250" fill="#2E2B38" /><path d="M0 -370 L6 -352 L-6 -344 L6 -326" stroke={p.acc} strokeWidth="5" fill="none" strokeLinejoin="round" /><path d="M-140 -440 L-34 -440 Q-26 -330 -24 -200 L-140 -200Z M140 -440 L34 -440 Q26 -330 24 -200 L140 -200Z" fill={p.ropa} /><path d="M-34 -440 Q-26 -330 -24 -200 M34 -440 Q26 -330 24 -200" stroke={p.ropaS} strokeWidth="6" fill="none" />
-    <path d="M-140 -232 L-25 -232 L-24 -200 L-140 -200Z M140 -232 L25 -232 L24 -200 L140 -200Z" fill={p.mangaS} /><path d="M-140 -222 L-25 -222 M-140 -212 L-25 -212 M140 -222 L25 -222 M140 -212 L25 -212" stroke={p.ropa} strokeWidth="5" />
-    <text x="58" y="-306" textAnchor="middle" fontFamily={TIT} fontSize="54" fill={p.manga} stroke={p.ropaS} strokeWidth="3">X</text>{[-350, -315, -280, -250].map((y) => <circle key={y} cx="-38" cy={y} r="6" fill={p.manga} stroke={p.ropaS} strokeWidth="2.4" />)}<path d="M-82 -286 l24 -9" stroke={p.ropaS} strokeWidth="6" strokeLinecap="round" /></>;
-  if (who === 'S') return <><rect x="-300" y="-440" width="600" height="250" fill={p.ropa} /><path transform="translate(-4 -322) rotate(-18)" d="M14 -42 A44 44 0 1 0 38 24 A36 36 0 1 1 14 -42Z" fill="#FFF3E2" />{[[34, -346, 1], [50, -304, 0.7], [22, -312, 0.6]].map(([x, y, k], i) => <path key={i} transform={`translate(${x} ${y}) scale(${k})`} d="M0 -15 L4 -4 L15 0 L4 4 L0 15 L-4 4 L-15 0 L-4 -4Z" fill="#FFD95E" />)}<rect x="-300" y="-226" width="600" height="30" fill={p.ropaS} />{Array.from({ length: 30 }).map((_, i) => <path key={i} d={`M${-150 + i * 10} -222 v16`} stroke="#A84232" strokeWidth="2.4" opacity="0.6" />)}</>;
+  if (who === 'X') return <><rect x="-300" y="-440" width="600" height="250" fill={p.ropa} /><text x="0" y="-308" textAnchor="middle" fontFamily={TIT} fontSize="84" fill="#0F5A2A" stroke="#7FE0A0" strokeWidth="2.4">?</text><path d="M-56 -288 L56 -288 L76 -228 L-76 -228Z" fill={p.ropaS} opacity="0.5" /><path d="M-52 -282 L52 -282 L70 -234" {...PESP} /><rect x="-300" y="-226" width="600" height="30" fill={p.ropaS} />{Array.from({ length: 26 }).map((_, i) => <path key={i} d={`M${-125 + i * 10} -222 v16`} stroke="#0F5A2A" strokeWidth="2.4" opacity="0.6" />)}</>;
+  if (who === 'S') return <><rect x="-300" y="-440" width="600" height="250" fill="#FBFAFF" /><path d="M0 -400 L0 -200" stroke="#CFC8DC" strokeWidth="3" />{[-368, -332, -296, -260].map((y) => <circle key={y} cx="0" cy={y} r="4.6" fill="#E9E2F4" stroke="#A99BC4" strokeWidth="2" />)}
+    <path d="M-300 -440 L-36 -440 Q-30 -330 -36 -200 L-300 -200Z M300 -440 L36 -440 Q30 -330 36 -200 L300 -200Z" fill={p.ropa} /><path d="M-36 -440 Q-30 -330 -36 -200 M36 -440 Q30 -330 36 -200" fill="none" stroke={p.ropaS} strokeWidth="5" />
+    <path d="M-32 -440 L-64 -388 L-46 -378 L-34 -340Z M32 -440 L64 -388 L46 -378 L34 -340Z" fill="#C9B2F3" stroke={p.ropaS} strokeWidth="3.2" strokeLinejoin="round" /><path d="M-300 -226 L-35 -226 L-36 -200 L-300 -200Z M300 -226 L35 -226 L36 -200 L300 -200Z" fill={p.ropaS} /><path d="M-72 -282 h24 M72 -282 h-24" stroke={p.ropaS} strokeWidth="6" strokeLinecap="round" /><path d="M-72 -274 v26 h24 M72 -274 v26 h-24" {...PESP} /></>;
   if (who === 'MT') return <><rect x="-300" y="-440" width="600" height="250" fill={p.ropa} /><path d="M-66 -286 L66 -286 L88 -226 L-88 -226Z" fill={p.ropaS} opacity="0.55" /><path d="M-60 -280 L60 -280 L80 -232" {...PESP} /><g transform="translate(0 -338) rotate(8)"><path d="M-40 -28 Q0 -46 40 -28 L2 44Z" fill="#FFC94A" stroke={OL} strokeWidth="3.4" strokeLinejoin="round" /><path d="M-44 -24 Q0 -46 44 -24" fill="none" stroke="#C9772C" strokeWidth="13" strokeLinecap="round" /><circle cx="-10" cy="-10" r="8" fill="#D9402E" /><circle cx="14" cy="-6" r="7" fill="#D9402E" /><circle cx="2" cy="14" r="7" fill="#D9402E" /></g><rect x="-300" y="-226" width="600" height="30" fill={p.ropaS} /></>;
   if (who === 'K') return <><rect x="-140" y="-440" width="280" height="250" fill="#ECE8EC" /><path d="M-6 -372 L20 -372 L4 -334 L26 -334 L-14 -278 L-4 -318 L-24 -318Z" fill="#E8B53A" stroke={OL} strokeWidth="3" strokeLinejoin="round" /><path d="M-140 -440 L-36 -440 L-44 -372 L-34 -200 L-140 -200Z M140 -440 L36 -440 L56 -372 L48 -200 L140 -200Z" fill={p.ropa} /><path d="M-36 -436 L-76 -392 L-42 -358Z M36 -436 L84 -392 L54 -358Z" fill="#4C4C5C" stroke={p.ropaS} strokeWidth="3.4" strokeLinejoin="round" /><path d="M-42 -356 L-34 -200 M54 -356 L48 -200" stroke={p.acc} strokeWidth="6" strokeDasharray="5 4" /><path d="M66 -300 l28 -8 M-92 -290 l30 8" stroke={p.acc} strokeWidth="5" strokeLinecap="round" /><rect x="-140" y="-222" width="280" height="24" fill="#5E3A2A" /><rect x="-20" y="-226" width="36" height="26" rx="4" fill={p.acc} /></>;
   return <><rect x="-300" y="-440" width="600" height="250" fill={p.ropa} /><path d="M-44 -376 Q0 -362 44 -376 L52 -300 L140 -284 L140 -190 L-300 -190 L-300 -284 L-140 -284 L-52 -300Z" fill={p.acc} /><path d="M-44 -372 L-34 -440 M44 -372 L34 -440" stroke={p.acc} strokeWidth="13" /><path d="M-38 -366 Q0 -354 38 -366 L46 -296" {...PESP} /><path d="M0 -318 C-26 -338 -18 -358 0 -346 C18 -358 26 -338 0 -318Z" fill="#FFF3E2" /><path d="M-50 -274 h100 v48 h-100Z" fill="#2C7A5E" opacity="0.7" /><path d="M-50 -274 h100" {...PESP} /></>; };
 const Prenda = ({ who }) => { const p = PJE[who], w = p.w, T = torso(w), clip = `tor${who}`;
   return <g><clipPath id={clip}><path d={T} /></clipPath><g filter="url(#bisel)"><g clipPath={`url(#${clip})`}><Tela who={who} /><rect x={w * 0.52} y="-440" width={w * 0.6} height="250" fill="#1A1024" opacity="0.13" /></g></g><path d={T} fill="none" stroke={OS} strokeWidth="2.6" />
-    {who === 'S' && <path d="M-38 -434 Q0 -410 38 -434 L56 -412 Q34 -388 4 -404 L0 -408 L-4 -404 Q-34 -388 -56 -412Z" fill="#FFF3E2" stroke={OL} strokeWidth="2.6" strokeLinejoin="round" />}
+    {who === 'S' && <path d="M-30 -434 Q0 -416 30 -434 L36 -412 L14 -392 L0 -410 L-14 -392 L-36 -412Z" fill="#FFFFFF" stroke={OL} strokeWidth="2.6" strokeLinejoin="round" />}
     {who === 'MA' && <path d="M-34 -444 Q0 -436 34 -444 L36 -420 Q0 -408 -36 -420Z" fill={p.ropa} stroke={p.ropaS} strokeWidth="3" />}
     {who === 'MT' && <><path d="M-74 -424 Q-66 -458 0 -456 Q66 -458 74 -424 Q0 -396 -74 -424Z" fill={p.ropaS} stroke={OL} strokeWidth="2.6" /><path d="M-22 -410 L-26 -376 M22 -410 L26 -376" stroke="#FFFFFF" strokeWidth="5.5" strokeLinecap="round" /></>}
-    {who === 'X' && <g><path d="M-68 -432 C-70 -396 -34 -388 0 -388 C34 -388 70 -396 68 -432" fill="none" stroke={OL} strokeWidth="17" strokeLinecap="round" /><path d="M-68 -432 C-70 -396 -34 -388 0 -388 C34 -388 70 -396 68 -432" fill="none" stroke="#F4F1EA" strokeWidth="11" strokeLinecap="round" />{[-1, 1].map((s) => <g key={s} transform={`translate(${s * 64} -414) rotate(${s * -24})`}><rect x="-19" y="-28" width="38" height="56" rx="17" fill={p.acc} stroke={OL} strokeWidth="3.4" /><rect x="-9" y="-17" width="18" height="34" rx="9" fill="#17857E" /></g>)}</g>}
+    {who === 'X' && <><path d="M-66 -424 Q-60 -458 0 -456 Q60 -458 66 -424 Q0 -394 -66 -424Z" fill={p.ropaS} stroke={OL} strokeWidth="2.6" /><path d="M-20 -410 L-25 -366 M20 -410 L25 -366" stroke="#FFFFFF" strokeWidth="5.5" strokeLinecap="round" /></>}
   </g>; };
 // De lado: la tela se corre hacia el frente (derecha) y la espalda se cubre con el color de la prenda
 const PrendaLado = ({ who }) => { const p = PJE[who], w = p.w * 0.68, T = torso(w), cl = `lad${who}`, corr = p.w * 0.62;
   return <g><clipPath id={cl}><path d={T} /></clipPath><g filter="url(#bisel)"><g clipPath={`url(#${cl})`}><g transform={`translate(${corr} 0) scale(0.8 1)`}><Tela who={who} /></g>
-      {(who === 'X' || who === 'K') && <rect x="-140" y="-440" width={140 + 14} height="250" fill={p.ropa} />}{who === 'X' && <><rect x="-140" y="-232" width="154" height="40" fill={p.mangaS} /><path d="M-140 -222 H14 M-140 -212 H14" stroke={p.ropa} strokeWidth="5" /></>}{who === 'K' && <rect x="-140" y="-222" width="154" height="24" fill="#5E3A2A" />}
+      {who === 'K' && <rect x="-140" y="-440" width={140 + 14} height="250" fill={p.ropa} />}{who === 'K' && <rect x="-140" y="-222" width="154" height="24" fill="#5E3A2A" />}
       <rect x="-140" y="-440" width={140 - w * 0.55} height="250" fill="#1A1024" opacity="0.1" /></g></g><path d={T} fill="none" stroke={OS} strokeWidth="2.6" />
     {who === 'MT' && <path d="M-60 -424 Q-56 -456 0 -454 Q50 -456 56 -424 Q0 -398 -60 -424Z" fill={p.ropaS} stroke={OL} strokeWidth="2.6" />}{who === 'MA' && <path d="M-26 -444 Q0 -436 26 -444 L28 -420 Q0 -408 -28 -420Z" fill={p.ropa} stroke={p.ropaS} strokeWidth="3" />}
-    {who === 'X' && <g transform="translate(4 -414)"><path d="M-46 -14 Q0 22 48 -10" fill="none" stroke={OL} strokeWidth="17" strokeLinecap="round" /><path d="M-46 -14 Q0 22 48 -10" fill="none" stroke="#F4F1EA" strokeWidth="11" strokeLinecap="round" /><rect x="-20" y="-26" width="44" height="56" rx="20" fill={p.acc} stroke={OL} strokeWidth="3.4" /><circle cy="2" cx="2" r="12" fill="#17857E" /></g>}</g>; };
+    {who === 'X' && <path d="M-58 -424 Q-54 -456 0 -454 Q54 -456 58 -424 Q0 -396 -58 -424Z" fill={p.ropaS} stroke={OL} strokeWidth="2.6" />}</g>; };
 const PiernaE = ({ s, who, lado }) => { const p = PJE[who], a = who === 'MT' ? 62 : p.fem ? 44 : 50, x0 = lado ? -a / 2 : s * 4, x1 = lado ? a / 2 : s * (4 + a);
   return <g><g filter="url(#bisel)"><path d={`M${x0} -214 L${x1 + (lado ? 0 : s * 2)} -214 L${x1} -34 L${x0} -34Z`} fill={p.pant} stroke={OS} strokeWidth="2.6" strokeLinejoin="round" /><path d={`M${x0} -56 L${x1} -56 L${x1} -34 L${x0} -34Z`} fill={p.pantS} /></g>
     {who === 'K' && s < 0 && <path d={`M${(x0 + x1) / 2 - 14} -128 l28 -5 M${(x0 + x1) / 2 - 14} -114 l26 4`} stroke="#EDE6EA" strokeWidth="6" strokeLinecap="round" />}
@@ -254,16 +263,12 @@ const PiernaE = ({ s, who, lado }) => { const p = PJE[who], a = who === 'MT' ? 6
       {lado ? <rect x={x0 - 6} y="-4" width={a + 38} height="11" rx="5" fill={p.suela} /> : <rect x={s > 0 ? 0 : -(a + 19)} y="-4" width={a + 19} height="11" rx="5" fill={p.suela} />}</g>
     {who !== 'K' && <path d={lado ? `M${x1 - 14} -28 l14 -5 M${x1 - 8} -18 l14 -5` : `M${s * (a * 0.32)} -28 l${s * a * 0.45} 0 M${s * (a * 0.32)} -18 l${s * a * 0.45} 0`} stroke={p.pantS} strokeWidth="3.6" strokeLinecap="round" opacity="0.8" />}</g>; };
 
-const Falda = ({ who, lado }) => { const p = PJE[who]; if (!p.falda) return null; const a = lado ? 50 : 74, b = lado ? 66 : 96;
-  return <g><g filter="url(#bisel)"><path d={`M${-a} -222 L${a} -222 L${b} -112 Q0 -96 ${-b} -112Z`} fill={p.falda} stroke={OS} strokeWidth="2.6" strokeLinejoin="round" /></g><path d={`M${-b + 5} -122 Q0 -106 ${b - 5} -122`} {...PESP} />
-    {lado ? <path d="M30 -204 L36 -112" stroke={p.faldaS} strokeWidth="3.4" /> : <><path d="M0 -204 L0 -106" stroke={p.faldaS} strokeWidth="3.6" />{[-184, -158, -132].map((y) => <circle key={y} cx="11" cy={y} r="5" fill="#E8B53A" stroke={p.faldaS} strokeWidth="2" />)}<path d="M-66 -192 Q-44 -172 -28 -192 M66 -192 Q46 -172 32 -192" fill="none" stroke={p.faldaS} strokeWidth="3.6" /></>}</g>; };
-
-export const CuerpoE = ({ who, exp = 'normal', t = 0, look = 0, habla, pose = 'abajo', poseB, k = 0, vista = 'frente', dir = 1 }) => { const p = PJE[who];
+export const CuerpoE = ({ who, exp = 'normal', t = 0, look = 0, habla, pose = 'abajo', poseB, k = 0, vista = 'frente', dir = 1, anda }) => { const p = PJE[who];
   const resp = Math.sin(t * 2.2) * 3, tilt = Math.sin(t * 1.7 + who.charCodeAt(0)) * 1.6 + (habla ? Math.sin(t * 7.5) * 1.4 : 0);
   const cab = `translate(0 ${-588 - resp * 0.2}) scale(1.27) rotate(${tilt} 0 100)`;
-  if (vista === 'lado') { const sw = Math.sin(t * 2) * 5;
+  if (vista === 'lado') { const sw = anda ? Math.sin(t * 9) * 22 : Math.sin(t * 2) * 5, pz = anda ? Math.sin(t * 9) * 17 : 0;
     return <g transform={`scale(${p.alto * dir} ${p.alto})`}><ellipse cy="8" rx="92" ry="15" fill="#000" opacity="0.24" /><g filter="url(#rim3)">
-      <g transform="translate(-14 0)"><PiernaE s={1} who={who} lado /></g><g transform="translate(8 0)"><PiernaE s={-1} who={who} lado /></g><Falda who={who} lado />
+      <g transform={`translate(-14 0) rotate(${pz} 0 -214)`}><PiernaE s={1} who={who} lado /></g><g transform={`translate(8 0) rotate(${-pz} 0 -214)`}><PiernaE s={-1} who={who} lado /></g>
       <path d="M-14 -466 L-14 -420 L18 -420 L18 -466Z" fill="#E9E1E6" stroke={OS} strokeWidth="2.6" /><PrendaLado who={who} />
       <BrazoE s={1} sh={[-8, -376]} el={[-16 - sw, -302]} ha={[0 + sw, -226]} who={who} />
       <g transform={cab}><CabezaLado who={who} exp={exp} t={t} habla={habla} /></g>
@@ -275,7 +280,7 @@ export const CuerpoE = ({ who, exp = 'normal', t = 0, look = 0, habla, pose = 'a
   const brazos = bz.map((b, i) => <BrazoE key={i} s={i ? 1 : -1} sh={b.sh} el={b.el} ha={b.ha} who={who} tipo={tipo(i)} />);
   return <g transform={`scale(${p.alto})`}><ellipse cy="8" rx={p.w + 22} ry="17" fill="#000" opacity="0.24" /><g filter="url(#rim3)">
     <g transform={cab}><CabezaE who={who} capa="atras" t={t} /></g>
-    {[-1, 1].map((s) => <PiernaE key={s} s={s} who={who} />)}<Falda who={who} />
+    {[-1, 1].map((s) => <PiernaE key={s} s={s} who={who} />)}
     <g transform={`translate(0 ${resp * 0.3})`}><path d="M-19 -468 L-19 -420 L19 -420 L19 -468Z" fill="#E9E1E6" stroke={OS} strokeWidth="2.6" /><Prenda who={who} />
       {pose === 'celu' && <g transform="translate(0 -338) rotate(-4)"><rect x="-38" y="-64" width="76" height="128" rx="13" fill="#23252F" stroke={OL} strokeWidth="4" /><rect x="-29" y="-53" width="58" height="104" rx="7" fill="#BFE6FF" /><path d="M-22 -47 L-5 -47 L-22 -10Z" fill="#FFF" opacity="0.4" /></g>}</g>
     {!delante && brazos}
