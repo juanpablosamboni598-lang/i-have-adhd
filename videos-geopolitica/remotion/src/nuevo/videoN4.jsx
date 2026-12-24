@@ -1060,7 +1060,7 @@ const Thumb54 = () => { const t = 1.2; return <AbsoluteFill style={{ background:
     <Corazones t={1.7} n={8} />
     <defs><radialGradient id="vinT4" cx="0.5" cy="0.5" r="0.72"><stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#060616" stopOpacity="0.75" /></radialGradient></defs>
     <rect width={W} height={H} fill="url(#vinT4)" />
-    {[['TÚ', 330, 150, '#5CE8FF'], ['TU CRUSH', 1580, 150, '#FF6FD8']].map(([txt, x, y, c]) => <g key={txt} transform={`translate(${x} ${y})`}>
+    {[['TÚ', 170, 150, '#5CE8FF'], ['TU CRUSH', 1580, 150, '#FF6FD8']].map(([txt, x, y, c]) => <g key={txt} transform={`translate(${x} ${y})`}>
       <text textAnchor="middle" fontFamily={TIT3} fontSize="96" fill={c} stroke="#14101E" strokeWidth="16" paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>)}
     <g transform="translate(960 1010) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">DESEO #12</text>
       <text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#FFD84A" strokeWidth="2">DESEO #12</text></g>
