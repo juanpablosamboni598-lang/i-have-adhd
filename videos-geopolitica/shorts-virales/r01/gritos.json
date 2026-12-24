@@ -1,0 +1,15 @@
+{"lineas":[
+{"id":"m1","q":"mama","t":"¡Mm! ¡Mm, mm, mm!","e":"Advertencia severa con la boca cerrada, sin palabras."},
+{"id":"bn1","q":"beto","t":"Ajá.","e":"Obediente y falso."},
+{"id":"n1","q":"nina","t":"¡Ji, ji, ji, ji!","e":"Risita traviesa."},
+{"id":"b1","q":"beto","t":"¡Uuuh, juuu!","e":"Celebrando a gritos."},
+{"id":"b2","q":"beto","t":"¡Oh, oh!","e":"Susto repentino."},
+{"id":"n2","q":"nina","t":"¡Aaaaah!","e":"Grito agudo de terror."},
+{"id":"b3","q":"beto","t":"¡Aaaaah!","e":"Grito de pánico exagerado."},
+{"id":"n3","q":"nina","t":"¡Tará!","e":"Orgullosa, presentando algo."},
+{"id":"b4","q":"beto","t":"Mmmm... je, je, je.","e":"Risa malvada, lenta, con una idea perversa."},
+{"id":"n4","q":"nina","t":"¡Mm-mm! ¡Mm-mm!","e":"Negando asustada con la boca cerrada."},
+{"id":"m2","q":"mama","t":"¿Mmmm?","e":"Sospechando, muy lento."},
+{"id":"n5","q":"nina","t":"Ah... ah... ¡achís!","e":"Estornudo enorme que se aguanta y explota."},
+{"id":"m3","q":"mama","t":"¡Aaaaargh!","e":"Rugido de furia monstruoso."},
+{"id":"bn2","q":"beto","t":"¡Nooooo!","e":"Grito largo y desesperado."}]}
