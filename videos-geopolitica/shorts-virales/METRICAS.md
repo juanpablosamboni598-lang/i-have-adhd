@@ -99,3 +99,16 @@
 - a08 a 24 h: 32.001, el video más visto de la serie por copia.
 - a10: ~13.000 en 5 h y 2,7 % de likes por vista (a08 1,6 %; a07 1,8-2,4 %). No hay corte de a08 a las 5 h para comparar velocidad.
 - a07 está parado (+24 y +365 en ~7 h).
+
+## Corte del 24 dic 2026, 14:59 UTC (Zernio/YouTube)
+
+| Video | Vistas | Likes | Comentarios | Horas publicado |
+| --- | --- | --- | --- | --- |
+| a10 Te haces chiquito (-83s_2A5BOM) | 29.629 | 393 | 3 | ~21 |
+| a09 Foco en la cabeza (DQxu-qlRyOw) | 8.675 | 154 | 0 | ~15 |
+| a08 La verdad en la frente (mo5dupbLCS4) | 32.500 | 507 | 0 | ~40 |
+
+**Lectura:**
+- a10 ronda el nivel de a08 y a07 (27.000-32.000 por copia).
+- a09 va bastante por debajo: 8.675 en ~15 h, contra 27.405 de a08 en ~17 h. Causa sin comprobar: salió 6 h después de a10 en el mismo canal y su gancho es distinto; falta ver la retención.
+- a08 ya está parado (+499 en 16 h).
