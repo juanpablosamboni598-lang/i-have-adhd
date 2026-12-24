@@ -85,3 +85,17 @@
 - a08 llegó en ~17 h a lo mismo que cada copia de a07 en ~41 h. Segundo guion distinto con la misma fórmula (3D de bloques + mundo con una regla): refuerza la señal.
 - Las copias de a07 ya casi no crecen (+2.000 y +3.900 en 20 h): el empuje fuerte es el primer día.
 - Siguen casi sin comentarios (0 en a08).
+
+## Corte del 23 dic 2026, 22:59 UTC (Zernio/YouTube)
+
+| Video | Vistas | Likes | Comentarios | Horas publicado |
+| --- | --- | --- | --- | --- |
+| a10 Te haces chiquito (-83s_2A5BOM, 37 s, motor v2) | 12.978 | 349 | 2 | ~5,3 |
+| a08 La verdad en la frente (mo5dupbLCS4) | 32.001 | 509 | 0 | ~24 |
+| a07 Batería, subida manual (45Fgci1B7UU) | 29.379 | 719 | 3 | ~48 |
+| a07 Batería, programada (_mws6zerA08) | 27.392 | 505 | 2 | ~47 |
+
+**Lectura:**
+- a08 a 24 h: 32.001, el video más visto de la serie por copia.
+- a10: ~13.000 en 5 h y 2,7 % de likes por vista (a08 1,6 %; a07 1,8-2,4 %). No hay corte de a08 a las 5 h para comparar velocidad.
+- a07 está parado (+24 y +365 en ~7 h).
