@@ -13,3 +13,4 @@
 12. Medir gasto: `npx -y ccusage@latest session` y `rtk gain`.
 13. Canales (todo en `videos-geopolitica/`): Shorts → `referencias/shorts.md`; jxseng → `referencias/jxseng.md`; Sin resolver → `referencias/sin-resolver.md`.
 14. Plantillas Remotion comunes: `videos-geopolitica/remotion/src/plantillas/LEEME.md`. Lee solo la sección que necesites del CLAUDE.md del canal (es largo).
+15. Shorts de Roblox o Minecraft: usa las skills `roblox-video` y `minecraft-video`.

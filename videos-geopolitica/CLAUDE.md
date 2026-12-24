@@ -99,6 +99,14 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
   3. Hacer 3 fotogramas de prueba y compararlos lado a lado con la referencia, corrigiendo hasta que sean prácticamente iguales.
   4. Al final, comparar en los mismos segundos y entregar solo si el estilo es igual.
 
+## Shorts de Roblox y Minecraft (24 dic 2026)
+- Skills: `roblox-video` y `minecraft-video` (en `.claude/skills/`). Léelas antes de hacer uno; ahí están el patrón, el estilo, los comandos y la lista de revisión.
+- Referencias (10 virales medidos): `shorts-virales/REFERENCIAS_JUEGOS_2026-12-23.md`.
+- Pruebas hechas: `r01` "POV: Mamá te dejó cuidando su planta" (Roblox, 41,5 s) y `m01` "Monstruos cuando tienes cama" (Minecraft, 27 s). **Sin publicar ni programar**: falta el visto bueno del dueño. Los videos y las voces no van al repo.
+- Motores: `remotion/src/juegos/` (`roblox3d.jsx`, `mine2d.jsx`). Render con `shorts-virales/herramientas/render_rapido.cjs`, no con `remotion render` (redibujaba el 3D unas 10 veces por cuadro).
+- Voces: inventadas desde una descripción con Qwen3-TTS VoiceDesign (`herramientas/voz_disenada.py`, local y gratis). No clonan a nadie. Decisión del dueño: "voces según los virales".
+- Gemini: la clave está guardada como secreto de red en el entorno Everithing. `vk gemini` pide una variable: usa `GEMINI_API_KEY=puesta-por-el-proxy` (valor de relleno). Si un modelo da 503, cambia con `KIT_GEMINI_MODEL=gemini-3.6-flash` o `gemini-3.5-flash`. El plan gratis permite unas 20 consultas al día por modelo.
+
 ## Seguridad y repo
 - Nunca pedir ni guardar claves en el chat. Las credenciales van por el formulario seguro.
 - No compartir datos personales del dueño.

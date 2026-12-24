@@ -1,0 +1,25 @@
+// Render rápido de los motores de juegos (src/juegos): 1 dibujo 3D por cuadro en vez de ~10. Cada hilo es un navegador aparte.
+// Video: NODE_PATH=$(npm root -g) node render_rapido.cjs <bundle> <Comp> <salida.mp4> [audio.wav] [hilos=4]
+// Fotos: NODE_PATH=$(npm root -g) node render_rapido.cjs <bundle> <Comp> <carpeta/> fotos=0.5,3.2,... [hilos=4] [escala=0.35]
+const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
+const [, , dir, id, out, a4, hs, esc] = process.argv; const fotos = a4 && a4.startsWith('fotos=') ? a4.slice(6).split(',').map(Number) : null; const N = +(hs || 4), FPS = 30;
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.woff2': 'font/woff2', '.json': 'application/json' };
+const srv = http.createServer((q, r) => { let p = path.join(dir, decodeURIComponent(q.url.split('?')[0])); if (!fs.existsSync(p) || fs.statSync(p).isDirectory()) p = path.join(dir, 'index.html'); r.setHeader('content-type', MIME[path.extname(p)] || 'application/octet-stream'); fs.createReadStream(p).pipe(r); });
+srv.listen(0, async () => {
+  const url = `http://localhost:${srv.address().port}/index.html`; const t0 = Date.now(); let hechos = 0, reint = 0, total = 0, lista;
+  const abre = async () => { const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', (e) => console.log('ERROR', e.message.slice(0, 300)));
+    await p.addInitScript(() => { Object.assign(window, { remotion_puppeteerTimeout: 60000, remotion_inputProps: '{}', remotion_initialFrame: 0, remotion_attempt: 1, remotion_envVariables: '{}', remotion_isMainTab: true, __d: 0 }); const c = WebGL2RenderingContext.prototype.clear; WebGL2RenderingContext.prototype.clear = function (...a) { window.__d++; return c.apply(this, a); }; });
+    await p.goto(url); await p.waitForFunction(() => window.remotion_setBundleMode); if (!total) { await p.evaluate(() => window.remotion_setBundleMode({ type: 'evaluation' })); const cs = await p.waitForFunction(() => { try { const c = window.remotion_getCompositionNames(); return c.length ? c : null; } catch (e) { return null; } }).then((h) => h.jsonValue()); void cs; const c = await p.evaluate((id) => window.remotion_calculateComposition(id), id); total = (c.value || c).durationInFrames; }
+    await p.evaluate(([id, n]) => window.remotion_setBundleMode({ type: 'composition', compositionName: id, serializedResolvedPropsWithSchema: '{}', compositionDurationInFrames: n, compositionFps: 30, compositionHeight: 1920, compositionWidth: 1080, compositionDefaultCodec: 'h264', compositionDefaultOutName: null }), [id, total]);
+    const lis = () => p.waitForFunction(() => window.remotion_renderReady === true, null, { timeout: 90000, polling: 10 }); await lis(); await p.waitForTimeout(400);
+    const foto = async (f, archivo) => { await p.evaluate(([f, id]) => { window.__d = 0; window.remotion_setFrame(f, id, 1); }, [f, id]); await lis();
+      const ok = await p.evaluate(() => new Promise((r) => { const t = performance.now(); const k = () => (window.__d > 0 ? requestAnimationFrame(() => r(true)) : performance.now() - t > 4000 ? r(false) : requestAnimationFrame(k)); requestAnimationFrame(k); })); if (!ok && f > 0) reint++; await p.screenshot({ path: archivo, type: 'jpeg', quality: 93 }); };
+    return { b, foto }; };
+  const uno = await abre(); const tmp = fotos ? out : out + '.cuadros'; fs.mkdirSync(tmp, { recursive: true });
+  lista = fotos ? fotos.map((t) => Math.min(total - 1, Math.round(t * FPS))) : Array.from({ length: total }, (_, i) => i).filter((i) => !fs.existsSync(`${tmp}/${String(i).padStart(5, '0')}.jpg`));
+  const H = [uno, ...await Promise.all(Array.from({ length: Math.min(N, lista.length) - 1 }, abre))]; const tam = Math.ceil(lista.length / H.length);
+  const reloj = setInterval(() => console.log(`${hechos}/${lista.length} · ${Math.round((Date.now() - t0) / 1000)} s`), 20000);
+  await Promise.all(H.map(async ({ b, foto }, k) => { for (const f of lista.slice(k * tam, (k + 1) * tam)) { const n = `${tmp}/${fotos ? String(lista.indexOf(f)).padStart(3, '0') : String(f).padStart(5, '0')}.jpg`; await foto(f, n + '.tmp.jpg'); if (fotos) { execFileSync('convert', [n + '.tmp.jpg', '-resize', `${100 * +(esc || 0.35)}%`, n]); fs.unlinkSync(n + '.tmp.jpg'); } else fs.renameSync(n + '.tmp.jpg', n); hechos++; } await b.close(); }));
+  clearInterval(reloj); srv.close(); console.log(`${hechos} cuadros en ${Math.round((Date.now() - t0) / 1000)} s, sin dibujo 3D: ${reint}`);
+  if (!fotos) { execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(FPS), '-i', `${tmp}/%05d.jpg`, ...(a4 ? ['-i', a4, '-c:a', 'aac', '-b:a', '192k'] : []), '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-shortest', out]); console.log('listo', out); }
+});

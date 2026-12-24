@@ -1,7 +1,7 @@
 # Referencias de Roblox y Minecraft (23 dic 2026)
 
 Fuentes gratis: búsqueda pública de YouTube (vistas y duración), RSS de los canales (fechas) y miniaturas automáticas públicas (fotogramas al 25, 50 y 75 %). No se descargó ningún video.
-**Falta (necesita Gemini por URL):** gancho de los 3 primeros segundos, ritmo de cortes, voces, música, efectos y final. No rellenar de memoria.
+Ritmo, voces y sonido: Gemini por URL a 4 cuadros/s (24 dic). Son lecturas de un modelo: los conteos de cortes y los segundos son aproximados, y no siempre distingue si hay música de fondo.
 
 Decisiones del dueño: Shorts verticales para jxseng; analizar con Gemini; voces según los virales (sintéticas gratis, una por personaje; narrador solo si ellos lo usan).
 
@@ -29,10 +29,10 @@ Salieron con el filtro "este año" de YouTube; la fecha exacta no se pudo compro
 | ID | Canal | Tema | Vistas | Duración | Fecha |
 | --- | --- | --- | --- | --- | --- |
 | epC5_oIAZNU | BlobbyClips | YouTubers: ahora y en 2013 | 37,5 M | 17 s | este año |
-| MCvsKZr7b_k | BlobbyClips | Cuando tus cosas desaparecen | 37,5 M | – | 29 oct 2026 |
+| MCvsKZr7b_k | BlobbyClips | Cuando tus cosas desaparecen | 37,5 M | 25 s | 29 oct 2026 |
 | 7hfCF2SKG_c | BlobbyClips | Cómo son los lobos | 35,1 M | 21 s | este año |
 | 7wJa_TnXdwU | BlobbyClips | Mods: antes y ahora | 13,4 M | 22 s | 30 oct 2026 |
-| tP97dVmvDOY | BlobbyClips | Cómo ven los mobs el límite de visión | 11,8 M | – | 31 oct 2026 |
+| tP97dVmvDOY | BlobbyClips | Cómo ven los mobs el límite de visión | 11,8 M | 19 s | 31 oct 2026 |
 
 Los cinco son del mismo canal: es el patrón de BlobbyClips, no de todo Minecraft.
 
@@ -44,9 +44,46 @@ Los cinco son del mismo canal: es el patrón de BlobbyClips, no de todo Minecraf
 - Caras simples y muy expresivas; un personaje suele tapar parte del plano.
 - La idea es una mecánica del juego llevada al absurdo.
 
+## Análisis con Gemini
+### Roblox
+| ID | Planos | Primeros 3 s | Conflicto y escalada | Final |
+| --- | --- | --- | --- | --- |
+| 3Pf8EKpAdaE | ~14 | Tres hermanos tienden sus colchonetas; gemidos | Se congelan la leche, el pelo y el pie | Pega el pelo con pegamento; cara cómica |
+| B3wd7FJctX8 | 23 | En la cama con el celular; le ruge la tripa | Le roba la comida al menor, que se venga con picante | El menor prueba su trampa; grito con vista aérea de la casa |
+| 1GETMAqmrDw | 28 | Dibujan en un fuerte de cojines; garabatos | Llama mamá: esconden platos, ropa y basura en sitios absurdos | Mamá prende la estufa; explosión real |
+| 37JtSfWze-M | ~33 | Corren con el examen reprobado; tropiezo | Doblan la nota y la meten en el zapato; mamá inspecciona | Soldado con bazuca; explosión real |
+| 6Qn4YG5-uag | 25 | Giran la botella; grito del elegido | Cada amigo toca el timbre de forma más ridícula | El último huye **hacia dentro** de la casa |
+
+- **Voces:** ninguna tiene diálogo entendible; son balbuceos, risas, gemidos y gritos. Sin narrador.
+- **Música:** dos sin pista continua; las otras tres, comedia rápida o tensión de fondo.
+- **Efectos:** uno por acción, muy presentes (timbre, puerta, papel, golpe, explosión).
+- **Animación:** fluida (~30 fps), con cambios de cara instantáneos, temblores y deformación.
+
+### Minecraft
+| ID | Planos | Primeros 3 s | Conflicto y escalada | Final |
+| --- | --- | --- | --- | --- |
+| epC5_oIAZNU | 11 | Uno explica con calma su trampa | Trampa cada vez más ridícula | Corte a 2013: caos de mods y TNT |
+| MCvsKZr7b_k | 17 | "Ya no necesito esta basura"; pico y pala cobran vida con reloj 5:00 | Toda una vida juntos en 5 minutos | Desaparecen, tiran otro par y se repite |
+| 7hfCF2SKG_c | 12 | "¿Quieres ser mi amigo?"; el lobo rechaza el hueso | Los lobos se burlan y lo encaran | Otro hueso y uno se enamora |
+| 7wJa_TnXdwU | 11 | Presume mods de gráficos | Mods viejos: monstruo, tornado | Huyen al espacio en cohete |
+| tP97dVmvDOY | 17 | Dos aldeanos admiran el paisaje | El jugador baja la visión y la niebla borra el mundo | Todos los mobs abrazados al jugador |
+
+- **Voces:** diálogo actuado en inglés, rápido y expresivo, de 2 o 3 personajes. Sin narrador.
+- **Música:** tres casi sin música o solo al final; dos cambian con la emoción (calma, persecución, piano).
+- **Animación:** por poses, entre 8 y 15 cuadros por segundo aparentes, con cámara casi siempre fija.
+
+## Patrón que se repite
+1. Título fijo que explica la situación desde el cuadro 1.
+2. La historia empieza ya en marcha, sin presentación.
+3. Un corte cada 1,2–1,8 s y una acción nueva en cada plano (la excepción es 3Pf8EKpAdaE, con planos de unos 3 s).
+4. Algo cotidiano (la familia) o conocido (una mecánica del juego) llevado al absurdo.
+5. Caras exageradas que cambian de golpe.
+6. Final desproporcionado o que vuelve a empezar. Sin despedida ni "suscríbete".
+
 ## Lo que no se copia
 Personajes, marca de agua, dibujos de memes ajenos, texturas originales del juego, guiones, voces ni audio. Todo se dibuja con código propio.
 
-## Motor
-- Roblox: partir de `../remotion/src/bloqA11.jsx` (3D con cara en lienzo); hay que cambiar las caras, el encuadre, el decorado y quitar los subtítulos.
-- Minecraft: hace falta un motor nuevo (personajes 2D encima de un mundo 3D de bloques).
+## Motores y pruebas
+- Roblox: `../remotion/src/juegos/roblox3d.jsx` + `R01.jsx`. Skill `roblox-video`.
+- Minecraft: `../remotion/src/juegos/mine2d.jsx` + `M01.jsx`. Skill `minecraft-video`.
+- Render: `herramientas/render_rapido.cjs`. Con `remotion render` el 3D se redibujaba unas 10 veces por cuadro.

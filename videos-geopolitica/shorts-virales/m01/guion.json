@@ -1,0 +1,217 @@
+{
+ "titulo": "Los monstruos cuando tienes cama",
+ "banda": "Monstruos cuando tienes cama:",
+ "lineas": [
+  {
+   "id": "z1",
+   "q": "zombi",
+   "t": "¡Por fin, ya es de noche!",
+   "e": "Muy emocionado y feliz, casi gritando."
+  },
+  {
+   "id": "h1",
+   "q": "hueso",
+   "t": "¡Hoy sí asustamos a alguien!",
+   "e": "Eufórico, acelerado."
+  },
+  {
+   "id": "z2",
+   "q": "zombi",
+   "t": "Ensayé mi gruñido todo el día.",
+   "e": "Orgulloso, hablando rápido."
+  },
+  {
+   "id": "h2",
+   "q": "hueso",
+   "t": "¿A ver?",
+   "e": "Curioso."
+  },
+  {
+   "id": "z3",
+   "q": "zombi",
+   "t": "Grrr.",
+   "e": "Gruñido tierno y pequeñito, nada aterrador.",
+   "max": 1.1
+  },
+  {
+   "id": "h3",
+   "q": "hueso",
+   "t": "¡Ay, qué miedo!",
+   "e": "Asustado y emocionado, gritando.",
+   "grito": true
+  },
+  {
+   "id": "p1",
+   "q": "palito",
+   "t": "Uy, qué sueño.",
+   "e": "Bostezando, relajado."
+  },
+  {
+   "id": "z4",
+   "q": "zombi",
+   "t": "¡No, no, no, no, no!",
+   "e": "Desesperado, gritando con pánico.",
+   "grito": true
+  },
+  {
+   "id": "z5",
+   "q": "zombi",
+   "t": "Otra vez.",
+   "e": "Derrotado, muy triste, bajito."
+  },
+  {
+   "id": "h4",
+   "q": "hueso",
+   "t": "Van cuarenta y siete noches.",
+   "e": "Cansado, resignado, al borde del llanto."
+  },
+  {
+   "id": "p2",
+   "q": "palito",
+   "t": "Hoy no tengo sueño.",
+   "e": "Alegre y despreocupado."
+  },
+  {
+   "id": "a1",
+   "q": "zombi",
+   "t": "¡Sí! ¡Sí! ¡Sí!",
+   "e": "Grito de celebración muy largo y feliz.",
+   "grito": true,
+   "max": 1.5
+  },
+  {
+   "id": "p3",
+   "q": "palito",
+   "t": "¿Quién quiere jugar?",
+   "e": "Amenazante y juguetón, tono de villano, despacio."
+  },
+  {
+   "id": "h5",
+   "q": "hueso",
+   "t": "¿Y si nos dormimos?",
+   "e": "Susurrando, muerto de miedo.",
+   "db": -1
+  },
+  {
+   "id": "z6",
+   "q": "zombi",
+   "t": "Buenas noches.",
+   "e": "Rápido, temblando de miedo."
+  }
+ ],
+ "tomas": {
+  "z1": "z1b_2",
+  "h1": "h1_1",
+  "z2": "z2_1",
+  "h2": "h2_0",
+  "z3": "z3_1",
+  "h3": "h3_1",
+  "p1": "p1_0",
+  "z4": "z4_0",
+  "z5": "z5_1",
+  "h4": "h4_1",
+  "p2": "p2_1",
+  "a1": "a1b_2",
+  "p3": "p3_0",
+  "h5": "h5_0",
+  "z6": "z6_0"
+ },
+ "planos": [
+  [
+   "sale",
+   "z1",
+   0.12,
+   0.02
+  ],
+  [
+   "salta",
+   "h1",
+   0.12,
+   0.02
+  ],
+  [
+   "ensayo",
+   "z2",
+   0.05,
+   0.03
+  ],
+  [
+   "aver",
+   "h2",
+   0.04,
+   0.12
+  ],
+  [
+   "grr",
+   "z3",
+   0.12,
+   0.06
+  ],
+  [
+   "miedo",
+   "h3",
+   0.03,
+   0.08
+  ],
+  [
+   "sueno",
+   "p1",
+   0.1,
+   0.05
+  ],
+  [
+   "cama",
+   null,
+   0.8,
+   0
+  ],
+  [
+   "corre",
+   "z4",
+   0.02,
+   0.02
+  ],
+  [
+   "dia",
+   "z5",
+   0.55,
+   0.2
+  ],
+  [
+   "cuenta",
+   "h4",
+   0.08,
+   0.2
+  ],
+  [
+   "hoyno",
+   "p2",
+   0.1,
+   0.1
+  ],
+  [
+   "si",
+   "a1",
+   0.02,
+   0.05
+  ],
+  [
+   "puerta",
+   "p3",
+   0.4,
+   0.15
+  ],
+  [
+   "plan",
+   "h5",
+   0.2,
+   0.1
+  ],
+  [
+   "duermen",
+   "z6",
+   0.12,
+   0.75
+  ]
+ ]
+}
