@@ -38,4 +38,4 @@ D.marca([(0, 10, True)], .03)
 open('mudo.txt', 'w').close(); subprocess.run('ffmpeg -v error -y -f lavfi -i anullsrc=r=44100:cl=mono -t 1 mudo.wav', shell=True)
 D.guardar('p1', {'voz': {'file': f'{AQ}/mudo.wav'}, 'musica': {'file': f'{AQ}/musica/white3.mp3', 'vol': .5, 'duck': 0, 'fade': .1, 'segs': [[0, 10, 4.0]]}})
 
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{AQ}/p1.wav', '-af', 'alimiter=level_in=1.5:limit=0.8:level=false,volume=-0.3dB', f'{AQ}/p1l.wav'], check=True); os.replace(f'{AQ}/p1l.wav', f'{AQ}/p1.wav')
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{AQ}/p1.wav', '-af', 'alimiter=level_in=1.5:limit=0.8:level=false,volume=-3dB', f'{AQ}/p1l.wav'], check=True); os.replace(f'{AQ}/p1l.wav', f'{AQ}/p1.wav')
