@@ -10,6 +10,7 @@
 // primeros planos con ojos grandes y brillantes, insertos en vacío morado, rótulo de tiempo y palabra grande.
 import React from 'react';
 import { registerRoot, Composition, useCurrentFrame, AbsoluteFill, staticFile, delayRender, continueRender } from 'remotion';
+import { CuerpoE, DefsElenco } from './elenco.jsx';
 const TIT3 = "'Lilita One', 'Fredoka', sans-serif", TXT3 = "'Fredoka', sans-serif";
 if (typeof document !== 'undefined') {
   const hf = delayRender('fuentes');
@@ -294,8 +295,9 @@ const Gloss = ({ x, y, w = 160, h = 160, o = 0.32 }) => <g transform={`translate
 const Destellos = ({ t }) => <g style={{ mixBlendMode: 'screen' }}>{[0, 1].map((i) => { const x = ((t * 60 + i * 900) % 2600) - 400;
   return <path key={i} d={`M${x} -40 L${x + 160} -40 L${x - 340} ${H + 40} L${x - 500} ${H + 40}Z`} fill="#FFFFFF" opacity="0.07" />; })}</g>;
 const Etiqueta = ({ txt, x, y, t, fx, fy }) => { const s = pop(t); const w = txt.length * 16 + 44; return <g transform={`translate(${x} ${y}) scale(${s})`}>
-  {fx !== undefined && <path d={`M0 30 Q${fx * 0.2} ${fy * 0.6} ${fx} ${fy}`} fill="none" stroke={INK} strokeWidth="7" strokeLinecap="round" />}
-  {fx !== undefined && <path transform={`translate(${fx} ${fy}) rotate(${Math.atan2(fy - fy * 0.6, fx - fx * 0.2) * 57.3})`} d="M0 0 L-22 -12 L-22 12Z" fill={INK} />}
+  {fx !== undefined && <path d={`M0 30 Q${fx * 0.2} ${fy * 0.6} ${fx} ${fy}`} fill="none" stroke={INK} strokeWidth="13" strokeLinecap="round" />}
+  {fx !== undefined && <path d={`M0 30 Q${fx * 0.2} ${fy * 0.6} ${fx} ${fy}`} fill="none" stroke="#FFD23F" strokeWidth="6" strokeLinecap="round" />}
+  {fx !== undefined && <path transform={`translate(${fx} ${fy}) rotate(${Math.atan2(fy - fy * 0.6, fx - fx * 0.2) * 57.3})`} d="M4 0 L-26 -16 L-26 16Z" fill="#FFD23F" stroke={INK} strokeWidth="5" strokeLinejoin="round" />}
   <rect x={-w / 2} y="-32" width={w} height="64" rx="14" fill="#FFD23F" stroke={INK} strokeWidth="6" />
   <text textAnchor="middle" y="12" fontFamily={TIT3} fontSize="34" fill={INK}>{txt}</text></g>; };
 const Titulo = ({ txt, t, y = 160, c = '#86F25E' }) => { const s = pop(t); return <g transform={`translate(960 ${y}) scale(${s}) rotate(-3)`}>
@@ -821,10 +823,11 @@ const SETS = {
   sala: ({ t }) => <g><SalaFondo t={t} /><Sofa /></g>, cuarto: ({ t }) => <Cuarto t={t} noche />, salon: Salon,
   cocina: Cocina, comedor: Comedor, escenario: Escenario,
   pasillo: Pasillo, patio: Patio, cafe: Cafe, plaza: Plaza, calle: Calle, biblio: Biblio, entrada: Entrada,
+  pationo: ({ t }) => <g><Patio t={t} /><rect width={W} height={H} fill="#0E1640" opacity="0.5" style={{ mixBlendMode: 'multiply' }} /></g>,   // v54: patio de noche (Año Nuevo)
 };
 // tinte de luz por decorado (una luz por escena: ficha de estilo)
 const TINTE = { cocina: ['#FFE0B0', 0.06], comedor: ['#6A2A18', 0.2], escenario: ['#3A2A6A', 0.1], plaza: ['#1A2A6A', 0.22], calle: ['#3A2A6A', 0.18], cuarto: ['#2A3C8C', 0.3], patio: ['#FFFFFF', 0], pasillo: ['#FFE0B0', 0.08],
-  cafe: ['#6A2A18', 0.12], biblio: ['#6A2A18', 0.18], sala: ['#6A2A18', 0.28], salon: ['#FFE0B0', 0.06], entrada: ['#FFE0B0', 0.06] };
+  cafe: ['#6A2A18', 0.12], biblio: ['#6A2A18', 0.18], sala: ['#6A2A18', 0.28], salon: ['#FFE0B0', 0.06], entrada: ['#FFE0B0', 0.06], pationo: ['#2A2A7A', 0.25] };
 
 // ======================= objetos (planos "obj": el objeto grande sobre el decorado desenfocado) =======================
 const Caja = ({ abierta, t }) => <g>
@@ -915,9 +918,30 @@ const Gente = ({ t }) => <g opacity="0.95">{Array.from({ length: 16 }).map((_, i
 const Brillo = ({ t }) => <g>{Array.from({ length: 50 }).map((_, i) => { const x = rnd(i) * W, y = rnd(i + 7) * H, o = Math.max(0, Math.sin(t * 6 + i * 2.1));
   return <path key={i} transform={`translate(${x} ${y}) scale(${0.6 + o})`} d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3Z" fill={['#FFD84A', '#FF8AE0', '#8AE0FF', '#FFFFFF'][i % 4]} opacity={o} />; })}</g>;
 
+// ======================= piezas de la ficha Blox (23 dic): líneas de movimiento, sello, píldora, burbuja y cartel de regla =======================
+const Mov = ({ t, y = -560, d = 250 }) => <g stroke={OL} strokeWidth="7" strokeLinecap="round" fill="none">{[-1, 1].map((sd) => [0, 1, 2].map((i) => { const j = Math.sin(t * 22 + i) * 6;
+  return <path key={sd + '' + i} d={`M${sd * (d + i * 26 + j)} ${y - 40 + i * 6} Q${sd * (d + 18 + i * 26 + j)} ${y} ${sd * (d + i * 26 + j)} ${y + 40 - i * 6}`} />; }))}</g>;
+const Sello = ({ txt, t }) => { if (t < 0) return null; const k = t < 0.12 ? 2.2 - 1.2 * (t / 0.12) : 1 + 0.04 * Math.max(0, 1 - (t - 0.12) / 0.2) * Math.sin((t - 0.12) * 40); const w = txt.length * 62 + 80;
+  return <g transform={`translate(960 330) rotate(-8) scale(${k})`} opacity={Math.min(1, t / 0.06)}>
+    <rect x={-w / 2} y="-66" width={w} height="132" rx="14" fill="none" stroke="#D8242E" strokeWidth="12" />
+    <text textAnchor="middle" y="38" fontFamily={TIT3} fontSize="112" fill="#D8242E" letterSpacing="4">{txt}</text></g>; };
+const Pildora = ({ txt, t, c = '#E0408A' }) => { const s = pop(t, 0.25); if (s <= 0) return null; const w = txt.length * 30 + 90;
+  return <g transform={`translate(960 985) scale(${s})`}><rect x={-w / 2} y="-42" width={w} height="84" rx="42" fill={c} stroke="#FFFFFF" strokeWidth="5" />
+    <text textAnchor="middle" y="16" fontFamily={TIT3} fontSize="48" fill="#FFFFFF">{txt}</text></g>; };
+const Burbuja = ({ txt, x, y, t }) => { const s = pop(t, 0.3); if (s <= 0) return null; const w = txt.length * 26 + 80;
+  return <g transform={`translate(${x} ${y}) scale(${s})`}><circle cx={-w / 2 + 30} cy="70" r="14" fill="#FFFFFF" stroke={OL} strokeWidth="4" /><circle cx={-w / 2 + 6} cy="102" r="8" fill="#FFFFFF" stroke={OL} strokeWidth="4" />
+    <rect x={-w / 2} y="-46" width={w} height="92" rx="46" fill="#FFFFFF" stroke={OL} strokeWidth="5" />
+    <text textAnchor="middle" y="14" fontFamily={TIT3} fontSize="42" fill="#2B1B24">{txt}</text></g>; };
+const Regla = ({ n, txt, t }) => { const k = ez(t / 0.35); if (k <= 0) return null; const w = txt.length * 26 + 160;
+  return <g transform={`translate(960 ${-60 + 150 * k})`}><rect x={-w / 2} y="-44" width={w} height="88" rx="12" fill="#7A4A2A" stroke={OL} strokeWidth="5" />
+    <circle cx={-w / 2 + 54} r="32" fill="#D8242E" stroke={OL} strokeWidth="4" /><text x={-w / 2 + 54} y="14" textAnchor="middle" fontFamily={TIT3} fontSize="40" fill="#FFF">{n}</text>
+    <text x={-w / 2 + 100} y="14" fontFamily={TIT3} fontSize="40" fill="#FFFFFF">{txt}</text></g>; };
+
 // ======================= reproductor de planos (lee el timeline de v52) =======================
 import TL from './v52tl.json';
 import TL53 from './v53tl.json';
+import TL54 from './v54tl.json';
+import TLP from './pruebaBlox.json';
 const FPSV = 30;
 const Oveja = ({ t }) => <g><ellipse cx="0" cy="-330" rx="190" ry="150" fill="#F4F4F8" stroke={OL} strokeWidth="5" />
   {Array.from({ length: 14 }).map((_, i) => { const a = (i / 14) * Math.PI * 2; return <circle key={i} cx={Math.cos(a) * 170} cy={-330 + Math.sin(a) * 135} r="46" fill="#FFFFFF" stroke={OL} strokeWidth="4" />; })}</g>;
@@ -926,30 +950,31 @@ const OvejaCapucha = ({ t }) => <g transform="translate(0 -560) scale(1.2)">
   {[-1, 1].map((sd) => <ellipse key={sd} cx={sd * 205} cy="-30" rx="56" ry="26" fill="#F2E6E0" stroke={OL} strokeWidth="4" transform={`rotate(${sd * (24 + 4 * Math.sin(t * 3))} ${sd * 205} -30)`} />)}
   {Array.from({ length: 13 }).map((_, i) => { const a = Math.PI * (0.96 + i * 1.1 / 12); return <circle key={i} cx={Math.cos(a) * 190} cy={-40 + Math.sin(a) * 220} r="46" fill="#FFFFFF" stroke={OL} strokeWidth="4" />; })}
   {Array.from({ length: 13 }).map((_, i) => { const a = Math.PI * (0.96 + i * 1.1 / 12); return <circle key={'b' + i} cx={Math.cos(a) * 184} cy={-44 + Math.sin(a) * 214} r="40" fill="#FFFFFF" />; })}</g>;
-const PJv = ({ c, t, ta }) => { const g = c.gesto; const k = g ? sm((t - g[0]) / 0.35) : 0; const habla = (c.habla || []).some(([a, b]) => t >= a && t < b);
+// elenco: usa los personajes propios (elenco.jsx); v52 y v53 siguen con los viejos. Al entrar caminan de perfil.
+const PJv = ({ c, t, ta, elenco }) => { const g = c.gesto; const k = g ? sm((t - g[0]) / 0.35) : 0; const habla = (c.habla || []).some(([a, b]) => t >= a && t < b);
   const ent = c.entra ? 1 - ez((t - ta) / 0.9) : 0;   // entra caminando desde un lado en los planos abiertos
-  const pasos = c.entra && ent > 0 ? Math.abs(Math.sin((t - ta) * 9)) * 14 : 0;
-  return <g transform={`translate(${c.x + ent * (c.entra || 0) * 320} ${c.y - pasos}) scale(${c.s})`}>{c.oveja && <Oveja t={t} />}<Cuerpo who={c.who} t={t + (c.who === 'S' ? 0.7 : c.who === 'K' ? 1.3 : c.who === 'MT' ? 2.1 : 0)} exp={c.exp} look={c.look || 0} habla={habla} pose={c.pose || 'abajo'} poseB={g ? g[1] : undefined} k={k} />{c.oveja && <OvejaCapucha t={t} />}</g>; };
-const VideoTL = ({ TL }) => { const f = useCurrentFrame(), t = f / FPSV;
-  const P = TL.planos.find((p) => t >= p.a && t < p.b) || TL.planos[TL.planos.length - 1];
+  const pasos = c.entra && ent > 0 ? Math.abs(Math.sin((t - ta) * 9)) * 14 : 0; const Cue = elenco ? CuerpoE : Cuerpo;
+  return <g transform={`translate(${c.x + ent * (c.entra || 0) * 320} ${c.y - pasos}) scale(${c.s})`}>{c.oveja && <Oveja t={t} />}{elenco && c.entra && ent > 0.06 ? <CuerpoE who={c.who} t={t} exp={c.exp} habla={habla} vista="lado" anda dir={-Math.sign(c.entra)} /> : <Cue who={c.who} t={t + (c.who === 'S' ? 0.7 : c.who === 'K' ? 1.3 : c.who === 'MT' ? 2.1 : 0)} exp={c.exp} look={c.look || 0} habla={habla} pose={c.pose || 'abajo'} poseB={g ? g[1] : undefined} k={k} />}{c.oveja && <OvejaCapucha t={t} />}{c.mov && <Mov t={t} y={c.mov[0]} d={c.mov[1]} />}</g>; };
+const VideoTL = ({ TL, elenco }) => { const f = useCurrentFrame(), t = f / FPSV;
+  const P = TL.planos.find((p) => t >= p.a && t < p.b) || TL.planos[t < TL.planos[0].a ? 0 : TL.planos.length - 1];
   const u = (t - P.a) / (P.b - P.a), tl = t - P.a;
-  let z = P.z0 + (P.z1 - P.z0) * sm(u);
+  let z = P.z0 + (P.z1 - P.z0) * sm(u); const panX = P.pan ? P.pan * (sm(u) - 0.5) : 0; const wb = P.barrido && tl < 0.28 ? 1 - ez(tl / 0.28) : 0;
   if (P.golpe !== undefined && t >= P.golpe) z += 0.08 * Math.max(0, 1 - (t - P.golpe) / 0.35) * Math.sin(Math.min(1, (t - P.golpe) / 0.12) * Math.PI / 2);
   const ts = P.susto !== undefined ? t - P.susto : -1; const sh = ts >= 0 && ts < 0.25 ? 9 * (1 - ts / 0.25) * Math.sin(ts * 2 * Math.PI * 12) : 0;
   const Set = SETS[P.set] || SETS.sala; const [tc, to] = TINTE[P.set] || ['#000', 0];
   const fx = P.fx || [];
   const esObj = P.view === 'obj';
   return <AbsoluteFill style={{ background: '#000' }}>
-    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
-      <g transform={`translate(${sh} ${sh * 0.3})`}>
-        <g transform={`translate(${P.cx} ${P.cy}) scale(${z * P.bgS}) translate(${-P.cx} ${-P.cy})`}>
+    <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />{elenco && <DefsElenco />}
+      <g transform={`translate(${sh - panX - wb * 260} ${sh * 0.3})`} style={wb > 0 ? { filter: `blur(${wb * 16}px)` } : undefined}>
+        <g transform={`translate(${P.cx} ${P.cy}) scale(${z * P.bgS * (elenco ? 1 + Math.abs(P.pan || 0) / 1500 + wb * 0.3 : 1)}) translate(${-P.cx} ${-P.cy})`}>
           <g style={{ filter: `blur(${P.blur}px)` }}><Set t={t} carteles={P.carteles} /></g>
         </g>
         <rect width={W} height={H} fill={tc} opacity={to} style={{ mixBlendMode: 'multiply' }} />
         {esObj && <rect width={W} height={H} fill="#140C1C" opacity="0.35" />}
         {fx.includes('corazones') && <Corazones t={t} n={11} />}
         <g transform={`translate(${P.cx} ${P.cy}) scale(${z}) translate(${-P.cx} ${-P.cy})`}>
-          {P.pj.map((c, i) => <PJv key={i} c={c} t={t} ta={P.a} />)}
+          {P.pj.map((c, i) => <PJv key={i} c={c} t={t} ta={P.a} elenco={elenco} />)}
           {esObj && P.obj && OBJ[P.obj] && <g transform={`translate(960 ${P.objY || 540}) scale(${P.objS || 1.25})`} filter="url(#rim3)">
             <circle r="330" fill="#FFE6B0" opacity="0.18" style={{ mixBlendMode: 'screen' }} />{OBJ[P.obj]({ t: tl })}</g>}
           {!esObj && P.obj && OBJ[P.obj] && <g transform={`translate(${P.objX || 1360} 760) scale(0.55)`} filter="url(#rim3)">{OBJ[P.obj]({ t: tl })}</g>}
@@ -969,12 +994,19 @@ const VideoTL = ({ TL }) => { const f = useCurrentFrame(), t = f / FPSV;
       {P.cartel && <Cartel txt={P.cartel} t={tl - 0.2} />}
       {P.num && <Contador n={P.num} t={P.numPop ? tl : 1} />}
       {P.reloj && <Reloj h={P.reloj} t={P.relojPop ? tl : 1} />}
-      {P.rot && <Rotulo2 txt={P.rot} t={tl} />}
+      {P.rot && <Rotulo2 txt={P.rot} t={P.rotA !== undefined ? t - P.rotA : tl} />}
+      {P.piensa && <Burbuja txt={P.piensa[0]} x={P.piensa[1]} y={P.piensa[2]} t={t - P.piensa[3]} />}
+      {P.pildora && <Pildora txt={P.pildora[0]} t={t - P.pildora[1]} c={P.pildora[2]} />}
+      {P.regla && <Regla n={P.regla[0]} txt={P.regla[1]} t={tl} />}
+      {P.sello && <Sello txt={P.sello[0]} t={t - P.sello[1]} />}
       {P.flash && <rect width={W} height={H} fill="#FFFFFF" opacity={Math.max(0, 1 - tl / 0.2)} />}
+      {P.fadeIn && <rect width={W} height={H} fill="#000" opacity={Math.max(0, 1 - tl / 0.3)} />}
       <Grano f={f} />
     </svg></AbsoluteFill>; };
 const VideoN4 = () => <VideoTL TL={TL} />;
 const Video53 = () => <VideoTL TL={TL53} />;
+const Video54 = () => <VideoTL TL={TL54} elenco />;
+const PruebaBlox = () => <VideoTL TL={TLP} elenco />;
 // Miniatura v52 (regla 9 del 13 dic): el mismo dibujo del video, 2 personajes grandes, 2 etiquetas y 2 palabras.
 const Thumb52 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
   <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />
@@ -1011,9 +1043,34 @@ const Thumb53 = () => { const t = 1.2; return <AbsoluteFill style={{ background:
     <g transform="translate(960 1010) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="180" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">¿EN MI CASA?</text>
       <text textAnchor="middle" fontFamily={TIT3} fontSize="180" fill="#FFD84A" stroke="#FFD84A" strokeWidth="2">¿EN MI CASA?</text></g>
   </svg></AbsoluteFill>; };
+// Miniatura v54 (regla 9): mismo dibujo; patio de noche con fuegos, Xeno en shock, Sofía con su lista, TÚ / TU CRUSH, "DESEO #12".
+const Thumb54 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ /><DefsElenco />
+    <g transform="translate(960 540) scale(1.2) translate(-960 -540)" style={{ filter: 'blur(3px)' }}>{SETS.sala({ t })}</g>
+    <rect width={W} height={H} fill="#1A0A30" opacity="0.28" />
+    <circle cx="1380" cy="430" r="520" fill="#FF7AB0" opacity="0.22" style={{ mixBlendMode: 'screen' }} />
+    <circle cx="520" cy="480" r="460" fill="#7AC8FF" opacity="0.2" style={{ mixBlendMode: 'screen' }} />
+    <Brillo t={0.9} />
+    <g transform="translate(560 1560) scale(1.75)"><CuerpoE who="X" exp="sorprendido" t={t} look={0.6} pose="cara" /></g>
+    <g transform="translate(1440 1560) scale(1.75)"><CuerpoE who="S" exp="avergonzado" t={t} look={-0.7} pose="celu" /></g>
+    <g transform="translate(1000 520) rotate(-6)" filter="url(#rim3)"><rect x="-190" y="-230" width="380" height="460" rx="10" fill="#FFFDF2" stroke={OL} strokeWidth="6" />
+      {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M-160 ${-150 + i * 70} L160 ${-150 + i * 70}`} stroke="#BFD6EE" strokeWidth="4" />)}
+      <text y="150" textAnchor="middle" fontFamily={TXT3} fontWeight="700" fontSize="64" fill="#D62839">12. Xeno</text>
+      <path d="M-170 175 L170 175" stroke="#D62839" strokeWidth="6" /></g>
+    <Corazones t={1.7} n={8} />
+    <defs><radialGradient id="vinT4" cx="0.5" cy="0.5" r="0.72"><stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#060616" stopOpacity="0.75" /></radialGradient></defs>
+    <rect width={W} height={H} fill="url(#vinT4)" />
+    {[['TÚ', 170, 150, '#5CE8FF'], ['TU CRUSH', 1580, 150, '#FF6FD8']].map(([txt, x, y, c]) => <g key={txt} transform={`translate(${x} ${y})`}>
+      <text textAnchor="middle" fontFamily={TIT3} fontSize="96" fill={c} stroke="#14101E" strokeWidth="16" paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>)}
+    <g transform="translate(960 1010) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">DESEO #12</text>
+      <text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#FFD84A" strokeWidth="2">DESEO #12</text></g>
+  </svg></AbsoluteFill>; };
 registerRoot(() => <>
+  <Composition id="THUMB54" component={Thumb54} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="THUMB53" component={Thumb53} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="THUMB52" component={Thumb52} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="V52" component={VideoN4} durationInFrames={Math.ceil(TL.dur * FPSV)} fps={FPSV} width={W} height={H} />
   <Composition id="V53" component={Video53} durationInFrames={Math.ceil(TL53.dur * FPSV)} fps={FPSV} width={W} height={H} />
+  <Composition id="PRUEBA-BLOX" component={PruebaBlox} durationInFrames={Math.ceil(TLP.dur * FPSV)} fps={FPSV} width={W} height={H} />
+  <Composition id="V54" component={Video54} durationInFrames={Math.ceil(TL54.dur * FPSV)} fps={FPSV} width={W} height={H} />
 </>);

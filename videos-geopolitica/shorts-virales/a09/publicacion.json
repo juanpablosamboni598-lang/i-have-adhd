@@ -13,16 +13,17 @@
       "mundo con una regla",
       "shorts en español"
     ],
-    "estado": "programado",
+    "estado": "publicado",
     "fecha_utc": "2026-12-23T23:39Z",
     "post_id": "6b2abac7a68c23aff332896a"
   },
   "facebook": {
     "pagina": "Quatoom",
     "texto": "En mi pueblo, si alguien piensa en ti, se te prende un foco en la cabeza 💡\nEl mío nunca se apagaba… hasta que una noche me levanté a ver quién era 💛\n\n¿A quién le prenderías el foco ahora mismo? 👇\n\n#humor #animacion #reels #familia #historiasanimadas",
-    "estado": "programado",
+    "estado": "publicado",
     "fecha_utc": "2026-12-23T23:41Z",
-    "buffer_post_id": "6b2afb29c966e5f43ce8e1e2"
+    "buffer_post_id": "6b2afb29c966e5f43ce8e1e2",
+    "url": "https://www.facebook.com/reel/1031245513374892/"
   },
   "media_url": "https://media.zernio.com/temp/1797962413673_52897fa1bbafc417_a09_foco.mp4"
 }
