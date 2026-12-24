@@ -1,0 +1,656 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "El cielo de la ciudad se acaba de poner verde. Cortinas de luz bailan sobre los edificios. Y todas las luces se apagan al mismo tiempo. Los semáforos, los celulares, las ambulancias. Todo muere en un segundo. Y tú estás en la puerta del hospital, con la muñeca vendada. Don Ramiro, el vigilante que no te dejaba entrar sin turno, cierra la puerta de vidrio con cadena. ¡Nadie sale, muchacho! Allá afuera no hay luz, ni agua, ni nada. En la radio de pilas, una sola frase: tormenta solar. La red eléctrica, destruida. Treinta días para repararla. Treinta días. Tú, un vigilante gruñón y Manolo, el muñeco de práctica de primeros auxilios. El hospital ya fue evacuado. Y una regla: nadie baja al sótano. Nunca. Pero desde el sótano, algo empieza a pitar. Bip. Bip. Bip.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "calle;nite;N=asustado@0.5;gp;fx:aurora;gente;kw:¡EL CIELO ESTÁ VERDE!",
+    "f": "El cielo de la ciudad se acaba de poner verde. Cortinas de luz bailan sobre los edificios. Y todas las luces se apagan al mismo tiempo."
+   },
+   {
+    "v": "entrada;nite;N=asustado@0.5;pm;gente",
+    "f": "Los semáforos, los celulares, las ambulancias. Todo muere en un segundo. Y tú estás en la puerta del hospital, con la muñeca vendada."
+   },
+   {
+    "v": "entrada;nite;G=enojado@0.5;low;et:G=CONFIANZA 0%#r",
+    "f": "Don Ramiro, el vigilante que no te dejaba entrar sin turno, cierra la puerta de vidrio con cadena."
+   },
+   {
+    "v": "entrada;nite;G=enojado@0.5;pp;kw:¡NADIE SALE!",
+    "f": "¡Nadie sale, muchacho! Allá afuera no hay luz, ni agua, ni nada.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cajas;nite;N=preocupado@0.5;pp;ui:TORMENTA SOLAR",
+    "f": "En la radio de pilas, una sola frase: tormenta solar. La red eléctrica, destruida. Treinta días para repararla."
+   },
+   {
+    "v": "pasillo;nite;N=preocupado@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Treinta días. Tú, un vigilante gruñón y Manolo, el muñeco de práctica de primeros auxilios. El hospital ya fue evacuado."
+   },
+   {
+    "v": "pasillo;nite;G=enojado@0.5;pp",
+    "f": "Y una regla: nadie baja al sótano. Nunca.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.5;gp;kw:¿QUÉ ES ESE PITIDO?;sh",
+    "f": "Pero desde el sótano, algo empieza a pitar. Bip. Bip. Bip."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.38,
+    "ding"
+   ],
+   [
+    0.503,
+    "impacto"
+   ],
+   [
+    0.601,
+    "pop"
+   ],
+   [
+    0.733,
+    "ding"
+   ],
+   [
+    0.929,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día uno. En el cuarto de máquinas, el generador de emergencia ruge. Tiene diésel para tres días. Tres. En la cafetería: un tanque con sesenta litros de agua. Unos tres litros al día por persona, estimado. Diez días para los dos. Gelatinas, arroz, sopas de sobre y doscientos flanes del menú de pacientes. Doce días, si no te los comes todos. En el escritorio del vigilante: linternas, cinta, un mapa del hospital y una radio vieja de manivela. Esa radio no tiene pilas. Se le da vueltas a la manivela. Era de mi papá. ¿Y Manolo? Porque él ya se acostó en la camilla buena. Tres días de luz. Diez de agua. Doce de comida. Y afuera, el cielo sigue verde.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "conserje;nite;N=pensando@0.5;gp;ui:GENERADOR: 3 DÍAS",
+    "f": "Día uno. En el cuarto de máquinas, el generador de emergencia ruge. Tiene diésel para tres días. Tres."
+   },
+   {
+    "v": "cocina;nite;N=pensando@0.5;pp;ui:AGUA 60 L",
+    "f": "En la cafetería: un tanque con sesenta litros de agua. Unos tres litros al día por persona, estimado. Diez días para los dos."
+   },
+   {
+    "v": "cocina;nite;G=sorprendido@0.5;pp;ui:COMIDA: 12 DÍAS",
+    "f": "Gelatinas, arroz, sopas de sobre y doscientos flanes del menú de pacientes. Doce días, si no te los comes todos.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;nite;N=decidido@0.5;pm;obj:linterna",
+    "f": "En el escritorio del vigilante: linternas, cinta, un mapa del hospital y una radio vieja de manivela."
+   },
+   {
+    "v": "conserje;nite;G=pensando@0.5;pp;et:G=CONFIANZA 10%#r",
+    "f": "Esa radio no tiene pilas. Se le da vueltas a la manivela. Era de mi papá.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;nite;N=picaro@0.5;MQ=normal@0.72;pp",
+    "f": "¿Y Manolo? Porque él ya se acostó en la camilla buena.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "calle;nite;N=preocupado@0.5;gp;fx:aurora;ui:CIELO: VERDE",
+    "f": "Tres días de luz. Diez de agua. Doce de comida. Y afuera, el cielo sigue verde."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.169,
+    "pop"
+   ],
+   [
+    0.359,
+    "pop"
+   ],
+   [
+    0.524,
+    "pop"
+   ],
+   [
+    0.665,
+    "ding"
+   ],
+   [
+    0.888,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día tres. El generador tose. Quedan cuatro horas de diésel. Y la noche es larga. Si se apaga, no hay bomba de agua, no hay nevera, no hay nada. Entonces piensas: no hay que prender todo. Hay que prender una sola cosa. Usan las cuatro horas para llenar todos los baldes y botellas del hospital con la bomba. Y apagan el generador. Ciento cuarenta litros guardados. El agua, resuelta. Por ahora. Muchacho, eres más listo que el director de este hospital. Eso no es difícil, Don Ramiro.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "conserje;nite;N=asustado@0.5;gp;ui:GENERADOR: 4 HORAS",
+    "f": "Día tres. El generador tose. Quedan cuatro horas de diésel. Y la noche es larga."
+   },
+   {
+    "v": "conserje;nite;G=asustado@0.5;pp;kw:¡SE APAGA!",
+    "f": "Si se apaga, no hay bomba de agua, no hay nevera, no hay nada.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;nite;N=pensando@0.5;pp;kw:UNA SOLA COSA",
+    "f": "Entonces piensas: no hay que prender todo. Hay que prender una sola cosa."
+   },
+   {
+    "v": "cocina;N=decidido@0.5;pm;ui:BALDES: 40",
+    "f": "Usan las cuatro horas para llenar todos los baldes y botellas del hospital con la bomba. Y apagan el generador."
+   },
+   {
+    "v": "cocina;N=sonrisa@0.42;G=sonrisa@0.58;pm;ui:AGUA 140 L",
+    "f": "Ciento cuarenta litros guardados. El agua, resuelta. Por ahora."
+   },
+   {
+    "v": "cocina;G=sorprendido@0.5;pp;et:G=CONFIANZA 30%#d",
+    "f": "Muchacho, eres más listo que el director de este hospital.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;N=picaro@0.5;pp",
+    "f": "Eso no es difícil, Don Ramiro.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "3",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.182,
+    "impacto"
+   ],
+   [
+    0.343,
+    "impacto"
+   ],
+   [
+    0.503,
+    "pop"
+   ],
+   [
+    0.733,
+    "pop"
+   ],
+   [
+    0.836,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día siete. Suben a la azotea. El cielo es verde y morado, como si se estuviera quemando en silencio. Mi papá decía que esto ya pasó una vez. Hace muchísimo. Y tiene razón. En mil ochocientos cincuenta y nueve, una tormenta solar pintó de auroras el cielo hasta en el Caribe. Y los cables del telégrafo soltaron chispas. Esa vez no había casi nada eléctrico. Hoy, todo es eléctrico. Al bajar por la escalera, otra vez: bip, bip, bip. Desde el sótano. Más fuerte. Te dije que nadie baja. Ese pitido no es asunto tuyo. Pero Don Ramiro no te mira a los ojos. Él sabe algo.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "azotea;nite;N=sorprendido@0.5;gp;fx:aurora;kw:¡AURORAS!",
+    "f": "Día siete. Suben a la azotea. El cielo es verde y morado, como si se estuviera quemando en silencio."
+   },
+   {
+    "v": "azotea;nite;G=pensando@0.5;pp",
+    "f": "Mi papá decía que esto ya pasó una vez. Hace muchísimo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "lab;gp;nota:1859: auroras|hasta en el Caribe",
+    "f": "Y tiene razón. En mil ochocientos cincuenta y nueve, una tormenta solar pintó de auroras el cielo hasta en el Caribe. Y los cables del telégrafo soltaron chispas."
+   },
+   {
+    "v": "azotea;nite;N=asustado@0.5;pm;fx:aurora",
+    "f": "Esa vez no había casi nada eléctrico. Hoy, todo es eléctrico."
+   },
+   {
+    "v": "escalera;nite;N=asustado@0.5;pm;kw:BIP. BIP. BIP.",
+    "f": "Al bajar por la escalera, otra vez: bip, bip, bip. Desde el sótano. Más fuerte."
+   },
+   {
+    "v": "escalera;nite;G=enojado@0.5;pp;et:G=CONFIANZA 25%#r",
+    "f": "Te dije que nadie baja. Ese pitido no es asunto tuyo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=pensando@0.5;pp",
+    "f": "Pero Don Ramiro no te mira a los ojos. Él sabe algo."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "7",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.3,
+    "pop"
+   ],
+   [
+    0.655,
+    "impacto"
+   ],
+   [
+    0.805,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día doce. Sin nevera, la comida fresca se daña. Las gelatinas huelen raro. Quedan cuatro días de comida buena. Y los doscientos flanes ya no son flanes. Son un experimento. La regla nueva: primero se come lo que se pudre. Lo seco, el arroz y las sopas de sobre, se guarda. Y en el mapa del hospital hay algo más: el laboratorio del segundo piso tiene una bodega con despensa de emergencia. Cajas de galletas, atún y frijoles en lata. Quince días más. Mi hijo trabajaba aquí, en este laboratorio. Hace años que no me habla. Y por primera vez, Don Ramiro se sienta a hablar. Con la linterna apagada.",
+  "amb": "colegio",
+  "planos": [
+   {
+    "v": "comedor;N=preocupado@0.5;gp;ui:COMIDA: 4 DÍAS",
+    "f": "Día doce. Sin nevera, la comida fresca se daña. Las gelatinas huelen raro. Quedan cuatro días de comida buena."
+   },
+   {
+    "v": "comedor;G=triste@0.5;pp",
+    "f": "Y los doscientos flanes ya no son flanes. Son un experimento.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "comedor;N=pensando@0.5;pp;kw:PRIMERO LO QUE SE PUDRE",
+    "f": "La regla nueva: primero se come lo que se pudre. Lo seco, el arroz y las sopas de sobre, se guarda."
+   },
+   {
+    "v": "lab;N=decidido@0.5;gp;obj:plano",
+    "f": "Y en el mapa del hospital hay algo más: el laboratorio del segundo piso tiene una bodega con despensa de emergencia."
+   },
+   {
+    "v": "lab;N=sorprendido@0.5;pp;ui:COMIDA: 15 DÍAS",
+    "f": "Cajas de galletas, atún y frijoles en lata. Quince días más."
+   },
+   {
+    "v": "lab;G=sonrisa@0.5;pp;et:G=CONFIANZA 50%#d",
+    "f": "Mi hijo trabajaba aquí, en este laboratorio. Hace años que no me habla.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "lab;N=triste@0.5;pp",
+    "f": "Y por primera vez, Don Ramiro se sienta a hablar. Con la linterna apagada."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "12",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.283,
+    "impacto"
+   ],
+   [
+    0.484,
+    "pop"
+   ],
+   [
+    0.675,
+    "pop"
+   ],
+   [
+    0.775,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día dieciocho. Le das vueltas a la manivela de la radio vieja durante una hora. Te arden los brazos. Y de pronto: crrr… y una voz. Atención: la red vuelve en doce días. Día treinta. Quédense donde están. Ya pasó antes, en pequeño. En Quebec, en mil novecientos ochenta y nueve, una tormenta solar tumbó la red eléctrica en unos noventa segundos. Seis millones de personas sin luz por nueve horas. Nueve horas. Ustedes ya llevan dieciocho días. Doce días más, muchacho. Doce. Los aguantamos. Pero la radio dice algo más, muy bajito, antes de cortarse: y no bajen a los sótanos.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "conserje;nite;N=decidido@0.5;gp;ui:MANIVELA: 1 HORA",
+    "f": "Día dieciocho. Le das vueltas a la manivela de la radio vieja durante una hora. Te arden los brazos."
+   },
+   {
+    "v": "conserje;nite;N=sorprendido@0.5;pp;kw:¡SEÑAL!",
+    "f": "Y de pronto: crrr… y una voz."
+   },
+   {
+    "v": "conserje;nite;G=sorprendido@0.5;pm",
+    "f": "Atención: la red vuelve en doce días. Día treinta. Quédense donde están.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "lab;gp;nota:Quebec 1989:|90 s sin luz",
+    "f": "Ya pasó antes, en pequeño. En Quebec, en mil novecientos ochenta y nueve, una tormenta solar tumbó la red eléctrica en unos noventa segundos. Seis millones de personas sin luz por nueve horas."
+   },
+   {
+    "v": "conserje;nite;N=pensando@0.5;pp",
+    "f": "Nueve horas. Ustedes ya llevan dieciocho días."
+   },
+   {
+    "v": "conserje;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 70%#d",
+    "f": "Doce días más, muchacho. Doce. Los aguantamos.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;nite;N=preocupado@0.5;pm",
+    "f": "Pero la radio dice algo más, muy bajito, antes de cortarse: y no bajen a los sótanos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "18",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.196,
+    "impacto"
+   ],
+   [
+    0.393,
+    "pop"
+   ],
+   [
+    0.785,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veintidós. De noche, linternas en el estacionamiento. Un grupo busca diésel en las ambulancias. Si ven que somos dos, entran. Y se llevan la comida. Entonces que vean que somos tres. Le ponen a Manolo la gorra y la chaqueta de vigilante y lo paran en la ventana, con una linterna prendida en la mano. Las linternas de afuera se quedan quietas. Miran. Miran. Y se van. Ese muñeco es mejor vigilante que yo. Pero el agua guardada baja. Quedan doce litros. Y faltan ocho días.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "calle;nite;N=asustado@0.5;gp;gente;kw:¡LINTERNAS AFUERA!",
+    "f": "Día veintidós. De noche, linternas en el estacionamiento. Un grupo busca diésel en las ambulancias."
+   },
+   {
+    "v": "entrada;nite;G=asustado@0.5;pp;kw:¡VIENEN!",
+    "f": "Si ven que somos dos, entran. Y se llevan la comida.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "entrada;nite;N=decidido@0.5;MQ=normal@0.72;pp;kw:PLAN MANOLO",
+    "f": "Entonces que vean que somos tres.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "pasillo;nite;MQ=normal@0.5;pm;obj:linterna",
+    "f": "Le ponen a Manolo la gorra y la chaqueta de vigilante y lo paran en la ventana, con una linterna prendida en la mano."
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.42;G=asustado@0.58;pm",
+    "f": "Las linternas de afuera se quedan quietas. Miran. Miran. Y se van."
+   },
+   {
+    "v": "pasillo;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 85%#d",
+    "f": "Ese muñeco es mejor vigilante que yo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;N=preocupado@0.5;pm;ui:AGUA 12 L",
+    "f": "Pero el agua guardada baja. Quedan doce litros. Y faltan ocho días."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "22",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.182,
+    "impacto"
+   ],
+   [
+    0.309,
+    "impacto"
+   ],
+   [
+    0.388,
+    "pop"
+   ],
+   [
+    0.802,
+    "ding"
+   ],
+   [
+    0.882,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veintiséis, llueve. Extienden plásticos en la azotea y llenan todo lo que tienen. Se hierve un minuto y se toma. Y el día treinta, a las seis de la mañana, los focos del hospital parpadean. Y se prenden. Justo como dijo la radio. Lo logramos, muchacho. Treinta días. Pero entonces, el ascensor del pasillo se prende solo. Las puertas se abren. Y la pantalla dice: sótano menos tres. Este hospital no tiene sótano menos tres. Afuera, el cielo se vuelve a poner verde. Más verde que nunca. Y desde el ascensor: bip. Bip. Bip.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=sorprendido@0.5;gp;kw:¡LLUVIA!",
+    "f": "Día veintiséis, llueve. Extienden plásticos en la azotea y llenan todo lo que tienen. Se hierve un minuto y se toma."
+   },
+   {
+    "v": "entrada;N=sonrisa@0.42;G=sonrisa@0.58;gp;gente;kw:DÍA 30",
+    "f": "Y el día treinta, a las seis de la mañana, los focos del hospital parpadean. Y se prenden. Justo como dijo la radio."
+   },
+   {
+    "v": "entrada;G=sonrisa@0.5;pp;et:G=CONFIANZA 100%#v",
+    "f": "Lo logramos, muchacho. Treinta días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;N=pensando@0.5;pm;kw:EL ASCENSOR",
+    "f": "Pero entonces, el ascensor del pasillo se prende solo. Las puertas se abren. Y la pantalla dice: sótano menos tres."
+   },
+   {
+    "v": "pasillo;G=asustado@0.5;pp",
+    "f": "Este hospital no tiene sótano menos tres.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;nite;N=asustado@0.5;gp;fx:aurora;kw:¡OTRA VEZ!;sh",
+    "f": "Afuera, el cielo se vuelve a poner verde. Más verde que nunca. Y desde el ascensor: bip. Bip. Bip."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.231,
+    "impacto"
+   ],
+   [
+    0.483,
+    "ding"
+   ],
+   [
+    0.526,
+    "impacto"
+   ],
+   [
+    0.81,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ahora dime tú: ¿te subes al ascensor o sales corriendo del hospital? ¿Y cuántos días habrías aguantado tú? Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=pensando@0.36;G=sonrisa@0.64;gp;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿te subes al ascensor o sales corriendo del hospital? ¿Y cuántos días habrías aguantado tú?"
+   },
+   {
+    "v": "azotea;N=picaro@0.5;MQ=normal@0.72;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.496,
+    "impacto"
+   ]
+  ]
+ }
+]
