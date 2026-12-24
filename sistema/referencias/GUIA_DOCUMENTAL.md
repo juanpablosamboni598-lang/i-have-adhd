@@ -252,16 +252,20 @@ mkdir -p /home/user/tiktok-marcas && cp -r sistema/engine sistema/fonts sistema/
 | Recurso | Estado |
 |---|---|
 | Capas, keyframes, tarjetas, sombra, B/N, brillo, desenfoque, texto por palabra | Ya está |
-| **Destello sobreexpuesto** | Falta. Fórmula de partida para el cuadro *k* tras el corte (k = 0…6), con `f = (1 - k/7)**2` y la imagen en 0-1: `sal = clip(img * (1 + 3.5*f) + 0.25*f, 0, 1)` |
-| **Negativo** | Falta. `sal = 1 - img`, un cuadro |
-| **Desenfoque de barrido** | Falta. Media horizontal de 60-160 px según la velocidad |
-| **Zoom de golpe** | Falta. Promedio de 8 copias escaladas de 1.00 a 1.25, decreciendo en 6 cuadros |
-| **Persona a color, resto en B/N** | Falta la plantilla: capa en B/N + recorte rembg a color encima |
-| **Texto detrás de la persona** | Falta la plantilla: fondo → texto → recorte |
-| **Letra a letra** | Falta. Una capa de texto por paso |
-| **Marcador amarillo** | Falta. Rectángulo `#FDF54D` detrás del texto con el ancho animado de 0 a 100 % en 0.5 s |
+| **Destello, negativo, barrido y zoom de golpe** | Ya están: `engine/motor/efectos.py`. Se ponen en cualquier capa: `"fx": [{"tipo": "destello", "t": 0}]` (`negativo`, `barrido` con `px`, `golpe`) |
+| **Persona a color con el resto en B/N, texto detrás, letra a letra, marcador amarillo, subtítulo acumulado** | Ya están como plantillas en `sistema/proyectos/35-offwhite-documental/doc.py` |
+| **Música que sube en el hueco sin voz** | Ya está: `musica.sube: [[t0, t1, veces]]` en `mezcla.py` |
+| **Render en paralelo** | Ya está: `render.py timeline.json -o out.mp4 --partes 4 --final` (72 s de video en unos 2.5 min) |
 
-Las fórmulas del destello y del negativo ya se probaron sobre un fotograma y se parecen a la referencia; las demás son un punto de partida sin probar. Añadirlas al motor como efectos con keyframes, probar cada una sola y compararla con la referencia antes de montar el video. Reescribir `timeline.json` mientras se renderiza corta el video: no hacerlo.
+Los efectos se probaron con pruebas y con el video 35, no contra los videos de referencia (no estaban en la sesión).
+
+**Cuidados aprendidos con el video 35:**
+- Dentro de un `grupo`, `t0` y `t1` de las capas son tiempo absoluto; los keyframes y los `fx`, locales a la capa.
+- Recortes: usar `rembg` con `isnet-general-use`. El modelo de fábrica (BRIA) no permite uso comercial.
+- Robbero: muchas pistas son BY-NC y no sirven. Mirar la licencia de cada una. CC BY 3.0 confirmadas: Trap Monopoly, Spheres, The Power of Will, Whisper.
+- No poner el nombre de una persona real sobre la foto de un desconocido.
+- Zona segura: `python3 sistema/proyectos/35-offwhite-documental/segura.py` desde la carpeta del video.
+- Reescribir `timeline.json` mientras se renderiza corta el video: no hacerlo.
 
 ### Formato C
 Necesita una persona grabada. Opciones: que el usuario se grabe (la mejor), o contarlo solo con manos, objetos y siluetas de archivo. No generar una persona falsa ni gastar créditos de IA sin que el usuario lo apruebe.

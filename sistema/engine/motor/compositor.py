@@ -7,7 +7,7 @@ x, y, escala, rot, opacidad y ancla aceptan keyframes (tiempo local a la capa, v
 import math
 import numpy as np
 from PIL import Image, ImageFilter, ImageChops
-import kf, capas
+import kf, capas, efectos
 
 PAD = 2
 
@@ -22,14 +22,14 @@ class Capa:
     def p(self, k, defecto, tl):
         return kf.val(self.c.get(k, defecto), tl)
 
-    def reducir(self, img, r, factor):
+    def reducir(self, img, r, factor, cache=True):
         """Raster reducido por un entero (evita aliasing al achicar) y con margen transparente de PAD px
         para que el bilineal suavice los bordes en movimientos sub-píxel. Cacheado si la fuente es estática."""
         key = (factor, id(img))
-        if self.f.estatica and key in self._red: return self._red[key], r / max(factor, 1)
+        if cache and self.f.estatica and key in self._red: return self._red[key], r / max(factor, 1)
         im = img.reduce(factor) if factor > 1 else img
         out = Image.new('RGBa', (im.size[0] + 2 * PAD, im.size[1] + 2 * PAD), (0, 0, 0, 0)); out.paste(im, (PAD, PAD))
-        if self.f.estatica: self._red[key] = out
+        if cache and self.f.estatica: self._red[key] = out
         return out, r / max(factor, 1)
 
 
@@ -71,7 +71,9 @@ class Compositor:
         Tx, Ty = float(l.p('x', 0.5, tl)) * self.W, float(l.p('y', 0.5, tl)) * self.H
         img0, r0 = l.f.imagen(t)
         k0 = r0 / (esc * max(ex, ey))
-        img, r = l.reducir(img0, r0, int(k0 // 2) if k0 >= 4 else 1)
+        fx = efectos.activos(l.c, tl, self.fps) if 'fx' in l.c else None
+        if fx: img0 = efectos.aplicar(img0, fx, r0 * self.K)
+        img, r = l.reducir(img0, r0, int(k0 // 2) if k0 >= 4 else 1, cache=not fx)
         kx, ky = r / (esc * ex), r / (esc * ey); rw, rh = img.size
         Ax, Ay = PAD + ax * (rw - 2 * PAD), PAD + ay * (rh - 2 * PAD)
         sh = l.c.get('sombra'); m = int(sh.get('blur', 20) * self.K * 2 + 2) if sh else 0

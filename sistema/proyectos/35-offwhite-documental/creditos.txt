@@ -1,0 +1,74 @@
+PIXABAY (sólo lo que sale en el video)
+cose	Pixabay 9397	chayka1270
+cose2	Pixabay 11363	chayka1270
+fabrica	Pixabay 115790	AlexKopeykin
+perchas	Pixabay 163117	livesmart
+perchas2	Pixabay 209896	u_cwvh7z8hbn
+dolar	Pixabay 50628	Hassas_Arts
+dolar2	Pixabay 172891	rashed7671
+dolar3	Pixabay 20857	RoyBuri
+paris2	Pixabay 203402	TungArt7
+roma	Pixabay 358674	flutie8211
+roma2	Pixabay 135736	GIUSEPPE-DE-BERGOLIS
+copia	Pixabay 144734	u_c64lybd196
+chicago	Pixabay 30643	bk_advtravlr
+tel	Pixabay 119507	MabelAmber
+imprenta	Pixabay 390572	cozzene
+zapato	Pixabay 8257	Coverr-Free-Footage
+obra	Pixabay 42923	chuduyen215
+cruce	Pixabay 181114	MagicTV
+calle	Pixabay 999	Coverr-Free-Footage
+calle2	Pixabay 3630	Coverr-Free-Footage
+vela	Pixabay 141825	NickyPe
+almacen	Pixabay 197209	ListosParaRodar
+prensa	Pixabay 122265	mrpixel000
+noche	Pixabay 3134	Life-Of-Vids
+pies	Pixabay 107337	einnt
+tienda	Pixabay 42054	aya_takataka
+cuadros	Pixabay 2125767	andreas160578
+cuadros3	Pixabay 4951644	kaziminmizan
+tela	Pixabay 7653763	JillWellington
+tela2	Pixabay 987605	MiraCosic
+camisas	Pixabay 428616	jarmoluk
+etiqueta	Pixabay 3425877	padrinan
+pasarela	Pixabay 1840941	Pexels
+pasarela2	Pixabay 1746621	AhmadArdity
+pasarela3	Pixabay 7506172	Rambling_Roy
+pasarela4	Pixabay 1746590	AhmadArdity
+cebra	Pixabay 5515150	gershoots
+cebra2	Pixabay 3712127	manfredrichter
+cinta	Pixabay 642510	Lindsay_Jayne
+nike	Pixabay 5126389	Justcreativestock
+periodico	Pixabay 1172463	652234
+plano	Pixabay 1857175	3844328
+compas	Pixabay 5167943	julianestanczyk
+manos	Pixabay 3091906	geralt
+aro	Pixabay 7121617	daschorsch
+escenario	Pixabay 1850119	Pexels
+maletas	Pixabay 6800246	Engin_Akyurt
+billetes	Pixabay 84594	PublicDomainPictures
+costura	Pixabay 1838324	Pexels
+cafe	Pixabay 9550534	Tho-Ge
+obrero	Pixabay 569126	Life-Of-Pix
+rodillo	Pixabay 3335685	Hushpink
+telefono	Pixabay 499991	526663
+acero	Pixabay 4190820	pixel2013
+paso	Pixabay 6960579	vetta85
+
+FOTOS DE WIKIMEDIA COMMONS (recortadas; varias en blanco y negro)
+va1	Virgil Abloh Paris Fashion Week Autumn Winter 2019	Myles Kalus Anak Jihem	CC BY-SA 4.0
+va2	Virgil Abloh at Columbia GSAPP	GSAPPstudent	CC BY-SA 4.0
+va3	Virgil Abloh and Michael Rock at Columbia GSAPP	GSAPPstudent	CC BY-SA 4.0
+kw1	Kanye West at the 2009 Tribeca Film Festival	David Shankbone	dominio público
+iit1	Crown Hall 060514	JeremyA	CC BY-SA 2.5
+iit2	Interior Crown Hall	Claudia Floress	CC BY-SA 4.0
+lv1	190-192 Sloane Street (geograph 2678107)	Stephen Richards	CC BY-SA 2.0
+lv2	Bognergasse 4 Prada, Tuchlauben 3 Louis Vuitton, Wien	Böhringer Friedrich	CC BY-SA 3.0 AT
+lv4	1880 trunk - Louis Vuitton	Tim Evanson	CC BY-SA 2.0
+lv5	Louis Vuitton (madrid 2016)	David Adam Kess	CC BY-SA 4.0
+
+MÚSICA
+"Trap Monopoly (Instrumental)" — Robbero, CC BY 3.0, https://ccmixter.org/files/Robbero/51732
+
+EFECTOS DE SONIDO: síntesis propia (sfx.py y mezcla.py). TELA PYREX 23: recreación propia, no es la prenda original.
+CITA: "an astonishing markup of about 700%", Jian Deleon, 2013.

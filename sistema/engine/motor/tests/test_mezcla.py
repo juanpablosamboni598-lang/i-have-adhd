@@ -26,5 +26,15 @@ class TestMezcla(unittest.TestCase):
         lufs = float([l for l in r[r.rfind('Summary'):].splitlines() if l.strip().startswith('I:')][0].split(':')[1].split()[0])
         self.assertAlmostEqual(lufs, -14, delta=1.0)
 
+    def test_sube(self):
+        """`sube` levanta la música sólo en el hueco; duración que no es múltiplo del bloque."""
+        d = tempfile.mkdtemp(); SR = 44100; t = np.arange(int(SR * 6.013)) / SR
+        wav(d + '/v.wav', 0 * t); wav(d + '/m.wav', 0.2 * np.sin(2 * np.pi * 60 * t))
+        x = mezcla.cargar(mezcla.mezclar({'dur': 6.013, 'voz': {'file': d + '/v.wav'}, 'musica': {'file': d + '/m.wav', 'vol': 0.2,
+                          'segs': [[0, 6.013, 0]], 'sube': [[2, 4, 4]]}}, d + '/o.wav'))[:, 0]
+        rms = lambda a, b: np.sqrt((x[int(a * SR):int(b * SR)] ** 2).mean())
+        self.assertAlmostEqual(rms(2.5, 3.5) / rms(0.5, 1.5), 4, delta=0.4)
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)

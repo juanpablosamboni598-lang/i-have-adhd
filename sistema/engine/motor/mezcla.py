@@ -3,7 +3,8 @@
 
 cfg = {"dur": 60.4,
        "voz": {"file": "voz.mp3", "gain": 1.0},
-       "musica": {"file": "beat.mp3", "vol": 0.2, "segs": [[t0, t1, desde_en_pista]], "fade": 0.04, "duck": 0.55},
+       "musica": {"file": "beat.mp3", "vol": 0.2, "segs": [[t0, t1, desde_en_pista]], "fade": 0.04, "duck": 0.55,
+                  "sube": [[t0, t1, veces]]},
        "sfx": [["whoosh.wav" | "boom" | "riser", t, ganancia], ...]}
 """
 import json, subprocess, sys
@@ -55,8 +56,11 @@ def mezclar(cfg, out):
             if len(seg) < b - a: seg = np.pad(seg, ((0, b - a - len(seg)), (0, 0)))
             ramp = np.ones(b - a, np.float32); ramp[:fd] = np.linspace(0, 1, fd); ramp[-fd:] = np.minimum(ramp[-fd:], np.linspace(1, 0, fd))
             musica[a:b] += seg * ramp[:, None]
-        env = envolvente(voz)[:N]
-        musica *= (mu['vol'] * (1 - mu.get('duck', 0.55) * env))[:, None]
+        env = envolvente(voz); env = np.pad(env, (0, N - len(env)))            # la envolvente va por bloques: puede quedar corta
+        g = mu['vol'] * (1 - mu.get('duck', 0.55) * env)
+        for t0, t1, k in mu.get('sube', []):                     # huecos sin voz: la música sube k veces
+            g *= 1 + (k - 1) * np.interp(np.arange(N) / SR, [t0, t0 + 0.12, t1 - 0.25, t1], [0, 1, 1, 0])
+        musica *= g[:, None]
         mix += musica
     mix += voz
     cache = {}
