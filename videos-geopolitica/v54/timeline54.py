@@ -10,10 +10,10 @@ D = {int(k): v for k, v in json.load(open(os.path.join(here, 'audio', 'duracione
 random.seed(52)
 W = 1920
 VIEW = {  # escala del personaje, y de los pies, escala y desenfoque del fondo, centro de cámara
-    'gp': dict(s=0.98, y=1040, bgS=1.0, blur=1.0, cy=560), 'pm': dict(s=1.4, y=1270, bgS=1.15, blur=1.5, cy=500),
-    'pp': dict(s=1.75, y=1560, bgS=1.35, blur=2.5, cy=480), 'dos': dict(s=1.32, y=1270, bgS=1.12, blur=1.2, cy=520),
+    'gp': dict(s=0.6, y=985, bgS=1.0, blur=1.0, cy=560), 'pm': dict(s=1.25, y=1215, bgS=1.15, blur=1.5, cy=500),   # ficha Blox: general con cuerpos al 40 %
+    'pp': dict(s=1.75, y=1560, bgS=1.35, blur=2.5, cy=480), 'dos': dict(s=1.12, y=1200, bgS=1.12, blur=1.2, cy=520),
     'obj': dict(s=0, y=0, bgS=1.3, blur=7, cy=540)}
-VARIANTES = {'gp': ['gp', 'pm', 'pp'], 'pm': ['pm', 'pp', 'pm'], 'pp': ['pp', 'pm', 'pp'], 'dos': ['dos', 'pp', 'pp'], 'obj': ['obj', 'obj2', 'obj']}
+VARIANTES = {'gp': ['gp', 'dos', 'pm', 'pp'], 'pm': ['pm', 'pp', 'pm', 'pp'], 'pp': ['pp', 'pm', 'pp', 'pm'], 'dos': ['dos', 'pp', 'pp', 'dos'], 'obj': ['obj', 'obj2', 'obj', 'obj2']}
 GESTOS = ['senala', 'cadera', 'saluda']
 
 def gap(l):
@@ -30,7 +30,7 @@ for i, l in enumerate(L):
     b0 = cur
     largo = b0 - a0
     fijo = 'lista' in l or 'nota' in l
-    n = (2 if largo > 4.5 else 1) if fijo else max(1, min(3, round(largo / 2.3)))
+    n = (2 if largo > 4.5 else 1) if fijo else max(1, min(4, round(largo / 2.1)))   # ficha Blox: plano medio 2,1 s
     cortes = [a0 + largo * k / n for k in range(n + 1)]
     if n == 2: cortes[1] = a0 + largo * 0.55
     hablante = l['who'] if l['who'] != 'N' else None
@@ -38,6 +38,7 @@ for i, l in enumerate(L):
         a, b = cortes[k], cortes[k + 1]
         v = VARIANTES[l['tipo']][k]
         pj = l['pj']
+        if v == 'dos' and len(pj) < 2: v = 'pm'
         if fijo and k == 1:   # listas y notas largas: el segundo plano es Xeno reaccionando (QC: nada quieto)
             v = 'pp'; pj = [{'who': 'X', 'exp': 'nervioso' if 'nota' in l else 'pensando', 'x': 0.5, 'pose': 'cara' if 'nota' in l else 'cadera'}]
         if v in ('pm', 'pp') and len(pj) > 1:   # en un plano cerrado sale quien habla, o el primero / el otro
@@ -68,9 +69,6 @@ for i, l in enumerate(L):
         if l.get('num'):
             P['num'] = l['num']
             if k == 0 and l['num'] != prev_num: P['numPop'] = True
-        if l.get('reloj'):
-            P['reloj'] = l['reloj']
-            if k == 0 and l['reloj'] != prev_reloj: P['relojPop'] = True
         if k == n - 1 and l.get('kw'):
             ta = round(a + 0.12, 3)
             corto = len(l['kw']) <= 7
@@ -86,7 +84,16 @@ for i, l in enumerate(L):
         if l.get('nota') and k == 0: P['nota'] = l['nota']
         if l.get('lista'): P['lista'] = l['lista']; P['listaA'] = round(a0, 3)
         if k == 0 and 'susto' in l.get('fx', ''): P['susto'] = round(a + 0.1, 3)
-        if k == 0 and l['set'] != prev_set and i > 0: P['flash'] = False
+        if k == 0 and l['set'] != prev_set and i > 0 and base != 'gp': P['barrido'] = True
+        if i == 0 and k == 0: P['fadeIn'] = True
+        if base == 'gp' and l['pj']: P['pan'] = random.choice([-60, 60])
+        for ch in P['pj']:
+            if ch['pose'] == 'arriba' or (k == 0 and 'susto' in l.get('fx', '') and ch['exp'] in ('asustado', 'sorprendido')): ch['mov'] = [-760, 330]
+        if k == n - 1 and l.get('sello'): P['sello'] = [l['sello'], round(a + 0.15, 3)]
+        if k == n - 1 and l.get('pildora'): P['pildora'] = [l['pildora'], round(a + 0.1, 3), '#E0408A']
+        if l.get('regla'): nn, tt = l['regla'].split(':', 1); P['regla'] = [nn, tt]
+        if k == 0 and l.get('piensa') and P['pj']:
+            c = P['pj'][0]; P['piensa'] = [l['piensa'], min(1640, c['x'] + 300), max(140, round(c['y'] - c['s'] * 760)), round(a + 0.2, 3)]
         if l.get('obj') == 'cartel': P['carteles'] = True
         planos.append(P)
         prev_set = l['set']
@@ -102,7 +109,10 @@ for P in planos:
     if P.get('etq'): sfx.append(['pop', P['etq'][3]])
     if P.get('cartel'): sfx.append(['pop', P['a'] + 0.2])
     if P.get('numPop'): sfx.append(['ding', P['a'] + 0.05])
-    if P.get('relojPop'): sfx.append(['ding', P['a'] + 0.05])
+    if P.get('sello'): sfx.append(['golpe', P['sello'][1]])
+    if P.get('pildora'): sfx.append(['pop', P['pildora'][1]])
+    if P.get('piensa'): sfx.append(['brillo', P['piensa'][3]])
+    if P.get('barrido'): sfx.append(['whoosh', P['a']])
     if P.get('susto') is not None: sfx.append(['boing', P['susto']])
     if P['view'] == 'obj' and P.get('objS') == 1.25: sfx.append(['whoosh', P['a']])
     if P.get('nota'): sfx.append(['papel', P['a'] + 0.1])
