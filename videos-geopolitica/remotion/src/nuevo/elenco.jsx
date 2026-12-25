@@ -216,6 +216,7 @@ export const POSE_E = {
   cara: [[-160, -400, -100, -486], [160, -400, 100, -486]],
   celu: [[-138, -322, -44, -320], [138, -322, 44, -320]],
   senala: [[-128, -314, -124, -226], [190, -396, 268, -420]],
+  nariz: [[-128, -314, -124, -226], [170, -400, 62, -492]],   // v56: dedo en la nariz
 };
 const Guante = ({ x, y, ang, tipo, s, sc = 1 }) => <g transform={`translate(${x} ${y}) rotate(${ang - 90}) scale(${sc * s} ${sc})`}>
   {tipo === 'abierta' ? <g stroke={OS} strokeWidth="2.8" strokeLinejoin="round" fill="url(#manoE)">
@@ -276,7 +277,7 @@ export const CuerpoE = ({ who, exp = 'normal', t = 0, look = 0, habla, pose = 'a
   const pf = k > 0.5 ? (poseB || pose) : pose, pfin = poseB || pose; const kk = k * k * (3 - 2 * k), A = POSE_E[pose], B = POSE_E[pfin];
   const wave = pfin === 'saluda' ? Math.sin(t * 10) * 16 : pfin === 'arriba' ? Math.sin(t * 9) * 10 : Math.sin(t * 1.3) * 3; const extra = p.w - 96;
   const bz = A.map((a, i) => { const [ex, ey, hx, hy] = a.map((v, j) => v + (B[i][j] - v) * kk); const q = (i ? 1 : -1) * extra * (pf === 'celu' || pf === 'cara' ? 0.3 : 0.9); return { sh: [(i ? 1 : -1) * (p.w - 16), -390], el: [ex + q, ey + resp * 0.3], ha: [hx + q + (i ? wave * 0.4 * kk : 0), hy + (i ? wave * (poseB ? kk : 1) : 0) + resp * 0.3] }; });
-  const tipo = (i) => ['arriba', 'cara'].includes(pf) || (pf === 'saluda' && i) ? 'abierta' : pf === 'senala' && i ? 'dedo' : 'puno'; const delante = pf === 'cara' || pf === 'arriba' || pf === 'saluda';
+  const tipo = (i) => ['arriba', 'cara'].includes(pf) || (pf === 'saluda' && i) ? 'abierta' : ['senala', 'nariz'].includes(pf) && i ? 'dedo' : 'puno'; const delante = pf === 'cara' || pf === 'nariz' || pf === 'arriba' || pf === 'saluda';
   const brazos = bz.map((b, i) => <BrazoE key={i} s={i ? 1 : -1} sh={b.sh} el={b.el} ha={b.ha} who={who} tipo={tipo(i)} />);
   return <g transform={`scale(${p.alto})`}><ellipse cy="8" rx={p.w + 22} ry="17" fill="#000" opacity="0.24" /><g filter="url(#rim3)">
     <g transform={cab}><CabezaE who={who} capa="atras" t={t} /></g>

@@ -12,8 +12,8 @@ W = 1920
 VIEW = {  # escala del personaje, y de los pies, escala y desenfoque del fondo, centro de cámara
     'gp': dict(s=0.6, y=985, bgS=1.0, blur=1.0, cy=560), 'pm': dict(s=1.25, y=1215, bgS=1.15, blur=1.5, cy=500),   # ficha Blox: general con cuerpos al 40 %
     'pp': dict(s=1.75, y=1560, bgS=1.35, blur=2.5, cy=480), 'dos': dict(s=1.12, y=1200, bgS=1.12, blur=1.2, cy=520),
-    'obj': dict(s=0, y=0, bgS=1.3, blur=7, cy=540)}
-VARIANTES = {'gp': ['gp', 'dos', 'pm', 'pp'], 'pm': ['pm', 'pp', 'pm', 'pp'], 'pp': ['pp', 'pm', 'pp', 'pm'], 'dos': ['dos', 'pp', 'pp', 'dos'], 'obj': ['obj', 'obj2', 'obj', 'obj2']}
+    'split': dict(s=1.45, y=1290, bgS=1.0, blur=0, cy=540), 'obj': dict(s=0, y=0, bgS=1.3, blur=7, cy=540)}
+VARIANTES = {'gp': ['gp', 'dos', 'pm', 'pp'], 'pm': ['pm', 'pp', 'pm', 'pp'], 'pp': ['pp', 'pm', 'pp', 'pm'], 'dos': ['dos', 'pp', 'pp', 'dos'], 'split': ['split'] * 4, 'obj': ['obj', 'obj2', 'obj', 'obj2']}
 GESTOS = ['senala', 'cadera', 'saluda']
 
 def gap(l):
@@ -21,17 +21,20 @@ def gap(l):
     if t.endswith(('…', '?')): return 0.42
     return 0.3
 
-planos, voces, sfx, silencios = [], [], [], []
-cur = 0.3; prev_set = None; prev_num = None; prev_reloj = None
+planos, voces, sfx, silencios, actos = [], [], [], [], []
+cur = 0.05; prev_set = None; prev_num = None; prev_reloj = None
 for i, l in enumerate(L):
     d = D[i]; g = gap(l) + float(l.get('sil', 0))
     if l.get('sil'): silencios.append([round(cur + d, 3), round(cur + d + g, 3)])
+    if l.get('musica'): actos.append([round(cur, 3), l['musica']])
     if l['txt'] in ('Se rompió.', 'Está vacío.'): g += 0.5          # respiro cómico (V1)
     a0 = cur; voces.append({'i': i, 'who': l['who'], 'a': round(a0, 3), 'dur': d}); cur += d + g
     b0 = cur
     largo = b0 - a0
     fijo = 'lista' in l or 'nota' in l
-    n = (2 if largo > 4.5 else 1) if fijo else max(1, min(4, round(largo / 1.95)))   # ficha Blox: plano medio 2,1 s
+    n = (2 if largo > 4.5 else 1) if fijo else max(1, min(4, round(largo / 1.95)))
+    if l['tipo'] == 'split': n = 1
+    if l.get('chat') and l['tipo'] == 'pp': n = min(n, 2)   # ficha Blox: plano medio 2,1 s
     cortes = [a0 + largo * k / n for k in range(n + 1)]
     if n == 2: cortes[1] = a0 + largo * 0.55
     hablante = l['who'] if l['who'] != 'N' else None
@@ -56,7 +59,7 @@ for i, l in enumerate(L):
             P['obj'] = l.get('obj'); P['objS'] = 1.25 if v == 'obj' else 1.55
             if l.get('nota') or l.get('lista'): P['obj'] = l.get('obj')
         for j, c in enumerate(pj):
-            x = c['x'] * W if base == 'gp' else (960 + (c['x'] - 0.5) * W * 0.85 if base == 'dos' else 960)
+            x = c['x'] * W if base in ('gp', 'split') or (l.get('chat') and base != 'obj') else (960 + (c['x'] - 0.5) * W * 0.85 if base == 'dos' else 960)
             ch = {'who': c['who'], 'exp': c['exp'], 'x': round(x), 'y': cfg['y'], 's': cfg['s'], 'pose': c['pose'],
                   'look': (0.8 if j == 0 else -0.8) if len(pj) == 2 else 0.2}
             if hablante == c['who']: ch['habla'] = [[round(a0, 3), round(a0 + d, 3)]]
@@ -65,7 +68,9 @@ for i, l in enumerate(L):
             if base == 'gp' and k == 0 and l['set'] != prev_set: ch['entra'] = -1 if c['x'] < 0.5 else 1
             if l['set'] == 'escenario': ch['oveja'] = True; ch['s'] = round(ch['s'] * 0.8, 3); ch.pop('gesto', None)
             P['pj'].append(ch)
-        if l.get('chat') and not (base != 'obj' and k > 0): m, tx = l['chat'].split(':', 1); P['chat'] = [m, tx, round(a0 + (0.0 if m != 'L' else 0.05), 3), round(b0 - a0, 3)]
+        if l.get('set2'): P['set2'] = l['set2']
+        if l.get('pizarra'): P['pizarra'] = l['pizarra'].split(':') + [round(a0, 3)]
+        if l.get('chat'): m, tx = l['chat'].split(':', 1); P['chat'] = [m, tx, round(a0 + (0.0 if m != 'L' else 0.05), 3), round(b0 - a0, 3)]
         # textos
         if k == 0 and l.get('rot'): P['rot'] = l['rot']
         if l.get('num'):
@@ -80,14 +85,13 @@ for i, l in enumerate(L):
             if quien == 'obj' or not P['pj']: tx, ty = 960, 420
             else:
                 c = next((c for c in P['pj'] if c['who'] == quien), P['pj'][0]); tx, ty = c['x'], c['y'] - c['s'] * 640
-            lx, ly = (tx - 420, max(130, ty - 200)) if tx > 760 else (tx + 420, max(130, ty - 200))
+            lx, ly = (tx - 420, max(130, ty - 200)) if tx > 760 or l.get('chat') else (tx + 420, max(130, ty - 200))
             P['etq'] = [txt, round(lx), round(ly), round(a + 0.3, 3), round((tx - lx) / 1.45), round((ty - ly) / 1.45)]
         if k == 0 and l.get('cartel'): P['cartel'] = l['cartel']
         if l.get('nota') and k == 0: P['nota'] = l['nota']
         if l.get('lista'): P['lista'] = l['lista']; P['listaA'] = round(a0, 3)
         if k == 0 and 'susto' in l.get('fx', ''): P['susto'] = round(a + 0.1, 3)
         if k == 0 and l['set'] != prev_set and i > 0 and base != 'gp': P['barrido'] = True
-        if i == 0 and k == 0: P['fadeIn'] = True
         if base == 'gp' and l['pj']: P['pan'] = random.choice([-60, 60])
         for ch in P['pj']:
             if ch['pose'] == 'arriba' or (k == 0 and 'susto' in l.get('fx', '') and ch['exp'] in ('asustado', 'sorprendido')): ch['mov'] = [-760, 330]
@@ -119,6 +123,7 @@ for P in planos:
     if P['view'] == 'obj' and P.get('objS') == 1.25: sfx.append(['whoosh', P['a']])
     if P.get('chat') and P['a'] == P['chat'][2]: sfx += [['teclas', P['a'] + 0.1]] + ([['borrar', P['chat'][2] + P['chat'][3] - min(1, len(P['chat'][1]) * 0.035) - 0.15]] if P['chat'][0] == 'B' else [])
     if P.get('chat') and P['chat'][0] == 'L': sfx.append(['aviso', P['a'] + 0.05])
+    if P.get('pizarra') and P['a'] == P['pizarra'][2]: sfx.append(['tiza', P['a'] + 0.25])
     if P.get('nota'): sfx.append(['papel', P['a'] + 0.1])
     for j, it in enumerate(P.get('lista') or []): sfx.append(['pop', P['a'] + 0.15 + j * 0.9])
     if 'corazones' in P['fx'] and P['a'] > 0: sfx.append(['brillo', P['a'] + 0.1])
@@ -130,6 +135,6 @@ for s in sfx:
     if not any(o[0] == s[0] and abs(o[1] - s[1]) < 0.35 for o in lim): lim.append([s[0], round(s[1], 3)])
 tl = {'dur': dur, 'planos': planos}
 json.dump(tl, open(os.path.join(raiz, 'remotion', 'src', 'nuevo', 'v56tl.json'), 'w'), ensure_ascii=False)
-json.dump({'dur': dur, 'voces': voces, 'sfx': lim, 'silencios': silencios}, open(os.path.join(here, 'plan_audio.json'), 'w'), ensure_ascii=False, indent=0)
+json.dump({'dur': dur, 'voces': voces, 'sfx': lim, 'silencios': silencios, 'actos': actos}, open(os.path.join(here, 'plan_audio.json'), 'w'), ensure_ascii=False, indent=0)
 ds = sorted(p['b'] - p['a'] for p in planos)
 print(f'{len(planos)} planos, {dur:.1f} s ({dur/60:.2f} min); plano medio {sum(ds)/len(ds):.2f} s, mediana {ds[len(ds)//2]:.2f} s; {len(lim)} efectos')

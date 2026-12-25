@@ -851,6 +851,9 @@ const Globo = ({ roto, t }) => <g>
 </g>;
 const Bebe = () => <g><circle r="70" fill="url(#pielG)" stroke={OL} strokeWidth="4" /><circle cx="-24" cy="-6" r="9" fill="#2A1A10" /><circle cx="24" cy="-6" r="9" fill="#2A1A10" /><path d="M-18 26 Q0 40 18 26" fill="none" stroke={OL} strokeWidth="4" strokeLinecap="round" /><ellipse cx="-40" cy="16" rx="14" ry="8" fill="#FF9DB4" opacity="0.7" /><ellipse cx="40" cy="16" rx="14" ry="8" fill="#FF9DB4" opacity="0.7" /><path d="M-10 -66 q10 -20 20 0" fill="none" stroke="#7A4A2B" strokeWidth="6" strokeLinecap="round" /></g>;
 const OBJ = { ...OBJ_FERIA,
+  papa: () => <g><ellipse cy="70" rx="300" ry="110" fill="#E9EEF6" stroke={OL} strokeWidth="6" /><ellipse cy="60" rx="215" ry="70" fill="#FFFFFF" stroke="#C9D2E2" strokeWidth="4" />
+    <g transform="translate(205 40) rotate(-24)"><rect x="-90" y="-24" width="180" height="46" rx="10" fill="#FFD25A" stroke={OL} strokeWidth="5" /><path d="M-76 -10 L70 -10" stroke="#FFEBA6" strokeWidth="8" strokeLinecap="round" /></g>
+    <path d="M-120 70 q14 10 28 0 M-40 84 q10 8 20 0" stroke="#D9A94A" strokeWidth="5" fill="none" strokeLinecap="round" /></g>,
   caja: () => <g transform="rotate(-3)"><path d="M-260 -120 L260 -120 L260 170 L-260 170Z" fill="#C9A06A" stroke={OL} strokeWidth="6" /><path d="M-260 -120 L-200 -190 L320 -190 L260 -120Z" fill="#E0BC86" stroke={OL} strokeWidth="5" /><path d="M260 -120 L320 -190 L320 100 L260 170Z" fill="#A8804E" stroke={OL} strokeWidth="5" />
     <path d="M-60 -120 L-60 170 M60 -120 L60 170" stroke="#B08A54" strokeWidth="6" /><text y="40" textAnchor="middle" fontFamily={TIT3} fontSize="96" fill="#D7303C" stroke={OL} strokeWidth="3" transform="rotate(-6)">NO ABRIR</text></g>,
   sueter: () => <g><path d="M-120 -170 L-40 -190 Q0 -150 40 -190 L120 -170 L260 -60 L200 40 L150 0 L150 200 L-150 200 L-150 0 L-200 40 L-260 -60Z" fill="#2E8B4E" stroke={OL} strokeWidth="6" strokeLinejoin="round" />
@@ -956,16 +959,18 @@ import TLP from './pruebaBlox.json';
 import TLS from './story55.json';
 import TL56 from './v56tl.json';
 // v56: celular que escribe y borra. m: B escribe y borra · W queda escrito · E se envía y falla · L le llega a ella. d = segundos de la línea.
-const Chat = ({ m, txt, t, d }) => { const n = txt.length, te = Math.min(d * (m === 'B' ? 0.5 : 0.7), n * 0.075 + 0.25), db = Math.max(0.5, Math.min(1.1, n * 0.035)), tb = Math.max(te + 0.2, Math.min(d * 0.66, d - db - 0.15));
+const Chat = ({ m: m0, txt: tx0, t, d }) => { const cor = m0 === 'C' ? tx0.split('>') : null, m = cor ? 'B' : m0, txt = cor ? (t < d * 0.3 ? cor[0] : cor[1]) : tx0; const n = txt.length, te = cor ? Math.min(d * 0.24, n * 0.075 + 0.2) : Math.min(d * (m === 'B' ? 0.5 : 0.7), n * 0.075 + 0.25), db = Math.max(0.5, Math.min(1.1, n * 0.035)), tb = Math.max(te + 0.2, Math.min(d * 0.66, d - db - 0.15));
   let k = m === 'L' ? n : Math.floor(n * Math.max(0, Math.min(1, t / te))); if (m === 'B' && t > tb) k = Math.floor(n * Math.max(0, 1 - (t - tb) / db));
   const borra = m === 'B' && t > tb, env = m === 'E' && t > te + 0.2, ll = m === 'L' ? pop(t - 0.1, 0.3) : 1; const v = txt.slice(0, k); const lin = []; let w = '';
   for (const p of txt.split(' ')) { if ((w + ' ' + p).trim().length > 14 && w) { lin.push(w); w = p; } else w = (w + ' ' + p).trim(); } lin.push(w);
   let c = 0; const vis = lin.map((l) => { const a = v.slice(c, c + l.length); c += l.length + 1; return a; }); const ult = Math.max(0, vis.reduce((q, l, i) => (l ? i : q), 0));
   const alto = lin.length * 50 + 46, y0 = -60 - alto / 2, col = env ? '#FFE1E1' : m === 'L' ? '#FFD9EC' : borra ? '#FFE9C9' : '#E5DBFF';
   return <g transform="rotate(-4)"><rect x="-215" y="-330" width="430" height="660" rx="52" fill="#23252F" stroke={OL} strokeWidth="7" /><rect x="-192" y="-304" width="384" height="608" rx="34" fill="#FBF7FF" />
-    <path d="M-192 -214 L-192 -270 Q-192 -304 -158 -304 L158 -304 Q192 -304 192 -270 L192 -214Z" fill={m === 'L' ? '#E0408A' : '#7C5BD6'} /><text y="-244" textAnchor="middle" fontFamily={TIT3} fontSize="38" fill="#FFF">{m === 'L' ? '¿¿¿???' : 'Sofía ★'}</text>
+    <path d="M-192 -214 L-192 -270 Q-192 -304 -158 -304 L158 -304 Q192 -304 192 -270 L192 -214Z" fill={m === 'L' ? '#E0408A' : '#7C5BD6'} /><text y="-244" textAnchor="middle" fontFamily={TIT3} fontSize={m === 'D' ? 32 : 38} fill="#FFF">{m === 'L' ? '¿¿¿???' : m === 'D' ? 'Borrador 43 · Xeno' : 'Sofía ★'}</text>
     <g transform={`scale(${ll})`}><rect x="-176" y={y0} width="352" height={alto} rx="30" fill={col} stroke={env ? '#D62839' : OL} strokeWidth="4" />
       {vis.map((l, i) => <text key={i} x="-154" y={y0 + 60 + i * 50} fontFamily={TXT3} fontWeight="700" fontSize="42" fill="#2B2340">{l}{i === ult && !env && m !== 'L' && (borra || t < te || Math.sin(t * 9) > 0) ? '|' : ''}</text>)}</g>
+    {cor && t > d * 0.3 && t < d * 0.62 && <g transform={`translate(0 ${y0 + alto + 44}) scale(${pop(t - d * 0.3, 0.2)})`}><rect x="-150" y="-28" width="300" height="56" rx="28" fill="#F2A33C" stroke={OL} strokeWidth="3" /><text y="12" textAnchor="middle" fontFamily={TIT3} fontSize="30" fill="#2B2340">CORRECTOR ✓</text></g>}
+    {m === 'P' && <g transform="translate(0 100)" opacity={Math.sin(t * 9) > -0.3 ? 1 : 0.25}><rect x="-70" y="-30" width="126" height="60" rx="12" fill="#FFF" stroke="#D62839" strokeWidth="8" /><rect x="60" y="-13" width="12" height="26" fill="#D62839" /><rect x="-60" y="-20" width="18" height="40" fill="#D62839" /><text x="12" y="13" textAnchor="middle" fontFamily={TIT3} fontSize="34" fill="#D62839">1 %</text></g>}
     {env && <g transform={`translate(0 ${y0 + alto + 44}) scale(${pop(t - te - 0.2, 0.25)})`}><rect x="-150" y="-28" width="300" height="56" rx="28" fill="#D62839" /><text y="13" textAnchor="middle" fontFamily={TIT3} fontSize="32" fill="#FFF">✕ NO ENTREGADO</text></g>}
     {[0, 1, 2].map((f) => Array.from({ length: 8 }).map((_, i) => <rect key={f + '-' + i} x={-178 + i * 45 + (f % 2) * 6} y={150 + f * 46} width="36" height="36" rx="8" fill={!borra && k < n && m !== 'L' && (k * 5) % 24 === f * 8 + i ? '#7C5BD6' : '#DDD3EE'} />))}
     <g transform={`translate(150 260) scale(${borra ? 1.35 + 0.12 * Math.sin(t * 40) : 1})`}><rect x="-34" y="-26" width="68" height="52" rx="12" fill={borra ? '#D62839' : '#8E82A8'} stroke={OL} strokeWidth="3" /><path d="M-12 -11 L12 11 M12 -11 L-12 11" stroke="#FFF" strokeWidth="7" strokeLinecap="round" /></g></g>; };
@@ -995,18 +1000,22 @@ const VideoTL = ({ TL, elenco }) => { const f = useCurrentFrame(), t = f / FPSV;
     <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ />{elenco && <DefsElenco />}
       <g transform={`translate(${sh - panX - wb * 260} ${sh * 0.3})`} style={wb > 0 ? { filter: `blur(${wb * 16}px)` } : undefined}>
         <g transform={`translate(${P.cx} ${P.cy}) scale(${z * P.bgS * (elenco ? 1 + Math.abs(P.pan || 0) / 1500 + wb * 0.3 : 1)}) translate(${-P.cx} ${-P.cy})`}>
-          <g style={{ filter: `blur(${P.blur}px)` }}><Set t={t} carteles={P.carteles} /></g>
+          {P.set2 && <defs><clipPath id="mitI"><rect x="-2000" y="-2000" width="2952" height="5000" /></clipPath><clipPath id="mitD"><rect x="968" y="-2000" width="3000" height="5000" /></clipPath></defs>}
+          {P.set2 ? <g><g clipPath="url(#mitI)"><g transform="translate(-520 0)"><Set t={t} /></g></g><g clipPath="url(#mitD)"><g transform="translate(330 0)">{SETS[P.set2]({ t })}</g></g></g>
+            : <g style={{ filter: `blur(${P.blur}px)` }}><Set t={t} carteles={P.carteles} /></g>}
         </g>
         <rect width={W} height={H} fill={tc} opacity={to} style={{ mixBlendMode: 'multiply' }} />
         {esObj && <rect width={W} height={H} fill="#140C1C" opacity="0.35" />}
         {fx.includes('corazones') && <Corazones t={t} n={11} />}
         <g transform={`translate(${P.cx} ${P.cy}) scale(${z}) translate(${-P.cx} ${-P.cy})`}>
-          {P.pj.map((c, i) => <PJv key={i} c={c} t={t} ta={P.a} elenco={elenco} />)}
+          <g style={fx.includes('silueta') ? { filter: 'brightness(0.05)' } : undefined}>{P.pj.map((c, i) => <PJv key={i} c={c} t={t} ta={P.a} elenco={elenco} />)}</g>
           {esObj && P.obj && OBJ[P.obj] && <g transform={`translate(960 ${P.objY || 540}) scale(${P.objS || 1.25})`} filter="url(#rim3)">
             <circle r="330" fill="#FFE6B0" opacity="0.18" style={{ mixBlendMode: 'screen' }} />{OBJ[P.obj]({ t: tl })}</g>}
           {!esObj && P.obj && OBJ[P.obj] && <g transform={`translate(${P.objX || 1360} 760) scale(0.55)`} filter="url(#rim3)">{OBJ[P.obj]({ t: tl })}</g>}
         </g>
-        {P.chat && <g transform={esObj ? `translate(960 545) scale(${1.32 * z * (P.objS > 1.3 ? 1.12 : 1)})` : 'translate(1530 600) scale(0.95)'} filter="url(#rim3)"><Chat m={P.chat[0]} txt={P.chat[1]} t={t - P.chat[2]} d={P.chat[3]} /></g>}
+        {P.chat && <g transform={esObj ? `translate(960 545) scale(${1.32 * z * (P.objS > 1.3 ? 1.12 : 1)})` : 'translate(1390 560) scale(1.2)'} filter="url(#rim3)"><Chat m={P.chat[0]} txt={P.chat[1]} t={t - P.chat[2]} d={P.chat[3]} /></g>}
+        {P.set2 && <g><rect x="951" y="-20" width="18" height="1120" fill="#FFF8E6" /><path d={`M960 0 ${Array.from({ length: 12 }).map((_, i) => `L${960 + (i % 2 ? 1 : -1) * (22 + 14 * Math.sin(t * 22 + i))} ${(i + 1) * 90}`).join(' ')}`} fill="none" stroke="#FFD84A" strokeWidth="12" strokeLinejoin="round" /></g>}
+        {P.pizarra && <Pizarra txt={P.pizarra[0]} pie={P.pizarra[1]} t={t - P.pizarra[2]} />}
         {P.susto !== undefined && P.pj.length > 0 && <Lineas x={P.pj[0].x} y={P.pj[0].y - P.pj[0].s * 600} t={ts} />}
         {fx.includes('gente') && <g style={{ filter: 'blur(2px)' }}><Gente t={t} /></g>}
         {fx.includes('nieve') && <Nieve t={t} />}
@@ -1096,6 +1105,13 @@ const Thumb54 = () => { const t = 1.2; return <AbsoluteFill style={{ background:
     <g transform="translate(960 1010) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">DESEO #12</text>
       <text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#FFD84A" strokeWidth="2">DESEO #12</text></g>
   </svg></AbsoluteFill>; };
+// v56: letrero gigante para comparar «EN SERIO» y «ENSERIO» (y la tarea corregida en rojo)
+const Pizarra = ({ txt, pie, t }) => { const hoja = pie.startsWith('TAREA'), k = pop(t, 0.3), n = Math.floor(txt.length * Math.min(1, Math.max(0, (t - 0.25) / 0.7)));
+  return <g transform={`translate(960 520) scale(${k}) rotate(${hoja ? -3 : 0})`}><rect x="-640" y="-270" width="1280" height="540" rx="22" fill={hoja ? '#FFFDF4' : '#1F5A43'} stroke={hoja ? OL : '#8A5A34'} strokeWidth={hoja ? 6 : 26} />
+    {hoja && [-150, -60, 30, 120, 210].map((y) => <path key={y} d={`M-600 ${y} L600 ${y}`} stroke="#BFD6EE" strokeWidth="4" />)}
+    <text y={hoja ? 24 : 40} textAnchor="middle" fontFamily={TIT3} fontSize={hoja ? 170 : 220} fill={hoja ? '#2B2340' : '#FFFDF2'}>{txt.slice(0, n)}</text>
+    {hoja && t > 1.1 && <ellipse cy="-35" rx="380" ry="135" fill="none" stroke="#D62839" strokeWidth="14" strokeDasharray="1750" strokeDashoffset={1750 * (1 - Math.min(1, (t - 1.1) / 0.5))} />}
+    <g transform="translate(0 270)"><rect x={-pie.length * 17 - 50} y="-42" width={pie.length * 34 + 100} height="84" rx="42" fill={pie === 'BRUNO' ? '#A3174C' : '#1D8443'} stroke={OL} strokeWidth="5" /><text y="18" textAnchor="middle" fontFamily={TIT3} fontSize="50" fill="#FFF">{pie}</text></g></g>; };
 const Video56 = () => <VideoTL TL={TL56} elenco />;
 // Miniatura v56 (regla 9): mismo dibujo; Xeno en pánico, Sofía leyendo lo que él borró.
 const Thumb56 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
