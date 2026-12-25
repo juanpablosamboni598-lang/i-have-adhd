@@ -4,6 +4,9 @@
 set -u; cd "$(dirname "$0")"
 PY=/home/user/tools/qwen-venv/bin/python
 while pgrep -f "voces56.py" >/dev/null; do sleep 60; done
+# Voces de los amigos (25 dic): AMIGOS=carpeta con los 5 audios. Sin esa carpeta no sigue, para no caer en las voces automáticas.
+[ -n "${AMIGOS:-}" ] && { $PY -I recorta_amigos.py "$AMIGOS" || exit 1; }
+[ -s audio/l002.wav ] || { echo "faltan las voces de los amigos: AMIGOS=carpeta ./pipeline56.sh"; exit 1; }
 $PY -I voces56.py | tail -1                       # rellena lo que falte y escribe duraciones.json
 python3 -I timeline56.py
 $PY -I mezcla56.py | tail -1
