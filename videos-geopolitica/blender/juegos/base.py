@@ -129,3 +129,47 @@ def ik(S, T, l1, l2, polo):
 def eje(A, B, frente):
     """Matriz con -Z a lo largo de A→B y -Y hacia `frente` (caras rectas, sin girar la caja)."""
     z = (Vector(A) - Vector(B)).normalized(); y = -Vector(frente); y = y - z * y.dot(z); y = y.normalized() if y.length > 1e-3 else z.orthogonal(); x = y.cross(z); return Matrix(((x.x, y.x, z.x, A[0]), (x.y, y.y, z.y, A[1]), (x.z, y.z, z.z, A[2]), (0, 0, 0, 1)))
+
+# ---------- animación: cada cuadro borra lo móvil y lo vuelve a construir; lo fijo (decorado) se queda ----------
+def sua(t, a, b): x = min(1, max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x)
+def reb(t, a, b): x = min(1, max(0, (t - a) / (b - a))); return 1 + 2.2 * (x - 1) ** 3 + 1.2 * (x - 1) ** 2 if x < 1 else 1   # llega pasándose un poco
+def mez(a, b, k): return tuple(x + (y - x) * k for x, y in zip(a, b)) if isinstance(a, tuple) else a + (b - a) * k
+def salto(t, *T):
+    """Hipo: (alto, estirado, cabezazo) para cada instante de T."""
+    z = s = c = 0
+    for t0 in T:
+        x = t - t0
+        if -.13 < x < 0: s -= .10 * math.sin(math.pi * (x + .13) / .13 / 2)
+        if 0 <= x < .27: z += .16 * math.sin(math.pi * x / .27); s += .13 * math.sin(math.pi * x / .27)
+        if 0 <= x < 1.1: s += -.10 * math.exp(-(x - .27) * 7) * math.cos((x - .27) * 24) * (x >= .27); c += 20 * math.exp(-x * 5) * math.sin(min(1, x / .07) * math.pi / 2)
+    return z, 1 + s, -c
+def envolvente(wav, fps=30):
+    """Volumen por cuadro (0–1) para mover la boca."""
+    import wave; w = wave.open(wav); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768; n = w.getframerate() // fps; e = [float(np.sqrt(np.mean(a[i:i + n] ** 2))) for i in range(0, len(a), n)]; m = max(e) or 1; return [x / m for x in e]
+def cajas(nom, L, m):
+    """Muchas cajas en una malla. L = [(centro, lado, (rx, ry, rz))]; m = material o lista con índice en el 4.º dato."""
+    v, f, mi = [], [], []
+    for q in L:
+        R_ = Euler(q[2]).to_matrix()
+        for k, F_ in CARAS.items(): i = len(v); v += [tuple(R_ @ (Vector((a - .5, b - .5, c - .5)) * q[1]) + Vector(q[0])) for a, b, c in F_]; f.append((i, i + 1, i + 2, i + 3)); mi.append(q[3] if len(q) > 3 else 0)
+    return objeto(nom, v, f, None, mi, m if isinstance(m, list) else [m]) if v else None
+def ajustes(spp=4, w=1080, h=1920, esc=62):
+    c = bpy.context.scene.cycles; c.samples = spp; c.use_adaptive_sampling = False; c.max_bounces = 4; c.diffuse_bounces = 3; c.glossy_bounces = 2; c.denoising_quality = 'BALANCED'; c.denoising_prefilter = 'FAST'; r = bpy.context.scene.render; r.resolution_x, r.resolution_y, r.resolution_percentage = w, h, esc; r.threads_mode = 'FIXED'; r.threads = int(os.environ.get('HILOS', '4'))
+def anima(PLANOS, sal, elegidos=None, spp=4, esc=62, fps=30, paso=1, post=None):
+    """PLANOS = [dict(n, dur, est, cua, tam=(w, h) opcional)]. Reanuda: salta los cuadros que ya existen."""
+    import time
+    for P in PLANOS:
+        if elegidos and P['n'] not in elegidos: continue
+        N = round(P['dur'] * fps); D = f'{sal}/{P["n"]}'; os.makedirs(D, exist_ok=True); falta = [i for i in range(0, N, paso) if not os.path.exists(f'{D}/{i:04d}.jpg') and i % int(os.environ.get('DE', '1')) == int(os.environ.get('YO', '0'))]
+        if not falta: continue
+        MT.clear(); IM.clear(); nueva(); ajustes(spp, *P.get('tam', (1080, 1920)), esc); P['est'](); fijo = set(bpy.data.objects); t0 = time.time()
+        for i in falta:
+            P['cua'](i / fps); p = f'{TMP}/{P["n"]}_{i}.png'; render(p); im = Image.open(p).convert('RGB'); im = post(im, P, i / fps) if post else im; im.save(f'{D}/{i:04d}.tmp.jpg', quality=96); os.replace(f'{D}/{i:04d}.tmp.jpg', f'{D}/{i:04d}.jpg'); os.remove(p)
+            q = [o for o in bpy.data.objects if o not in fijo]; dd = {o.data for o in q if o.data}; bpy.data.batch_remove(q); bpy.data.batch_remove(list(dd))
+        print('PLANO', P['n'], len(falta), 'cuadros', round((time.time() - t0) / len(falta), 1), 's/cuadro', flush=True)
+def brillo(im, col=(80, 255, 60), k=.9, r=.018):
+    """Halo alrededor de lo que brilla en ese color."""
+    from PIL import ImageFilter
+    a = np.asarray(im, float); m = np.clip((a[..., 1] - np.maximum(a[..., 0], a[..., 2]) - 70) / 110, 0, 1) * (a[..., 1] > 175); g = np.zeros(m.shape); w = im.width
+    for f in (r, r * 3): g += np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(w * f)), float) / 255 * .6
+    return Image.fromarray(np.clip(255 - (255 - a) * (1 - np.clip(g[..., None] * k, 0, 1) * np.array(col) / 255), 0, 255).astype(np.uint8))

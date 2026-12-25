@@ -13,32 +13,53 @@ def piel(p):
     for u, v in ((0, 16), (16, 48)): s[v + 13:v + 16, u:u + 16] = np.clip(np.array(hx(p['zap'])) + r.integers(-6, 7, (3, 16, 1)), 0, 255)
     if p.get('extra'): p['extra'](s, r)
     return s
-def cara(e, ojo='#6B3F1D', ceja='#2A1710', n=512):
-    """Cara dibujada en vector: se cambia de golpe, como en la referencia."""
-    K = 2; N = n * K; im = Image.new('RGBA', (N, N), (0, 0, 0, 0)); d = ImageDraw.Draw(im); q = N / 512
+CA = {}
+def cara(e, ojo='#6B3F1D', ceja='#2A1710', boca=None, mira=(0, 0), hollin=False, n=512):
+    """e = ojos y cejas: calma feliz susto pena enojo cierra apreta brilla rendija espiral. boca: m sonrisa, o, a, g grito, q1/q2 masticar, d dientes, t triste, l línea."""
+    k = (e, ojo, ceja, boca, mira, hollin)
+    if k in CA: return CA[k]
+    K = 2; N = n * K; im = Image.new('RGBA', (N, N), (0, 0, 0, 0)); d = ImageDraw.Draw(im); q = N / 512; T = '#1B0F0B'
     def R(x, y, w, h, c, r=0): d.rounded_rectangle([x * q, y * q, (x + w) * q, (y + h) * q], r * q, fill=c)
-    def curva(P, w, c='#1B0F0B'):
-        P = [Vector(p) for p in P]; pts = [((1 - t) ** 2 * P[0] + 2 * t * (1 - t) * P[1] + t * t * P[2]) * q for t in np.linspace(0, 1, 40).tolist()]
-        for a in pts: d.ellipse([a.x - w * q / 2, a.y - w * q / 2, a.x + w * q / 2, a.y + w * q / 2], fill=c)
-    brillo = e in ('brilla', 'grito'); os_ = {'calma': (96, 112, 0), 'susto': (108, 132, 0), 'pena': (100, 104, 0), 'mira': (98, 112, 0), 'grito': (104, 112, 0), 'brilla': (104, 100, 0), 'hipo': (0, 0, 0)}[e]
-    for i, cx in enumerate((136, 376)):
-        w, h, _ = os_; g = -1 if i == 0 else 1
-        if e == 'hipo': curva([(cx - 48, 258), (cx, 300), (cx + 48, 258)], 13)
+    def curva(P, w, c=T):
+        P = [Vector(p) for p in P]
+        for t in np.linspace(0, 1, 40).tolist(): a = ((1 - t) ** 2 * P[0] + 2 * t * (1 - t) * P[1] + t * t * P[2]) * q; d.ellipse([a.x - w * q / 2, a.y - w * q / 2, a.x + w * q / 2, a.y + w * q / 2], fill=c)
+    osc = lambda c, f: '#%02X%02X%02X' % tuple(int(min(255, v * f)) for v in hx(c))
+    if hollin:
+        r = np.random.default_rng(3); [R(x * 32, y * 32, 32, 32, '#5FD93F' if r.random() < .6 else '#9BEF7E') for x in range(16) for y in range(16) if r.random() < .26 and not (y in (6, 7, 8, 9, 10) and x in (2, 3, 4, 5, 6, 9, 10, 11, 12, 13))]
+    V = e in ('brilla', 'rendija')
+    for i, cx in enumerate((134, 378)):
+        g = -1 if i == 0 else 1; w, h = {'susto': (122, 142), 'brilla': (128, 128), 'rendija': (128, 62), 'enojo': (112, 84)}.get(e, (114, 122)); y = 262 - h / 2
+        if e in ('cierra', 'feliz'): f = 1 if e == 'cierra' else -1; curva([(cx - 52, 262), (cx, 262 + 36 * f), (cx + 52, 262)], 13)
+        elif e == 'apreta': curva([(cx - g * 46, 226), (cx, 244), (cx + g * 6 - g * 46 + g * 40, 262)], 13); curva([(cx - g * 46, 298), (cx, 280), (cx, 262)], 13)
         else:
-            y = 262 - h / 2; R(cx - w / 2 - 5, y - 5, w + 10, h + 10, '#1B0F0B', 12); R(cx - w / 2, y, w, h, '#FFFFFF' if not brillo else '#DFFFD8', 8)
-            iw = w * .5; ix = cx - iw / 2 + (-g * 10) + {'mira': 16, 'pena': 0}.get(e, 0); iy = y + h * (.28 if e != 'pena' else .3); ih = h * .68
-            R(ix, iy, iw, ih, ojo if not brillo else '#8CFF6A', 4); R(ix + iw * .22, iy + ih * .24, iw * .56, ih * .62, '#120A08' if not brillo else '#F6FFF2'); R(ix + iw * .1, iy + ih * .06, iw * .32, ih * .28, '#FFFFFF')
-        by = {'calma': 176, 'susto': 150, 'pena': 182, 'mira': 172, 'grito': 176, 'brilla': 184, 'hipo': 196}[e]; inc = {'pena': 18, 'susto': 10, 'grito': 20, 'hipo': 10}.get(e, -4)
-        curva([(cx + g * 56, by + inc), (cx, by - 14), (cx - g * 52, by - inc)], 17, ceja)
-    if e == 'calma': curva([(218, 392), (256, 412), (294, 392)], 9)
-    if e == 'mira': curva([(236, 402), (258, 396), (280, 402)], 9)
-    if e == 'pena': curva([(212, 416), (256, 382), (300, 416)], 10)
-    if e in ('susto', 'hipo'): d.ellipse([234 * q, 376 * q, 278 * q, 424 * q], fill='#3A0D12', outline='#1B0F0B', width=int(7 * q))
-    if e in ('grito',): R(170, 356, 172, 120, '#1B0F0B', 14); R(179, 365, 154, 102, '#4A0F16', 8); R(192, 365, 128, 24, '#FFFFFF'); R(200, 432, 112, 35, '#E2606C', 10)
-    if e == 'brilla': R(196, 392, 120, 44, '#1B0F0B', 10); R(204, 400, 104, 28, '#FFFFFF', 4); [R(204 + 26 * i, 400, 3, 28, '#1B0F0B') for i in range(1, 4)]
-    if e == 'pena':
-        for cx in (150, 362): R(cx, 318, 20, 66, '#8FD4FF', 9)
-    return np.asarray(im.resize((n, n), Image.LANCZOS))
+            R(cx - w / 2 - 6, y - 12, w + 12, h + 18, T, 10); R(cx - w / 2, y, w, h, '#C9FFBE' if V else '#FFFFFF', 5); R(cx - w / 2, y, w, h * .16, '#8FEF7E' if V else '#CDD3E2', 5)
+            iw, ih = w * .54, h * .8; ix = min(max(cx - iw / 2 - g * 9 + mira[0] * 24, cx - w / 2 + 3), cx + w / 2 - iw - 3); iy = y + (h - ih) * (.5 + .5 * mira[1])
+            if e == 'susto': iw, ih = w * .36, h * .42; ix, iy = cx - iw / 2 + mira[0] * 22, y + (h - ih) / 2 + mira[1] * 16
+            c = '#1FD800' if V else ojo; R(ix, iy, iw, ih, osc(c, .72), 4); R(ix, iy + ih * .4, iw, ih * .6, c, 4); R(ix + iw * .1, iy + ih * .72, iw * .8, ih * .2, osc(c, 1.5) if not V else '#7CFF5A')
+            R(ix + iw * .26, iy + ih * .26, iw * .48, ih * .46, '#0A5A00' if V else '#120A08'); R(ix + iw * .06, iy + ih * .08, iw * .4, ih * .34, '#FFFFFF'); R(ix + iw * .62, iy + ih * .62, iw * .24, ih * .2, '#FFFFFF')
+        by, inc = {'susto': (146, 12), 'pena': (176, 20), 'enojo': (206, -20), 'brilla': (166, 18), 'rendija': (206, -16), 'cierra': (190, 4), 'feliz': (176, 6), 'apreta': (192, -16)}.get(e, (172, 0)); curva([(cx + g * 60, by + inc), (cx, by - 12), (cx - g * 56, by - inc)], 20, ceja)
+        if e == 'pena': R(cx - 30, 322, 22, 90, '#8FD4FF', 9); R(cx - 26, 326, 7, 60, '#D9F1FF', 3)
+    b = boca or {'susto': 'o', 'pena': 't', 'brilla': 'd'}.get(e, 'm')
+    if b == 'm': curva([(210, 392), (256, 420), (302, 392)], 10)
+    if b == 'l': curva([(222, 402), (256, 402), (290, 402)], 10)
+    if b == 't': curva([(208, 420), (256, 384), (304, 420)], 11)
+    if b == 'q1': curva([(214, 404), (250, 388), (298, 410)], 11)
+    if b == 'q2': curva([(218, 412), (262, 424), (292, 398)], 11)
+    if b == 'o': R(226, 372, 60, 58, T, 16); R(235, 381, 42, 42, '#5A1620', 10)
+    if b == 'a': R(198, 366, 116, 74, T, 14); R(206, 374, 100, 58, '#5A1620', 8); R(214, 374, 84, 16, '#FFFFFF'); R(222, 412, 68, 20, '#E2606C', 8)
+    if b == 'g': R(158, 344, 196, 142, T, 14); R(168, 354, 176, 122, '#4A0F16', 8); R(182, 354, 148, 26, '#FFFFFF'); R(192, 436, 128, 40, '#E2606C', 12)
+    if b == 'd': R(186, 382, 140, 54, T, 10); R(195, 391, 122, 36, '#FFFFFF', 4); [R(195 + 24 * i, 391, 4, 36, T) for i in range(1, 5)]; R(195, 408, 122, 3, T)
+    CA[k] = np.asarray(im.resize((n, n), Image.LANCZOS)); return CA[k]
+PI = {}
+def piel_tela(nom, p):
+    """Píxeles del juego + tejido fino en la ropa, como en la referencia."""
+    if nom in PI: return PI[nom]
+    s = piel(p); K = 16; g = np.kron(s, np.ones((K, K, 1))).astype(float); n = 64 * K; X = np.arange(n)[None]; Y = np.arange(n)[:, None]; r = np.random.default_rng(1)
+    dp = np.abs(s.astype(int) - np.array(hx(p['piel']))).max(2) > 30; dp[:16] = False; T = np.kron(dp, np.ones((K, K))).astype(float)[..., None]
+    punto_ = (np.sin(X * 2 * np.pi / 8) * 6 + np.sin(Y * 2 * np.pi / 5 + (X // 8 % 2) * np.pi) * 4)[..., None] + r.normal(0, 3.5, (n, n, 1)); g += T * punto_ + (1 - T) * r.normal(0, 1.2, (n, n, 1))
+    if p.get('hollin'): u = r.random((64, 64)); m = np.kron(u < .3, np.ones((K, K)))[..., None]; g = np.where(m, np.kron(np.where((u < .18)[..., None], hx('#5FD93F'), hx('#9BEF7E')), np.ones((K, K, 1))), g)
+    PI[nom] = np.clip(g, 0, 255).astype(np.uint8); return PI[nom]
+PE = {}
 def pelo(p):
     """Voxels en coordenadas de cabeza (px): x -4..3, y -4..3, z 0..7; una capa por fuera."""
     r = random.Random(p.get('sem', 1)); c0 = p['pelo']; P = ['#%02X%02X%02X' % tuple(int(max(0, min(255, v + k))) for v in hx(c0)) for k in (-14, -5, 5, 14)]; L = {}
@@ -61,11 +82,16 @@ def pelo(p):
             for k in (0, 1): L[(s + k, 0, 5)] = L[(s + k, 1, 5)] = p.get('liga', '#F0679E')
     if p.get('cola') == 'mono': [pon(x, y, z) for x in range(-2, 2) for y in range(0, 4) for z in range(9, 12)]
     if p.get('barba'): [L.__setitem__((x, -5, z), P[(x + z) % 2]) for x in range(-4, 4) for z in (0,)]; [L.__setitem__((x, y, z), P[1]) for x in (-5, 4) for y in range(-4, -1) for z in (0, 1, 2)]
+    if p.get('hollin'):   # pelo parado y chamuscado
+        for x in range(-5, 5):
+            for y in range(-5, 5):
+                for z in range(9, 9 + r.choice([1, 2, 3, 4, 5]) * ((x + y) % 2)): L[(x, y, z)] = P[0]
+        L = {k: (r.choice(['#5FD93F', '#9BEF7E']) if r.random() < .22 else c) for k, c in L.items()}
     return [(k, v) for k, v in L.items()]
-def persona(nom, p, pos=(0, 0, 0), ry=0, e='calma', esc=1, tronco=(0, 0, 0), cabeza=(0, 0, 0), manoD=None, manoI=None, pieD=None, pieI=None, cadera=0, bri=0, hincha=1, cara_ojo=None):
+def persona(nom, p, pos=(0, 0, 0), ry=0, e='calma', esc=1, sq=1, boca=None, mira=(0, 0), tronco=(0, 0, 0), cabeza=(0, 0, 0), manoD=None, manoI=None, pieD=None, pieI=None, cadera=0, bri=0, hincha=1, cara_ojo=None):
     """Manos y pies en coordenadas del personaje (m, sin escalar; -Y es el frente). hincha > 1 = inflado como a punto de explotar; bri = brillo blanco."""
-    im = imagen('piel_' + nom, piel(p)); ma = mat(f'piel_{nom}_{bri}', img=im, rug=.82, esp=.25, emis='img' if bri else None, fuerza=bri)
-    B = Matrix.Translation(pos) @ Matrix.Rotation(math.radians(ry), 4, 'Z') @ Matrix.Scale(esc, 4); g = PX
+    im = imagen('piel_' + nom, piel_tela(nom, p)); ma = mat(f'piel_{nom}_{bri}', img=im, pixel=False, rug=.86, esp=.2, emis='img' if bri else None, fuerza=bri)
+    B = Matrix.Translation(pos) @ Matrix.Rotation(math.radians(ry), 4, 'Z') @ Matrix.Diagonal((esc / sq ** .5, esc / sq ** .5, esc * sq, 1)); g = PX
     H = Vector((0, 0, 12 * g + cadera)); T = B @ Matrix.Translation(H) @ Euler([math.radians(a) for a in tronco]).to_matrix().to_4x4(); iB = B.inverted(); LT = iB @ T
     def seg(a, uv, A, C, fr, z0, h, ancho=1):  # tramo que cuelga de A hacia C
         o = caja(nom, (a[0] * ancho, a[1] * ancho, h), (0, 0, 0), ma, uv); o.data.transform(Matrix.Translation((0, 0, -h / 2 + z0))); o.matrix_world = B @ eje(A, C, fr); return o
@@ -81,9 +107,10 @@ def persona(nom, p, pos=(0, 0, 0), ry=0, e='calma', esc=1, tronco=(0, 0, 0), cab
     if p.get('falda'): f = objeto(nom + 'f', [(x * w, y * d, z) for z, w, d in ((3 * g, 4.15 * g, 2.15 * g), (-7 * g, 5.3 * g, 3.3 * g)) for x, y in ((-1, -1), (1, -1), (1, 1), (-1, 1))], [(4, 5, 1, 0), (5, 6, 2, 1), (6, 7, 3, 2), (7, 4, 0, 3)], mats=[mat('f' + nom, p['falda'], rug=.9)]); f.matrix_world = T
     C = T @ Matrix.Translation((0, 0, 12 * g)) @ Euler([math.radians(a) for a in cabeza]).to_matrix().to_4x4(); k = p.get('cab', 1); C = C @ Matrix.Scale(k, 4)
     o = caja(nom + 'c', (8 * g,) * 3, (0, 0, 0), ma, caja_uv(0, 0, 8, 8, 8)); o.matrix_world = C @ Matrix.Translation((0, 0, 4 * g))
-    f = cara(e, p.get('ojo', '#6B3F1D'), p.get('ceja', '#2A1710')); luz = e in ('brilla', 'grito') and bri
-    plano(nom + 'k', 7.6 * g, 7.6 * g, mat(f'cara_{nom}_{e}_{bri}', img=imagen(f'cara_{nom}_{e}', f), alfa=True, pixel=False, rug=.6, emis='img' if luz else None, fuerza=1.6 if luz else 0), C @ Matrix.Translation((0, -4 * g - .004, 3.7 * g)))
-    v = voxeles(nom + 'p', pelo(p), C @ Matrix.Scale(1.0, 4), g); return C
+    H_ = bool(p.get('hollin')); f = cara(e, p.get('ojo', '#6B3F1D'), p.get('ceja', '#2A1710'), boca, mira, H_); luz = e in ('brilla', 'rendija'); kn = f'cara_{nom}_{e}_{boca}_{mira}'
+    plano(nom + 'k', 7.7 * g, 7.7 * g, mat(kn, img=imagen(kn, f), alfa=True, pixel=False, rug=.5, emis='img' if luz else None, fuerza=.9 if luz else 0), C @ Matrix.Translation((0, -4 * g - .004, 3.75 * g)))
+    if nom not in PE: PE[nom] = pelo(p)
+    voxeles(nom + 'p', PE[nom], C, g); return C
 def _tor(s, x, y, w, h, c): s[20 + y:20 + y + h, 20 + x:20 + x + w] = hx(c) if isinstance(c, str) else c
 def _bot(c, x=3, n=4): return lambda s: [_tor(s, x, 2 + 3 * i, 1, 1, c) for i in range(n)]
 def ropa_nino(s, r):

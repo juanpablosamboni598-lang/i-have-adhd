@@ -1,0 +1,88 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "mama",
+   "t": "Y un poquito de azúcar.",
+   "e": "Canturrea contenta."
+  },
+  {
+   "id": "b1",
+   "q": "nino",
+   "t": "¡Mmm, qué rica!",
+   "e": "Con la boca llena, feliz."
+  },
+  {
+   "id": "b2",
+   "q": "nino",
+   "t": "¡Hip!",
+   "e": "Un hipo agudo y repentino, muy corto."
+  },
+  {
+   "id": "c1",
+   "q": "mama",
+   "t": "¿Cómo que no es azúcar?",
+   "e": "Muy sorprendida."
+  },
+  {
+   "id": "c2",
+   "q": "mama",
+   "t": "¡Hip!",
+   "e": "Un hipo repentino, muy corto."
+  },
+  {
+   "id": "d1",
+   "q": "papa",
+   "t": "¡Uy, galletas!",
+   "e": "Emocionado, con hambre."
+  },
+  {
+   "id": "d2",
+   "q": "papa",
+   "t": "¡Hip!",
+   "e": "Un hipo grave y repentino, muy corto."
+  },
+  {
+   "id": "e1",
+   "q": "abuela",
+   "t": "¡Traje más!",
+   "e": "Alegre, sin darse cuenta de nada."
+  },
+  {
+   "id": "f1",
+   "q": "abuela",
+   "t": "Mmm. Me quedaron deliciosas.",
+   "e": "Tranquila y orgullosa, saboreando."
+  },
+  {
+   "id": "g1",
+   "q": "abuela",
+   "t": "Les falta sal.",
+   "e": "Muy tranquila, seria, sin emoción."
+  },
+  {
+   "id": "g2",
+   "q": "abuela",
+   "t": "¡Hip!",
+   "e": "Un hipo repentino, muy corto."
+  },
+  {
+   "id": "x1",
+   "q": "nino",
+   "t": "¡Aaaaah!",
+   "e": "Grito de susto cómico."
+  },
+  {
+   "id": "x2",
+   "q": "mama",
+   "t": "¡Aaaaah!",
+   "e": "Grito de susto cómico."
+  },
+  {
+   "id": "x3",
+   "q": "papa",
+   "t": "¡Aaaaah!",
+   "e": "Grito grave de susto cómico."
+  }
+ ]
+}
