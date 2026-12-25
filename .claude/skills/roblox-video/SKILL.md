@@ -39,6 +39,14 @@ Ejemplo completo: `r01` ("Mamá te dejó cuidando su planta"). Copia el formato;
 - Voces inventadas con `voz_disenada.py`: sílabas y gritos cortos, nunca frases.
 - Música cómica baja (−17 a −25 dB) que **se calla** en el accidente, en la entrada de la autoridad y en la explosión.
 
+## Versión Blender (la más fiel; pedida por el dueño)
+Ejemplo: `r02`. Tabla segundo a segundo contra la referencia: `videos-geopolitica/shorts-virales/TABLAS_M02_R02.md`.
+- Código: `videos-geopolitica/blender/juegos/` (`base.py`, `roblox.py` con los personajes, `r02.py` con los planos). Python con `bpy`, `pillow` y `numpy` en un venv.
+- Orden: voces con Qwen → `<v>_tiempos.json` → 3 fotogramas junto a la referencia y OK del dueño → `lanza.sh <v> <cuadros> <voces> <python>` → `herramientas/montar_blender.py <v> <cuadros> <voces> <salida>`.
+- Cycles con 4 muestras y limpieza de ruido se ve casi como con 16. EEVEE no arranca en este entorno.
+- Revisa primero cada plano a baja resolución con pocos cuadros. Para corregir un plano, borra solo su carpeta de cuadros y relanza.
+- Look: muñecos lisos de Roblox, cuarto claro, cámara a la altura del personaje y cara de susto muy grande. Sin música, como la referencia. Sin subir contraste: endurece la alfombra.
+
 ## Paso a paso
 Todo desde `videos-geopolitica/`. `ID` = r02, r03…; `T` = carpeta temporal fuera del repo.
 1. **Historia:** una frase "POV: …" y 28–32 planos con acción, cara y sonido. Comprueba que se entiende sin sonido.

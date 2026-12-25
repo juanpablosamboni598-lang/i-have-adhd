@@ -1,0 +1,34 @@
+{
+ "lineas": [
+  {
+   "id": "l1",
+   "q": "leo",
+   "t": "¡Hoy sí hago la tarea!",
+   "e": "Muy decidido y animado."
+  },
+  {
+   "id": "l2",
+   "q": "leo",
+   "t": "¡Uooooh!",
+   "e": "Grito cómico al resbalarse."
+  },
+  {
+   "id": "l4",
+   "q": "leo",
+   "t": "¡Un juego!",
+   "e": "Feliz y sorprendido, rápido."
+  },
+  {
+   "id": "l6",
+   "q": "leo",
+   "t": "¿Cuál tarea?",
+   "e": "Nervioso, fingiendo que no sabe nada, con voz temblorosa."
+  },
+  {
+   "id": "m1",
+   "q": "mamal",
+   "t": "¿Y la tarea?",
+   "e": "Seria y seca."
+  }
+ ]
+}
