@@ -2,12 +2,11 @@
 # v56 · todo después del guion: espera la voz → línea de tiempo → mezcla → render por partes → unir → codificar → QC.
 # Uso: nohup ./pipeline56.sh > pipeline.log 2>&1 &   (reanuda: cada paso salta lo que ya está hecho)
 set -u; cd "$(dirname "$0")"
-PY=/home/user/tools/qwen-venv/bin/python
-while pgrep -f "voces56.py" >/dev/null; do sleep 60; done
+PY=${PY:-python3}   # necesita numpy
 # Voces de los amigos (25 dic): AMIGOS=carpeta con los 5 audios. Sin esa carpeta no sigue, para no caer en las voces automáticas.
 [ -n "${AMIGOS:-}" ] && { $PY -I recorta_amigos.py "$AMIGOS" || exit 1; }
 [ -s audio/l002.wav ] || { echo "faltan las voces de los amigos: AMIGOS=carpeta ./pipeline56.sh"; exit 1; }
-$PY -I voces56.py | tail -1                       # rellena lo que falte y escribe duraciones.json
+# (todas las voces, narrador incluido, son grabaciones reales: voces56.py ya no se usa)
 python3 -I timeline56.py
 $PY -I mezcla56.py | tail -1
 until ./render56.sh 4 300 | tail -1 | grep -q "todas las partes listas"; do sleep 5; done
