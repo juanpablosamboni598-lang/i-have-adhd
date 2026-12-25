@@ -45,7 +45,7 @@ Ejemplo: `r02`. Tabla segundo a segundo contra la referencia: `videos-geopolitic
 - Orden: voces con Qwen → `<v>_tiempos.json` → 3 fotogramas junto a la referencia y OK del dueño → `lanza.sh <v> <cuadros> <voces> <python>` → `herramientas/montar_blender.py <v> <cuadros> <voces> <salida>`.
 - Cycles con 4 muestras y limpieza de ruido se ve casi como con 16. EEVEE no arranca en este entorno.
 - Revisa primero cada plano a baja resolución con pocos cuadros. Para corregir un plano, borra solo su carpeta de cuadros y relanza.
-- Look: muñecos lisos de Roblox, cuarto claro, cámara a la altura del personaje y cara de susto muy grande. Sin música, como la referencia.
+- Look: muñecos lisos de Roblox, cuarto claro, cámara a la altura del personaje y cara de susto muy grande. Sin música, como la referencia. Sin subir contraste: endurece la alfombra.
 
 ## Paso a paso
 Todo desde `videos-geopolitica/`. `ID` = r02, r03…; `T` = carpeta temporal fuera del repo.
