@@ -74,7 +74,7 @@ def sacude(t, t0, a=.03): x = t - t0; return (a * math.sin(x * 70) * math.exp(-x
 # ---------- planos ----------
 def e_a(): cuarto(); escritorio(0, .3, True); luces(); caja('hb', (.24, .32, .012), (.0, .16, .885), PAPEL())
 def c_a(t):   # 1. "¡Hoy sí hago la tarea!" y el lápiz se le escapa
-    k = sua(t, 0, .25); f = t - 1.12; s = 1 + .02 * math.sin(t * 9); lm = (.95, -1.5, 3.9 + .25 * math.sin(t * 16) * (f < 0)) if f < .1 else mez((.95, -1.5, 3.9), (.9, -1.5, 2.6), sua(t, 1.25, 1.5))
+    k = sua(t, 0, .25); f = t - 1.70; s = 1 + .02 * math.sin(t * 9); lm = (.95, -1.5, 3.9 + .25 * math.sin(t * 16) * (f < 0)) if f < .1 else mez((.95, -1.5, 3.9), (.9, -1.5, 2.6), sua(t, 1.83, 2.05))
     avatar(LEO(), (0, .72, .0), (0, 0, 0), e='susto' if f > .12 else 'decidido', boca=boca('a', t, 'g' if f > .12 else 'm'), cadera=-.6, sq=s, tronco=(6, 0, 3 * math.sin(t * 5)), manoD=lm, manoI=(-.75, -1.25, 2.8), cabeza=(6 if f > .12 else -2 + 5 * math.sin(t * 14) * (f < 0), 0, 0))
     B = Vector((.37, .17, 1.52)); lapiz(tuple(B + Vector((0, 0, .09 * math.sin(t * 16))) if f < 0 else (B.x - .35 * f, B.y - 1.6 * f, B.z + 1.6 * f - 4.5 * f * f)), (20 + 900 * max(0, f), 20, 0), 1.6)
     hoja((-.02, .14, .905), (-90, 0, 4)); z = .07 * t; camara((0, -2.05 + z, 1.42), (0, .5, 1.22), 34, 6, (0, .4, 1.3))
@@ -155,7 +155,7 @@ def c_k(t):   # 11. se abre la puerta: mamá
     p = .1 * math.sin(max(0, t - .3) * 13) * (t > .3); av = sua(t, .1, .45); avatar(MAMA(), (0, mez(1.7, 1.02, av), .03 * abs(math.sin(t * 16)) * (1 - av)), (0, 0, 0), esc=.4, e='enojo', boca=boca('k', t, 't'), manoD=(1.12, -.35, 2.2), manoI=(-1.12, -.35, 2.2), pieD=(.55, -.25 - .3 * max(0, p) * 0, .28), cabeza=(-3 + 14 * p, 7 * p * 3, 0), tronco=(3, 0, 0)); camara((0, -1.75 + .16 * t, 1.62), (0, 1.0, 1.52), 38, 6, (0, .8, 1.6))
 def e_l(): cuarto(car=False); luces(.85)
 def c_l(t):   # 12. "Yo no fui"
-    puf((0, .75, .02), .12); s = 1 + .012 * math.sin(t * 8); v = .02 * math.sin(t * 60) * (t < .35); av = boca('l', t, 'onda'); fin = max(0, t - 1.25); avatar(LEO(), (v, .42, .22), (-14, 0, 0), e='susto' if t < .3 else 'nervios', boca='g' if t < .3 else av, sq=s, cadera=-.75, manoD=(.62, -1.75, 1.95), manoI=(-.62, -1.75, 1.95), pieD=(.95, -1.9, .1), pieI=(-.95, -1.9, .1), cabeza=(12, 0, 4 * math.sin(t * 5)), dedos=1.2); mando(Matrix.Translation((v, -.22, .92 - .5 * 0)) @ Matrix.Rotation(math.radians(38), 4, 'X'), 1.1)
+    puf((0, .75, .02), .12); s = 1 + .012 * math.sin(t * 8); v = .02 * math.sin(t * 60) * (t < .35); av = boca('l', t, 'onda'); avatar(LEO(), (v, .42, .22), (-14, 0, 0), e='susto' if t < .3 else 'nervios', boca='g' if t < .3 else av, sq=s, cadera=-.75, manoD=(.62, -1.75, 1.95), manoI=(-.62, -1.75, 1.95), pieD=(.95, -1.9, .1), pieI=(-.95, -1.9, .1), cabeza=(12, 0, 4 * math.sin(t * 5)), dedos=1.2); mando(Matrix.Translation((v, -.22, .92 - .5 * 0)) @ Matrix.Rotation(math.radians(38), 4, 'X'), 1.1)
     area((0, -2.6, 1.2), (0, .2, .9), 1.2, 30 * (.8 + .2 * math.sin(t * 23)), '#7FB0FF'); camara((0, -1.95 + .22 * t, 1.36), (0, .5, 1.12), 36, 6, (0, .2, 1.2))
 PL = [dict(n=n, est=e, cua=c) for n, e, c in (('a', e_a, c_a), ('b', e_b, c_b), ('c', e_c, c_c), ('d', e_p, c_d), ('e', e_e, c_e), ('f', e_f, c_f), ('g', e_g, c_g), ('h', e_h, c_h), ('i', e_p, c_i), ('j', e_j, c_j), ('k', e_k, c_k), ('l', e_l, c_l))]
 for p in PL: p['dur'] = DUR[p['n']]
