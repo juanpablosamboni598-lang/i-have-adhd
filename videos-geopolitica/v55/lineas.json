@@ -1,0 +1,1890 @@
+[
+{
+"who": "X",
+"txt": "Tres. Dos. Uno. A Mateo se le cae el helado.",
+"set": "feria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.34,
+"pose": "abajo"
+},
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.6,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.8,
+"pose": "abajo"
+}
+],
+"num": 11,
+"rot": "FERIA DEL PUEBLO · 5:07 P. M."
+},
+{
+"who": "MT",
+"txt": "¡Mi helado!",
+"set": "dulces",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "triste",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"fx": "susto",
+"obj": "helado"
+},
+{
+"who": "X",
+"txt": "Ahora Bruno grita perdedor.",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "K",
+"txt": "¡Perdedor! Oye… ¿cómo supiste?",
+"set": "tiro",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"cartel": "EN VIVO · 60 VIENDO"
+},
+{
+"who": "X",
+"txt": "Y ahora Sofía me pregunta si estoy nervioso.",
+"set": "feria",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.35,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.65,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Xeno… hoy no te subas a la noria.",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¿QUÉ?",
+"sil": "0.9"
+},
+{
+"who": "N",
+"txt": "Once veces has vivido esta misma cita. Y en once veces, Sofía nunca había dicho eso.",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"num": 11
+},
+{
+"who": "N",
+"txt": "Te adelanto algo. Antes de que se acabe tu boleto, vas a perder contra un pato de plástico, vas a tocar la trompeta sin saber, y vas a descubrir quién más te estaba mintiendo.",
+"set": "tiro",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"Perder contra un pato"
+],
+[
+"2",
+"Una trompeta"
+],
+[
+"3",
+"Alguien miente"
+]
+]
+},
+{
+"who": "N",
+"txt": "Once citas antes.",
+"set": "manana",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.35,
+"pose": "abajo"
+}
+],
+"rot": "TU CUARTO · 2 DE ENERO · 7:00 A. M.",
+"num": 1
+},
+{
+"who": "MT",
+"txt": "¡Hermano! ¡Hoy es tu primera cita con Sofía! Te compré el boleto de la feria.",
+"set": "manana",
+"tipo": "dos",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.38,
+"pose": "arriba"
+},
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.66,
+"pose": "abajo"
+}
+],
+"etq": [
+"MATEO",
+"MT"
+]
+},
+{
+"who": "X",
+"txt": "¿Por qué dice mitad de precio?",
+"set": "manana",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "MT",
+"txt": "Porque estaba en la caja de cosas perdidas. Soy buen amigo, pero barato.",
+"set": "manana",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "picaro",
+"x": 0.5,
+"pose": "cadera"
+}
+],
+"sello": "MITAD DE PRECIO"
+},
+{
+"who": "N",
+"txt": "Doce casillas para perforar. Y abajo, una letra chiquita que no lees. Nadie lee la letra chiquita.",
+"set": "manana",
+"tipo": "obj",
+"pj": [],
+"obj": "boleto",
+"etq": [
+"¿QUÉ DICE?",
+"obj"
+]
+},
+{
+"who": "N",
+"txt": "Cinco de la tarde. Llega Sofía. Y tú tienes un solo trabajo: decir hola.",
+"set": "feria",
+"tipo": "gp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.62,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.36,
+"pose": "abajo"
+}
+],
+"rot": "FERIA DEL PUEBLO · 5:00 P. M.",
+"etq": [
+"TU CRUSH",
+"S"
+]
+},
+{
+"who": "MA",
+"txt": "Buenas tardes, joven. ¿Boleto? Ay. Este modelo ya no lo hacen. Tu papá y yo tuvimos uno igualito.",
+"set": "taquilla",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "LA TAQUILLA · TU MAMÁ ES VOLUNTARIA"
+},
+{
+"who": "X",
+"txt": "Mamá, haz como que no me conoces.",
+"set": "taquilla",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "MA",
+"txt": "¿Quién dijo eso? ¡Que se divierta, desconocido! ¡Ponte la chaqueta!",
+"set": "taquilla",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "saluda"
+}
+],
+"pildora": "DESCONOCIDO CON CHAQUETA"
+},
+{
+"who": "X",
+"txt": "¡Feliz cumpleaños!",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "saluda"
+}
+],
+"kw": "¿CUMPLEAÑOS?"
+},
+{
+"who": "S",
+"txt": "No es mi cumpleaños.",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "Por si acaso.",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "MT",
+"txt": "¡No se preocupen por mí! Yo solo vine por el hel… ¡No!",
+"set": "dulces",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"fx": "susto",
+"obj": "helado"
+},
+{
+"who": "N",
+"txt": "A las cinco y siete, el helado de Mateo cae sobre la chaqueta de Sofía.",
+"set": "dulces",
+"tipo": "dos",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.35,
+"pose": "arriba"
+},
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.65,
+"pose": "abajo"
+}
+],
+"sello": "5:07"
+},
+{
+"who": "K",
+"txt": "¡Chat, la primera cita más triste del año! ¡Perdedor!",
+"set": "dulces",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"etq": [
+"BRUNO",
+"K"
+],
+"cartel": "EN VIVO · 60 VIENDO"
+},
+{
+"who": "N",
+"txt": "A las ocho, pierdes nueve veces seguidas contra un pato de plástico.",
+"set": "tiro",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "enojado",
+"x": 0.35,
+"pose": "senala"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.65,
+"pose": "abajo"
+}
+],
+"rot": "TIRO AL PATO · 8:00 P. M.",
+"pildora": "PATO 9 · TÚ 0"
+},
+{
+"who": "S",
+"txt": "¿Otra vez? Xeno, son nueve. El pato se ve cansado.",
+"set": "tiro",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "cadera"
+}
+]
+},
+{
+"who": "X",
+"txt": "Está arreglado. Ese pato entrena.",
+"set": "tiro",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enojado",
+"x": 0.5,
+"pose": "cadera"
+}
+]
+},
+{
+"who": "N",
+"txt": "Y a las diez, arriba de la noria, ella por fin te mira.",
+"set": "noria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"rot": "LA NORIA · 9:59 P. M.",
+"fx": "corazones"
+},
+{
+"who": "S",
+"txt": "Xeno, la verdad es que yo…",
+"set": "noria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"apagon": "1",
+"sil": "1.2"
+},
+{
+"who": "N",
+"txt": "Siete de la mañana.",
+"set": "manana",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"num": 2,
+"fx": "susto"
+},
+{
+"who": "MT",
+"txt": "¡Hermano! ¡Hoy es tu primera cita con Sofía!",
+"set": "manana",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "X",
+"txt": "¿Otra vez?",
+"set": "manana",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MT",
+"txt": "¿Cómo que otra vez? ¿Con quién más saliste?",
+"set": "manana",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "N",
+"txt": "El boleto tiene un hueco. Ayer no lo tenía. Y ya entiendes las reglas.",
+"set": "manana",
+"tipo": "obj",
+"pj": [],
+"obj": "boleto2"
+},
+{
+"who": "N",
+"txt": "A las diez, el día se repite.",
+"set": "noria",
+"tipo": "gp",
+"pj": [],
+"regla": "1:A LAS 10, TODO SE REPITE"
+},
+{
+"who": "N",
+"txt": "Nadie se acuerda de nada. Solo tú.",
+"set": "feria",
+"tipo": "gp",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.3,
+"pose": "abajo"
+},
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.72,
+"pose": "abajo"
+}
+],
+"regla": "2:SOLO TÚ TE ACUERDAS"
+},
+{
+"who": "N",
+"txt": "Y son doce. Lo que pase en la cita doce, se queda así para siempre.",
+"set": "feria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"regla": "3:LA 12 ES PARA SIEMPRE"
+},
+{
+"who": "X",
+"txt": "O sea que tengo once borradores. ¡Es el mejor boleto del mundo!",
+"set": "feria",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"pildora": "11 BORRADORES"
+},
+{
+"who": "N",
+"txt": "Cita dos. Ya sabes cuándo cae el helado, así que la apartas a tiempo.",
+"set": "dulces",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.36,
+"pose": "senala"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"num": 2
+},
+{
+"who": "K",
+"txt": "¡Oye! ¡Me cayó a mí! ¡Este peinado cuesta!",
+"set": "dulces",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "enojado",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"sello": "5:07"
+},
+{
+"who": "N",
+"txt": "Raro. Sofía se movió un segundo antes que tú. Lo notas. Y lo ignoras.",
+"set": "dulces",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"etq": [
+"¿ANTES?",
+"S"
+]
+},
+{
+"who": "X",
+"txt": "Cita tres. ¿Cuál es tu canción favorita?",
+"set": "feria",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"num": 3
+},
+{
+"who": "S",
+"txt": "La de los grillos. La que cantaba mi abuela en el patio. Nadie más la conoce.",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Lo anotas todo. La canción, el color favorito, el chiste que le da risa. Mañana ella no se va a acordar. Y tú sí.",
+"set": "cuarto",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.4,
+"pose": "celu"
+}
+],
+"rot": "TU CUARTO · TUS NOTAS"
+},
+{
+"who": "N",
+"txt": "Cita cuatro. Llegas tocándola. Con trompeta.",
+"set": "feria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.4,
+"pose": "celu"
+},
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.66,
+"pose": "abajo"
+}
+],
+"num": 4,
+"obj": "trompeta"
+},
+{
+"who": "S",
+"txt": "¿Desde cuándo tocas la trompeta?",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "Desde nunca.",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"pildora": "SE NOTA"
+},
+{
+"who": "MA",
+"txt": "¿Quién le está pisando la cola a un gato?",
+"set": "taquilla",
+"tipo": "pp",
+"pj": [
+{
+"who": "MA",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "N",
+"txt": "Cita cinco. Después de cuarenta y seis intentos, le das al pato en plena cabeza.",
+"set": "tiro",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.38,
+"pose": "arriba"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.66,
+"pose": "abajo"
+}
+],
+"num": 5,
+"kw": "¡POR FIN!"
+},
+{
+"who": "N",
+"txt": "Premio: un pato gigante. Que no querías.",
+"set": "tiro",
+"tipo": "obj",
+"pj": [],
+"obj": "pato",
+"pildora": "NO CABE EN LA NORIA"
+},
+{
+"who": "N",
+"txt": "Y cita seis. La perfecta. Sin helado, sin pato y sin un solo error.",
+"set": "feria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.4,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "pensando",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"num": 6,
+"sello": "PERFECTA"
+},
+{
+"who": "X",
+"txt": "Algodón de azúcar azul, porque el rosado te empalaga. Y no pasamos por los payasos, porque te dan miedo.",
+"set": "dulces",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"obj": "algodon"
+},
+{
+"who": "S",
+"txt": "Vaya. Ya te sabes todas mis respuestas.",
+"set": "dulces",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "¿Eso es bueno?",
+"set": "dulces",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Es como salir con un examen.",
+"set": "dulces",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"sil": "0.8"
+},
+{
+"who": "N",
+"txt": "Un estudio de dos mil diecisiete revisó citas rápidas. Los que más preguntaban, los que querían saber más, conseguían más segundas citas.",
+"set": "biblio",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "cadera"
+}
+],
+"lista": [
+[
+"1",
+"Huang y otros, 2017"
+],
+[
+"2",
+"Más preguntas"
+],
+[
+"3",
+"Más segundas citas"
+]
+]
+},
+{
+"who": "N",
+"txt": "Tú dejaste de preguntar en la cita cuatro. Ya te lo sabías todo.",
+"set": "biblio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Resumen hasta aquí: seis citas, una trompeta, un pato gigante y cero respuestas. Porque todas las noches Sofía empieza la misma frase.",
+"set": "manana",
+"tipo": "obj",
+"pj": [],
+"lista": [
+[
+"1",
+"6 citas"
+],
+[
+"2",
+"1 trompeta"
+],
+[
+"3",
+"0 respuestas"
+]
+]
+},
+{
+"who": "S",
+"txt": "La verdad es que yo…",
+"set": "noria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"num": 6,
+"apagon": "1"
+},
+{
+"who": "N",
+"txt": "Cita siete. Estás desesperado. Así que haces lo que hace la gente desesperada: un poema.",
+"set": "espejos",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.42,
+"pose": "celu"
+},
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"num": 7
+},
+{
+"who": "X",
+"txt": "Sofía, Sofía, mi alegría… goteas más que una tubería.",
+"set": "espejos",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "saluda"
+}
+],
+"kw": "¿TUBERÍA?"
+},
+{
+"who": "MT",
+"txt": "Hermano, me dolió hasta a mí. Y yo solo venía por el helado.",
+"set": "espejos",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "triste",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "N",
+"txt": "Cita ocho. Esta vez no subes. Vas a buscar quién apaga la luz.",
+"set": "trasera",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.4,
+"pose": "abajo"
+}
+],
+"num": 8,
+"rot": "DETRÁS DE LA NORIA · 9:58 P. M."
+},
+{
+"who": "K",
+"txt": "¿Quién? ¿Yo? Solo conecté mi aro de luz. Y mi ventilador. Y mi otro aro de luz.",
+"set": "trasera",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"kw": "¡FUE BRUNO!",
+"etq": [
+"3 ENCHUFES",
+"K"
+]
+},
+{
+"who": "X",
+"txt": "Bruno, hay sesenta personas viéndote. ¿Y viniste solo?",
+"set": "trasera",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "K",
+"txt": "Son sesenta en la pantalla. Aquí no hay ninguno. Si no transmito, nadie viene conmigo a la feria.",
+"set": "trasera",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"sil": "0.8"
+},
+{
+"who": "MT",
+"txt": "Hermano. Yo tengo dos papas. Te doy una y media.",
+"set": "trasera",
+"tipo": "dos",
+"pj": [
+{
+"who": "MT",
+"exp": "sonrisa",
+"x": 0.36,
+"pose": "saluda"
+},
+{
+"who": "K",
+"exp": "sorprendido",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"pildora": "1 PAPA Y MEDIA"
+},
+{
+"who": "N",
+"txt": "Cita nueve. Bruno desconecta todo. La luz no se va. Y tú, por fin, vas a oír la frase completa.",
+"set": "noria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"num": 9
+},
+{
+"who": "S",
+"txt": "La verdad es que yo…",
+"set": "noria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Mira el reloj. Y se calla. Justo antes de las diez. Como si supiera.",
+"set": "noria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"etq": [
+"9:59",
+"S"
+],
+"sil": "0.7"
+},
+{
+"who": "MA",
+"txt": "¿Otra vez por aquí, desconocido? Consejo de taquilla: el boleto no es para que salga bien.",
+"set": "taquilla",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"rot": "LA TAQUILLA"
+},
+{
+"who": "X",
+"txt": "¿Entonces para qué es?",
+"set": "taquilla",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MA",
+"txt": "Lee la letra chiquita, mijo. ¡Siguiente!",
+"set": "taquilla",
+"tipo": "pp",
+"pj": [
+{
+"who": "MA",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"sil": "0.5"
+},
+{
+"who": "N",
+"txt": "Cita diez. Llegas una hora antes. Y Sofía ya está ahí, tirándole al pato. Sin mirar.",
+"set": "tiro",
+"tipo": "gp",
+"pj": [
+{
+"who": "S",
+"exp": "decidido",
+"x": 0.6,
+"pose": "senala"
+}
+],
+"num": 10,
+"rot": "TIRO AL PATO · 4:00 P. M.",
+"pildora": "SOFÍA 10 · PATO 0"
+},
+{
+"who": "X",
+"txt": "¿Desde cuándo juega así?",
+"set": "tiro",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MT",
+"txt": "¿Y tú cómo sabes cómo juega? ¿No es su primera cita?",
+"set": "tiro",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¿PRIMERA?"
+},
+{
+"who": "S",
+"txt": "Xeno… hoy no te subas a la noria.",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"num": 11
+},
+{
+"who": "X",
+"txt": "¿Por qué?",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Porque es la once.",
+"set": "feria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"golpe": "1",
+"sil": "1.2"
+},
+{
+"who": "N",
+"txt": "Saca su mitad del boleto. Once huecos. Y ahí está, por fin, la letra chiquita.",
+"set": "feria",
+"tipo": "obj",
+"pj": [],
+"obj": "boleto11",
+"kw": "VÁLIDO PARA DOS"
+},
+{
+"who": "X",
+"txt": "¿Te acuerdas… de todo?",
+"set": "espejos",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "S",
+"txt": "De todo. Del helado. Del pato. De la trompeta. Por eso me aparté antes. Por eso me callaba a las diez.",
+"set": "espejos",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "cadera"
+}
+],
+"rot": "CASA DE LOS ESPEJOS",
+"fotos": "1"
+},
+{
+"who": "X",
+"txt": "¿Y… del poema?",
+"set": "espejos",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Me comparaste con una tubería.",
+"set": "espejos",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"sello": "TUBERÍA"
+},
+{
+"who": "X",
+"txt": "¿Por qué no me dijiste nada?",
+"set": "trasera",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.64,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Porque cada día volvías. Con una idea peor. Y yo me dormía pensando con qué ibas a llegar mañana.",
+"set": "trasera",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "S",
+"txt": "Pero si hoy subimos, mañana es la doce. Y esa ya no se puede arreglar. ¿Y si sale mal? ¿Y si se queda así?",
+"set": "trasera",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "En dos mil cinco, unos psicólogos encontraron algo raro: la alegría dura más cuando no lo sabes todo. Y ustedes dos llevan once días sabiéndolo todo.",
+"set": "biblio",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"lista": [
+[
+"1",
+"Wilson y otros, 2005"
+],
+[
+"2",
+"Un poco de misterio"
+],
+[
+"3",
+"Más alegría"
+]
+]
+},
+{
+"who": "X",
+"txt": "Entonces hagamos una que no nos sepamos. Sin notas. Sin trompeta.",
+"set": "noria",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.38,
+"pose": "saluda"
+},
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "S",
+"txt": "Sobre todo sin trompeta.",
+"set": "noria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"apagon": "1",
+"sil": "0.8"
+},
+{
+"who": "MT",
+"txt": "¡Hermano! ¡Hoy es tu primera cita con Sofía!",
+"set": "manana",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"num": 12,
+"rot": "CITA 12 · SIN BORRADORES"
+},
+{
+"who": "X",
+"txt": "Gracias, Mateo. De verdad.",
+"set": "manana",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MT",
+"txt": "¿Por qué lloras? Costó la mitad.",
+"set": "manana",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Cinco de la tarde. Y llueve. En once citas, nunca había llovido.",
+"set": "lluvia",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"num": 12
+},
+{
+"who": "S",
+"txt": "¿Esto estaba en tus notas?",
+"set": "lluvia",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "No. ¿Y en las tuyas?",
+"set": "lluvia",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Cinco y siete. El helado de Mateo se resbala. Y por primera vez, lo atrapas. Con la gorra.",
+"set": "lluvia",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.38,
+"pose": "arriba"
+},
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.64,
+"pose": "arriba"
+}
+],
+"sello": "5:07",
+"obj": "helado"
+},
+{
+"who": "K",
+"txt": "¡Per…! ¿Perdón? ¿Quieren un paraguas? Traje tres. Por si acaso.",
+"set": "lluvia",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "saluda"
+}
+],
+"pildora": "0 VIENDO · 3 AMIGOS"
+},
+{
+"who": "X",
+"txt": "Oye. ¿Por qué te gusta la canción de los grillos?",
+"set": "espejos",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "sonrisa",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.64,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Porque mi abuela desafinaba horrible. Y los grillos nunca se iban.",
+"set": "espejos",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Doce citas. Y es la primera vez que preguntas por qué.",
+"set": "espejos",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "S",
+"txt": "Xeno, la verdad es que yo…",
+"set": "noria",
+"tipo": "dos",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.62,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.38,
+"pose": "abajo"
+}
+],
+"rot": "LA NORIA · 9:59 P. M.",
+"num": 12,
+"sil": "1.0"
+},
+{
+"who": "S",
+"txt": "Nunca supe cómo terminar esa frase. Once noches, y nada.",
+"set": "noria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "cara"
+}
+]
+},
+{
+"who": "S",
+"txt": "Pero la primera cita fue mi favorita.",
+"set": "noria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "¡Te tiraron un helado encima! ¡Y te felicité por tu cumpleaños!",
+"set": "noria",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "arriba"
+}
+]
+},
+{
+"who": "S",
+"txt": "Por eso. Fue la única en que ninguno de los dos sabía qué iba a pasar. Hasta hoy.",
+"set": "noria",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Diez en punto. Se apagan las luces.",
+"set": "noria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "asustado",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"apagon": "1",
+"sil": "1.5"
+},
+{
+"who": "K",
+"txt": "¡Perdón! ¡Fue mi aro de luz!",
+"set": "feria",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"kw": "¡BRUNO!"
+},
+{
+"who": "N",
+"txt": "Siete de la mañana. Y en tu celular, una fecha nueva. Y un mensaje.",
+"set": "manana",
+"tipo": "obj",
+"pj": [],
+"nota": "3 de enero · Sofía: ¿Cita 13?"
+},
+{
+"who": "MA",
+"txt": "¿Y? ¿Con cuál se quedaron? Tu papá y yo nos quedamos con la nueve. Llovía.",
+"set": "cocina",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "cadera"
+}
+],
+"rot": "TU COCINA · 7:20 A. M.",
+"kw": "¿TÚ TAMBIÉN?"
+},
+{
+"who": "N",
+"txt": "Once citas ensayadas y una de verdad. Adivina cuál van a contar.",
+"set": "noria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.4,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.6,
+"pose": "abajo"
+}
+],
+"lista": [
+[
+"1",
+"Lo perfecto se ensaya"
+],
+[
+"2",
+"Lo bueno se pregunta"
+]
+]
+},
+{
+"who": "MT",
+"txt": "Hermano, una pregunta rara. ¿Tú ya habías desayunado esto… cuatro veces?",
+"set": "cocina",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"obj": "boleto2",
+"sil": "0.8"
+},
+{
+"who": "X",
+"txt": "Mateo. ¿Quién tiene la otra mitad de tu boleto?",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "K",
+"txt": "¡Tú otra vez, no!",
+"set": "calle",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "asustado",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"kw": "¿PARTE 2?"
+},
+{
+"who": "N",
+"txt": "¿Tú repetirías tu primera cita, o la dejarías tal como salió? Te leo en los comentarios.",
+"set": "feria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"cartel": "¿REPETIR O DEJARLA ASÍ?"
+}
+]
