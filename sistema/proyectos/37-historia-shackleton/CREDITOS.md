@@ -1,0 +1,29 @@
+# Créditos · Historia 1: Shackleton
+- Fotos y dibujos: libro «South» (E. Shackleton, 1919; fotos de Frank Hurley), Project Gutenberg n.º 5199, dominio público en EE. UU.
+- Mapas: propios, con datos de Natural Earth (dominio público).
+- Música: propia (`musica.py`), sonidos de FluidR3 GM (licencia MIT).
+- Efectos: propios (viento, crujido) y los del proyecto 35.
+- Tipografías: Poppins, EB Garamond, Inter (OFL).
+- Voz: ElevenLabs, Will.
+- Clips (Pixabay):
+  - video 112643 · john_mitrich · https://pixabay.com/videos/id-112643/
+  - video 147533 · Makri27 · https://pixabay.com/videos/id-147533/
+  - video 150938 · Tolmachev_Alexander · https://pixabay.com/videos/id-150938/
+  - video 200244 · harrisonmiller · https://pixabay.com/videos/id-200244/
+  - video 201766 · JoshuaWoroniecki · https://pixabay.com/videos/id-201766/
+  - video 213351 · Afzaal0001 · https://pixabay.com/videos/id-213351/
+  - video 213424 · TungArt7 · https://pixabay.com/videos/id-213424/
+  - video 220944 · TungArt7 · https://pixabay.com/videos/id-220944/
+  - video 222008 · Nils_Vega · https://pixabay.com/videos/id-222008/
+  - video 234081 · TungArt7 · https://pixabay.com/videos/id-234081/
+  - video 260435 · 48133985 · https://pixabay.com/videos/id-260435/
+  - video 27840 · TRAPHITHO · https://pixabay.com/videos/id-27840/
+  - video 30088 · caelan · https://pixabay.com/videos/id-30088/
+  - video 335053 · redkitetrees · https://pixabay.com/videos/id-335053/
+  - video 343319 · Cinemaku · https://pixabay.com/videos/id-343319/
+  - video 345020 · Gylfi · https://pixabay.com/videos/id-345020/
+  - video 34608 · bellergy · https://pixabay.com/videos/id-34608/
+  - video 53906 · spalla67 · https://pixabay.com/videos/id-53906/
+  - video 71122 · RostislavUzunov · https://pixabay.com/videos/id-71122/
+  - video 85104 · AndersonCampos · https://pixabay.com/videos/id-85104/video 173689 · UniverseUnique · https://pixabay.com/videos/id-173689/
+  - video 88207 · YakupIpek · https://pixabay.com/videos/id-88207/
