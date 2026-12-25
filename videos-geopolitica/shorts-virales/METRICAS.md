@@ -112,3 +112,31 @@
 - a10 ronda el nivel de a08 y a07 (27.000-32.000 por copia).
 - a09 va bastante por debajo: 8.675 en ~15 h, contra 27.405 de a08 en ~17 h. Causa sin comprobar: salió 6 h después de a10 en el mismo canal y su gancho es distinto; falta ver la retención.
 - a08 ya está parado (+499 en 16 h).
+
+## Corte del 24 dic 2026, 22:21 UTC (Zernio/YouTube) y 09:19 UTC (Buffer/Facebook)
+
+| Video | YouTube vistas (likes, comentarios) | Horas | Facebook alcance / impresiones / reacciones |
+| --- | --- | --- | --- |
+| a07 Batería, programada | 27.464 (505, 2) | ~71 | 4.753 / 5.828 / 78 |
+| a07 Batería, subida manual | 29.415 (719, 3) | ~72 | no medido |
+| a08 La verdad en la frente | 32.488 (507, 0) | ~47 | 604 / 837 / 16 |
+| a09 Foco en la cabeza | 11.031 (165, 0) | ~23 | 4.597 / 6.871 / 151 |
+| a10 Te haces chiquito | 30.513 (397, 3) | ~29 | 4.794 / 6.904 / 87 |
+| a11 Silla de Nochebuena | 7.347 (138, 1) | ~4,7 | sin dato aún |
+
+**Retención en YouTube (provisional desde el 23 dic; a09 y a10 aún sin curva):**
+
+| Video | Inicio | 8 % | 14 % | 50 % | 90 % | 100 % |
+| --- | --- | --- | --- | --- | --- | --- |
+| a07 (54 s) | 1,50 | 1,29 | 1,18 | 0,98 | 0,89 | 0,68 |
+| a08 (44 s) | 1,83 | 1,46 | 1,31 | 1,05 | 0,95 | 0,88 |
+| a03/a04/a05 (2D) | 1,27-1,30 | 1,17-1,22 | 0,98-1,07 | 0,71-0,81 | 0,53-0,70 | 0,35-0,37 |
+
+**Lectura:**
+- La fórmula nueva funciona en YouTube: 27.000-32.000 por copia en a07, a08 y a10, contra 7.139 del mejor 2D. a09 es la excepción.
+- Final: a08, sin frase de cierre y enlazado con el inicio, solo cae 8 % del 90 % al 100 % (a07 24 %; 2D 34-47 %). Mantener ese cierre.
+- Tramo 8-14 %: a07 cae 9 % y a08 10 %, igual que a03 (9 %) y a05 (11 %). Ahí no mejoró; la ganancia viene de las repeticiones y del final.
+- a08 cae 20 % entre el inicio y el 8 % (~3,5 s): la mayor fuga está en los primeros segundos.
+- Facebook: a07, a09 y a10 llegan a ~4.600-4.800 de alcance, unas 10 veces lo de a03-a06 (212-499). a08 se quedó en 604, causa sin comprobar.
+- Comentarios: 0-3 por video. La pregunta en la descripción no los está generando.
+- Las vistas se frenan después de las primeras 24-30 h.
