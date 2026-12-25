@@ -891,6 +891,11 @@ const Contador = ({ n, t }) => { const s = pop(t, 0.3); return <g transform={`tr
   <rect x="-170" y="-40" width="340" height="80" rx="40" fill="#1C2238" opacity="0.88" stroke="#FFD84A" strokeWidth="4" />
   <g transform="translate(-122 18) scale(0.22)"><Regalo x={0} y={0} w={150} h={120} c="#D62839" cs="#9E1A28" cinta="#F2C23C" moño="#F2C23C" /></g>
   <text x="20" y="14" textAnchor="middle" fontFamily={TIT3} fontSize="38" fill="#FFFFFF">REGALO <tspan fill="#FFD84A">{n}</tspan>/12</text></g>; };
+// Contador de uvas (v54)
+const ContadorUva = ({ n, t }) => { const s = pop(t, 0.3); return <g transform={`translate(1720 92) scale(${s})`}>
+  <rect x="-150" y="-42" width="300" height="84" rx="42" fill="#1C2238" opacity="0.9" stroke="#FFD84A" strokeWidth="4" />
+  <g transform="translate(-98 4)">{[[-13, -9], [13, -9], [0, -11], [-7, 6], [8, 6], [0, 20]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="10" fill="#8FC93A" stroke="#3E6B14" strokeWidth="2.6" />)}<path d="M0 -20 Q3 -30 12 -33" fill="none" stroke="#7A4A2A" strokeWidth="4.5" strokeLinecap="round" /></g>
+  <text x="34" y="14" textAnchor="middle" fontFamily={TIT3} fontSize="40" fill="#FFFFFF">UVA <tspan fill="#FFD84A">{n}</tspan>/12</text></g>; };
 const Reloj = ({ h, t }) => { const s = pop(t, 0.3); return <g transform={`translate(1700 92) scale(${s})`}>
   <rect x="-180" y="-40" width="360" height="80" rx="40" fill="#1C2238" opacity="0.88" stroke="#FFD84A" strokeWidth="4" />
   <g transform="translate(-130 0)"><circle r="24" fill="#FFF6E0" stroke={OL} strokeWidth="3" /><path d="M0 0 L0 -15 M0 0 L11 6" stroke={OL} strokeWidth="4" strokeLinecap="round" /></g>
@@ -921,8 +926,8 @@ const Brillo = ({ t }) => <g>{Array.from({ length: 50 }).map((_, i) => { const x
 // ======================= piezas de la ficha Blox (23 dic): líneas de movimiento, sello, píldora, burbuja y cartel de regla =======================
 const Mov = ({ t, y = -560, d = 250 }) => <g stroke={OL} strokeWidth="7" strokeLinecap="round" fill="none">{[-1, 1].map((sd) => [0, 1, 2].map((i) => { const j = Math.sin(t * 22 + i) * 6;
   return <path key={sd + '' + i} d={`M${sd * (d + i * 26 + j)} ${y - 40 + i * 6} Q${sd * (d + 18 + i * 26 + j)} ${y} ${sd * (d + i * 26 + j)} ${y + 40 - i * 6}`} />; }))}</g>;
-const Sello = ({ txt, t }) => { if (t < 0) return null; const k = t < 0.12 ? 2.2 - 1.2 * (t / 0.12) : 1 + 0.04 * Math.max(0, 1 - (t - 0.12) / 0.2) * Math.sin((t - 0.12) * 40); const w = txt.length * 62 + 80;
-  return <g transform={`translate(960 330) rotate(-8) scale(${k})`} opacity={Math.min(1, t / 0.06)}>
+const Sello = ({ txt, t, bajo }) => { if (t < 0) return null; const k = t < 0.12 ? 2.2 - 1.2 * (t / 0.12) : 1 + 0.04 * Math.max(0, 1 - (t - 0.12) / 0.2) * Math.sin((t - 0.12) * 40); const w = txt.length * (bajo ? 74 : 62) + (bajo ? 96 : 80);
+  return <g transform={`translate(960 ${bajo ? 830 : 330}) rotate(-8) scale(${k})`} opacity={Math.min(1, t / 0.06)}>{bajo && <rect x={-w / 2} y="-66" width={w} height="132" rx="14" fill="#FFF6E8" opacity="0.93" />}
     <rect x={-w / 2} y="-66" width={w} height="132" rx="14" fill="none" stroke="#D8242E" strokeWidth="12" />
     <text textAnchor="middle" y="38" fontFamily={TIT3} fontSize="112" fill="#D8242E" letterSpacing="4">{txt}</text></g>; };
 const Pildora = ({ txt, t, c = '#E0408A' }) => { const s = pop(t, 0.25); if (s <= 0) return null; const w = txt.length * 30 + 90;
@@ -988,17 +993,17 @@ const VideoTL = ({ TL, elenco }) => { const f = useCurrentFrame(), t = f / FPSV;
       <defs><radialGradient id="vinV" cx="0.5" cy="0.48" r="0.72"><stop offset="0.5" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#1E0806" stopOpacity="0.72" /></radialGradient></defs>
       <rect width={W} height={H} fill="url(#vinV)" />
       {P.nota && <Nota txt={P.nota} t={tl - 0.1} chica={!!P.obj} />}
-      {P.lista && <Lista items={P.lista} t={t - (P.listaA !== undefined ? P.listaA : P.a) - 0.15} />}
+      {P.lista && <g transform={!elenco ? undefined : P.pj.length ? 'translate(-448 120) scale(0.8)' : P.nota ? undefined : `translate(-192 ${440 - P.lista.length * 68}) scale(1.2)`}><Lista items={P.lista} t={t - (P.listaA !== undefined ? P.listaA : P.a) - 0.15} /></g>}
       {P.etq && <g transform={`translate(${P.etq[1]} ${P.etq[2]}) scale(1.45) translate(${-P.etq[1]} ${-P.etq[2]})`}><Etiqueta txt={P.etq[0]} x={P.etq[1]} y={P.etq[2]} t={t - P.etq[3]} fx={P.etq[4]} fy={P.etq[5]} /></g>}
       {P.kw && <Impacto txt={P.kw[0]} x={P.kw[1]} y={P.kw[2]} t={t - P.kw[3]} />}
       {P.cartel && <Cartel txt={P.cartel} t={tl - 0.2} />}
-      {P.num && <Contador n={P.num} t={P.numPop ? tl : 1} />}
+      {P.num && (elenco ? <ContadorUva n={P.num} t={P.numPop ? tl : 1} /> : <Contador n={P.num} t={P.numPop ? tl : 1} />)}
       {P.reloj && <Reloj h={P.reloj} t={P.relojPop ? tl : 1} />}
       {P.rot && <Rotulo2 txt={P.rot} t={P.rotA !== undefined ? t - P.rotA : tl} />}
-      {P.piensa && <Burbuja txt={P.piensa[0]} x={P.piensa[1]} y={P.piensa[2]} t={t - P.piensa[3]} />}
+      {P.piensa && <Burbuja txt={P.piensa[0]} x={P.piensa[1] + (elenco ? 290 : 0)} y={P.piensa[2]} t={t - P.piensa[3]} />}
       {P.pildora && <Pildora txt={P.pildora[0]} t={t - P.pildora[1]} c={P.pildora[2]} />}
       {P.regla && <Regla n={P.regla[0]} txt={P.regla[1]} t={tl} />}
-      {P.sello && <Sello txt={P.sello[0]} t={t - P.sello[1]} />}
+      {P.sello && <Sello txt={P.sello[0]} t={t - P.sello[1]} bajo={elenco} />}
       {P.flash && <rect width={W} height={H} fill="#FFFFFF" opacity={Math.max(0, 1 - tl / 0.2)} />}
       {P.fadeIn && <rect width={W} height={H} fill="#000" opacity={Math.max(0, 1 - tl / 0.3)} />}
       <Grano f={f} />
