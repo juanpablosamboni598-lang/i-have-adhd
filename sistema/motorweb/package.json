@@ -1,0 +1,28 @@
+{
+  "name": "motorweb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@audio-samples/piano-velocity8": "^1.0.5",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "@fontsource/inter-tight": "^6.0.0",
+    "@fontsource/playfair-display": "^6.0.0",
+    "@fontsource/poppins": "^6.0.0",
+    "@fontsource/vt323": "^6.0.0",
+    "@tabler/icons": "^3.62.0",
+    "three": "^0.188.0",
+    "three-globe": "^2.45.7",
+    "tonejs-instrument-cello-mp3": "^1.1.1",
+    "tonejs-instrument-contrabass-mp3": "^1.1.2",
+    "tonejs-instrument-violin-mp3": "^1.1.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

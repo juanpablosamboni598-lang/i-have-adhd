@@ -6,3 +6,4 @@
 - musica/: Kevin MacLeod (incompetech.com), CC BY 4.0 — dar crédito en la descripción.
 - Publicación: subir el MP4 a la rama videos-tiktok (carpeta tiktok/) y publicar con Buffer usando el link raw de GitHub.
 - Clips: Pixabay API (variable de entorno PIXABAY_KEY).
+- motorweb/: motor vigente para historias (Canvas 2D + WebGL + globo 3D, cuadro a cuadro). Cómo usarlo: proyectos/38-tres-historias/LEEME.md.
