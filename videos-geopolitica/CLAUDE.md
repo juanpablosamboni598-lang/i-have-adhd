@@ -105,6 +105,16 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
   3. Hacer 3 fotogramas de prueba y compararlos lado a lado con la referencia, corrigiendo hasta que sean prácticamente iguales.
   4. Al final, comparar en los mismos segundos y entregar solo si el estilo es igual.
 
+## Plan diario YouTube + Facebook (encargo del dueño, 25 dic 2026)
+- YouTube `jxseng`: 3 Shorts al día de Roblox y Minecraft, a las 12:00, 16:00 y 20:00 (hora Colombia). Facebook `Quatoom`: 3 Reels al día, 1 de Roblox y 2 de temas virales investigados, a las 10:00, 14:00 y 18:00.
+- **Primero un video de prueba con visto bueno del dueño; no programar el resto antes.** A las 48 h revisar números y ajustar horarios y fórmula.
+- Estilo: animación 2D fluida con sensación 3D (capas con profundidad, cámara que se mueve, rebote, anticipación, expresiones). Todo lo importante centrado. Efectos bajos.
+- Referencias: virales de las últimas 2 semanas con muchas vistas para el tamaño de su canal. Se copia la fórmula y el estilo; guion, personajes, fondos y voces propios. Una voz inventada por personaje. Nada de clips, audio ni voces de otros.
+- Herramientas gratis primero; si algo cobra, decir el precio antes.
+- Motor: `juegos25d/` (canvas sin navegador, 60 fps, unos 50 ms por cuadro). `motor.cjs` cámara y cajas, `personajes.cjs` muñecos y caras, `piezas.cjs` decorado y efectos, `m03.cjs` ejemplo completo. Hoja de revisión: `node m03.cjs <voces> hoja <jpg> 4`. Montaje: `montar.sh`. Necesita `npm i @napi-rs/canvas` y `NODE_PATH`.
+- Referencias medidas: `shorts-virales/REFERENCIAS_2026-12-25.md`.
+- Límite: Buffer (Facebook) guarda 10 publicaciones programadas como máximo, unos 3 días.
+
 ## Shorts de Roblox y Minecraft (24 dic 2026)
 - Skills: `roblox-video` y `minecraft-video` (en `.claude/skills/`). Léelas antes de hacer uno; ahí están el patrón, el estilo, los comandos y la lista de revisión.
 - Referencias (10 virales medidos): `shorts-virales/REFERENCIAS_JUEGOS_2026-12-23.md`.
