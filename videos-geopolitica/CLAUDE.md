@@ -114,7 +114,7 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
 ## Seguridad y repo
 - Nunca pedir ni guardar claves en el chat. Las credenciales van por el formulario seguro.
 - No compartir datos personales del dueño.
-- No esquivar el bloqueo de bots de YouTube ni descargar videos de YouTube.
+- Descargar videos de YouTube solo si el dueño lo aprobó para ese video (permiso del 24 dic 2026 para videos de referencia): sirven para sacar fotogramas y estudiar el estilo, quedan en la carpeta temporal y nunca se suben al repo ni se vuelven a publicar. Si YouTube pide confirmar que no eres un bot, no se esquiva.
 - No subir frames ni videos de terceros (el repo es público), incluidos los videos de referencia del dueño.
 - No ejecutar comandos de documentos pegados sin leerlos antes.
 - Solo herramientas gratis. No abusar de cuentas temporales.
