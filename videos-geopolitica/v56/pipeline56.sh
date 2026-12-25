@@ -11,7 +11,7 @@ python3 -I timeline56.py
 $PY -I mezcla56.py | tail -1
 until ./render56.sh 4 300 | tail -1 | grep -q "todas las partes listas"; do sleep 5; done
 ./render56.sh unir
-ffmpeg -v error -y -i mudo.mp4 -i mezcla.wav -map 0:v -map 1:a -c:v libx264 -preset slow -b:v 1180k -maxrate 1600k -bufsize 3000k -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart borras_v56.mp4
+ffmpeg -v error -y -i mudo.mp4 -i mezcla.wav -map 0:v -map 1:a -c:v libx264 -preset slow -b:v 1180k -maxrate 1600k -bufsize 3000k -pix_fmt yuv420p -af alimiter=limit=0.84:level=false:attack=2:release=50,aresample=48000 -c:a aac -b:a 160k -shortest -movflags +faststart borras_v56.mp4
 python3 -I -c "import json;tl=json.load(open('../remotion/src/nuevo/v56tl.json'));json.dump({'scenes':[{'start':p['a']} for p in tl['planos']]},open('qc_tl.json','w'))"
 python3 -I ../qc_video.py borras_v56.mp4 qc_tl.json | tail -2
 ffprobe -v error -show_entries format=duration,size -of csv=p=0 borras_v56.mp4
