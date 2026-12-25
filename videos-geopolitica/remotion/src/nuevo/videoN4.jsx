@@ -694,7 +694,7 @@ const SueloNieve = ({ y = 820 }) => <g><defs><G id="nievS" a="#F2F6FB" b="#C9D6E
   <path d={`M0 ${y} Q480 ${y - 26} 960 ${y} Q1440 ${y + 22} 1920 ${y - 10} L1920 1080 L0 1080Z`} fill="url(#nievS)" stroke={OL} strokeWidth="3" />
   {[[200, 40], [700, 90], [1300, 60], [1700, 120]].map(([x, d], i) => <ellipse key={i} cx={x} cy={y + d + 40} rx="150" ry="16" fill="#AFC0DA" opacity="0.5" />)}</g>;
 
-const Pasillo = ({ t, carteles }) => <g><defs><G id="pasP" a="#8EC3D2" b="#5E97AC" /><G id="pasS" a="#D9CDB8" b="#A8977C" /><G id="lock" a="#4A8BCB" b="#2E6499" v={false} /></defs>
+const Pasillo = ({ t, carteles, festival }) => <g><defs><G id="pasP" a="#8EC3D2" b="#5E97AC" /><G id="pasS" a="#D9CDB8" b="#A8977C" /><G id="lock" a="#4A8BCB" b="#2E6499" v={false} /></defs>
   <rect width={W} height={H} fill="url(#pasP)" />
   {[0, 1, 2, 3].map((i) => <rect key={i} x={120 + i * 480} y="20" width="300" height="22" rx="8" fill="#FFF8E6" opacity="0.9" />)}
   <rect x="0" y="250" width={W} height="20" fill="#3E6E84" />
@@ -708,8 +708,8 @@ const Pasillo = ({ t, carteles }) => <g><defs><G id="pasP" a="#8EC3D2" b="#5E97A
   {Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M${i * 180 - 200} 1080 L${960 + (i - 6) * 60} 850`} stroke="#8E7E66" strokeWidth="2" opacity="0.6" />)}
   <path d="M0 930 L1920 930 M0 1010 L1920 1010" stroke="#8E7E66" strokeWidth="2" opacity="0.6" />
   <Luces t={t} y={150} n={26} cae={60} />
-  <g transform="translate(960 205)"><rect x="-230" y="-34" width="460" height="68" rx="10" fill="#C8303C" stroke={OL} strokeWidth="3" /><text y="13" textAnchor="middle" fontFamily={TIT3} fontSize="38" fill="#FFF4D6">¡FELIZ NAVIDAD!</text></g>
-  {[300, 1620].map((x, i) => <g key={i} transform={`translate(${x} 170)`}><circle r="44" fill="none" stroke="#2F7A4A" strokeWidth="20" /><circle r="44" fill="none" stroke="#1F5A34" strokeWidth="20" strokeDasharray="5 12" /><path d="M-14 40 L0 54 L14 40" fill="#D7303C" stroke={OL} strokeWidth="2" /></g>)}
+  <g transform="translate(960 205)"><rect x="-230" y="-34" width="460" height="68" rx="10" fill="#C8303C" stroke={OL} strokeWidth="3" /><text y="13" textAnchor="middle" fontFamily={TIT3} fontSize="38" fill="#FFF4D6">{festival ? '¡FESTIVAL: VIERNES!' : '¡FELIZ NAVIDAD!'}</text></g>
+  {!festival && [300, 1620].map((x, i) => <g key={i} transform={`translate(${x} 170)`}><circle r="44" fill="none" stroke="#2F7A4A" strokeWidth="20" /><circle r="44" fill="none" stroke="#1F5A34" strokeWidth="20" strokeDasharray="5 12" /><path d="M-14 40 L0 54 L14 40" fill="#D7303C" stroke={OL} strokeWidth="2" /></g>)}
   {carteles && [380, 1000, 1500].map((x, i) => <g key={i} transform={`translate(${x} ${470 + (i % 2) * 40}) rotate(${(i - 1) * 4})`}><rect x="-70" y="-90" width="140" height="180" fill="#FFF8E6" stroke={OL} strokeWidth="3" /><circle cy="-20" r="40" fill="#EEF4FA" stroke={OL} strokeWidth="3" /><text y="70" textAnchor="middle" fontFamily={TIT3} fontSize="30" fill="#D7303C">¡CAÍSTE!</text></g>)}
 </g>;
 const Patio = ({ t }) => <g><defs><G id="patC" a="#9CC6EC" b="#EAF2FB" /><G id="patL" a="#C2694E" b="#9A4E38" /></defs>
@@ -806,28 +806,30 @@ const Comedor = ({ t }) => <g><defs><G id="comP" a="#7A2E2A" b="#56201C" /><G id
     {[-520, -260, 0, 260, 520].map((x, i) => <g key={i}><ellipse cx={x} cy="-10" rx="70" ry="22" fill="#FFFFFF" stroke={OL} strokeWidth="2.5" /><ellipse cx={x} cy="-14" rx="40" ry="11" fill={['#D99A52', '#7ED957', '#E23043', '#D99A52', '#F2C23C'][i]} /></g>)}
     {[-380, 380].map((x) => <g key={x}><rect x={x - 6} y="-90" width="12" height="70" fill="#F2E6C9" stroke={OL} strokeWidth="2" /><ellipse cx={x} cy="-100" rx="8" ry="14" fill="#FFD84A" opacity={0.8 + 0.2 * Math.sin(t * 8 + x)} /><circle cx={x} cy="-100" r="40" fill="#FFD27A" opacity="0.25" style={{ mixBlendMode: 'screen' }} /></g>)}</g>
 </g>;
-const Escenario = ({ t }) => <g><defs><G id="escP" a="#2A1A3A" b="#120A1E" /><radialGradient id="foco" cx="0.5" cy="0.3" r="0.6"><stop offset="0" stopColor="#FFF2C0" stopOpacity="0.55" /><stop offset="1" stopColor="#FFF2C0" stopOpacity="0" /></radialGradient></defs>
+const Escenario = ({ t, festival }) => <g><defs><G id="escP" a="#2A1A3A" b="#120A1E" /><radialGradient id="foco" cx="0.5" cy="0.3" r="0.6"><stop offset="0" stopColor="#FFF2C0" stopOpacity="0.55" /><stop offset="1" stopColor="#FFF2C0" stopOpacity="0" /></radialGradient></defs>
   <rect width={W} height={H} fill="url(#escP)" />
   {[-1, 1].map((sd) => <g key={sd}><path d={sd < 0 ? 'M0 0 L420 0 Q360 400 300 1080 L0 1080Z' : 'M1920 0 L1500 0 Q1560 400 1620 1080 L1920 1080Z'} fill="#B0202C" stroke={OL} strokeWidth="4" />
     {[0, 1, 2, 3].map((i) => <path key={i} d={sd < 0 ? `M${80 + i * 80} 0 Q${60 + i * 70} 500 ${50 + i * 60} 1080` : `M${1840 - i * 80} 0 Q${1860 - i * 70} 500 ${1870 - i * 60} 1080`} stroke="#7E1420" strokeWidth="8" fill="none" opacity="0.7" />)}</g>)}
   <path d="M0 0 L1920 0 L1920 90 Q1440 140 960 110 Q480 140 0 90Z" fill="#B0202C" stroke={OL} strokeWidth="4" />
   <rect x="520" y="200" width="880" height="420" rx="20" fill="#3A5A8A" stroke="#E8C88A" strokeWidth="10" /><path d="M560 560 Q760 520 960 560 T1360 560 L1360 600 L560 600Z" fill="#7EC870" /><circle cx="1220" cy="300" r="50" fill="#FFE87A" />
   {[700, 860, 1080].map((x, i) => <g key={i}><path d={`M${x} 560 q30 -60 60 0`} fill="#F4F8FC" stroke={OL} strokeWidth="3" /></g>)}
-  <text x="960" y="180" textAnchor="middle" fontFamily={TIT3} fontSize="54" fill="#FFE07A" stroke={OL} strokeWidth="2">ACTO DE NAVIDAD</text>
+  <text x="960" y="180" textAnchor="middle" fontFamily={TIT3} fontSize="54" fill="#FFE07A" stroke={OL} strokeWidth="2">{festival ? 'FESTIVAL DEL COLEGIO' : 'ACTO DE NAVIDAD'}</text>
   <rect width={W} height={H} fill="url(#foco)" style={{ mixBlendMode: 'screen' }} />
   <path d="M0 860 L1920 860 L1920 1080 L0 1080Z" fill="#8A5A34" stroke={OL} strokeWidth="3" />
   {Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M${i * 180} 860 L${i * 180 - 40} 1080`} stroke="#6A4224" strokeWidth="3" />)}
   <rect width={W} height={H} fill="#E8C89A" opacity="0.12" />
 </g>;
 import { SETS_FERIA, TINTE_FERIA, OBJ_FERIA } from './feria.jsx';   // v55
-const SETS = { ...SETS_FERIA, manana: ({ t }) => <Cuarto t={t} />,
+// v56: cuarto de Sofía (lila, de noche) y pasillo con el cartel del festival en vez del de Navidad
+const CuartoS = ({ t }) => <g style={{ filter: 'hue-rotate(50deg) saturate(0.62) brightness(1.18)' }}><Cuarto t={t} noche /></g>;
+const SETS = { ...SETS_FERIA, cuartos: CuartoS, festival: ({ t }) => <Escenario t={t} festival />, pasillof: ({ t }) => <Pasillo t={t} festival />, manana: ({ t }) => <Cuarto t={t} />,
   sala: ({ t }) => <g><SalaFondo t={t} /><Sofa /></g>, cuarto: ({ t }) => <Cuarto t={t} noche />, salon: Salon,
   cocina: Cocina, comedor: Comedor, escenario: Escenario,
   pasillo: Pasillo, patio: Patio, cafe: Cafe, plaza: Plaza, calle: Calle, biblio: Biblio, entrada: Entrada,
   pationo: ({ t }) => <g><Patio t={t} /><rect width={W} height={H} fill="#0E1640" opacity="0.5" style={{ mixBlendMode: 'multiply' }} /></g>,   // v54: patio de noche (Año Nuevo)
 };
 // tinte de luz por decorado (una luz por escena: ficha de estilo)
-const TINTE = { ...TINTE_FERIA, cocina: ['#FFE0B0', 0.06], comedor: ['#6A2A18', 0.2], escenario: ['#3A2A6A', 0.1], plaza: ['#1A2A6A', 0.22], calle: ['#3A2A6A', 0.18], cuarto: ['#2A3C8C', 0.3], patio: ['#FFFFFF', 0], pasillo: ['#FFE0B0', 0.08],
+const TINTE = { ...TINTE_FERIA, cocina: ['#FFE0B0', 0.06], comedor: ['#6A2A18', 0.2], escenario: ['#3A2A6A', 0.1], plaza: ['#1A2A6A', 0.22], calle: ['#3A2A6A', 0.18], cuarto: ['#2A3C8C', 0.3], cuartos: ['#5A3C8C', 0.12], festival: ['#3A2A6A', 0.06], pasillof: ['#FFE0B0', 0.08], patio: ['#FFFFFF', 0], pasillo: ['#FFE0B0', 0.08],
   cafe: ['#6A2A18', 0.12], biblio: ['#6A2A18', 0.18], sala: ['#6A2A18', 0.28], salon: ['#FFE0B0', 0.06], entrada: ['#FFE0B0', 0.06], pationo: ['#2A2A7A', 0.25] };
 
 // ======================= objetos (planos "obj": el objeto grande sobre el decorado desenfocado) =======================
@@ -952,6 +954,21 @@ import TL53 from './v53tl.json';
 import TL54 from './v54tl.json';
 import TLP from './pruebaBlox.json';
 import TLS from './story55.json';
+import TL56 from './v56tl.json';
+// v56: celular que escribe y borra. m: B escribe y borra · W queda escrito · E se envía y falla · L le llega a ella. d = segundos de la línea.
+const Chat = ({ m, txt, t, d }) => { const n = txt.length, te = Math.min(d * (m === 'B' ? 0.5 : 0.7), n * 0.075 + 0.25), db = Math.max(0.5, Math.min(1.1, n * 0.035)), tb = Math.max(te + 0.2, Math.min(d * 0.66, d - db - 0.15));
+  let k = m === 'L' ? n : Math.floor(n * Math.max(0, Math.min(1, t / te))); if (m === 'B' && t > tb) k = Math.floor(n * Math.max(0, 1 - (t - tb) / db));
+  const borra = m === 'B' && t > tb, env = m === 'E' && t > te + 0.2, ll = m === 'L' ? pop(t - 0.1, 0.3) : 1; const v = txt.slice(0, k); const lin = []; let w = '';
+  for (const p of txt.split(' ')) { if ((w + ' ' + p).trim().length > 14 && w) { lin.push(w); w = p; } else w = (w + ' ' + p).trim(); } lin.push(w);
+  let c = 0; const vis = lin.map((l) => { const a = v.slice(c, c + l.length); c += l.length + 1; return a; }); const ult = Math.max(0, vis.reduce((q, l, i) => (l ? i : q), 0));
+  const alto = lin.length * 50 + 46, y0 = -60 - alto / 2, col = env ? '#FFE1E1' : m === 'L' ? '#FFD9EC' : borra ? '#FFE9C9' : '#E5DBFF';
+  return <g transform="rotate(-4)"><rect x="-215" y="-330" width="430" height="660" rx="52" fill="#23252F" stroke={OL} strokeWidth="7" /><rect x="-192" y="-304" width="384" height="608" rx="34" fill="#FBF7FF" />
+    <path d="M-192 -214 L-192 -270 Q-192 -304 -158 -304 L158 -304 Q192 -304 192 -270 L192 -214Z" fill={m === 'L' ? '#E0408A' : '#7C5BD6'} /><text y="-244" textAnchor="middle" fontFamily={TIT3} fontSize="38" fill="#FFF">{m === 'L' ? '¿¿¿???' : 'Sofía ★'}</text>
+    <g transform={`scale(${ll})`}><rect x="-176" y={y0} width="352" height={alto} rx="30" fill={col} stroke={env ? '#D62839' : OL} strokeWidth="4" />
+      {vis.map((l, i) => <text key={i} x="-154" y={y0 + 60 + i * 50} fontFamily={TXT3} fontWeight="700" fontSize="42" fill="#2B2340">{l}{i === ult && !env && m !== 'L' && (borra || t < te || Math.sin(t * 9) > 0) ? '|' : ''}</text>)}</g>
+    {env && <g transform={`translate(0 ${y0 + alto + 44}) scale(${pop(t - te - 0.2, 0.25)})`}><rect x="-150" y="-28" width="300" height="56" rx="28" fill="#D62839" /><text y="13" textAnchor="middle" fontFamily={TIT3} fontSize="32" fill="#FFF">✕ NO ENTREGADO</text></g>}
+    {[0, 1, 2].map((f) => Array.from({ length: 8 }).map((_, i) => <rect key={f + '-' + i} x={-178 + i * 45 + (f % 2) * 6} y={150 + f * 46} width="36" height="36" rx="8" fill={!borra && k < n && m !== 'L' && (k * 5) % 24 === f * 8 + i ? '#7C5BD6' : '#DDD3EE'} />))}
+    <g transform={`translate(150 260) scale(${borra ? 1.35 + 0.12 * Math.sin(t * 40) : 1})`}><rect x="-34" y="-26" width="68" height="52" rx="12" fill={borra ? '#D62839' : '#8E82A8'} stroke={OL} strokeWidth="3" /><path d="M-12 -11 L12 11 M12 -11 L-12 11" stroke="#FFF" strokeWidth="7" strokeLinecap="round" /></g></g>; };
 const FPSV = 30;
 const Oveja = ({ t }) => <g><ellipse cx="0" cy="-330" rx="190" ry="150" fill="#F4F4F8" stroke={OL} strokeWidth="5" />
   {Array.from({ length: 14 }).map((_, i) => { const a = (i / 14) * Math.PI * 2; return <circle key={i} cx={Math.cos(a) * 170} cy={-330 + Math.sin(a) * 135} r="46" fill="#FFFFFF" stroke={OL} strokeWidth="4" />; })}</g>;
@@ -989,6 +1006,7 @@ const VideoTL = ({ TL, elenco }) => { const f = useCurrentFrame(), t = f / FPSV;
             <circle r="330" fill="#FFE6B0" opacity="0.18" style={{ mixBlendMode: 'screen' }} />{OBJ[P.obj]({ t: tl })}</g>}
           {!esObj && P.obj && OBJ[P.obj] && <g transform={`translate(${P.objX || 1360} 760) scale(0.55)`} filter="url(#rim3)">{OBJ[P.obj]({ t: tl })}</g>}
         </g>
+        {P.chat && <g transform={esObj ? `translate(960 545) scale(${1.32 * z * (P.objS > 1.3 ? 1.12 : 1)})` : 'translate(1530 600) scale(0.95)'} filter="url(#rim3)"><Chat m={P.chat[0]} txt={P.chat[1]} t={t - P.chat[2]} d={P.chat[3]} /></g>}
         {P.susto !== undefined && P.pj.length > 0 && <Lineas x={P.pj[0].x} y={P.pj[0].y - P.pj[0].s * 600} t={ts} />}
         {fx.includes('gente') && <g style={{ filter: 'blur(2px)' }}><Gente t={t} /></g>}
         {fx.includes('nieve') && <Nieve t={t} />}
@@ -1078,7 +1096,25 @@ const Thumb54 = () => { const t = 1.2; return <AbsoluteFill style={{ background:
     <g transform="translate(960 1010) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">DESEO #12</text>
       <text textAnchor="middle" fontFamily={TIT3} fontSize="190" fill="#FFD84A" stroke="#FFD84A" strokeWidth="2">DESEO #12</text></g>
   </svg></AbsoluteFill>; };
+const Video56 = () => <VideoTL TL={TL56} elenco />;
+// Miniatura v56 (regla 9): mismo dibujo; Xeno en pánico, Sofía leyendo lo que él borró.
+const Thumb56 = () => { const t = 1.2; return <AbsoluteFill style={{ background: '#000' }}>
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}><Defs3 /><DefsPJ /><DefsElenco />
+    <g transform="translate(960 540) scale(1.2) translate(-960 -540)" style={{ filter: 'blur(3px)' }}>{SETS.pasillof({ t })}</g>
+    <rect width={W} height={H} fill="#1A1238" opacity="0.4" />
+    <circle cx="1400" cy="430" r="520" fill="#FF7AB0" opacity="0.25" style={{ mixBlendMode: 'screen' }} /><circle cx="500" cy="480" r="460" fill="#7AC8FF" opacity="0.2" style={{ mixBlendMode: 'screen' }} />
+    <g transform="translate(470 1560) scale(1.75)"><CuerpoE who="X" exp="asustado" t={t} look={0.6} pose="cara" /></g>
+    <g transform="translate(1490 1560) scale(1.75)"><CuerpoE who="S" exp="enamorado" t={t} look={-0.7} pose="celu" /></g>
+    <g transform="translate(965 430) scale(1.0)" filter="url(#rim3)"><Chat m="W" txt="me gustas" t={1.5} d={2} /></g>
+    <path d="M795 393 L1120 367" stroke="#D62839" strokeWidth="16" strokeLinecap="round" />
+    <Corazones t={1.7} n={8} />
+    <defs><radialGradient id="vinT6" cx="0.5" cy="0.5" r="0.72"><stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#060616" stopOpacity="0.7" /></radialGradient></defs><rect width={W} height={H} fill="url(#vinT6)" />
+    {[['TÚ', 170, 150, '#5CE8FF'], ['TU CRUSH', 1640, 150, '#FF6FD8']].map(([txt, x, y, c]) => <g key={txt} transform={`translate(${x} ${y})`}><text textAnchor="middle" fontFamily={TIT3} fontSize="96" fill={c} stroke="#14101E" strokeWidth="16" paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>)}
+    <g transform="translate(960 1000) rotate(-3)"><text textAnchor="middle" fontFamily={TIT3} fontSize="185" fill="#FFD84A" stroke="#2B1B24" strokeWidth="34" paintOrder="stroke" strokeLinejoin="round">¡LO BORRÉ!</text></g>
+  </svg></AbsoluteFill>; };
 registerRoot(() => <>
+  <Composition id="V56" component={Video56} durationInFrames={Math.ceil(TL56.dur * FPSV)} fps={FPSV} width={W} height={H} />
+  <Composition id="THUMB56" component={Thumb56} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="THUMB54" component={Thumb54} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="THUMB53" component={Thumb53} durationInFrames={1} fps={FPSV} width={W} height={H} />
   <Composition id="THUMB52" component={Thumb52} durationInFrames={1} fps={FPSV} width={W} height={H} />

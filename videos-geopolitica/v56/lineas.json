@@ -1,0 +1,1409 @@
+[
+{
+"who": "N",
+"txt": "Escribes: me gustas. Te da pánico. Lo borras.",
+"set": "cuarto",
+"tipo": "obj",
+"pj": [],
+"chat": "B:me gustas",
+"rot": "TU CUARTO · DOMINGO · 11:58 P. M."
+},
+{
+"who": "N",
+"txt": "Y al otro lado de la ciudad… suena el celular de ella.",
+"set": "cuartos",
+"tipo": "gp",
+"pj": [
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"sil": "0.7",
+"etq": [
+"TU CRUSH",
+"S"
+]
+},
+{
+"who": "S",
+"txt": "¿Me gustas? ¿Quién escribió esto?",
+"set": "cuartos",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"chat": "L:me gustas",
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Tú no sabes nada. Tú sigues escribiendo. Y borrando.",
+"set": "cuarto",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "X",
+"txt": "Hola, Sofía. No, muy serio. Hola, Sofi. No, muy confianzudo.",
+"set": "cuarto",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "X",
+"txt": "¿Hola, sopa? ¡Maldito corrector! ¡Borrar, borrar, borrar!",
+"set": "cuarto",
+"tipo": "obj",
+"pj": [],
+"chat": "B:Hola, sopa"
+},
+{
+"who": "S",
+"txt": "¿Hola… sopa?",
+"set": "cuartos",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "pensando",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"kw": "¿SOPA?",
+"sil": "0.5"
+},
+{
+"who": "N",
+"txt": "Todo lo que escribes y borras le llega a tu crush. Y esta semana vas a hacer llorar a un profesor, vas a perder contra un corrector, y Bruno se va a robar tus palabras.",
+"set": "pasillof",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.32,
+"pose": "cara"
+},
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.55,
+"pose": "abajo"
+},
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.76,
+"pose": "cadera"
+}
+],
+"fx": "gente"
+},
+{
+"who": "MT",
+"txt": "¡Hermano! ¡Noticia! ¡Sofía tiene un admirador secreto!",
+"set": "pasillof",
+"tipo": "dos",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.36,
+"pose": "arriba"
+},
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.66,
+"pose": "abajo"
+}
+],
+"rot": "COLEGIO · LUNES · 7:05 A. M.",
+"etq": [
+"MATEO",
+"MT"
+],
+"fx": "gente"
+},
+{
+"who": "X",
+"txt": "¿Qué? ¿Quién? ¿Es alto?",
+"set": "pasillof",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "susto"
+},
+{
+"who": "MT",
+"txt": "Nadie sabe. Le llegan mensajes sin nombre. Anoche uno le dijo sopa.",
+"set": "pasillof",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "picaro",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"pildora": "REMITENTE: NADIE"
+},
+{
+"who": "X",
+"txt": "¿Sopa?",
+"set": "pasillof",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"sil": "0.8"
+},
+{
+"who": "N",
+"txt": "Hay noventa mil palabras en el diccionario. Y tú escribiste justo esa.",
+"set": "salon",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"rot": "TU SALÓN · 7:20 A. M."
+},
+{
+"who": "X",
+"txt": "Mateo, tengo que probar algo. Mira a Sofía. Voy a escribir y a borrar.",
+"set": "salon",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.36,
+"pose": "celu"
+},
+{
+"who": "MT",
+"exp": "pensando",
+"x": 0.66,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Escribes: si te llega esto, tócate la nariz. Y lo borras.",
+"set": "salon",
+"tipo": "obj",
+"pj": [],
+"chat": "B:si te llega esto, tócate la nariz"
+},
+{
+"who": "S",
+"txt": "Ay. Qué raro.",
+"set": "salon",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "MT",
+"txt": "¡Se tocó la nariz! ¡Se la tocó! ¡Es brujería!",
+"set": "salon",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"kw": "¡LA NARIZ!",
+"fx": "susto"
+},
+{
+"who": "X",
+"txt": "Entonces le mando un mensaje normal y le explico todo. Listo.",
+"set": "salon",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.5,
+"pose": "celu"
+}
+]
+},
+{
+"who": "N",
+"txt": "Escribes: Sofía, fui yo. Y esta vez le das enviar.",
+"set": "salon",
+"tipo": "obj",
+"pj": [],
+"chat": "E:Sofía, fui yo"
+},
+{
+"who": "N",
+"txt": "No le llega. Lo envías otra vez. Tampoco. Lo envías nueve veces.",
+"set": "salon",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enojado",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"sello": "NO ENTREGADO"
+},
+{
+"who": "N",
+"txt": "Y ahí entiendes las reglas.",
+"set": "biblio",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "MT",
+"exp": "pensando",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"rot": "BIBLIOTECA · RECREO"
+},
+{
+"who": "N",
+"txt": "Lo que borras, le llega. Sin tu nombre.",
+"set": "biblio",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"regla": "1:LO QUE BORRAS, LLEGA"
+},
+{
+"who": "N",
+"txt": "Lo que envías, no le llega jamás.",
+"set": "biblio",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"regla": "2:LO QUE ENVÍAS, NO LLEGA"
+},
+{
+"who": "MT",
+"txt": "O sea que solo puedes decirle la verdad… cuando te arrepientes de decirla.",
+"set": "biblio",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "pensando",
+"x": 0.5,
+"pose": "cadera"
+}
+]
+},
+{
+"who": "X",
+"txt": "Eso fue profundo.",
+"set": "biblio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MT",
+"txt": "Sí. No sé qué me pasó. Tengo hambre.",
+"set": "biblio",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "normal",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"sello": "PERDIDO"
+},
+{
+"who": "N",
+"txt": "Y no eres el único. En dos mil trece, dos investigadores miraron a casi cuatro millones de personas en Facebook.",
+"set": "biblio",
+"tipo": "obj",
+"pj": [],
+"obj": "celu",
+"cartel": "DATO REAL · Das y Kramer, 2013"
+},
+{
+"who": "N",
+"txt": "El setenta y uno por ciento escribió algo… y no lo publicó. En solo diecisiete días.",
+"set": "cafe",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"kw": "71 %"
+},
+{
+"who": "N",
+"txt": "Martes. Descubres que borrar se te da muy bien.",
+"set": "cafe",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"rot": "CAFETERÍA · MARTES · 1:00 P. M."
+},
+{
+"who": "X",
+"txt": "Me gusta que siempre guardas la última papa para quien llega tarde. Enserio.",
+"set": "cafe",
+"tipo": "obj",
+"pj": [],
+"chat": "B:me gusta que guardas la última papa. enserio"
+},
+{
+"who": "MT",
+"txt": "Hermano, en serio se escribe separado.",
+"set": "cafe",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"etq": [
+"GUARDA ESTO",
+"MT"
+]
+},
+{
+"who": "X",
+"txt": "¡Nadie se fija en eso, Mateo!",
+"set": "cafe",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enojado",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Nadie se había fijado nunca en eso.",
+"set": "cafe",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"fx": "corazones",
+"sil": "0.5"
+},
+{
+"who": "N",
+"txt": "Tres mesas más allá, Sofía sonríe. Y sin mirar a nadie, deja una papa en la orilla del plato.",
+"set": "cafe",
+"tipo": "gp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.6,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.28,
+"pose": "abajo"
+}
+],
+"fx": "gente,corazones"
+},
+{
+"who": "N",
+"txt": "Pero el poder no distingue. También le llega lo de tu mamá.",
+"set": "cocina",
+"tipo": "gp",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.64,
+"pose": "celu"
+}
+],
+"rot": "TU COCINA · 7:00 P. M."
+},
+{
+"who": "MA",
+"txt": "¡Hijo! ¿Le preguntas a tu tía si le sirvió la crema para los hongos?",
+"set": "cocina",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
+"who": "X",
+"txt": "¡Mamá, no! ¡Ya lo escribí! ¿Lo borro? ¡No, no lo borro! ¡Se me borró!",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"fx": "susto",
+"kw": "¡NOOO!"
+},
+{
+"who": "S",
+"txt": "¿Te sirvió la crema… para los hongos?",
+"set": "cuartos",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "asustado",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"chat": "L:¿te sirvió la crema para los hongos?",
+"sil": "0.7"
+},
+{
+"who": "MA",
+"txt": "¿Y esa cara? ¿A quién le escribes tanto?",
+"set": "cocina",
+"tipo": "pm",
+"pj": [
+{
+"who": "MA",
+"exp": "picaro",
+"x": 0.5,
+"pose": "cadera"
+}
+]
+},
+{
+"who": "X",
+"txt": "A la tía.",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"sello": "MENTIRA"
+},
+{
+"who": "N",
+"txt": "Miércoles. Sofía pega un cartel en el pasillo.",
+"set": "pasillof",
+"tipo": "obj",
+"pj": [],
+"rot": "PASILLO · MIÉRCOLES · 7:10 A. M.",
+"nota": "¿Quién me escribe? · Te espero el viernes"
+},
+{
+"who": "S",
+"txt": "Si eres tú, dímelo el viernes. En el festival. A las doce.",
+"set": "pasillof",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "VIERNES 12:00"
+},
+{
+"who": "N",
+"txt": "Es tu momento. Caminas hacia ella. Tomas aire. Abres la boca.",
+"set": "pasillof",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "K",
+"txt": "¡Fui yo!",
+"set": "pasillof",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"kw": "¡¿QUÉ?!",
+"fx": "susto",
+"sil": "0.8"
+},
+{
+"who": "K",
+"txt": "Sí, Sofía. Yo escribí todo. Lo de la papa. Lo de la nariz. Lo de… la sopa.",
+"set": "pasillof",
+"tipo": "dos",
+"pj": [
+{
+"who": "K",
+"exp": "picaro",
+"x": 0.36,
+"pose": "cadera"
+},
+{
+"who": "S",
+"exp": "sorprendido",
+"x": 0.66,
+"pose": "abajo"
+}
+],
+"etq": [
+"BRUNO, EL LADRÓN",
+"K"
+]
+},
+{
+"who": "S",
+"txt": "¿Tú? ¿Y lo de los hongos?",
+"set": "pasillof",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "K",
+"txt": "Eso… también. Por amor, uno cuenta todo.",
+"set": "pasillof",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"sello": "MENTIRA"
+},
+{
+"who": "S",
+"txt": "Entonces el viernes subes al escenario y me lo dices delante de todos.",
+"set": "pasillof",
+"tipo": "pm",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
+"who": "K",
+"txt": "¡Con gusto! ¡Delante de todo el colegio!",
+"set": "pasillof",
+"tipo": "pm",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"cartel": "EN VIVO EL VIERNES · 600 PERSONAS"
+},
+{
+"who": "MT",
+"txt": "Te robó hasta los hongos, hermano.",
+"set": "pasillof",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Jueves. Plan de emergencia: escribir y borrar la verdad.",
+"set": "patio",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.4,
+"pose": "celu"
+},
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"rot": "PATIO · JUEVES · 10:00 A. M."
+},
+{
+"who": "X",
+"txt": "Bruno miente. Borrar. ¡Bruno no es! ¡Borrar!",
+"set": "patio",
+"tipo": "obj",
+"pj": [],
+"chat": "B:Bruno miente. no es él"
+},
+{
+"who": "N",
+"txt": "Pero recuerda la regla uno. Le llega sin tu nombre.",
+"set": "patio",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Bruno, ahora dice que tú mientes. ¿Te estás insultando solo?",
+"set": "patio",
+"tipo": "dos",
+"pj": [
+{
+"who": "S",
+"exp": "pensando",
+"x": 0.36,
+"pose": "celu"
+},
+{
+"who": "K",
+"exp": "nervioso",
+"x": 0.66,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "K",
+"txt": "Es que… soy muy autocrítico.",
+"set": "patio",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "nervioso",
+"x": 0.5,
+"pose": "cadera"
+}
+],
+"pildora": "AUTOCRÍTICO"
+},
+{
+"who": "X",
+"txt": "¡Pues pongo mi nombre! Soy Xeno. Borrar. ¿Qué? ¿Por qué dice Soy queso?",
+"set": "patio",
+"tipo": "obj",
+"pj": [],
+"chat": "B:soy queso"
+},
+{
+"who": "MT",
+"txt": "El corrector te odia.",
+"set": "patio",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "picaro",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"sello": "CORRECTOR 2 · TÚ 0"
+},
+{
+"who": "S",
+"txt": "¿Soy… queso?",
+"set": "patio",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"sil": "0.5"
+},
+{
+"who": "N",
+"txt": "Y en clase, el profesor confisca tu celular justo cuando estabas borrando otra cosa.",
+"set": "salon",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.4,
+"pose": "arriba"
+}
+],
+"rot": "TU SALÓN · 11:30 A. M.",
+"fx": "susto,gente"
+},
+{
+"who": "N",
+"txt": "Lee: gracias por no rendirte conmigo. Era para Mateo. El profesor cree que es para él. Y llora.",
+"set": "salon",
+"tipo": "obj",
+"pj": [],
+"nota": "Gracias por no rendirte conmigo"
+},
+{
+"who": "MT",
+"txt": "Nos subió un punto a todos.",
+"set": "salon",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.5,
+"pose": "arriba"
+}
+],
+"pildora": "+1 PUNTO PARA TODOS"
+},
+{
+"who": "N",
+"txt": "Otro dato real. En dos mil cinco, un estudio comparó decir algo en voz alta con mandarlo por correo.",
+"set": "biblio",
+"tipo": "obj",
+"pj": [],
+"obj": "celu",
+"cartel": "DATO REAL · Kruger, Epley y otros, 2005"
+},
+{
+"who": "N",
+"txt": "Con la voz, el otro acertaba el tono tres de cada cuatro veces. Leyendo, solo el cincuenta y seis por ciento.",
+"set": "biblio",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "75 % VS 56 %"
+},
+{
+"who": "N",
+"txt": "Lo que en tu cabeza suena clarísimo, en una pantalla se pierde.",
+"set": "biblio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "N",
+"txt": "Jueves en la noche. Escribes el mensaje más largo de tu vida.",
+"set": "cuarto",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "triste",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"rot": "TU CUARTO · JUEVES · 11:40 P. M."
+},
+{
+"who": "X",
+"txt": "Me da miedo que si te lo digo, ya no te rías conmigo. Enserio.",
+"set": "cuarto",
+"tipo": "obj",
+"pj": [],
+"chat": "B:me da miedo que ya no te rías conmigo. enserio",
+"sil": "0.8"
+},
+{
+"who": "MA",
+"txt": "Hijo, ¿puedo pasar? Oye. Tu papá me escribió una carta y la rompió. Yo la encontré en la basura.",
+"set": "cuarto",
+"tipo": "dos",
+"pj": [
+{
+"who": "MA",
+"exp": "sonrisa",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.66,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "X",
+"txt": "¿Y qué hiciste?",
+"set": "cuarto",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "pensando",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "MA",
+"txt": "La pegué con cinta. Pero me hubiera gustado más escucharla.",
+"set": "cuarto",
+"tipo": "pp",
+"pj": [
+{
+"who": "MA",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones",
+"sil": "0.6"
+},
+{
+"who": "N",
+"txt": "Viernes. Once y cincuenta y ocho. Seiscientas personas. Y Bruno con un micrófono.",
+"set": "festival",
+"tipo": "gp",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.42,
+"pose": "arriba"
+},
+{
+"who": "S",
+"exp": "nervioso",
+"x": 0.64,
+"pose": "abajo"
+}
+],
+"rot": "FESTIVAL DEL COLEGIO · VIERNES · 11:58 A. M.",
+"fx": "gente"
+},
+{
+"who": "K",
+"txt": "¡Buenas tardes, colegio! Sofía, tú eres mi sopa. Tú eres mi queso.",
+"set": "festival",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+],
+"cartel": "EN VIVO · 600 PERSONAS"
+},
+{
+"who": "MT",
+"txt": "¡Haz algo! ¡Escribe! ¡Borra!",
+"set": "patio",
+"tipo": "dos",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.36,
+"pose": "arriba"
+},
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.66,
+"pose": "abajo"
+}
+],
+"rot": "PATIO · TÚ TODAVÍA ESTÁS AFUERA",
+"fx": "susto"
+},
+{
+"who": "N",
+"txt": "Corres. Sacas el celular. Escribes: no es él, soy yo. Y cuando vas a borrarlo…",
+"set": "pasillof",
+"tipo": "obj",
+"pj": [],
+"chat": "W:no es él, soy yo"
+},
+{
+"who": "N",
+"txt": "Batería: cero.",
+"set": "pasillof",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "asustado",
+"x": 0.5,
+"pose": "cara"
+}
+],
+"kw": "0 %",
+"sil": "1.0"
+},
+{
+"who": "S",
+"txt": "Bruno, una última prueba. Escribe aquí, en la pizarra: en serio.",
+"set": "festival",
+"tipo": "dos",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.64,
+"pose": "senala"
+},
+{
+"who": "K",
+"exp": "nervioso",
+"x": 0.38,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "K",
+"txt": "¿En serio? Fácil. En, espacio, serio.",
+"set": "festival",
+"tipo": "obj",
+"pj": [],
+"nota": "en serio"
+},
+{
+"who": "S",
+"txt": "Separado. Qué lástima. Quien me escribe siempre lo pone junto.",
+"set": "festival",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "cadera"
+}
+],
+"sello": "NO ERES TÚ"
+},
+{
+"who": "MT",
+"txt": "¡Te lo dije, hermano! ¡Te lo dije!",
+"set": "festival",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
+"who": "N",
+"txt": "Subes al escenario. Seiscientas personas en silencio. Sin celular. Sin corrector. Y sin botón de borrar.",
+"set": "festival",
+"tipo": "gp",
+"pj": [
+{
+"who": "S",
+"exp": "nervioso",
+"x": 0.62,
+"pose": "abajo"
+},
+{
+"who": "X",
+"exp": "decidido",
+"x": 0.34,
+"pose": "abajo"
+}
+],
+"sil": "1.0",
+"fx": "gente"
+},
+{
+"who": "X",
+"txt": "Fui yo. Lo de la papa. Lo de la sopa. Lo de los hongos era de mi tía.",
+"set": "festival",
+"tipo": "pm",
+"pj": [
+{
+"who": "X",
+"exp": "avergonzado",
+"x": 0.5,
+"pose": "saluda"
+}
+]
+},
+{
+"who": "X",
+"txt": "Me gustas, Sofía. Y esta vez no lo voy a borrar. Enserio.",
+"set": "festival",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones",
+"pildora": "ENSERIO · TODO JUNTO",
+"sil": "0.9"
+},
+{
+"who": "S",
+"txt": "Ya lo sabía. Desde el domingo.",
+"set": "festival",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"kw": "¡¿QUÉ?!"
+},
+{
+"who": "X",
+"txt": "¿Desde el domingo? ¿Y por qué no me dijiste nada?",
+"set": "festival",
+"tipo": "dos",
+"pj": [
+{
+"who": "X",
+"exp": "sorprendido",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.64,
+"pose": "abajo"
+}
+]
+},
+{
+"who": "S",
+"txt": "Llevo un año leyendo tus trabajos del colegio. Eres el único que escribe enserio pegado.",
+"set": "salon",
+"tipo": "gp",
+"pj": [
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.5,
+"pose": "cadera"
+}
+],
+"rot": "TU SALÓN · TODO EL AÑO PASADO"
+},
+{
+"who": "S",
+"txt": "Y porque quería oírlo. No leerlo.",
+"set": "festival",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "abajo"
+}
+],
+"fx": "corazones",
+"sil": "0.6"
+},
+{
+"who": "N",
+"txt": "Entonces te muestra su celular. Cuarenta y tres mensajes para ti. Todos sin enviar.",
+"set": "festival",
+"tipo": "obj",
+"pj": [],
+"nota": "43 borradores · Para: Xeno",
+"fx": "corazones"
+},
+{
+"who": "S",
+"txt": "A mí nadie me los entregó por accidente. Así que… hola, sopa.",
+"set": "patio",
+"tipo": "gp",
+"pj": [
+{
+"who": "S",
+"exp": "avergonzado",
+"x": 0.62,
+"pose": "saluda"
+},
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.36,
+"pose": "abajo"
+}
+],
+"rot": "PATIO · 12:30 P. M.",
+"fx": "corazones"
+},
+{
+"who": "X",
+"txt": "Hola, queso.",
+"set": "patio",
+"tipo": "pp",
+"pj": [
+{
+"who": "X",
+"exp": "enamorado",
+"x": 0.5,
+"pose": "saluda"
+}
+],
+"fx": "corazones"
+},
+{
+"who": "N",
+"txt": "Y así se apaga el poder. O eso crees.",
+"set": "calle",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "feliz",
+"x": 0.36,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "abajo"
+}
+],
+"rot": "TU CALLE · VIERNES · 9:00 P. M."
+},
+{
+"who": "K",
+"txt": "¿Quién me está escribiendo que me debe una pizza… y que me admira?",
+"set": "calle",
+"tipo": "pp",
+"pj": [
+{
+"who": "K",
+"exp": "asustado",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"chat": "L:te admiro un poco, Bruno"
+},
+{
+"who": "MT",
+"txt": "Yo eso lo borré.",
+"set": "cocina",
+"tipo": "pp",
+"pj": [
+{
+"who": "MT",
+"exp": "asustado",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"kw": "¿PARTE 2?",
+"sil": "0.6"
+},
+{
+"who": "N",
+"txt": "¿Cuál es el mensaje que escribiste y nunca enviaste? ¿Y a quién le habría cambiado el día? Escríbelo en los comentarios. Y no lo borres.",
+"set": "calle",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "sonrisa",
+"x": 0.38,
+"pose": "saluda"
+},
+{
+"who": "S",
+"exp": "feliz",
+"x": 0.62,
+"pose": "saluda"
+}
+],
+"fx": "corazones",
+"pildora": "NO LO BORRES"
+}
+]
