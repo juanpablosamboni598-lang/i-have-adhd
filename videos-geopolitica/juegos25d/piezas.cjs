@@ -14,7 +14,7 @@ const SET = { lejos: { c1: casas(4), c2: casas(2, 3), lu: LUCESITAS(2) }, cerca:
 function fondo(E, o = {}) {   // cielo que gira con la cámara + 4 capas con paralaje + piso en perspectiva
   const x = E.x, S = SET[o.set || 'lejos'], hz = E.p([E.pos[0] + E.f[0] * 1e4, 0, E.pos[2] + E.f[2] * 1e4]), k = 1.15 * E.foc / 3100 + .55, w = 1400 * k, h = 2600 * k; x.fillStyle = '#101A55'; x.fillRect(0, 0, W, H);
   x.save(); x.translate(W / 2, H / 2); x.rotate(E.roll); x.drawImage(CIELO, -w / 2 - E.f[0] * 500, hz[1] - H / 2 - h * .985, w, h); x.fillStyle = '#FFC48A'; x.fillRect(-W, hz[1] - H / 2 + h * .014, W * 2, 60); x.restore();
-  const l = E.p([-13, 38, -60]), s = 4.6 * E.foc / l[2]; glow(x, l[0], l[1], s * 1.9, '#BFD0FF', .55); x.save(); x.translate(l[0], l[1]); x.rotate(E.roll); x.fillStyle = '#FFF7DC'; x.fillRect(-s / 2, -s / 2, s, s); x.fillStyle = '#EBDDB4'; x.fillRect(-s * .3, -s * .22, s * .2, s * .2); x.fillRect(s * .1, s * .08, s * .26, s * .22); x.restore();
+  if (o.luna !== 0) { const l = E.p([-13, 38, -60]), s = 4.6 * E.foc / l[2]; glow(x, l[0], l[1], s * 1.9, '#BFD0FF', .55); x.save(); x.translate(l[0], l[1]); x.rotate(E.roll); x.fillStyle = '#FFF7DC'; x.fillRect(-s / 2, -s / 2, s, s); x.fillStyle = '#EBDDB4'; x.fillRect(-s * .3, -s * .22, s * .2, s * .2); x.fillRect(s * .1, s * .08, s * .26, s * .22); x.restore(); }
   E.capa(MONTES, -46, 62, -1); E.capa(S.c2, -19, 32, -.05, { x: 2 }); E.capa(S.c1, -11, 24, -.02, { x: -.8 });
   piso(E); if (o.luces !== 0) E.capa(S.lu, -7.5, 13, 3.0);
 }
