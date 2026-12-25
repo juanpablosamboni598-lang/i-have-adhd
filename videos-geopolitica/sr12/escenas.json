@@ -1,0 +1,648 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "La nieve cae tan fuerte que ya no ves la calle. El termómetro de la farmacia marca menos cuarenta grados. Y sigue bajando. La gente corre a sus casas. Los carros se quedan enterrados. Y tú te metes en el único lugar abierto: la biblioteca de la ciudad. Don Ramiro, el vigilante nocturno, cierra la puerta de madera con tres cerrojos. ¡Nadie sale, muchacho! Allá afuera te congelas en diez minutos. En la radio de la portería, una sola frase: ventisca histórica. Carreteras cerradas. Treinta días hasta que lleguen las máquinas. Treinta días. Tú, un vigilante gruñón y Manolo, el maniquí de la exposición de trajes antiguos. Nadie más. Y una regla: nadie abre la sala del archivo. Nunca. Pero desde adentro de la sala del archivo, alguien toca la puerta. Toc. Toc. Toc.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "calle;nite;N=asustado@0.5;gp;fx:nieve;gente;kw:¡MENOS 40 GRADOS!",
+    "f": "La nieve cae tan fuerte que ya no ves la calle. El termómetro de la farmacia marca menos cuarenta grados. Y sigue bajando."
+   },
+   {
+    "v": "entrada;nite;N=asustado@0.5;pm;fx:nieve",
+    "f": "La gente corre a sus casas. Los carros se quedan enterrados. Y tú te metes en el único lugar abierto: la biblioteca de la ciudad."
+   },
+   {
+    "v": "entrada;nite;G=enojado@0.5;low;et:G=CONFIANZA 0%#r",
+    "f": "Don Ramiro, el vigilante nocturno, cierra la puerta de madera con tres cerrojos."
+   },
+   {
+    "v": "entrada;nite;G=enojado@0.5;pp;kw:¡NADIE SALE!",
+    "f": "¡Nadie sale, muchacho! Allá afuera te congelas en diez minutos.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cajas;nite;N=preocupado@0.5;pp;ui:VENTISCA: 30 DÍAS",
+    "f": "En la radio de la portería, una sola frase: ventisca histórica. Carreteras cerradas. Treinta días hasta que lleguen las máquinas."
+   },
+   {
+    "v": "biblio;nite;N=preocupado@0.5;MQ=normal@0.72;pm;et:N=100%#v",
+    "f": "Treinta días. Tú, un vigilante gruñón y Manolo, el maniquí de la exposición de trajes antiguos. Nadie más."
+   },
+   {
+    "v": "pasillo;nite;G=enojado@0.5;pp",
+    "f": "Y una regla: nadie abre la sala del archivo. Nunca.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.5;gp;kw:¿QUIÉN TOCA?;sh",
+    "f": "Pero desde adentro de la sala del archivo, alguien toca la puerta. Toc. Toc. Toc."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.378,
+    "ding"
+   ],
+   [
+    0.465,
+    "impacto"
+   ],
+   [
+    0.55,
+    "pop"
+   ],
+   [
+    0.699,
+    "ding"
+   ],
+   [
+    0.898,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día uno. En el sótano, la caldera vieja todavía calienta. Tiene combustible para cuatro días. Cuatro. En la cafetería: cuarenta litros de agua en botellones. Unos tres litros al día por persona, estimado. Menos de siete días para los dos. Galletas, café, sopas de sobre y cien chocolatinas de la máquina. Diez días, si no te las comes todas. En la portería: linternas, cinta, mantas de la caja de objetos perdidos y un mapa del edificio. Y la llave del archivo la tengo yo. Así que ni lo pienses. ¿Y Manolo? Porque ya tiene puesto el único abrigo bueno. Cuatro días de calor. Siete de agua. Diez de comida. Y afuera ya hay un metro de nieve.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "conserje;nite;N=pensando@0.5;gp;ui:CALDERA: 4 DÍAS",
+    "f": "Día uno. En el sótano, la caldera vieja todavía calienta. Tiene combustible para cuatro días. Cuatro."
+   },
+   {
+    "v": "cocina;nite;N=pensando@0.5;pp;ui:AGUA 40 L",
+    "f": "En la cafetería: cuarenta litros de agua en botellones. Unos tres litros al día por persona, estimado. Menos de siete días para los dos."
+   },
+   {
+    "v": "cocina;nite;G=sorprendido@0.5;pp;ui:COMIDA: 10 DÍAS",
+    "f": "Galletas, café, sopas de sobre y cien chocolatinas de la máquina. Diez días, si no te las comes todas.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "salon;nite;N=decidido@0.5;pm;obj:linterna",
+    "f": "En la portería: linternas, cinta, mantas de la caja de objetos perdidos y un mapa del edificio."
+   },
+   {
+    "v": "salon;nite;G=pensando@0.5;pp;et:G=CONFIANZA 10%#r",
+    "f": "Y la llave del archivo la tengo yo. Así que ni lo pienses.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "biblio;nite;N=picaro@0.5;MQ=normal@0.72;pp",
+    "f": "¿Y Manolo? Porque ya tiene puesto el único abrigo bueno.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "calle;nite;N=preocupado@0.5;gp;fx:nieve;ui:NIEVE: 1 METRO",
+    "f": "Cuatro días de calor. Siete de agua. Diez de comida. Y afuera ya hay un metro de nieve."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.157,
+    "pop"
+   ],
+   [
+    0.362,
+    "pop"
+   ],
+   [
+    0.524,
+    "pop"
+   ],
+   [
+    0.67,
+    "ding"
+   ],
+   [
+    0.866,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día cuatro. La caldera tose, hace clic… y se apaga. En una hora, el edificio baja a cinco grados. Esta biblioteca es enorme. No hay forma de calentarla toda. Entonces piensas: no hay que calentar la biblioteca. Hay que calentar el cuarto más pequeño. Se encierran en la portería. Tapan la ventana con mantas y forran las paredes con cajas y libros viejos. El calor de los dos se queda adentro. Doce grados. No es una playa, pero nadie se congela. Por ahora. Muchacho, en treinta años nadie había usado estos libros para algo útil. Eso es lo más triste que he oído en una biblioteca.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "conserje;nite;N=asustado@0.5;gp;ui:CALDERA: APAGADA",
+    "f": "Día cuatro. La caldera tose, hace clic… y se apaga. En una hora, el edificio baja a cinco grados."
+   },
+   {
+    "v": "conserje;nite;G=asustado@0.5;pp;kw:¡NOS CONGELAMOS!",
+    "f": "Esta biblioteca es enorme. No hay forma de calentarla toda.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;nite;N=pensando@0.5;pp;kw:EL CUARTO MÁS PEQUEÑO",
+    "f": "Entonces piensas: no hay que calentar la biblioteca. Hay que calentar el cuarto más pequeño."
+   },
+   {
+    "v": "salon;nite;N=decidido@0.5;pm;ui:TEMPERATURA: 12 °C",
+    "f": "Se encierran en la portería. Tapan la ventana con mantas y forran las paredes con cajas y libros viejos. El calor de los dos se queda adentro."
+   },
+   {
+    "v": "salon;nite;N=sonrisa@0.42;G=sonrisa@0.58;pm",
+    "f": "Doce grados. No es una playa, pero nadie se congela. Por ahora."
+   },
+   {
+    "v": "salon;nite;G=sorprendido@0.5;pp;et:G=CONFIANZA 30%#d",
+    "f": "Muchacho, en treinta años nadie había usado estos libros para algo útil.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "salon;nite;N=picaro@0.5;pp",
+    "f": "Eso es lo más triste que he oído en una biblioteca.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "4",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.189,
+    "impacto"
+   ],
+   [
+    0.284,
+    "impacto"
+   ],
+   [
+    0.435,
+    "pop"
+   ],
+   [
+    0.803,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día ocho. Los botellones de la cafetería amanecen convertidos en bloques de hielo. El agua está ahí, pero no se puede tomar. Y comer nieve es peor. Te enfría por dentro. Y tiene razón. Cuando la temperatura del cuerpo baja de treinta y cinco grados, empieza la hipotermia. Primero tiemblas, después te confundes, y después ya no tiemblas. Así que subes a la azotea, llenas ollas con nieve y las bajas a la portería. Las pones pegadas a la lámpara de aceite de la exposición, entre los dos. Gota a gota, se vuelven agua. Tres litros al día. Al bajar por la escalera, otra vez: toc, toc, toc. Desde el archivo. Más fuerte. Te dije que ese cuarto no es asunto tuyo. Son las tuberías. Pero Don Ramiro aprieta la llave en el bolsillo. Y no te mira a los ojos.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "cocina;nite;N=asustado@0.5;gp;ui:AGUA: HIELO",
+    "f": "Día ocho. Los botellones de la cafetería amanecen convertidos en bloques de hielo. El agua está ahí, pero no se puede tomar."
+   },
+   {
+    "v": "cocina;nite;G=preocupado@0.5;pp",
+    "f": "Y comer nieve es peor. Te enfría por dentro.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "biblio;gp;nota:Cuerpo bajo 35 °C:|hipotermia",
+    "f": "Y tiene razón. Cuando la temperatura del cuerpo baja de treinta y cinco grados, empieza la hipotermia. Primero tiemblas, después te confundes, y después ya no tiemblas."
+   },
+   {
+    "v": "azotea;nite;N=decidido@0.5;pm;fx:nieve",
+    "f": "Así que subes a la azotea, llenas ollas con nieve y las bajas a la portería."
+   },
+   {
+    "v": "salon;nite;N=sorprendido@0.5;pp;ui:AGUA +3 L",
+    "f": "Las pones pegadas a la lámpara de aceite de la exposición, entre los dos. Gota a gota, se vuelven agua. Tres litros al día."
+   },
+   {
+    "v": "escalera;nite;N=asustado@0.5;pm;kw:TOC. TOC. TOC.",
+    "f": "Al bajar por la escalera, otra vez: toc, toc, toc. Desde el archivo. Más fuerte."
+   },
+   {
+    "v": "escalera;nite;G=enojado@0.5;pp;et:G=CONFIANZA 20%#r",
+    "f": "Te dije que ese cuarto no es asunto tuyo. Son las tuberías.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "escalera;nite;N=pensando@0.5;pp",
+    "f": "Pero Don Ramiro aprieta la llave en el bolsillo. Y no te mira a los ojos."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "8",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.24,
+    "pop"
+   ],
+   [
+    0.545,
+    "pop"
+   ],
+   [
+    0.705,
+    "impacto"
+   ],
+   [
+    0.821,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día trece. Las galletas se acaban. Las chocolatinas también. Quedan tres días de comida. Y con este frío, el cuerpo quema todo el doble de rápido. Revisas el mapa del edificio. Segundo piso: sala del club de lectura. Y al lado, una despensa. Adentro hay cajas de la colecta de Navidad: arroz, lentejas, atún, leche en polvo. Catorce días más. Mi esposa organizaba esa colecta. Cada diciembre. Hasta hace tres años. Y por primera vez, Don Ramiro se sienta a hablar. Con la linterna apagada.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "comedor;nite;N=preocupado@0.5;gp;ui:COMIDA: 3 DÍAS",
+    "f": "Día trece. Las galletas se acaban. Las chocolatinas también. Quedan tres días de comida."
+   },
+   {
+    "v": "comedor;nite;G=triste@0.5;pp",
+    "f": "Y con este frío, el cuerpo quema todo el doble de rápido.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "biblio;nite;N=pensando@0.5;pp;obj:plano",
+    "f": "Revisas el mapa del edificio. Segundo piso: sala del club de lectura. Y al lado, una despensa."
+   },
+   {
+    "v": "cajas;nite;N=sorprendido@0.5;gp;ui:COMIDA: 14 DÍAS",
+    "f": "Adentro hay cajas de la colecta de Navidad: arroz, lentejas, atún, leche en polvo. Catorce días más."
+   },
+   {
+    "v": "cajas;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 50%#d",
+    "f": "Mi esposa organizaba esa colecta. Cada diciembre. Hasta hace tres años.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cajas;nite;N=triste@0.5;pp",
+    "f": "Y por primera vez, Don Ramiro se sienta a hablar. Con la linterna apagada."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "13",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.326,
+    "pop"
+   ],
+   [
+    0.526,
+    "pop"
+   ],
+   [
+    0.726,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día dieciocho. A medianoche, el techo de la sala de lectura cruje como un barco viejo. Hay dos metros de nieve encima. Si eso se cae, se cae la biblioteca entera. Suben los dos a la azotea con palas de la bodega, amarrados con una cuerda. Y palean durante cuatro horas. Ya pasó antes. En mil ochocientos ochenta y ocho, una ventisca enterró el noreste de Estados Unidos. Hubo montones de nieve de hasta quince metros, y más de cuatrocientos muertos, estimado. Quince metros. Tú solo tienes dos, y ya no sientes las manos. Doce días más, muchacho. La radio dijo treinta. Los aguantamos. Pero esa noche, el toc toc toc del archivo ya no suena como tuberías. Suena como alguien que se está cansando de esperar.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "biblio;nite;N=asustado@0.5;gp;kw:¡EL TECHO CRUJE!",
+    "f": "Día dieciocho. A medianoche, el techo de la sala de lectura cruje como un barco viejo. Hay dos metros de nieve encima."
+   },
+   {
+    "v": "biblio;nite;G=asustado@0.5;pp",
+    "f": "Si eso se cae, se cae la biblioteca entera.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "azotea;nite;N=decidido@0.5;pm;fx:nieve;ui:NIEVE: 2 METROS",
+    "f": "Suben los dos a la azotea con palas de la bodega, amarrados con una cuerda. Y palean durante cuatro horas."
+   },
+   {
+    "v": "cajas;gp;nota:1888: nieve de|hasta 15 metros",
+    "f": "Ya pasó antes. En mil ochocientos ochenta y ocho, una ventisca enterró el noreste de Estados Unidos. Hubo montones de nieve de hasta quince metros, y más de cuatrocientos muertos, estimado."
+   },
+   {
+    "v": "azotea;nite;N=pensando@0.5;pp;fx:nieve",
+    "f": "Quince metros. Tú solo tienes dos, y ya no sientes las manos."
+   },
+   {
+    "v": "salon;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 70%#d",
+    "f": "Doce días más, muchacho. La radio dijo treinta. Los aguantamos.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "salon;nite;N=preocupado@0.5;pm",
+    "f": "Pero esa noche, el toc toc toc del archivo ya no suena como tuberías. Suena como alguien que se está cansando de esperar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "18",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.264,
+    "pop"
+   ],
+   [
+    0.422,
+    "pop"
+   ],
+   [
+    0.76,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veintitrés. Linternas en la nieve. Un grupo rompe los carros enterrados, buscando gasolina y comida. Si ven que somos dos, tumban la puerta. Y se llevan todo. Entonces que vean que somos tres. Le ponen a Manolo la gorra y la chaqueta de vigilante, y lo paran en la ventana con una linterna prendida. Las linternas de afuera se quedan quietas. Miran. Miran. Y se van. Ese maniquí es mejor vigilante que yo. Pero el aceite de la lámpara se acaba. Quedan cinco días de llama. Y faltan siete.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "calle;nite;N=asustado@0.5;gp;fx:nieve;gente;kw:¡LINTERNAS AFUERA!",
+    "f": "Día veintitrés. Linternas en la nieve. Un grupo rompe los carros enterrados, buscando gasolina y comida."
+   },
+   {
+    "v": "entrada;nite;G=asustado@0.5;pp;kw:¡VIENEN!",
+    "f": "Si ven que somos dos, tumban la puerta. Y se llevan todo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "entrada;nite;N=decidido@0.5;MQ=normal@0.72;pp;kw:PLAN MANOLO",
+    "f": "Entonces que vean que somos tres.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "pasillo;nite;MQ=normal@0.5;pm;obj:linterna",
+    "f": "Le ponen a Manolo la gorra y la chaqueta de vigilante, y lo paran en la ventana con una linterna prendida."
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.42;G=asustado@0.58;pm",
+    "f": "Las linternas de afuera se quedan quietas. Miran. Miran. Y se van."
+   },
+   {
+    "v": "pasillo;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 85%#d",
+    "f": "Ese maniquí es mejor vigilante que yo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;nite;N=preocupado@0.5;pm;ui:LÁMPARA: 5 DÍAS",
+    "f": "Pero el aceite de la lámpara se acaba. Quedan cinco días de llama. Y faltan siete."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "23",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.188,
+    "impacto"
+   ],
+   [
+    0.321,
+    "impacto"
+   ],
+   [
+    0.398,
+    "pop"
+   ],
+   [
+    0.764,
+    "ding"
+   ],
+   [
+    0.842,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veintiocho. La lámpara se apaga. Duermen pegados, con las mantas, los libros y Manolo encima. Dos noches más. Y el día treinta, al amanecer, se oye un motor. Una máquina quitanieves abre la calle. Justo como dijo la radio. Lo logramos, muchacho. Treinta días. Pero al pasar por el pasillo, la puerta del archivo está abierta. Los tres cerrojos, abiertos desde adentro. La llave… la llave sigue en mi bolsillo. Y afuera, en la nieve nueva, hay huellas de pies descalzos. Salen del archivo. Y se meten en la tormenta, que vuelve a empezar.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "salon;nite;N=sonrisa@0.42;G=sonrisa@0.58;gp",
+    "f": "Día veintiocho. La lámpara se apaga. Duermen pegados, con las mantas, los libros y Manolo encima. Dos noches más."
+   },
+   {
+    "v": "entrada;N=sonrisa@0.42;G=sonrisa@0.58;gp;gente;kw:DÍA 30",
+    "f": "Y el día treinta, al amanecer, se oye un motor. Una máquina quitanieves abre la calle. Justo como dijo la radio."
+   },
+   {
+    "v": "entrada;G=sonrisa@0.5;pp;et:G=CONFIANZA 100%#v",
+    "f": "Lo logramos, muchacho. Treinta días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;N=pensando@0.5;pm;kw:LA PUERTA DEL ARCHIVO",
+    "f": "Pero al pasar por el pasillo, la puerta del archivo está abierta. Los tres cerrojos, abiertos desde adentro."
+   },
+   {
+    "v": "pasillo;G=asustado@0.5;pp",
+    "f": "La llave… la llave sigue en mi bolsillo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;N=asustado@0.5;gp;fx:nieve;kw:¡HUELLAS!;sh",
+    "f": "Y afuera, en la nieve nueva, hay huellas de pies descalzos. Salen del archivo. Y se meten en la tormenta, que vuelve a empezar."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.21,
+    "impacto"
+   ],
+   [
+    0.441,
+    "ding"
+   ],
+   [
+    0.484,
+    "impacto"
+   ],
+   [
+    0.757,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ahora dime tú: ¿sigues las huellas o te subes a la quitanieves y no miras atrás? ¿Y cuántos días habrías aguantado tú? Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=pensando@0.36;G=sonrisa@0.64;gp;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿sigues las huellas o te subes a la quitanieves y no miras atrás? ¿Y cuántos días habrías aguantado tú?"
+   },
+   {
+    "v": "azotea;N=picaro@0.5;MQ=normal@0.72;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.547,
+    "impacto"
+   ]
+  ]
+ }
+]
