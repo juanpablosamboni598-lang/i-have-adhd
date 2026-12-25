@@ -113,6 +113,8 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
 - Herramientas gratis primero; si algo cobra, decir el precio antes.
 - Motor: `juegos25d/` (canvas sin navegador, 60 fps, unos 50 ms por cuadro). `motor.cjs` cámara y cajas, `personajes.cjs` muñecos y caras, `piezas.cjs` decorado y efectos, `m03.cjs` ejemplo completo. Hoja de revisión: `node m03.cjs <voces> hoja <jpg> 4`. Montaje: `montar.sh`. Necesita `npm i @napi-rs/canvas` y `NODE_PATH`.
 - Referencias medidas: `shorts-virales/REFERENCIAS_2026-12-25.md`.
+- Aprendido con `m03`: renderizar en 16 tramos cortos (el canvas no suelta memoria y muere el proceso); un video de 30 s sale en 2 minutos. Tres personajes caben con x = ±0,7 y cámara a 5–6. Los gorros no llevan cara de abajo (taparía los ojos). En fuegos artificiales, los cubitos se pintan normales y solo el brillo en modo suma, o todo sale blanco.
+- Estado: `m03` "El cohete más chiquito" (30,8 s) enviado al dueño; espera su visto bueno. Nada programado todavía.
 - Límite: Buffer (Facebook) guarda 10 publicaciones programadas como máximo, unos 3 días.
 
 ## Shorts de Roblox y Minecraft (24 dic 2026)
