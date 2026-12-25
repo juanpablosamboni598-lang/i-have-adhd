@@ -37,6 +37,15 @@ Ejemplo completo: `m01` ("Monstruos cuando tienes cama"). Copia el formato; **nu
 - La boca sigue el volumen real de la voz (lo calcula `tiempos_minecraft.py`).
 - Música muy baja (−24 a −28 dB) que cambia con la emoción; silencio en el chiste tierno. Efectos bajitos (−13 a −24 dB), sin tapar la voz.
 
+## Versión Blender (la más fiel; pedida por el dueño)
+Ejemplo: `m02`. Tabla segundo a segundo contra la referencia: `videos-geopolitica/shorts-virales/TABLAS_M02_R02.md`.
+- Código: `videos-geopolitica/blender/juegos/` (`base.py`, `minecraft.py` con los personajes, `m02.py` con los planos). Python con `bpy`, `pillow` y `numpy` en un venv.
+- Orden: voces con Qwen → `<v>_tiempos.json` → 3 fotogramas junto a la referencia y OK del dueño → `lanza.sh <v> <cuadros> <voces> <python>` → `herramientas/montar_blender.py <v> <cuadros> <voces> <salida>`.
+- Cycles con 4 muestras y limpieza de ruido se ve casi como con 16. EEVEE no arranca en este entorno.
+- Revisa primero cada plano a baja resolución con pocos cuadros. Para corregir un plano, borra solo su carpeta de cuadros y relanza.
+- Look: cuerpos de bloques con textura de tela por píxeles, ojos grandes con brillo, fondo desenfocado, luz suave de interior y un solo color de "peligro" que brilla.
+- Encuadre: la cara ocupa cerca de medio cuadro. Si hay dos personajes, abre la lente hasta que ninguna cabeza toque el borde.
+
 ## Paso a paso
 Todo desde `videos-geopolitica/`. `ID` = m02, m03…; `T` = carpeta temporal fuera del repo.
 1. **Historia:** mecánica + deseo del personaje + cómo la mecánica se lo quita. Unas 45–65 palabras en total.

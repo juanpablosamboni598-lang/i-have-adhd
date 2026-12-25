@@ -1,5 +1,5 @@
 # Tablas segundo a segundo: referencia y nuestro plan (25 dic 2026)
-Medido con Gemini por URL y con las miniaturas públicas al 25, 50 y 75 %. Los segundos son aproximados. Animación con Blender (`blender/juegos/`), gratis. **Estado: 3 fotogramas de prueba de cada uno; falta el OK del dueño para animar.**
+Medido con Gemini por URL y con las miniaturas públicas al 25, 50 y 75 %. Los segundos son aproximados. Animación con Blender (`blender/juegos/`), gratis. **Estado: fotogramas aprobados por el dueño el 25 dic; los dos animados.**
 
 ## Minecraft: referencia https://www.youtube.com/shorts/C0bShSrWXxw (MidnightPlot, 7,8 M, 30 s)
 Sin texto en pantalla, cámara casi fija, luz blanca suave, fondo borroso, pocas palabras.
@@ -29,5 +29,5 @@ Título fijo arriba todo el video, cámara fija en cada plano, unos 10 planos, s
 | 4–5 | General corto | Golpea la escoba | Impacto | Caos | Un libro cae y golpea la bola del mundo |
 | 5–6 | Medio | La manta lo arropa | Tela | Comodidad | El mando rebota y le cae en las manos |
 | 6–9 | Detalle | Se enciende el ventilador | Clic, zumbido | Precisión | La bola gira y empuja el control: la tele se prende |
-| 10–11 | Medio | Se apaga la luz | Clic | Sorpresa | La tarea sale volando por la ventana |
-| 12–14 | Medio, luz tenue | Duerme | Ronquidos | Calma | Mamá abre la puerta; Leo con el mando: "No fui yo" |
+| 10–11 | Medio | Se apaga la luz | Clic | Sorpresa | La hoja sale volando y cae en la basura |
+| 12–14 | Medio, luz tenue | Duerme | Ronquidos | Calma | Mamá abre la puerta; "¿Y la tarea?". Leo con el mando: "¿Cuál tarea?" |

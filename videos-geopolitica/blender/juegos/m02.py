@@ -84,7 +84,7 @@ def a_c(t):   # 1. mamá echa "azúcar"; el niño ya mastica
     granos(L); [galleta((x, y, 1.115), .095, (0, 0, i * 37), esq=i) for i, (x, y) in enumerate(SITIOS)]
     persona('mama', G['mama'], (.38, .1, 0), -20, 'feliz' if t < 1.9 else 'calma', boca=boca('a', 'mama', t, 'm'), mira=(-.4, .8), manoD=(.40, -.66, 1.24 + .015 * k), manoI=(-.14, -.80, 1.30 + .015 * k), tronco=(8, 0, 2 * math.sin(t * 4)), cabeza=(9 + 2 * math.sin(t * 8), 5 * math.sin(t * 4), -6))
     q = int(t * 7) % 2; niño(t, (-.44, .0, .2 + .012 * abs(math.sin(t * 11))), 16, e='susto' if t < .5 else 'feliz', boca='q1' if q else 'q2', mira=(.5, .3), manoD=(.10, -.44, 1.42), manoI=(-.36, -.40, 1.36), cabeza=(-3 + 3 * q, 5, 8)); galleta((-.25, -.36, 1.17), .085, (80, 0, 14), 3)
-    camara((.0, -3.02 + .1 * t / 2.8, 1.92), (.03, 0, 1.52), 43, .75, (.1, -.3, 1.5))
+    camara((.0, -3.02 + .1 * t / 2.8, 1.92), (.03, 0, 1.52), 36, .75, (.1, -.3, 1.5))
 def b_c(t):   # 2. primer plano del niño: mastica, "¡qué rica!", hipo
     T = G_['hipos']['b']; z, s, c = salto(t, *T); h = t > T[0] - .02; q = int(t * 7) % 2; m = boca('b', 'nino', t, None if h else ('q1' if q else 'q2')); co = sua(t, 0, .35)
     niño(t, (0, 0, .2 + z), 4 * math.sin(t * 2), e='susto' if h else ('feliz' if t > .35 else 'calma'), boca='o' if h and m is None else m, sq=s, manoD=(.2, -.46, 1.42 if not h else 1.3), manoI=(-.24, -.44, 1.2), cabeza=(c - 2 * q * (not h), 0, 0), mira=(0, 0) if not h else (0, -.2)); galleta((.13, -.4, 1.12 + z * .6 - .06 * h), .085, (82, 0, -8), 3 + int(t * 1.5)) 

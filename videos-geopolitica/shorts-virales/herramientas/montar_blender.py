@@ -7,7 +7,7 @@ for n, d in T['planos']: ini[n] = round(t, 4); t += round(d * fps) / fps
 P = dict(planos=ini, dur=round(t, 4)); tj = f'{C}/tiempos.json'; json.dump(P, open(tj, 'w'))
 S = json.load(open(f'{AQ}/../{V}/sonidos.json')); S['voces'] = [[p, s, i, g] for p, s, i, g, *_ in T['voces']]; os.makedirs(f'{C}/mezcla', exist_ok=True); json.dump(S, open(f'{C}/mezcla/sonidos.json', 'w'))
 subprocess.run([sys.executable, f'{AQ}/audio_juegos.py', f'{C}/mezcla', tj, VO, f'{C}/mezcla.wav'], check=True)
-ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', str(fps), '-i', '-', '-i', f'{C}/mezcla.wav', '-map', '0:v', '-map', '1:a', '-vf', 'unsharp=5:5:0.5', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-shortest', O], stdin=subprocess.PIPE)
+ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', str(fps), '-i', '-', '-i', f'{C}/mezcla.wav', '-map', '0:v', '-map', '1:a', '-vf', 'eq=contrast=1.10:brightness=-0.02:saturation=1.12,unsharp=5:5:0.5', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-shortest', O], stdin=subprocess.PIPE)
 def cuadro(n, i): return Image.open(f'{C}/{n}/{i:04d}.jpg')
 for n, d in T['planos']:
     for i in range(round(d * fps)):
