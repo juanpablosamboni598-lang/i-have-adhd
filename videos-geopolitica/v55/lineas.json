@@ -1,7 +1,7 @@
 [
 {
 "who": "X",
-"txt": "Tres. Dos. Uno. A Mateo se le cae el helado.",
+"txt": "Cita once. A Mateo se le cae el helado en tres, dos, uno…",
 "set": "feria",
 "tipo": "gp",
 "pj": [
@@ -45,7 +45,7 @@
 },
 {
 "who": "X",
-"txt": "Ahora Bruno grita perdedor.",
+"txt": "Ahora Bruno me grita perdedor.",
 "set": "feria",
 "tipo": "pp",
 "pj": [
@@ -74,7 +74,7 @@
 },
 {
 "who": "X",
-"txt": "Y ahora Sofía me pregunta si estoy nervioso.",
+"txt": "Y Sofía me pregunta si estoy nervioso.",
 "set": "feria",
 "tipo": "dos",
 "pj": [
@@ -94,7 +94,7 @@
 },
 {
 "who": "S",
-"txt": "Xeno… hoy no te subas a la noria.",
+"txt": "Xeno… hoy no te subas a la rueda.",
 "set": "feria",
 "tipo": "pp",
 "pj": [
@@ -110,7 +110,7 @@
 },
 {
 "who": "N",
-"txt": "Once veces has vivido esta misma cita. Y en once veces, Sofía nunca había dicho eso.",
+"txt": "Ya viviste esta cita diez veces. Y Sofía nunca había dicho eso.",
 "set": "feria",
 "tipo": "pp",
 "pj": [
@@ -125,28 +125,29 @@
 },
 {
 "who": "N",
-"txt": "Te adelanto algo. Antes de que se acabe tu boleto, vas a perder contra un pato de plástico, vas a tocar la trompeta sin saber, y vas a descubrir quién más te estaba mintiendo.",
-"set": "tiro",
-"tipo": "obj",
-"pj": [],
-"lista": [
-[
-"1",
-"Perder contra un pato"
+"txt": "Solo te queda una más. Y esa se queda para siempre. Ah, y alguien te está mintiendo.",
+"set": "noria",
+"tipo": "gp",
+"pj": [
+{
+"who": "X",
+"exp": "nervioso",
+"x": 0.38,
+"pose": "abajo"
+},
+{
+"who": "S",
+"exp": "pensando",
+"x": 0.62,
+"pose": "abajo"
+}
 ],
-[
-"2",
-"Una trompeta"
-],
-[
-"3",
-"Alguien miente"
-]
-]
+"pildora": "QUEDA 1 CITA",
+"num": 11
 },
 {
 "who": "N",
-"txt": "Once citas antes.",
+"txt": "Diez citas antes.",
 "set": "manana",
 "tipo": "gp",
 "pj": [
@@ -162,7 +163,7 @@
 },
 {
 "who": "MT",
-"txt": "¡Hermano! ¡Hoy es tu primera cita con Sofía! Te compré el boleto de la feria.",
+"txt": "¡Hermano! ¡Hoy es tu primera cita con Sofía!",
 "set": "manana",
 "tipo": "dos",
 "pj": [
@@ -185,6 +186,20 @@
 ]
 },
 {
+"who": "MT",
+"txt": "Te compré el boleto de la feria.",
+"set": "manana",
+"tipo": "pm",
+"pj": [
+{
+"who": "MT",
+"exp": "feliz",
+"x": 0.5,
+"pose": "senala"
+}
+]
+},
+{
 "who": "X",
 "txt": "¿Por qué dice mitad de precio?",
 "set": "manana",
@@ -200,7 +215,7 @@
 },
 {
 "who": "MT",
-"txt": "Porque estaba en la caja de cosas perdidas. Soy buen amigo, pero barato.",
+"txt": "Venía de la caja de cosas perdidas. Soy buen amigo, pero tacaño.",
 "set": "manana",
 "tipo": "pm",
 "pj": [
@@ -215,7 +230,7 @@
 },
 {
 "who": "N",
-"txt": "Doce casillas para perforar. Y abajo, una letra chiquita que no lees. Nadie lee la letra chiquita.",
+"txt": "Doce casillas. Y abajo, una letra chiquita que no lees. Nadie la lee.",
 "set": "manana",
 "tipo": "obj",
 "pj": [],
@@ -227,7 +242,7 @@
 },
 {
 "who": "N",
-"txt": "Cinco de la tarde. Llega Sofía. Y tú tienes un solo trabajo: decir hola.",
+"txt": "Cinco de la tarde. Llega Sofía. Tú solo tienes que decir hola.",
 "set": "feria",
 "tipo": "gp",
 "pj": [
@@ -252,7 +267,7 @@
 },
 {
 "who": "MA",
-"txt": "Buenas tardes, joven. ¿Boleto? Ay. Este modelo ya no lo hacen. Tu papá y yo tuvimos uno igualito.",
+"txt": "Buenas tardes, joven. Una mitad para ti y otra para ella. ¡Ay! Tu papá y yo tuvimos uno igualito.",
 "set": "taquilla",
 "tipo": "pm",
 "pj": [
@@ -355,7 +370,7 @@
 },
 {
 "who": "N",
-"txt": "A las cinco y siete, el helado de Mateo cae sobre la chaqueta de Sofía.",
+"txt": "Cinco y siete. El helado le cae encima a Sofía.",
 "set": "dulces",
 "tipo": "dos",
 "pj": [
@@ -394,8 +409,22 @@
 "cartel": "EN VIVO · 60 VIENDO"
 },
 {
+"who": "S",
+"txt": "¿Estás nervioso?",
+"set": "dulces",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "sonrisa",
+"x": 0.5,
+"pose": "abajo"
+}
+]
+},
+{
 "who": "N",
-"txt": "A las ocho, pierdes nueve veces seguidas contra un pato de plástico.",
+"txt": "A las ocho, pierdes contra un pato de plástico.",
 "set": "tiro",
 "tipo": "gp",
 "pj": [
@@ -417,7 +446,7 @@
 },
 {
 "who": "S",
-"txt": "¿Otra vez? Xeno, son nueve. El pato se ve cansado.",
+"txt": "Xeno, van nueve. El pato se ve cansado.",
 "set": "tiro",
 "tipo": "pp",
 "pj": [
@@ -445,7 +474,7 @@
 },
 {
 "who": "N",
-"txt": "Y a las diez, arriba de la noria, ella por fin te mira.",
+"txt": "Y a las diez, arriba de la rueda, ella por fin te mira.",
 "set": "noria",
 "tipo": "gp",
 "pj": [
@@ -462,7 +491,7 @@
 "pose": "abajo"
 }
 ],
-"rot": "LA NORIA · 9:59 P. M.",
+"rot": "LA RUEDA · 9:59 P. M.",
 "fx": "corazones"
 },
 {
@@ -541,7 +570,7 @@
 },
 {
 "who": "N",
-"txt": "El boleto tiene un hueco. Ayer no lo tenía. Y ya entiendes las reglas.",
+"txt": "El boleto tiene un hueco. Ayer no lo tenía.",
 "set": "manana",
 "tipo": "obj",
 "pj": [],
@@ -557,7 +586,7 @@
 },
 {
 "who": "N",
-"txt": "Nadie se acuerda de nada. Solo tú.",
+"txt": "Nadie se acuerda. Solo tú.",
 "set": "feria",
 "tipo": "gp",
 "pj": [
@@ -584,7 +613,7 @@
 },
 {
 "who": "N",
-"txt": "Y son doce. Lo que pase en la cita doce, se queda así para siempre.",
+"txt": "Y la cita doce se queda así para siempre.",
 "set": "feria",
 "tipo": "gp",
 "pj": [
@@ -614,7 +643,7 @@
 },
 {
 "who": "N",
-"txt": "Cita dos. Ya sabes cuándo cae el helado, así que la apartas a tiempo.",
+"txt": "Cita dos. Ya sabes cuándo cae el helado, así que la apartas.",
 "set": "dulces",
 "tipo": "dos",
 "pj": [
@@ -650,7 +679,7 @@
 },
 {
 "who": "N",
-"txt": "Raro. Sofía se movió un segundo antes que tú. Lo notas. Y lo ignoras.",
+"txt": "Raro. Sofía se movió antes que tú.",
 "set": "dulces",
 "tipo": "pp",
 "pj": [
@@ -683,7 +712,7 @@
 },
 {
 "who": "S",
-"txt": "La de los grillos. La que cantaba mi abuela en el patio. Nadie más la conoce.",
+"txt": "La de los grillos. La cantaba mi abuela en el patio.",
 "set": "feria",
 "tipo": "pp",
 "pj": [
@@ -697,7 +726,7 @@
 },
 {
 "who": "N",
-"txt": "Lo anotas todo. La canción, el color favorito, el chiste que le da risa. Mañana ella no se va a acordar. Y tú sí.",
+"txt": "Te lo aprendes todo: la canción, el color favorito, el chiste que le da risa.",
 "set": "cuarto",
 "tipo": "gp",
 "pj": [
@@ -705,14 +734,14 @@
 "who": "X",
 "exp": "decidido",
 "x": 0.4,
-"pose": "celu"
+"pose": "cadera"
 }
 ],
-"rot": "TU CUARTO · TUS NOTAS"
+"rot": "TU CUARTO · 7:05 A. M."
 },
 {
 "who": "N",
-"txt": "Cita cuatro. Llegas tocándola. Con trompeta.",
+"txt": "Cita cuatro. Le tocas su canción. Con trompeta.",
 "set": "feria",
 "tipo": "gp",
 "pj": [
@@ -777,7 +806,7 @@
 },
 {
 "who": "N",
-"txt": "Cita cinco. Después de cuarenta y seis intentos, le das al pato en plena cabeza.",
+"txt": "Cita cinco. Cuarenta y seis intentos después, le ganas al pato.",
 "set": "tiro",
 "tipo": "gp",
 "pj": [
@@ -799,16 +828,16 @@
 },
 {
 "who": "N",
-"txt": "Premio: un pato gigante. Que no querías.",
+"txt": "Premio: un pato gigante.",
 "set": "tiro",
 "tipo": "obj",
 "pj": [],
 "obj": "pato",
-"pildora": "NO CABE EN LA NORIA"
+"pildora": "NO CABE EN LA RUEDA"
 },
 {
 "who": "N",
-"txt": "Y cita seis. La perfecta. Sin helado, sin pato y sin un solo error.",
+"txt": "Cita seis. La perfecta. Ni un solo error.",
 "set": "feria",
 "tipo": "gp",
 "pj": [
@@ -830,7 +859,7 @@
 },
 {
 "who": "X",
-"txt": "Algodón de azúcar azul, porque el rosado te empalaga. Y no pasamos por los payasos, porque te dan miedo.",
+"txt": "Algodón azul, porque el rosado te empalaga. Y payasos no, porque te dan miedo.",
 "set": "dulces",
 "tipo": "pm",
 "pj": [
@@ -888,7 +917,7 @@
 },
 {
 "who": "N",
-"txt": "Un estudio de dos mil diecisiete revisó citas rápidas. Los que más preguntaban, los que querían saber más, conseguían más segundas citas.",
+"txt": "Un estudio de citas rápidas encontró esto: los que hacían más preguntas conseguían más segundas citas.",
 "set": "biblio",
 "tipo": "pm",
 "pj": [
@@ -916,7 +945,7 @@
 },
 {
 "who": "N",
-"txt": "Tú dejaste de preguntar en la cita cuatro. Ya te lo sabías todo.",
+"txt": "Tú dejaste de preguntar en la cita cuatro.",
 "set": "biblio",
 "tipo": "pp",
 "pj": [
@@ -930,7 +959,7 @@
 },
 {
 "who": "N",
-"txt": "Resumen hasta aquí: seis citas, una trompeta, un pato gigante y cero respuestas. Porque todas las noches Sofía empieza la misma frase.",
+"txt": "Seis citas, una trompeta y un pato gigante. Y cada noche, lo mismo: se va la luz.",
 "set": "manana",
 "tipo": "obj",
 "pj": [],
@@ -945,7 +974,7 @@
 ],
 [
 "3",
-"0 respuestas"
+"1 pato gigante"
 ]
 ]
 },
@@ -967,7 +996,7 @@
 },
 {
 "who": "N",
-"txt": "Cita siete. Estás desesperado. Así que haces lo que hace la gente desesperada: un poema.",
+"txt": "Cita siete. Estás desesperado. Le escribes un poema.",
 "set": "espejos",
 "tipo": "gp",
 "pj": [
@@ -988,7 +1017,7 @@
 },
 {
 "who": "X",
-"txt": "Sofía, Sofía, mi alegría… goteas más que una tubería.",
+"txt": "Sofía, Sofía, mi alegría… brillas más que una tubería.",
 "set": "espejos",
 "tipo": "pm",
 "pj": [
@@ -1003,7 +1032,7 @@
 },
 {
 "who": "MT",
-"txt": "Hermano, me dolió hasta a mí. Y yo solo venía por el helado.",
+"txt": "Hermano, me dolió hasta a mí.",
 "set": "espejos",
 "tipo": "pp",
 "pj": [
@@ -1029,7 +1058,7 @@
 }
 ],
 "num": 8,
-"rot": "DETRÁS DE LA NORIA · 9:58 P. M."
+"rot": "DETRÁS DE LA RUEDA · 9:58 P. M."
 },
 {
 "who": "K",
@@ -1066,7 +1095,7 @@
 },
 {
 "who": "K",
-"txt": "Son sesenta en la pantalla. Aquí no hay ninguno. Si no transmito, nadie viene conmigo a la feria.",
+"txt": "En la pantalla son sesenta. Aquí, ninguno. Si no transmito, nadie viene conmigo a la feria.",
 "set": "trasera",
 "tipo": "pp",
 "pj": [
@@ -1102,7 +1131,7 @@
 },
 {
 "who": "N",
-"txt": "Cita nueve. Bruno desconecta todo. La luz no se va. Y tú, por fin, vas a oír la frase completa.",
+"txt": "Cita nueve. Le pides a Bruno que desconecte todo. Y la luz no se va.",
 "set": "noria",
 "tipo": "gp",
 "pj": [
@@ -1137,7 +1166,7 @@
 },
 {
 "who": "N",
-"txt": "Mira el reloj. Y se calla. Justo antes de las diez. Como si supiera.",
+"txt": "Mira el reloj. Y se calla. Justo antes de las diez.",
 "set": "noria",
 "tipo": "pp",
 "pj": [
@@ -1156,7 +1185,7 @@
 },
 {
 "who": "MA",
-"txt": "¿Otra vez por aquí, desconocido? Consejo de taquilla: el boleto no es para que salga bien.",
+"txt": "Uy, cuántos huecos, desconocido. Un consejo: el boleto no es para que salga perfecto.",
 "set": "taquilla",
 "tipo": "pm",
 "pj": [
@@ -1246,7 +1275,7 @@
 },
 {
 "who": "S",
-"txt": "Xeno… hoy no te subas a la noria.",
+"txt": "Xeno… hoy no te subas a la rueda.",
 "set": "feria",
 "tipo": "pp",
 "pj": [
@@ -1291,7 +1320,7 @@
 },
 {
 "who": "N",
-"txt": "Saca su mitad del boleto. Once huecos. Y ahí está, por fin, la letra chiquita.",
+"txt": "Saca la otra mitad del boleto. La letra chiquita decía: válido para dos.",
 "set": "feria",
 "tipo": "obj",
 "pj": [],
@@ -1314,7 +1343,7 @@
 },
 {
 "who": "S",
-"txt": "De todo. Del helado. Del pato. De la trompeta. Por eso me aparté antes. Por eso me callaba a las diez.",
+"txt": "De todo. Del helado. Del pato. De la trompeta. ¿Por qué crees que me apartaba?",
 "set": "espejos",
 "tipo": "pm",
 "pj": [
@@ -1379,7 +1408,7 @@
 },
 {
 "who": "S",
-"txt": "Porque cada día volvías. Con una idea peor. Y yo me dormía pensando con qué ibas a llegar mañana.",
+"txt": "Porque cada día llegabas con una idea peor. Y yo quería ver la siguiente.",
 "set": "trasera",
 "tipo": "pp",
 "pj": [
@@ -1394,7 +1423,7 @@
 },
 {
 "who": "S",
-"txt": "Pero si hoy subimos, mañana es la doce. Y esa ya no se puede arreglar. ¿Y si sale mal? ¿Y si se queda así?",
+"txt": "Arriba siempre se nos acaba el tiempo. Y mañana es la doce. Esa ya no se borra. ¿Y si sale mal?",
 "set": "trasera",
 "tipo": "pp",
 "pj": [
@@ -1407,36 +1436,8 @@
 ]
 },
 {
-"who": "N",
-"txt": "En dos mil cinco, unos psicólogos encontraron algo raro: la alegría dura más cuando no lo sabes todo. Y ustedes dos llevan once días sabiéndolo todo.",
-"set": "biblio",
-"tipo": "pm",
-"pj": [
-{
 "who": "X",
-"exp": "pensando",
-"x": 0.5,
-"pose": "abajo"
-}
-],
-"lista": [
-[
-"1",
-"Wilson y otros, 2005"
-],
-[
-"2",
-"Un poco de misterio"
-],
-[
-"3",
-"Más alegría"
-]
-]
-},
-{
-"who": "X",
-"txt": "Entonces hagamos una que no nos sepamos. Sin notas. Sin trompeta.",
+"txt": "Entonces subamos. Y mañana, una cita sin ensayar. Sin trampas. Sin trompeta.",
 "set": "noria",
 "tipo": "dos",
 "pj": [
@@ -1517,7 +1518,7 @@
 },
 {
 "who": "N",
-"txt": "Cinco de la tarde. Y llueve. En once citas, nunca había llovido.",
+"txt": "Cinco de la tarde. Y llueve. Nunca había llovido.",
 "set": "lluvia",
 "tipo": "gp",
 "pj": [
@@ -1538,7 +1539,7 @@
 },
 {
 "who": "S",
-"txt": "¿Esto estaba en tus notas?",
+"txt": "¿Esto te lo sabías?",
 "set": "lluvia",
 "tipo": "pp",
 "pj": [
@@ -1552,7 +1553,7 @@
 },
 {
 "who": "X",
-"txt": "No. ¿Y en las tuyas?",
+"txt": "No. ¿Y tú?",
 "set": "lluvia",
 "tipo": "pp",
 "pj": [
@@ -1566,7 +1567,7 @@
 },
 {
 "who": "N",
-"txt": "Cinco y siete. El helado de Mateo se resbala. Y por primera vez, lo atrapas. Con la gorra.",
+"txt": "Cinco y siete. Se resbala el helado. Y por primera vez, lo atrapas. Con la gorra.",
 "set": "lluvia",
 "tipo": "dos",
 "pj": [
@@ -1669,13 +1670,13 @@
 "pose": "abajo"
 }
 ],
-"rot": "LA NORIA · 9:59 P. M.",
+"rot": "LA RUEDA · 9:59 P. M.",
 "num": 12,
 "sil": "1.0"
 },
 {
 "who": "S",
-"txt": "Nunca supe cómo terminar esa frase. Once noches, y nada.",
+"txt": "Nunca supe cómo terminar esa frase.",
 "set": "noria",
 "tipo": "pp",
 "pj": [
@@ -1717,7 +1718,7 @@
 },
 {
 "who": "S",
-"txt": "Por eso. Fue la única en que ninguno de los dos sabía qué iba a pasar. Hasta hoy.",
+"txt": "Por eso. No sabíamos qué iba a pasar. Como hoy.",
 "set": "noria",
 "tipo": "pp",
 "pj": [
@@ -1769,15 +1770,30 @@
 },
 {
 "who": "N",
-"txt": "Siete de la mañana. Y en tu celular, una fecha nueva. Y un mensaje.",
+"txt": "Siete de la mañana. Fecha nueva. Y un mensaje.",
 "set": "manana",
 "tipo": "obj",
 "pj": [],
 "nota": "3 de enero · Sofía: ¿Cita 13?"
 },
 {
+"who": "S",
+"txt": "¿Cita trece?",
+"set": "manana",
+"tipo": "pp",
+"pj": [
+{
+"who": "S",
+"exp": "picaro",
+"x": 0.5,
+"pose": "celu"
+}
+],
+"fx": "corazones"
+},
+{
 "who": "MA",
-"txt": "¿Y? ¿Con cuál se quedaron? Tu papá y yo nos quedamos con la nueve. Llovía.",
+"txt": "¿Y? ¿Cómo les fue en la doce? En la nuestra también llovió.",
 "set": "cocina",
 "tipo": "pm",
 "pj": [
@@ -1793,7 +1809,7 @@
 },
 {
 "who": "N",
-"txt": "Once citas ensayadas y una de verdad. Adivina cuál van a contar.",
+"txt": "Doce citas. Y la mejor fue la que no ensayaste.",
 "set": "noria",
 "tipo": "gp",
 "pj": [
@@ -1810,20 +1826,11 @@
 "pose": "abajo"
 }
 ],
-"lista": [
-[
-"1",
-"Lo perfecto se ensaya"
-],
-[
-"2",
-"Lo bueno se pregunta"
-]
-]
+"fx": "corazones"
 },
 {
 "who": "MT",
-"txt": "Hermano, una pregunta rara. ¿Tú ya habías desayunado esto… cuatro veces?",
+"txt": "Hermano, compré otro boleto. Y ya es la cuarta vez que desayuno esto.",
 "set": "cocina",
 "tipo": "pm",
 "pj": [
@@ -1839,7 +1846,7 @@
 },
 {
 "who": "X",
-"txt": "Mateo. ¿Quién tiene la otra mitad de tu boleto?",
+"txt": "Mateo… ¿y quién tiene la otra mitad?",
 "set": "cocina",
 "tipo": "pp",
 "pj": [
@@ -1853,7 +1860,7 @@
 },
 {
 "who": "K",
-"txt": "¡Tú otra vez, no!",
+"txt": "¡No! ¡Otra vez Mateo, no!",
 "set": "calle",
 "tipo": "pm",
 "pj": [
