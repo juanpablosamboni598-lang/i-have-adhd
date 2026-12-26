@@ -35,7 +35,7 @@ El primer intento falló porque usó el estilo viejo. **No reutilizarlo.**
 2. Hecho: primera versión de las dos guías, con lo que vio y oyó Gemini (sin medir).
 3. Hecho: prueba 1, "No parpadees" (`prueba-estilo/`). **No sirve como estilo final**, ver sección 5.
 4. Hecho: el dueño entregó 10 videos por Dropbox. Dos son de Niko.
-5. **En marcha:** los dos analistas rehacen las guías midiendo fotogramas y audio reales. Lo medido lleva la marca [M].
+5. Hecho: las dos guías rehechas con fotogramas y audio reales de los dos videos de Niko. Lo medido lleva la marca [M].
 6. Falta: rediseñar y reanimar la prueba con la lista de diferencias de la guía de estilo.
 7. Falta: comparación lado a lado, corrección y envío al dueño. Esperar su aprobación.
 
@@ -50,7 +50,7 @@ El primer intento falló porque usó el estilo viejo. **No reutilizarlo.**
 - **Más poder (V7LOl7Q1atI):** 0:02 "DAY 1,095" y costillas doradas que se rompen. 0:30 un "10" dorado, destello y el contador vuelve a "DAY 1". 0:44 cartel "WALKING SUPERNOVA / DO NOT APPROACH".
 - **Único soldado (l_QqNhLzw7k):** 0:01 zoom desde arriba de la arena a la cara. 0:09 dron con lente rojo, "First blood". 0:57 recuerdo oscuro con bordes gastados.
 
-**Fórmula del principal:** primera frase como orden y con el peligro encima; tiempo congelado y sin color mientras la voz explica el dilema; un solo gráfico propio que mide el peligro; chiste visual mudo; silencio; golpe con vuelta del color; final que repite la primera escena con otro resultado y deja una pregunta. La voz va a unas 182 palabras por minuto al inicio y 134 al final.
+**Fórmula del principal:** primera frase como orden y con el peligro encima; tiempo congelado y sin color mientras la voz explica el dilema; un solo gráfico propio que mide el peligro; chiste visual mudo; silencio; golpe con vuelta del color; final que repite la primera escena con otro resultado y deja una pregunta. En el principal la voz va a unas 182 palabras por minuto al inicio y 134 al final; en los dos medidos, 134 y 146 de media. El vigilante entregado suena en español, parece doblado: su ritmo no es el del narrador original.
 
 **Los 10 videos de Dropbox:** solo `n02` (profesor) y `n03` (vigilante) son de Niko, comprobado con los títulos en YouTube. Los otros 8 (ropa, amazonas, sauna, crush que copia, regalo de Navidad, dos de "ver todo lo que hace", crush obsesionada) son de otros canales con otro dibujo: se analizan aparte y **no se mezclan en el estilo**. El dueño lo recalcó: "De Niko, acuérdate de eso".
 
@@ -67,6 +67,7 @@ El primer intento falló porque usó el estilo viejo. **No reutilizarlo.**
 - **YouTube** no deja descargar desde aquí: pide confirmar que no es un bot. No se esquiva, tampoco con páginas de descarga ni cookies, aunque el dueño dé permiso. `vk bajar` y `vk analizar` con enlaces no sirven; con archivos sí.
 - **Gemini** funciona con `GEMINI_API_KEY=puesta-por-el-proxy vk gemini`, pero son unas 20 consultas al día por modelo y a veces da 503. Cambiar de modelo con `KIT_GEMINI_MODEL`. Se contradice en detalles: comprobar siempre con fotogramas o transcripción.
 - **Dropbox:** `www.dropbox.com` está permitido, pero los archivos salen de una dirección que cambia en cada pedido (`uc….dl.dropboxusercontent.com`) y hay que pedir permiso para cada una. El dueño puede evitarlo agregando `*.dl.dropboxusercontent.com` en los ajustes de red del entorno.
+- **`vk transcribir`** falla aquí (PyAV) y puede llenar el disco bajando un modelo: usar faster-whisper `small` de `/home/user/tools/stt-venv` con el audio como array numpy.
 - **Disco:** queda poco (entre 1 y 3 GB). Borrar cuadros y paquetes temporales al terminar.
 - **Render:** un navegador por proceso y un cuadro a la vez. Con `--concurrency` mayor que 1 salen mosaicos.
 
@@ -83,5 +84,5 @@ El primer intento falló porque usó el estilo viejo. **No reutilizarlo.**
 Don Ramiro habla con edge-tts `es-MX-JorgeNeural` (−14 Hz, −6 %). El narrador se genera con Qwen3-TTS local.
 
 ## 7. Siguiente paso
-Cuando los analistas entreguen, guardar las guías y pasar la lista de diferencias a `disenador` y `programador`. Al terminar: comparar con los "cuadros patrón" de la guía, corregir, mandarle al dueño la prueba y la imagen lado a lado (la imagen no va al repo) y esperar.
+Pasar a `disenador` y `programador` las diferencias (sección 12 de la guía de estilo) y los arreglos de mezcla (final de la guía de audio). Pendiente del dueño: si se quitan los brillos metálicos de sus personajes; mientras no responda, no se tocan. Al terminar: comparar con los "cuadros patrón" de la guía, corregir, mandarle al dueño la prueba y la imagen lado a lado (la imagen no va al repo) y esperar.
 Fuera de esta rama sigue pendiente el video diario del terremoto (sr13, rama `videos-geopolitica`): render parado en 6 de 9 escenas, a la espera del sí del dueño.
