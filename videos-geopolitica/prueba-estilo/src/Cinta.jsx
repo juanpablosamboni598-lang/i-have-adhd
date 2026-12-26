@@ -4,8 +4,8 @@ import { OUT } from './personajes';
 const AM = '#FFD23F', AM2 = '#E0A410', ROJO = '#E8344A';
 
 // HUD centrado. metros puede ser decimal mientras rueda; rebote = escala del número (1 → 1,12 → 1)
-export const Cinta = ({ metros = 10, y = 385, rebote = 1, opacidad = 1 }) => {
-  const largo = 72 * metros, x0 = 540 - largo / 2, x1 = 540 + largo / 2, cerca = metros <= 1.5, yb = y + 72;
+export const Cinta = ({ metros = 10, y = 385, rebote = 1, opacidad = 1, rojo }) => {
+  const largo = 72 * metros, x0 = 540 - largo / 2, x1 = 540 + largo / 2, cerca = rojo ?? metros <= 1.5, yb = y + 72;
   return (
     <g opacity={opacidad}>
       <g transform={`translate(540 ${y}) scale(${rebote})`}>

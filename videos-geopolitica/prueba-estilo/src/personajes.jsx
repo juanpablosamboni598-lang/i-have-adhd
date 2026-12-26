@@ -149,12 +149,17 @@ export const BRAZOS_RAMIRO = {
   abraza: [['M-94 156 Q-140 270 -44 340', [-30, 346]], ['M94 156 Q140 270 44 340', [30, 346]]], senala: [GL, ['M94 156 Q180 190 246 160', [270, 156]]],
   cruzado: [['M-94 156 Q-130 260 -20 310 L60 300', [68, 298]], ['M94 156 Q130 260 20 320 L-60 316', [-68, 314]]], menton: [GL, ['M94 156 Q130 270 44 230 L12 150', [8, 128]]],
 };
+// codo y puño de la manga: solo cuando el brazo trae codo, [camino, mano, codo, hombro]
+const gArticula = ([, m, c, h]) => { if (!c) return ''; const u = (a, b) => { const d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [(b[0] - a[0]) / d, (b[1] - a[1]) / d]; };
+  const v = u(c, m), w = u(c, h), L = Math.hypot(m[0] - c[0], m[1] - c[1]), P = (o, d, t, n) => `${(o[0] + d[0] * t - d[1] * n).toFixed(1)} ${(o[1] + d[1] * t + d[0] * n).toFixed(1)}`, s = Math.sign(v[0] * w[1] - v[1] * w[0]) || 1;
+  const raya = (d, t, k) => `M${P(c, d, t, k * 21)} Q${P(c, d, t + 5, k * 10)} ${P(c, d, t - 3, k * 1)}`;
+  return `<path d="${raya(v, 26, s)} ${raya(v, 40, s)} ${raya(w, 28, -s)}" stroke="${OUT}" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.75"/><path d="M${P(c, v, L - 32, -26)} L${P(c, v, L - 32, 26)} L${P(c, v, L - 14, 26)} L${P(c, v, L - 14, -26)}Z" fill="${NAVY2}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`; };
 // linterna = {ang}: la misma del cinturón pasa a la mano izquierda de la imagen (ang 0 = apunta abajo)
 export const ramiroCuerpo = (K, pose = 'normal', linterna) => {
   const P = Array.isArray(pose) ? pose : BRAZOS_RAMIRO[pose];
   const [L, R] = P.map(([p, h]) => gManga(K, p) + gMano(K, h));
   const base = gDefs(K) + gLeg(-40, -54) + gLeg(40, 54) + gShoe(-54, -1) + gShoe(54, 1);
-  if (linterna) { const [hx, hy] = P[0][1]; return base + gTorso(K, true) + R + gManga(K, P[0][0]) + `<g transform="translate(${hx} ${hy}) rotate(${linterna.ang}) scale(1.35) translate(-76 -462)">${gLinterna}</g>` + gMano(K, P[0][1]); }
+  if (linterna) { const [hx, hy] = P[0][1]; return base + gTorso(K, true) + R + gManga(K, P[0][0]) + gArticula(P[0]) + `<g transform="translate(${hx} ${hy}) rotate(${linterna.ang}) scale(1.35) translate(-76 -462)">${gLinterna}</g>` + gMano(K, P[0][1]); }
   return base + (pose === 'cruzado' ? gTorso(K) + R + L : L + gTorso(K) + R);
 };
 
