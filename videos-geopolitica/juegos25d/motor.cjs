@@ -45,7 +45,7 @@ class Escena {
     const x = this.x, base = o.luz ? hx(col) : this.sombra(c.n, col), g = x.createLinearGradient((P[0][0] + P[1][0]) / 2, (P[0][1] + P[1][1]) / 2, (P[2][0] + P[3][0]) / 2, (P[2][1] + P[3][1]) / 2), q = o.grad ?? .13;
     g.addColorStop(0, cs(base.map((v) => v * (1 + q * .5) + 5))); g.addColorStop(1, cs(base.map((v) => v * (1 - q))));
     x.beginPath(); P.forEach((p, i) => (i ? x.lineTo(p[0], p[1]) : x.moveTo(p[0], p[1]))); x.closePath(); x.fillStyle = g; x.fill();
-    const an = (o.canto ?? .018) * this.foc / P[0][2]; x.lineJoin = 'round'; x.lineWidth = an; x.strokeStyle = g; x.stroke();
+    const an = (o.canto ?? this.canto ?? .018) * this.foc / P[0][2]; x.lineJoin = 'round'; x.lineWidth = an; x.strokeStyle = g; x.stroke();
     if (o.filo !== 0) { x.lineWidth = Math.max(1, an * .22); x.strokeStyle = cs(base.map((v) => v * 1.28 + 14), .5); x.beginPath(); x.moveTo(P[0][0], P[0][1]); x.lineTo(P[1][0], P[1][1]); x.stroke(); }
   }
   // lápiz sobre una cara: coordenadas u (0-1 izquierda→derecha) y v (0-1 arriba→abajo), con la perspectiva de la cara
