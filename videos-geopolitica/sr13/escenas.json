@@ -1,0 +1,646 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "El piso se mueve como una ola. Los edificios crujen, las alarmas gritan y la calle se abre en dos delante de ti. Corres al único lugar que sigue en pie: el polideportivo del barrio. Un techo enorme de acero que no se cayó. Don Ramiro, el conserje, bloquea la puerta con una banca. ¡Nadie sale, muchacho! Afuera se siguen cayendo las paredes. En la radio de la portería: la ciudad está incomunicada. El rescate llegará en treinta días. Treinta días. Tú, un conserje gruñón y Manolo, el muñeco de entrenamiento del ring de boxeo. Y una regla: nadie toca el marcador. Está roto. Pero a medianoche, el marcador gigante se prende solo. Y empieza a contar hacia atrás: treinta, cero, cero.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "calle;N=asustado@0.5;gp;fx:ceniza;gente;kw:¡TERREMOTO!",
+    "f": "El piso se mueve como una ola. Los edificios crujen, las alarmas gritan y la calle se abre en dos delante de ti."
+   },
+   {
+    "v": "entrada;N=asustado@0.5;pm;fx:ceniza",
+    "f": "Corres al único lugar que sigue en pie: el polideportivo del barrio. Un techo enorme de acero que no se cayó."
+   },
+   {
+    "v": "entrada;G=enojado@0.5;low;et:G=CONFIANZA 0%#r",
+    "f": "Don Ramiro, el conserje, bloquea la puerta con una banca."
+   },
+   {
+    "v": "entrada;G=enojado@0.5;pp;kw:¡NADIE SALE!",
+    "f": "¡Nadie sale, muchacho! Afuera se siguen cayendo las paredes.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cajas;N=preocupado@0.5;pp;ui:RESCATE: 30 DÍAS",
+    "f": "En la radio de la portería: la ciudad está incomunicada. El rescate llegará en treinta días."
+   },
+   {
+    "v": "gimnasio;N=preocupado@0.5;MQ=normal@0.72;gp;et:N=100%#v",
+    "f": "Treinta días. Tú, un conserje gruñón y Manolo, el muñeco de entrenamiento del ring de boxeo."
+   },
+   {
+    "v": "gimnasio;G=enojado@0.5;pp",
+    "f": "Y una regla: nadie toca el marcador. Está roto.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "gimnasio;N=asustado@0.5;pm;kw:¿QUIÉN LO PRENDIÓ?;sh",
+    "f": "Pero a medianoche, el marcador gigante se prende solo. Y empieza a contar hacia atrás: treinta, cero, cero."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.381,
+    "ding"
+   ],
+   [
+    0.453,
+    "impacto"
+   ],
+   [
+    0.536,
+    "pop"
+   ],
+   [
+    0.668,
+    "ding"
+   ],
+   [
+    0.862,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día uno. En la cafetería: cincuenta litros en botellones. Unos tres litros al día por persona, estimado. Ocho días para los dos. Barras de cereal, bebidas de deporte, arroz y cien paquetes de maní del kiosco. Nueve días, si no te los comes todos. En el cuarto del conserje: linternas, cinta, un botiquín y el plano del edificio. Y nada de dormir cerca de las ventanas. Si viene otro temblor, el vidrio vuela. ¿Y Manolo? Porque ya se quedó con el colchón de salto alto. Ocho días de agua. Nueve de comida. Y en una sola noche, doce réplicas.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "comedor;N=pensando@0.5;gp;ui:AGUA 50 L",
+    "f": "Día uno. En la cafetería: cincuenta litros en botellones. Unos tres litros al día por persona, estimado. Ocho días para los dos."
+   },
+   {
+    "v": "cocina;G=sorprendido@0.5;pp;ui:COMIDA: 9 DÍAS",
+    "f": "Barras de cereal, bebidas de deporte, arroz y cien paquetes de maní del kiosco. Nueve días, si no te los comes todos.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=decidido@0.5;pm;obj:linterna",
+    "f": "En el cuarto del conserje: linternas, cinta, un botiquín y el plano del edificio."
+   },
+   {
+    "v": "conserje;G=pensando@0.5;pp;et:G=CONFIANZA 10%#r",
+    "f": "Y nada de dormir cerca de las ventanas. Si viene otro temblor, el vidrio vuela.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "gimnasio;N=picaro@0.5;MQ=normal@0.72;pp",
+    "f": "¿Y Manolo? Porque ya se quedó con el colchón de salto alto.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "patio;N=preocupado@0.5;gp;fx:ceniza;ui:RÉPLICAS: 12",
+    "f": "Ocho días de agua. Nueve de comida. Y en una sola noche, doce réplicas."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "1",
+    "DE 30"
+   ],
+   "seed": 2,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.242,
+    "pop"
+   ],
+   [
+    0.464,
+    "pop"
+   ],
+   [
+    0.606,
+    "ding"
+   ],
+   [
+    0.879,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día tres. A las cuatro de la mañana, una réplica fuerte. Las luces del techo se balancean como columpios. ¡Agáchate, cúbrete y agárrate! Te metes debajo de una mesa de la cafetería y te agarras de la pata con las dos manos. No es un invento de Don Ramiro. Agacharse, cubrirse y sujetarse es lo que recomiendan los expertos en sismos. Correr durante el temblor es lo que más lastima. Cuarenta segundos después, todo para. Una lámpara cayó justo donde estaba tu colchón. Muchacho, por eso te dije lo de las ventanas. Usted dijo ventanas, no lámparas.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "gimnasio;N=asustado@0.5;gp;kw:¡OTRA RÉPLICA!",
+    "f": "Día tres. A las cuatro de la mañana, una réplica fuerte. Las luces del techo se balancean como columpios."
+   },
+   {
+    "v": "gimnasio;G=asustado@0.5;pp;kw:¡AL SUELO!",
+    "f": "¡Agáchate, cúbrete y agárrate!",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "comedor;N=decidido@0.5;pm",
+    "f": "Te metes debajo de una mesa de la cafetería y te agarras de la pata con las dos manos."
+   },
+   {
+    "v": "cajas;gp;nota:Agacharse, cubrirse|y sujetarse",
+    "f": "No es un invento de Don Ramiro. Agacharse, cubrirse y sujetarse es lo que recomiendan los expertos en sismos. Correr durante el temblor es lo que más lastima."
+   },
+   {
+    "v": "comedor;N=sonrisa@0.42;G=sonrisa@0.58;pm",
+    "f": "Cuarenta segundos después, todo para. Una lámpara cayó justo donde estaba tu colchón."
+   },
+   {
+    "v": "comedor;G=sorprendido@0.5;pp;et:G=CONFIANZA 30%#d",
+    "f": "Muchacho, por eso te dije lo de las ventanas.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "comedor;N=picaro@0.5;pp",
+    "f": "Usted dijo ventanas, no lámparas.",
+    "dice": "N",
+    "mente": "N"
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "3",
+    "DE 30"
+   ],
+   "seed": 3,
+   "mus": "tension"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.206,
+    "impacto"
+   ],
+   [
+    0.453,
+    "pop"
+   ],
+   [
+    0.876,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día ocho. Quedan cuatro litros de agua. Y los grifos solo escupen aire. Sin agua, una persona aguanta unos tres días. Y nosotros ya vamos tarde. Revisas el plano del edificio. En el sótano, detrás de los vestuarios: la piscina cubierta. Bajan con linternas. La piscina está llena hasta la mitad. Agua con cloro, pero agua. La hierven un minuto en la cocina de gas del kiosco, y la cuelan con camisetas. Doscientos litros. El agua, resuelta. Y esa noche, otra vez: el marcador se prende solo. Veintinueve, cero, cero. Te dije que no lo toques. Es un cable suelto. Pero el marcador no está conectado a nada. Don Ramiro lo desconectó hace un año.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "cocina;N=asustado@0.5;gp;ui:AGUA 4 L",
+    "f": "Día ocho. Quedan cuatro litros de agua. Y los grifos solo escupen aire."
+   },
+   {
+    "v": "cocina;G=preocupado@0.5;pp",
+    "f": "Sin agua, una persona aguanta unos tres días. Y nosotros ya vamos tarde.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "conserje;N=pensando@0.5;pp;obj:plano",
+    "f": "Revisas el plano del edificio. En el sótano, detrás de los vestuarios: la piscina cubierta."
+   },
+   {
+    "v": "escalera;N=decidido@0.5;pm;kw:LA PISCINA",
+    "f": "Bajan con linternas. La piscina está llena hasta la mitad. Agua con cloro, pero agua."
+   },
+   {
+    "v": "cocina;N=sorprendido@0.5;pp;ui:AGUA +200 L",
+    "f": "La hierven un minuto en la cocina de gas del kiosco, y la cuelan con camisetas. Doscientos litros. El agua, resuelta."
+   },
+   {
+    "v": "gimnasio;N=asustado@0.5;pm;kw:29:00",
+    "f": "Y esa noche, otra vez: el marcador se prende solo. Veintinueve, cero, cero."
+   },
+   {
+    "v": "gimnasio;G=enojado@0.5;pp;et:G=CONFIANZA 20%#r",
+    "f": "Te dije que no lo toques. Es un cable suelto.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "gimnasio;N=pensando@0.5;pp",
+    "f": "Pero el marcador no está conectado a nada. Don Ramiro lo desconectó hace un año."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "8",
+    "DE 30"
+   ],
+   "seed": 4,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.246,
+    "pop"
+   ],
+   [
+    0.367,
+    "impacto"
+   ],
+   [
+    0.507,
+    "pop"
+   ],
+   [
+    0.68,
+    "impacto"
+   ],
+   [
+    0.803,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día doce. El maní se acaba. Quedan tres días de comida. Pero en la bodega hay cajas de la carrera solidaria del mes pasado: atún, lentejas y avena. Catorce días más. La comida, resuelta. Y mientras comen, Don Ramiro cuenta algo real. El terremoto más fuerte jamás medido fue en Chile, en mil novecientos sesenta: magnitud nueve coma cinco. Mi papá estuvo ahí. Decía que después del grande, la tierra no se calmó en semanas. Y por primera vez, Don Ramiro se sienta a hablar. Con la linterna apagada.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "comedor;N=preocupado@0.5;gp;ui:COMIDA: 3 DÍAS",
+    "f": "Día doce. El maní se acaba. Quedan tres días de comida."
+   },
+   {
+    "v": "cajas;N=pensando@0.5;pp;obj:plano",
+    "f": "Pero en la bodega hay cajas de la carrera solidaria del mes pasado: atún, lentejas y avena. Catorce días más."
+   },
+   {
+    "v": "cajas;N=sorprendido@0.5;pp;ui:COMIDA: 14 DÍAS",
+    "f": "La comida, resuelta."
+   },
+   {
+    "v": "patio;gp;nota:Chile 1960:|magnitud 9,5",
+    "f": "Y mientras comen, Don Ramiro cuenta algo real. El terremoto más fuerte jamás medido fue en Chile, en mil novecientos sesenta: magnitud nueve coma cinco."
+   },
+   {
+    "v": "cajas;G=triste@0.5;pp;et:G=CONFIANZA 50%#d",
+    "f": "Mi papá estuvo ahí. Decía que después del grande, la tierra no se calmó en semanas.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cajas;N=triste@0.5;pp",
+    "f": "Y por primera vez, Don Ramiro se sienta a hablar. Con la linterna apagada."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "12",
+    "DE 30"
+   ],
+   "seed": 5,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.144,
+    "pop"
+   ],
+   [
+    0.368,
+    "pop"
+   ],
+   [
+    0.402,
+    "pop"
+   ],
+   [
+    0.683,
+    "ding"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Día dieciocho. Una grieta sube por el muro norte de la cancha. Cada réplica la hace más larga. Si ese muro cae, cae medio techo. Se mudan al pasillo de los vestuarios: muros cortos, techo bajo, columnas cerca. El lugar más fuerte del edificio. Y es normal que la tierra siga temblando. Después de un terremoto grande, las réplicas pueden seguir durante semanas, meses o incluso años. Ciento cuarenta réplicas en dieciocho días. Ya las cuentas como ovejas. Doce días más, muchacho. Los aguantamos. Pero esa noche, el marcador marca doce, cero, cero. Y por primera vez, suena la chicharra del partido.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "gimnasio;N=asustado@0.5;gp;kw:¡UNA GRIETA!",
+    "f": "Día dieciocho. Una grieta sube por el muro norte de la cancha. Cada réplica la hace más larga."
+   },
+   {
+    "v": "gimnasio;G=asustado@0.5;pp",
+    "f": "Si ese muro cae, cae medio techo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "pasillo;N=decidido@0.5;pm;ui:RÉPLICAS: 140",
+    "f": "Se mudan al pasillo de los vestuarios: muros cortos, techo bajo, columnas cerca. El lugar más fuerte del edificio."
+   },
+   {
+    "v": "cajas;gp;nota:Réplicas: semanas|o meses",
+    "f": "Y es normal que la tierra siga temblando. Después de un terremoto grande, las réplicas pueden seguir durante semanas, meses o incluso años."
+   },
+   {
+    "v": "pasillo;N=pensando@0.5;pp",
+    "f": "Ciento cuarenta réplicas en dieciocho días. Ya las cuentas como ovejas."
+   },
+   {
+    "v": "pasillo;G=sonrisa@0.5;pp;et:G=CONFIANZA 70%#d",
+    "f": "Doce días más, muchacho. Los aguantamos.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "gimnasio;N=preocupado@0.5;pm;kw:12:00",
+    "f": "Pero esa noche, el marcador marca doce, cero, cero. Y por primera vez, suena la chicharra del partido."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "18",
+    "DE 30"
+   ],
+   "seed": 6,
+   "mus": "suave"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.265,
+    "pop"
+   ],
+   [
+    0.451,
+    "pop"
+   ],
+   [
+    0.785,
+    "ding"
+   ],
+   [
+    0.834,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veintitrés. Linternas en la calle. Un grupo busca agua y comida entre los escombros. Si ven que somos dos, entran. Y se llevan la piscina en baldes. Entonces que vean que somos tres. Le ponen a Manolo los guantes de boxeo y una capucha, y lo paran en la ventana con una linterna detrás. Las linternas de afuera se quedan quietas. Miran la sombra gigante. Y se van. Ese muñeco da más miedo que yo. Pero el gas de la cocina se acaba. Quedan cuatro días para hervir agua. Y faltan siete.",
+  "amb": "noche",
+  "planos": [
+   {
+    "v": "calle;nite;N=asustado@0.5;gp;fx:ceniza;gente;kw:¡LINTERNAS AFUERA!",
+    "f": "Día veintitrés. Linternas en la calle. Un grupo busca agua y comida entre los escombros."
+   },
+   {
+    "v": "entrada;nite;G=asustado@0.5;pp;kw:¡VIENEN!",
+    "f": "Si ven que somos dos, entran. Y se llevan la piscina en baldes.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "entrada;nite;N=decidido@0.5;MQ=normal@0.72;pp;kw:PLAN MANOLO",
+    "f": "Entonces que vean que somos tres.",
+    "dice": "N",
+    "mente": "N"
+   },
+   {
+    "v": "gimnasio;nite;MQ=normal@0.5;pm;obj:linterna",
+    "f": "Le ponen a Manolo los guantes de boxeo y una capucha, y lo paran en la ventana con una linterna detrás."
+   },
+   {
+    "v": "pasillo;nite;N=asustado@0.42;G=asustado@0.58;pm",
+    "f": "Las linternas de afuera se quedan quietas. Miran la sombra gigante. Y se van."
+   },
+   {
+    "v": "pasillo;nite;G=sonrisa@0.5;pp;et:G=CONFIANZA 85%#d",
+    "f": "Ese muñeco da más miedo que yo.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "cocina;nite;N=preocupado@0.5;pm;ui:GAS: 4 DÍAS",
+    "f": "Pero el gas de la cocina se acaba. Quedan cuatro días para hervir agua. Y faltan siete."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "23",
+    "DE 30"
+   ],
+   "seed": 7,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.171,
+    "impacto"
+   ],
+   [
+    0.311,
+    "impacto"
+   ],
+   [
+    0.386,
+    "pop"
+   ],
+   [
+    0.762,
+    "ding"
+   ],
+   [
+    0.837,
+    "pop"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "Día veintiocho. Sin gas, toman el agua que hirvieron antes, a sorbos. Dos días más. Y el día treinta, al amanecer, se oyen máquinas. Los rescatistas abren la puerta. Justo como dijo la radio. Lo logramos, muchacho. Treinta días. Pero al salir, miras el marcador una última vez. Marca cero, cero, cero. Ese marcador… no tiene cables desde hace un año. Y justo cuando suena la chicharra, el piso vuelve a moverse. Más fuerte que el primer día.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "pasillo;N=sonrisa@0.42;G=sonrisa@0.58;gp",
+    "f": "Día veintiocho. Sin gas, toman el agua que hirvieron antes, a sorbos. Dos días más."
+   },
+   {
+    "v": "entrada;N=sonrisa@0.42;G=sonrisa@0.58;gp;gente;kw:DÍA 30",
+    "f": "Y el día treinta, al amanecer, se oyen máquinas. Los rescatistas abren la puerta. Justo como dijo la radio."
+   },
+   {
+    "v": "entrada;G=sonrisa@0.5;pp;et:G=CONFIANZA 100%#v",
+    "f": "Lo logramos, muchacho. Treinta días.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "gimnasio;N=pensando@0.5;pm;kw:00:00",
+    "f": "Pero al salir, miras el marcador una última vez. Marca cero, cero, cero."
+   },
+   {
+    "v": "gimnasio;G=asustado@0.5;pp",
+    "f": "Ese marcador… no tiene cables desde hace un año.",
+    "dice": "G",
+    "mente": "G"
+   },
+   {
+    "v": "calle;N=asustado@0.5;gp;fx:ceniza;kw:¡OTRA VEZ!;sh",
+    "f": "Y justo cuando suena la chicharra, el piso vuelve a moverse. Más fuerte que el primer día."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 8,
+   "mus": "epico"
+  },
+  "sfx": [
+   [
+    0.202,
+    "impacto"
+   ],
+   [
+    0.456,
+    "ding"
+   ],
+   [
+    0.51,
+    "impacto"
+   ],
+   [
+    0.792,
+    "impacto"
+   ]
+  ]
+ },
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "narr",
+  "texto": "Ahora dime tú: ¿sales corriendo con los rescatistas o vuelves por Manolo? ¿Y cuántos días habrías aguantado tú? Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan.",
+  "amb": "ciudad",
+  "planos": [
+   {
+    "v": "azotea;N=pensando@0.36;G=sonrisa@0.64;gp;ui:¿QUÉ HARÍAS TÚ?",
+    "f": "Ahora dime tú: ¿sales corriendo con los rescatistas o vuelves por Manolo? ¿Y cuántos días habrías aguantado tú?"
+   },
+   {
+    "v": "azotea;N=picaro@0.5;MQ=normal@0.72;pp;kw:COMENTA",
+    "f": "Déjalo en los comentarios. Manolo los va a leer todos. Y la parte dos depende de lo que respondan."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": [
+    "DÍA",
+    "30",
+    "DE 30"
+   ],
+   "seed": 9,
+   "mus": "comedia"
+  },
+  "sfx": [
+   [
+    0.02,
+    "pop"
+   ],
+   [
+    0.496,
+    "impacto"
+   ]
+  ]
+ }
+]
