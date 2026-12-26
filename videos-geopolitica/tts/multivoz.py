@@ -137,7 +137,7 @@ if modo == 'narr':
     torch.set_num_threads(int(os.environ.get('THREADS', '4')))
     src = open(os.path.join(here, 'mivoz.py')).read()
     VOCES = {}; exec(src[src.index('VOCES = {'):src.index('VOZ = os.environ')], {'os': os, 'here': here}, ns := {}); VOCES = ns['VOCES']
-    m = Qwen3TTSModel.from_pretrained(f"Qwen/Qwen3-TTS-12Hz-{os.environ.get('MODEL', '1.7B')}-Base", device_map='cpu', dtype=torch.float32, attn_implementation='eager')
+    m = Qwen3TTSModel.from_pretrained(os.environ.get('QWEN_PATH') or f"Qwen/Qwen3-TTS-12Hz-{os.environ.get('MODEL', '1.7B')}-Base", device_map='cpu', dtype=torch.float32, attn_implementation='eager')
     import numpy as np
     for i, sc in enumerate(esc):
         for k, (q, txt) in enumerate(grupos(sc)):

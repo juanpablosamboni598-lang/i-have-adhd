@@ -1,0 +1,46 @@
+[
+ {
+  "tipo": "planos",
+  "titulo": "",
+  "voz": "susp",
+  "texto": "No lo atrapes. Una lata viene directo a tu cabeza. Eres el más fuerte del colegio, y hay cuarenta y tres testigos. Regla uno: nadie puede verlo.",
+  "amb": "silencio",
+  "planos": [
+   {
+    "v": "salon;N=decidido@0.5;pp;kw:¡NO LO ATRAPES!",
+    "f": "No lo atrapes. Una lata viene directo a tu cabeza."
+   },
+   {
+    "v": "salon;gente;N=asustado@0.5;MQ=normal@0.72;gp;et:N=TESTIGOS 43#r",
+    "f": "Eres el más fuerte del colegio, y hay cuarenta y tres testigos."
+   },
+   {
+    "v": "salon;N=pensando@0.5;pm;kw:NADIE PUEDE VERLO;sh",
+    "f": "Regla uno: nadie puede verlo."
+   }
+  ],
+  "p": {
+   "esc": null,
+   "med": null,
+   "flash": false,
+   "chip": null,
+   "seed": 1,
+   "mus": "epico",
+   "gancho": true
+  },
+  "sfx": [
+   [
+    0.01,
+    "impacto"
+   ],
+   [
+    0.39,
+    "ding"
+   ],
+   [
+    0.825,
+    "impacto"
+   ]
+  ]
+ }
+]
