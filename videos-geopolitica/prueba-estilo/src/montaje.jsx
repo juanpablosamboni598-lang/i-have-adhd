@@ -29,7 +29,7 @@ const p3 = (f, n) => { const k = w.diez - C.P3, t = frena(ir(f, k - 15, k + 1));
   return { cinta: frena(ir(f, 0, 12)), metros: 10 * t, rebote: rebote(f - k - 1), zoom: 1 + 0.04 * ir(f, 0, n), respira: 3 * Math.sin(dos(f) * 0.16), giroNico: 1.2 * Math.sin(dos(f) * 0.09), deriva: 0 };
 };
 const p4 = (f, n) => { const a = w.parpadeaste - C.P4 + 6, b = Math.max(w.veces - C.P4, n - 11);
-  const c = f < b ? lista(f, a, [0.12, 0.55, 0.95, 1, 1, 0.8, 0.48, 0.32], 0.3) : lista(f, b, [0.42, 0.66, 0.88, 0.98, 1]);
+  const c = f < b ? lista(f, a, [0.12, 0.55, 0.95, 1, 1, 0.8, 0.4, 0.2], 0.13) : lista(f, b, [0.3, 0.6, 0.86, 0.98, 1]);
   const visto = f >= a + 3; return { cierre: c, distancia: visto ? 5 : 10, metros: 10 - 5 * ir(f, a + 1, a + 6), rebote: rebote(f - a - 6), pose: visto ? 'acecha' : 'normal', giroCabeza: visto ? 9 : 0 };
 };
 const p5 = (f, n) => { const k = Math.max(5, w.uno - C.P5); return { cierre: lista(f, 0, [0.86, 0.35, -0.15, -0.45], -1), metros: 5 - 4 * suave(ir(f, 1, k)), rebote: rebote(f - k), zoom: 1 + 0.06 * ir(f, 0, n) }; };
@@ -39,9 +39,9 @@ const p6 = (f, n) => { const cae = n - 6, fz = ir(f, 4, cae), g = dos(f), s = (g
 };
 const p7 = (f) => ({ cierre: lista(f, 0, [1, 0.88, 0.62, 0.4, 0.26], 0.2) });
 const p8 = (f) => { const a = A - golpe, g = dos(f), abre = boca[Math.min(boca.length - 1, g)] ?? 0; const baja = suave(ir(g, a + 7, a + 13));
-  return { golpe: 1 - ir(f, 0, 6), temblor: [8, -8, 6, -5, 3, -2][f] ?? 0, zoom: f < 8 ? 1.045 - 0.045 * frena(f / 8) : 1 + 0.03 * ir(f, 8, fin - golpe),
+  return { destello: [0.6, 0.4, 0.2][f] ?? 0, anillo: f < 6 ? (f + 1) / 6 : 0, zoom: f < 8 ? 1.045 - 0.045 * frena(f / 8) : 1 + 0.03 * ir(f, 8, fin - golpe),
     yRamiro: lista(g / 2, 0, [26, -8, -3, 0], 0) - abre * 3, bocaRamiro: abre > 0.35 ? 'abierta' : 'normal', giroRamiro: f < a + 7 ? -3 + 4 * abre * (g % 8 < 4 ? 1 : 0.4) : -4,
-    ang: -15 + (f < 8 ? 6 - f * 0.75 : 1.4 * Math.sin(g * 0.22)), polvo: 1 + f * 0.9, parpadeoRamiro: f >= 20 && f < 23 ? 1 : 0,
+    ang: -36 + (f < 8 ? 6 - f * 0.75 : 1.4 * Math.sin(g * 0.22)), polvo: 1 + f * 0.9, parpadeoRamiro: f >= 20 && f < 23 ? 1 : 0,
     yNico: lista(g / 2, 0, [-14, -34, -20, 0, 5], 0), giroNico: f < a + 13 ? 2 : -4, parpadeoNico: lista(f, 13, [0, 0.6, 1, 1, 0.5, 0], 0),
     asoma: frena(ir(f, a - 1, a + 4)), ramiroTarde: f >= a + 7, nicoTarde: f >= a + 15, bocaNico: f < 10 ? undefined : 'triste', brazo: baja,
     miradaNico: f < a + 11 ? [8, -9] : f < a + 15 ? [0, 0] : [-12, 0] };

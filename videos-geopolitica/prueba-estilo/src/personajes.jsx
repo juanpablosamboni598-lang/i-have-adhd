@@ -2,6 +2,7 @@
 // El dibujo NO se toca: `node comprobar_personajes.mjs` compara cada pieza con la salida de Python.
 // Lo nuevo son solo props: parpadeo (0 abierto … 1 cerrado), mirada [x,y], brazos a medida y Nico de espaldas.
 import React from 'react';
+import { Sombreado } from './sombras';
 
 export const OUT = '#1A1424';
 const NICO = {
@@ -188,20 +189,21 @@ export const manoloCuerpo = (K, pose = 'normal') => {
 // ---------- componentes ----------
 // (x,y) = centro de la cabeza en pantalla; escala 1 = 1010 px de alto. Dibujan <g>: van dentro de un <svg>.
 const H = ({ s, ...p }) => <g {...p} dangerouslySetInnerHTML={{ __html: s }} />;
-const Figura = ({ id, x, y, escala, giro = 0, giroCabeza = 0, cuerpo, cabeza, luz, delante }) => (
-  <g transform={`translate(${x} ${y}) rotate(${giro}) scale(${escala})`}>
-    <g filter={luz ? `url(#${luz})` : undefined}>
-      <g transform="translate(0 40)"><H s={cuerpo} /></g>
-      <g transform={`rotate(${giroCabeza} 0 110)`}><H s={cabeza} /></g>
-      {delante ? <g transform="translate(0 40)">{delante}</g> : null}
+// sombra = {lado, modo, color, op}: capa de luz del plano (sombras.jsx), encima del dibujo y recortada a él.
+const Figura = ({ id, quien, x, y, escala, giro = 0, giroCabeza = 0, cuerpo, cabeza, luz, sombra, pose }) => {
+  const C = <H s={cuerpo} />, K = <H s={cabeza} />;
+  return <g transform={`translate(${x} ${y}) rotate(${giro}) scale(${escala})`}>
+    <g filter={luz ? `url(#${luz})` : undefined} style={{ isolation: 'isolate' }}>
+      <g transform="translate(0 40)">{C}{sombra ? <Sombreado id={id} quien={quien} parte="cuerpo" pose={pose} silueta={C} {...sombra} /> : null}</g>
+      <g transform={`rotate(${giroCabeza} 0 110)`}>{K}{sombra ? <Sombreado id={id} quien={quien} parte="cara" silueta={K} {...sombra} /> : null}</g>
     </g>
-  </g>
-);
+  </g>;
+};
 export const Nico = ({ id, exp, pose, parpadeo, mirada, boca, deEspaldas, ...r }) => (
-  <Figura id={id} {...r} cuerpo={deEspaldas ? nicoCuerpoEspalda(id, pose) : nicoCuerpo(id, pose)} cabeza={deEspaldas ? nicoCabezaEspalda(`${id}h`) : nicoCabeza(`${id}h`, exp, { parpadeo, mirada, boca })} />
+  <Figura id={id} quien="nico" pose={pose} {...r} cuerpo={deEspaldas ? nicoCuerpoEspalda(id, pose) : nicoCuerpo(id, pose)} cabeza={deEspaldas ? nicoCabezaEspalda(`${id}h`) : nicoCabeza(`${id}h`, exp, { parpadeo, mirada, boca })} />
 );
 export const DonRamiro = ({ id, exp, pose, parpadeo, mirada, boca, linterna, ...r }) => (
-  <Figura id={id} {...r} cuerpo={ramiroCuerpo(id, pose, linterna)} cabeza={ramiroCabeza(`${id}h`, exp, { parpadeo, mirada, boca })} />
+  <Figura id={id} quien="ramiro" pose={pose} {...r} cuerpo={ramiroCuerpo(id, pose, linterna)} cabeza={ramiroCabeza(`${id}h`, exp, { parpadeo, mirada, boca })} />
 );
-// Manolo no parpadea ni cambia de cara. manoCerca: mano en escorzo {x,y,r} por delante de todo.
-export const Manolo = ({ id, pose, ...r }) => <Figura id={id} {...r} cuerpo={manoloCuerpo(id, pose)} cabeza={manoloCabeza(`${id}h`)} />;
+// Manolo no parpadea ni cambia de cara.
+export const Manolo = ({ id, pose, ...r }) => <Figura id={id} quien="manolo" pose={pose} {...r} cuerpo={manoloCuerpo(id, pose)} cabeza={manoloCabeza(`${id}h`)} />;
