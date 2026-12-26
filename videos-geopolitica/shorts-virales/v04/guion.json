@@ -1,0 +1,64 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "mama",
+   "t": "Bueno, ahora sí, ya nos vamos.",
+   "e": "Alegre, despidiéndose."
+  },
+  {
+   "id": "b1",
+   "q": "beto",
+   "t": "Eso dijo hace tres horas.",
+   "e": "Aburrido, hablándole al público, muy claro."
+  },
+  {
+   "id": "c1",
+   "q": "vecina",
+   "t": "Ay, pero no te he contado lo de Rosita.",
+   "e": "Chismosa, emocionada."
+  },
+  {
+   "id": "c2",
+   "q": "mama",
+   "t": "¡No me digas! Cuéntame todo.",
+   "e": "Emocionada."
+  },
+  {
+   "id": "d1",
+   "q": "beto",
+   "t": "Mamá, ya es de noche.",
+   "e": "Cansado."
+  },
+  {
+   "id": "d2",
+   "q": "mama",
+   "t": "Cinco minutos, mi amor.",
+   "e": "Distraída."
+  },
+  {
+   "id": "e1",
+   "q": "betoviejo",
+   "t": "Mamá, ya tengo ochenta años.",
+   "e": "Muy viejito y cansado."
+  },
+  {
+   "id": "f1",
+   "q": "mama",
+   "t": "Bueno, ahora sí, vámonos.",
+   "e": "Alegre."
+  },
+  {
+   "id": "f2",
+   "q": "vecina",
+   "t": "¡Espera! ¿Quieres un cafecito?",
+   "e": "Entusiasmada."
+  },
+  {
+   "id": "g1",
+   "q": "betoviejo",
+   "t": "¡Noooo!",
+   "e": "Grito cómico de viejito."
+  }
+ ]
+}

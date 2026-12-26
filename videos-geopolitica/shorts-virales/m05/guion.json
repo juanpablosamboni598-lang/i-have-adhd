@@ -1,0 +1,58 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "beto",
+   "t": "Buenas, quiero un pan, por favor.",
+   "e": "Amable."
+  },
+  {
+   "id": "a2",
+   "q": "tendero",
+   "t": "Son sesenta y cuatro esmeraldas.",
+   "e": "Con toda naturalidad."
+  },
+  {
+   "id": "b1",
+   "q": "beto",
+   "t": "¿Sesenta y cuatro?",
+   "e": "Asombrado, casi gritando."
+  },
+  {
+   "id": "d1",
+   "q": "beto",
+   "t": "Listo. Aquí están las esmeraldas.",
+   "e": "Agotado, sin aire."
+  },
+  {
+   "id": "d2",
+   "q": "tendero",
+   "t": "Uy, ya subió a sesenta y cinco.",
+   "e": "Burlón y tranquilo."
+  },
+  {
+   "id": "e1",
+   "q": "beto",
+   "t": "¿Ah, sí? Muy bien.",
+   "e": "Pícaro, planeando algo."
+  },
+  {
+   "id": "f1",
+   "q": "tendero",
+   "t": "¡Oye! ¿Y dónde está la puerta?",
+   "e": "Asustado."
+  },
+  {
+   "id": "f2",
+   "q": "beto",
+   "t": "La puerta cuesta mil panes.",
+   "e": "Tranquilo y pícaro."
+  },
+  {
+   "id": "g1",
+   "q": "tendero",
+   "t": "¡Está bien, está bien! ¡Llévatelos todos!",
+   "e": "Desesperado, rápido."
+  }
+ ]
+}
