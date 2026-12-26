@@ -1,64 +1,21 @@
-# Reglas del proyecto: canal jxseng (YouTube) y Quatoom (Facebook)
+# Reglas de la rama `estilo-referencia` (pedido del dueño, 26 dic 2026)
 
-Videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía. Las respuestas al dueño van en español, cortas y directas.
+**El estilo lo define `analisis/guia_estilo.md`.** El audio lo define `analisis/guia_audio.md`.
 
-**ANTES DE HACER CUALQUIER VIDEO, leer completo el análisis de virales del canal: `ANALISIS-VIRALES.md` (jxseng) o `ANALISIS-VIRALES-SIN-RESOLVER.md` (Sin resolver).**
+- No se reutilizan fondos, transiciones, animaciones ni plantillas viejas (nada de `indexNN.jsx`, `Scene25`, `estiloN*.jsx`, `videoN4.jsx`, `vert01.jsx`, `estilo-nuevo/` ni `remotion/src/plantillas/`).
+- Lo único que se conserva son los personajes del dueño, sin cambiar su diseño, colores ni proporciones: Nico (`sr01/personaje_nico.py`), Don Ramiro y Manolo (`sr01/personajes_sr.py`). Se adaptan poses, expresiones y movimientos.
+- Video principal de referencia: https://youtu.be/KucxF6NyP8k. Las demás: NYP8P8fESJE, I2k4pmuK2es, V7LOl7Q1atI y l_QqNhLzw7k.
+- Si no se puede ver la imagen y oír el audio de la referencia, parar y decir qué falta. No inventar el estilo ni volver al anterior. No esquivar bloqueos. NexLev solo diciendo antes lo que gasta.
+- Orden de trabajo con los subagentes de `.claude/agents/`: `analista-virales` → `analista-audio` → `disenador` → `programador`.
+- Guion y fondos propios. Sin clips, audio ni voz de esos canales. Voz: la del dueño. Canal: Sin resolver.
+- Todo centrado, nada en los bordes. Efectos de sonido bajos. Herramientas gratis primero; si algo cobra, decir cuánto antes.
+- Antes de mostrar una prueba: comparar fotogramas lado a lado con la referencia y corregir si no se parece.
+- No subir nada a redes sin la aprobación del dueño. Los fotogramas y el audio de terceros no van al repo.
+- Trabajar solo en esta rama; no cambiar las demás.
 
-**Tareas diarias (pedido del dueño, 13 dic 2026):** las instrucciones vigentes están en `TAREA-DIARIA-JXSENG.md` y `TAREA-DIARIA-SIN-RESOLVER.md`. Antes de empezar un video, baja siempre los cambios (`git fetch origin videos-geopolitica` y `git merge origin/videos-geopolitica`). Si el prompt de tu tarea programada no coincide con ese archivo, actualízalo con `update_trigger` desde esta misma sesión, poniendo todo lo que va debajo de la línea `---`.
-
-## Gancho e intro
-- Gancho fuerte en los primeros 3 segundos, basado en videos virales de motion graphics.
-- Introducción dinámica que deje claro de qué va el video.
-
-## Inicio de los videos largos (OBLIGATORIO desde v45, pedido del dueño el 10 dic 2026)
-Prueba: del 20 nov al 9 dic la gente vio en promedio 64 s (17 %) de los videos largos; 0 vistas desde Inicio. Los virales dicen la premisa en el segundo 1. Informe completo con curvas de retención y plan de prueba v45–v47: `INFORME_VIRAL.md`.
-- Frase 1 (0–3 s): ver "Cambios del análisis de virales" (13 dic): una escena en presente que ya está pasando, en "tú". Ya no se usa "Imagina que…".
-- Antes del segundo 15: el problema o peligro grande que se va a resolver (lo que hace quedarse).
-- SIN tarjeta de título ni bloque de adelantos (se quita la escena `tit` y los 3 teasers). El título va como texto (`kw:`) encima de un plano con acción, sin parar la historia.
-- Saltos en el tiempo: ver la regla 3 del 13 dic (no volver atrás antes de pagar lo que promete la miniatura; en Sin resolver, nunca "volver al día uno").
-- Un misterio abierto desde el inicio que se resuelve al final (y si se puede, un gancho de "parte 2").
-- Ritmo: un cambio (chiste, giro, número que sube) cada 10–15 s; frases cortas.
-- Al publicar: idioma del título y del audio en español (`default_language: es`, `default_audio_language: es` con `posts_update_post_metadata`).
-
-**ESTILO NUEVO (pedido del dueño el 18 dic 2026):** cambiar el estilo al 100 % y rehacerlo desde cero. Solo se mantienen la ropa, los accesorios y el estilo de los personajes; la animación, los fondos, la cámara, el ritmo, los subtítulos, las transiciones y el sonido son nuevos. Se dibuja con código (gratis). La ficha está en `estilo-nuevo/FICHA_COMPETENCIA.md` (7 videos de la competencia que mandó el dueño por Dropbox, solo en la carpeta temporal). El estilo nuevo está en `estilo-nuevo/ESTILO_NUEVO.md` El motor vigente es `remotion/src/nuevo/estiloN4.jsx` (demo `DEMO-N4`): el estilo NUEVO de MasterBlox (su video de Navidad) con los personajes dibujados al detalle como los suyos, pedido del dueño el 18 dic. N3 (`estiloN3.jsx`) es su base, con personajes más simples. El 19 dic se probó una versión "profesional" de los personajes en `remotion/src/nuevo/personajes.jsx` (expresiones con párpados, hojas de modelo), pero el dueño pidió volver a la anterior: `estiloN4.jsx` quedó como en el commit 853e9b2 (gorro de Navidad, cabeza redonda, torso con hombros caídos). `personajes.jsx` queda guardado sin usar. Descartados: N1 (`estiloN1.jsx`, "Otro estilo") y N2 (`estiloN2.jsx`, caras negras). La tarea diaria de jxseng (trig_01QgeX6hbxmh1WsEHHSmWMAU) está PAUSADA hasta que el dueño apruebe el estilo nuevo. Antes de entregar, comparar fotogramas nuestros con los de la competencia en los mismos momentos (los clips los manda el dueño y no se suben).
-
-**FICHA DE ESTILO VIGENTE (19 dic 2026): `estilo-nuevo/FICHA_ESTILO_REFERENCIA.md`.** Copia la referencia de MasterBlox (Navidad) que mandó el dueño: contorno café #5A4446, halo crema, piel #FDFBF9, ojos con iris en degradado y 2 brillos, cuerpos robustos, fondos pintados y desenfocados con luz cálida, y personajes grandes en pantalla. Se aplica a todos los personajes y escenas. Prueba: `PRUEBA-XENO` en `remotion/src/nuevo/estiloN4.jsx`.
-
-**FICHA BLOX (23 dic 2026, pedido del dueño: "el mismo estilo que el canal de Blox, prácticamente igual"): `estilo-nuevo/FICHA_BLOX.md`.** Sacada del último video de la carpeta de Dropbox del dueño (Navidad, 16:44): personajes, movimiento, cámara, escenarios, gancho y estructura, textos en pantalla y sonido, con una tabla de diferencias contra v53. Mantiene a Xeno, Sofía, Mateo y Bruno con su ropa (el dueño: "sí, mantén eso"). Motor `videoN4.jsx` con piezas nuevas: `fadeIn`, `pan`, `barrido`, `rotA`, líneas de movimiento `mov` en el personaje, `sello`, `pildora`, `piensa` y `regla`. Prueba de 10 s: composición `PRUEBA-BLOX` (`remotion/src/nuevo/pruebaBlox.json`) comparada lado a lado con la referencia (los clips de la referencia no se suben). v54 se rehace con este estilo (el dueño: "Rehace el video").
-
-**ELENCO PROPIO (23 dic 2026, pedido del dueño: "mismo estilo de dibujo que la referencia, pero personajes propios"): `remotion/src/nuevo/elenco.jsx`, hojas en `estilo-nuevo/elenco/` (render con `hojas.jsx`).** Reemplaza al diseño anterior de Xeno, Sofía, Mateo, Bruno y la mamá (anula "mantener su ropa" en lo que diga más arriba o en las fichas). Sofía: pelo negro liso y largo, chaqueta lila, blusa blanca, jean y estrella amarilla; Xeno: gorra negra con visera amarilla y "?", buzo verde con "?" y pelo negro (ambos pedidos por el dueño el 23 dic). Ya conectados a `videoN4.jsx` (`<VideoTL elenco />`, usa `CuerpoE`; v52 y v53 siguen con los viejos) y THUMB54 pasada a la sala. APROBADO por el dueño el 24 dic ("Has el video nuevo"): v54 se renderiza completo con este elenco; usarlo en todos los videos siguientes.
-
-**FÓRMULA Y MEJORAS CONTRA LA REFERENCIA (25 dic 2026): `referencias/ANALISIS_BLOX_3.md`.** Tres videos de MasterBlox tabulados de principio a fin. Lo que se copia: empezar en el peor momento y volver a él, una regla simple que se rompe, 3 adelantos concretos, un gag que vuelve y un final que abre otra historia. Lo que se mejora, y se comprueba con medidas antes de entregar: (M1) premisa antes de 0:15 y sin tarjeta de título; (M2) plano medio de 2,0 s, ninguno de más de 4 s y 16 o más en los primeros 30 s; (M3) 4 silencios a propósito con la música cortada; (M4) 5 personajes y la mitad o más de diálogo; (M5) cierre con giro, sin plano fijo, y textos que no repitan lo que se dice.
-
-**FICHA DE MOVIMIENTO VIGENTE (19 dic 2026): `estilo-nuevo/FICHA_MOVIMIENTO.md`.** Cómo se mueve la referencia (fotogramas cada 0,2 s): planos de 1,9 s en promedio, acercamientos lentos de 4–8 %, golpe de zoom en las reacciones, boca, parpadeo, cabeceo y un gesto por frase; nadie queda quieto. Se aplica a todo el video. Prueba: `ESCENA-1` en `remotion/src/nuevo/estiloN4.jsx`.
-
-**Regla del dueño (17 dic 2026): esta sesión NO sube Shorts. Los Shorts los publica otra sesión. Aquí solo los videos largos de jxseng (YouTube) y Quatoom (Facebook).**
-
-## Cambios del análisis de virales (13 dic 2026, OBLIGATORIO desde v49 y sr06, en los dos canales)
-Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALISIS-VIRALES-SIN-RESOLVER.md` (Sin resolver). Con el inicio nuevo, v45 siguió en 58 % a los 30 s y 37 % al 1:00. sr02 perdió la mitad en 16 s: el 79 % de sus vistas vino de Brasil.
-1. **Idioma (Sin resolver, causa n.º 1):** al publicar, `posts_update_post_metadata` con `default_language: es` y `default_audio_language: es`, igual que jxseng. Sin eso YouTube traduce el título y lo muestra en Brasil y EE. UU.
-2. **Frase 1 = escena en presente que ya está pasando** (qué ves, qué oyes y qué está en juego). Prohibido "Imagina que…" y el resumen "Día treinta. Llevas un mes…".
-3. **No volver atrás antes de pagar lo que promete la miniatura** (v48 lo hacía a los 0:23 y v45 a los 0:27; el viral V1 vuelve atrás recién a los 0:51, después del pago). En Sin resolver, nada de "hay que volver al día uno": historia lineal con el contador DÍA N DE 30.
-4. **Antes de 0:40:** se paga lo que promete la miniatura, se dice la regla y una hoja de ruta con número y plazo ("el viernes lo oye todo el colegio", "comida para 9 días de 30").
-5. **Lo que está en juego, grande:** peligro real, ridículo público o escala masiva (el salón → el colegio → la ciudad). Nunca solo "saber qué piensa alguien".
-6. **Mundo:** 4 decorados o más en el primer minuto y 10 o más en el video (el motor tiene 24); máximo 5 planos seguidos en el mismo decorado; un plano general (`gp`) por escena; un objeto (`obj:`) o nota (`nota:`) por minuto; `gente` en lugares públicos.
-7. **Siembra y paga:** 3 detalles o más antes del minuto 3 que se explican en el clímax.
-8. **Final:** giro + gancho concreto de parte 2. En Sin resolver, suspenso de serie, no cierre redondo.
-9. **Miniatura:** el MISMO dibujo del video (render `THUMB` del motor o un dibujo idéntico a los personajes del video); 2 personajes grandes y como mucho 2 etiquetas ("TÚ / TU CRUSH"), o en Sin resolver la amenaza a escala; 2–4 palabras que se entiendan solas ("¿ME PIENSA?" y "¿0 MENTIRAS?" no se entendían). El color no es el problema: las de jxseng ya miden 53–66 % de saturación, como los virales, y V4 (680 mil vistas) mide 31 %, igual que Sin resolver.
-10. **Medir a los 3 días** (Zernio: `analytics_get_you_tube_video_retention` y `analytics_get_you_tube_demographics`): % a los 30 s (meta: más de 70 %), % al 1:00 (meta: más de 50 %), países (90 % o más hispanohablantes) y vistas del día 2. Anotarlo en `INFORME_VIRAL.md`.
-
-## Personajes
-- Mejorar el diseño y el detalle en cada video, pero siempre con la misma ropa y el mismo estilo.
-- Movimiento natural: ni tiesos ni exagerados. Respiración, parpadeo, gestos y giros sutiles, con aceleración y frenado suaves.
-- Usar como guía los videos de referencia de movimiento que envió el dueño (no se suben al repo).
-
-## Planos y animación
-- Planos variados (generales, medios, primeros planos, detalles) con movimiento de cámara.
-- Mucho movimiento: transiciones, zooms, textos animados y efectos. Nada quieto mucho tiempo.
-
-## Fondos
-- Fondos detallados: objetos, profundidad, texturas e iluminación.
-- Movimientos sutiles en el fondo (luces, partículas, humo) sin distraer de los personajes, que siguen centrados.
+## Técnica (no es estilo)
+- Nunca renderizar con `--concurrency` mayor que 1: Chrome mezcla cuadros y salen mosaicos rotos.
+- Entornos: `/home/user/tools/qwen-venv` (Qwen3-TTS), `tts-venv` (edge-tts) y `stt-venv` (faster-whisper). Si HuggingFace limita las consultas, cargar el modelo desde la carpeta local.
 
 ## Narración y audio
 - Narración con emoción en cada escena, variando tono, ritmo e intensidad.
@@ -96,15 +53,6 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
 - Ganchos honestos, nunca inventar datos. Lo incierto se marca como "estimado".
 - Miniaturas: nada voyeurista ni sexualizado. El romance siempre con buen gusto.
 
-## Shorts virales: copiar el estilo de la referencia al 100 % (pedido del dueño, 14 dic 2026)
-- Desde el próximo Short, el estilo de animación debe ser idéntico al de su referencia: personajes (proporciones, contorno, ojos, boca, pelo, ropa, sombras), encuadre, fondos (detalle, luz, color, desenfoque, viñeta), movimientos, cámara, transiciones, subtítulos, stickers, ritmo, voz y SFX. Solo cambian la historia, el guion y los personajes, que son propios pero dibujados en ese estilo.
-- Ficha de estilo: `shorts-virales/estilos/FICHA_ESTILO_CUTOUT_ZOST.md` (una ficha por referencia en esa carpeta).
-- Proceso:
-  1. Sacar fotogramas de la referencia (cada 0,2 s en las transiciones) y escribir la ficha.
-  2. Generar las ilustraciones con un modelo de imagen usando la referencia como guía de estilo (no formas planas de código) y animarlas por capas, diciendo antes el costo.
-  3. Hacer 3 fotogramas de prueba y compararlos lado a lado con la referencia, corrigiendo hasta que sean prácticamente iguales.
-  4. Al final, comparar en los mismos segundos y entregar solo si el estilo es igual.
-
 ## Plan diario YouTube + Facebook (encargo del dueño, 25 dic 2026)
 - YouTube `jxseng`: 3 Shorts al día de Roblox y Minecraft, a las 12:00, 16:00 y 20:00 (hora Colombia). Facebook `Quatoom`: 3 Reels al día, 1 de Roblox y 2 de temas virales investigados, a las 10:00, 14:00 y 18:00.
 - **Primero un video de prueba con visto bueno del dueño; no programar el resto antes.** A las 48 h revisar números y ajustar horarios y fórmula.
@@ -137,19 +85,6 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
 - Trabajar en la rama `videos-geopolitica`, hacer commit y push de todo, y terminar cada commit con las líneas de coautoría y sesión.
 - Si una tarea en segundo plano muere al límite de 2 h, no reiniciarla sola: avisar.
 
-## Proceso técnico
-- **Guía completa del estilo de animación: `GUIA_ANIMACION.md`** (personajes, planos, transiciones, voz, mezcla, vertical, herramientas y paso a paso). Toda sesión nueva la lee antes de hacer un video.
-- `pipeline41.sh` (último; igual a `pipeline40.sh`): voces (multivoz narr, pers, unir) → recorte → palabras (faster-whisper) → prep → datos → render Remotion por escena con `--concurrency=1` (con 3 salen frames rotos) → `ensamblar_cartoon.sh` → `qc_video.py`.
-- Animación en `remotion/src/index41.jsx`: respiración, parpadeo, énfasis con las palabras y boca sincronizada. Etiqueta de neón sobre la cabeza con `et:X=100 IQ#d` (colores: v verde, r rojo, a azul, d dorado, m magenta). Miniatura: composición `THUMB41`.
-- Estilo obligatorio desde v41: 2.5D a 60 fps (lo aprobó el dueño el 5 dic 2026). Las composiciones `V41-NN` usan `Scene25`: el fondo se parte en pared y piso (línea del piso por lugar en `PISO`), el público va en una capa intermedia, los personajes 2D son recortes parados en el piso y la cámara 3D depende del tipo de plano (`cam25`). Los planos de título y los que no tienen personajes salen en 2D. La versión 2D plana sigue disponible como `V41PLANO-NN`.
-- Desde v42 (pedido del dueño el 6 dic 2026: "no rompas lo que funciona"): usar `pipeline42.sh` y `remotion/src/index42.jsx` (index41 queda igual). Agrega:
-  - Transición con cámara borrosa en cada corte: 0,12 s de salida y 0,34 s de entrada, con barrido y leve zoom, sin fundido a negro (`transB`, `MB`).
-  - Personajes que entran caminando en planos abiertos y dan pasos a mitad de los planos largos. Gesticulan solos cada ~1,4 s (`gestoN`: señalan en las palabras fuertes, mano al mentón si piensan, brazos cruzados al escuchar), miran a quien habla, miran alrededor y asienten. Las poses del guion (`!pose`) mandan.
-  - Más detalle en los fondos (`DET` por lugar: textura, zócalo, reloj, tubos de luz, afiches, vapor, cortinas, pájaros, gente lejana, banderines), bokeh y polvo delante de la cámara, primer plano con paralaje y cámara en mano sutil.
-  - Voz: ritmo y altura según el tono de cada frase (`PROSODIA`, porque con XVEC=1 la muestra no transmite la emoción), énfasis en palabras clave con respiro antes de las más importantes (`multivoz.py enfasis`) y personajes de edge-tts con tono según su expresión (`EXP_VOZ`).
-  - `revisar42.py`: marca tramos con personajes quietos o fondos vacíos. Corre al final del pipeline (`revision.txt`) y se revisa antes de entregar.
-- Entornos: `/home/user/tools/qwen-venv` (Qwen3-TTS), `tts-venv` (edge-tts) y `stt-venv` (faster-whisper; pasarle el audio como array numpy).
-
 ## Herramientas instaladas
 | Herramienta | Para qué sirve |
 | --- | --- |
@@ -173,6 +108,7 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
 | Locales | Remotion, ffmpeg, Qwen3-TTS, edge-tts, faster-whisper, Pillow (miniaturas). |
 
 ## Pendientes
+(Historial de videos hechos en otras ramas. Aquí no define estilo ni motor.)
 - v40 (lotería): revisar si la voz se traba repitiendo "y tú" en la última escena (no se ha confirmado). No tocar el video publicado sin permiso.
 - v41 (IQ de todos): programado el 5 dic 2026. YouTube (Zernio, post 6b1494f726c4226079311afd) el 6 dic a las 8:00 am Bogotá (el dueño pidió esa hora) y Facebook Quatoom (Buffer, post 6b1495241835e1e9e9f2ffed) el 6 dic a la 1:30 pm. Título y descripción en `v41/pub41.py` → `v41/publicacion.json`.
 - v42 (batería social, motor nuevo): programado el 7 dic 2026. YouTube (Zernio, post 6b16d6fae521b5f7f54092c4) el 7 dic a las 12:00 pm Bogotá y Facebook Quatoom (Buffer, post 6b16d718c6a419312f11aa6c) el 7 dic a las 5:30 pm. Sin miniatura propia todavía (se le dio al dueño un prompt). QC: 7:00 min, 85 MB, 0 congelados, 0 quietos; los 12 "fondos vacíos" de `revision.txt` son primeros planos con el fondo desenfocado a propósito. El dueño pidió no marcar nada al subir: se dejó "no es para niños" y la etiqueta de IA sí se mantiene (voz clonada de Marco; YouTube la exige).
@@ -217,14 +153,3 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
 - v56 (a tu crush le llega todo lo que escribes y borras; el dueño: "Has el video", 25 dic 2026): TERMINADO (25 dic; 5:01, 1080p, 48 MB, −15,5 LUFS, 0 tramos quietos), subido EN PRIVADO a YouTube el 25 dic (https://www.youtube.com/watch?v=QpV8pyWtyR4, Zernio, post 6b2efe7ee364ed9ccac39cc3); falta el OK del dueño para ponerlo público. Orden del dueño: solo YouTube, NO Facebook; hecho en la sesión "Ver videos de YouTube con Gemini", con todas las voces grabadas por amigos del dueño, narrador incluido (sin Marco ni voces de IA). Rehecho el 25 dic con dos pasadas del subagente `critico-viral` (pedido del dueño): 84 líneas, 72 % diálogo, ~5:20, plano medio 2,0 s, regla a los ~0:10 y plazo antes de 0:45. Motor `videoN4.jsx` composición V56; piezas nuevas `chat=`, `pizarra=`, `set2=` (pantalla dividida), `fx=silueta`, pose `nariz`, decorados `cuartos`, `pasillof` y `festival`, `musica=` (4 bases) y silencios `sil=`. Miniatura `v56/miniatura_v56.jpg` (THUMB56). Para terminarlo: `v56/pipeline56.sh` y después `v56/pub56.py`. No publicar sin el OK del dueño. VOCES (25 dic, pedido del dueño): los personajes de v56 son amigos del dueño grabados de verdad (84 frases, narrador incluido), no edge-tts. Los audios no van al repo; se cortan con `v56/recorta_amigos.py CARPETA` (tiempos en `cortes.json`) y el pipeline se corre con `AMIGOS=CARPETA ./pipeline56.sh`. PERMISOS: el 25 dic llegaron 5 audios ("Doy mi permiso para que usen mi voz para el canal jxseng"). Cubren jxseng; solo el del narrador nombra también Quatoom (Facebook); ninguno habla de copias con IA: no publicar v56 en Quatoom ni clonar esas voces sin un permiso que lo diga.
 - Subagente `critico-viral` (25 dic, pedido del dueño): revisa cada video largo de inicio a fin contra los virales (`referencias/VIRALES_GEMINI_2026-12-25.md`) y la retención del canal. Usarlo ANTES del render final, con el borrador rápido de `herramientas/borrador.cjs` (unos 5 min).
 
-## Patrón de los virales "What If" (investigación del 5 dic 2026, terminada)
-Fuentes: NexLev, 314 videos virales de canales con menos de 50 mil suscriptores (últimos 90 días). Ejemplos: ConChaser "What If You Could See Everyone's IQ?" (3,5 M), Minute Zero (2,5 M), What If Effect (1,9 M), Ifinite (1,9 M), IFNation (1,7 M). También Zetta Data, What If Hero, Then What? y StoryBox Animated.
-- Título: "What If You Could See Everyone's X?". Un superpoder de percepción, con "tú" de protagonista, de 6 a 9 palabras.
-- Gancho en frío: arranca en el clímax ("el más listo tenía 70 de IQ y se reía de mi examen") y retrocede ("déjame explicarte, todo empezó esa mañana"). (Cambiado el 13 dic: en v45 el salto atrás de 0:27 coincide con la caída de 62 % a 50 %; ahora no se vuelve atrás antes del pago de la miniatura.)
-- Un número de neón sobre la cabeza de cada personaje durante todo el video. Hay un rival con el número opuesto.
-- Gags que vuelven (el amigo con 94 de IQ) y un chiste cada 10 a 15 s.
-- Duración de 9 a 14 min, con 3 escaladas y una moraleja sin sermón. Termina con una pregunta doble a los comentarios.
-- Miniatura: 2 personajes y 2 números de neón enfrentados (160 vs 70, DÍA 1 vs DÍA 30), con 1 a 3 palabras. Sin barras de texto. Fondo con luz y saturado.
-- Prioridades para nuestros videos: 1) gancho en frío desde el clímax, 2) etiqueta de neón y rival, 3) miniatura con 2 números y sin barra, 4) títulos más cortos, 5) gag que vuelve, 6) acercarse a 8 o 9 min (máximo permitido).
-- Estilo 2.5D pedido por el dueño (5 dic 2026, referencia: canal YsiVerso, @Ysi-Verso): personajes 2D planos dentro de un espacio 3D a 60 fps. Prueba en `index41.jsx`, composición `P25` (CSS 3D; cada capa recibe la cámara por separado y se pinta de atrás hacia adelante, porque si Chrome ordena la profundidad, el piso tapa las piernas). Clip: `v41/prueba_25d_60fps.mp4` (los .mp4 no se suben al repo; se renderiza de nuevo con `npx remotion render src/index41.jsx P25`). No se copian sus personajes ni sus miniaturas (son sexualizadas y van contra la regla). No se pudieron ver sus videos: NexLev gratis no extrae cuadros y vidIQ no tiene créditos.
-- Límites del plan gratis de NexLev: 5 outliers y 5 transcripciones al día. "Ver video" no está incluido. vidIQ: quedaban 2 créditos el 13 dic (se renuevan el 24 dic); ver un video cuesta 25. Cómo buscar virales: punto "Dónde buscar virales" de la sección 5 de cada análisis.
