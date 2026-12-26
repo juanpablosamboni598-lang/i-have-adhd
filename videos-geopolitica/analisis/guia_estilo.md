@@ -1,26 +1,235 @@
-# Guía de estilo: referencia Niko (KucxF6NyP8k)
+# Guía de estilo del canal Niko
 
-> **De dónde sale esto.** La fuente es **Gemini**, que vio y oyó los videos por enlace. **No hay fotogramas propios**: YouTube bloqueó la descarga y no se esquivó. Nadie ha medido un solo píxel.
-> - **[T]** = la voz y su segundo comprobados con la transcripción completa del principal.
-> - **[G2]** = lo vieron dos o más respuestas de Gemini.
-> - **[G1]** = lo vio una sola respuesta. Tratar como pista.
-> - **[P]** = propuesta nuestra, no se vio en la referencia.
-> - **Todo color hex, grosor, tamaño y duración de plano es "estimado por Gemini, sin medir"**, aunque la línea no lo repita. Los tiempos de corte pueden fallar 0,2–0,5 s, y en el final hasta 1–2 s.
-> - Los secundarios se miraron solo en su primer minuto (tabla de 0:00 a 0:30) y sin transcripción para comprobar.
+> **De dónde sale cada cosa**
+> - **[M]** = medido o visto por nosotros sobre fotogramas de dos videos del canal entregados por el dueño: **n02** "What If You Became a MAGIC Teacher WITHOUT Magic?" (23:00) y **n03** "What If You Became the Vigilante the Rich FEARED?" (20:51). Archivos de 1280×720 a 30 cuadros por segundo, ya comprimidos: los hex pueden variar ±4 y las líneas ±0,5 px.
+> - **[G]** = lo vio Gemini y no lo hemos comprobado. **[T]** = voz comprobada con transcripción. **[P]** = propuesta nuestra.
+> - El principal (KucxF6NyP8k, el asesino) **no estaba en la carpeta**. Su parte va aparte (§10) y sigue sin medir.
+> - Los otros 8 videos de la carpeta **no son de Niko**. Solo aparecen en el apéndice y no cuentan para el estilo.
+> - Los fotogramas de terceros no están en el repo.
 
-## 0. La receta en 10 líneas
-1. La primera frase es una orden a "tú", con el peligro ya en el aire. [T]
-2. A los 6,6 s el tiempo se congela, el color se apaga y la voz explica el dilema. A los 22 s vuelve todo de golpe. [G2]
-3. Un protagonista de dibujo mínimo en un mundo de gente detallada: el ojo siempre lo encuentra. [G2]
-4. Un plano cada 1,4 s, casi todo corte duro. [G2]
-5. Cámara fija en la mayoría de planos; se mueve cuando algo importa. [G2]
-6. Un solo gráfico propio, el ojo con contador y las líneas de mirada, que mide el peligro. [G2]
-7. Cada frase tiene su imagen literal, a veces absurda (manos dentro de las gafas). [G2]
-8. Chiste visual mudo cada pocos segundos (el amigo que siempre come). [G2]
-9. Números exactos en la voz: 43, 5, 10, 61, 71 %, 806. [T]
-10. El final repite la primera escena con el resultado cambiado y deja una pregunta. [T]
+## 0. La receta en 12 líneas
+1. Mundo en 3D pintado como dibujo: la cámara gira de verdad dentro del aula (n02 0:30–0:34, 0:41). [M]
+2. Protagonista de línea **gruesa** y color liso sobre fondo de línea **fina** y pintura con manchas. El contraste está ahí. [M]
+3. La línea del fondo no es negra: es el color del objeto, oscurecido. [M]
+4. Una sola sombra de borde duro, y casi siempre **violeta**, no gris. [M]
+5. Piedra, madera y pared llevan aguadas, vetas y sillares de tono distinto. Nada grande queda de un color plano. [M]
+6. La luz entra en haces con borde de pincel y pinta una mancha cálida en el suelo. [M]
+7. Paleta apagada: casi todo entre 20 y 45 % de saturación; un acento fuerte por plano. [M]
+8. Un plano dura 1,2–1,5 s de mediana. Corte duro. [M]
+9. La cámara **casi nunca está quieta**: empuja hacia dentro en tres de cada cuatro planos medidos. [M]
+10. El personaje se mueve fluido 0,3–0,6 s y se queda clavado. [M]
+11. Fondo desenfocado en planos medios, nítido en generales. [M]
+12. Texto escaso, escrito a tiza dentro del cuadro. [M]
 
-## 1. Gancho e introducción del principal, 0:00–1:00
+## 1. Lo que las medidas desmienten
+
+| Decía la guía anterior | Medido en n02 y n03 |
+|---|---|
+| Personajes a 12 dibujos por segundo | **No.** En los gestos cambian en cada cuadro (30/s). Lo que salta es la boca, que dura 2–4 cuadros por forma, y las pausas entre gestos |
+| Cámara fija en más de la mitad de los planos | **No.** Quieta de verdad: 1 %. Por debajo del 1,2 %/s: 3–4 % |
+| Relleno de dos tonos sin textura | Solo en personajes. **El fondo tiene manchas, vetas y líneas rotas** |
+| Contorno negro en todo | Casi negro cálido o violáceo en personajes; en el fondo, tono oscurecido del relleno |
+| Fondo con línea igual que los personajes | No: es entre 4 y 7 veces más fina que la del protagonista cercano |
+| No hay fundidos ni transiciones | Hay pocas, pero hay: iris que se abre, fundido a blanco, atravesar una ventana, salir de una pupila (§4) |
+| Gemini: 11 planos en n02 y 13 en n03, 0:00–0:30 | n02: 9 planos. n03: unos 22; Gemini se saltó muchos |
+| Letra sans muy gruesa con borde negro | En n02 y n03, no: tiza fina a mano o palo seco fino, sin borde. El contador grueso solo consta en el principal [G] |
+
+**Confirmado:** protagonista mínimo entre gente detallada, contorno grueso, sombra de borde duro, fondo desenfocado en planos cercanos, detalle de ojo o mano muy pronto, corte duro como norma y vuelta al inicio en el final.
+
+## 2. El primer minuto de cada uno, plano a plano [M]
+
+**n02, 0:00–1:00: 26 planos, 2,3 s de media**
+
+| Tiempo | Plano | Qué se mueve y cámara |
+|---|---|---|
+| 0:00,0–0:03,3 | Aula general, bola de fuego al centro | La bola crece hacia cámara; anillo fino que se expande a 0:00,8; el aula se tiñe de naranja |
+| 0:03,3–0:06,6 | Fuego a pantalla llena → **sale de la pupila** → cara → medio cuerpo | Alejamiento continuo de 1,5 s; a 0:06,3 ladea la cabeza y la bola pasa |
+| 0:06,6–0:07,6 | **Latigazo** a la ventana rota | 1–2 cuadros muy borrosos; frena en 0,4 s sobre él, con papeles volando |
+| 0:07,6–0:08,4 | Mano que apaga la corbata; aula | Dos planos de 0,4 s |
+| 0:08,4–0:19,8 | Él con la taza | Deriva de 1,7 %/s; **ficha congelada** 0:10,5–0:13,6; atraviesa la ventana 0:13,7–0:14,4; botella; letras que vuelan a la botella |
+| 0:19,8–0:30,3 | Patio con columnas, mago de negro | Bola que entra borrosa; cámara baja y avanza; detalle de dedos de 0,2 s a 0:26,0 |
+| 0:30,3–0:34,0 | Aula general | Empuje 1→1,72 en 1,6 s y luego casi quieta |
+| 0:34,0–0:35,8 | Rival que sube al pupitre | Se mueve 0,35 s, se congela, sale su ficha "MAGNUS / 900 YEARS OF FIRE" |
+| 0:35,8–0:47,9 | Plano y contraplano, risas, botella | Dos latigazos dentro del mismo plano: 0:40,9 y 0:41,8 |
+| 0:47,9–0:52,1 | Los dos hablan | Plano sostenido de 4,3 s, empuje de 3,5 %/s |
+| 0:52,1–1:00 | Mosaico de caras con ojos de estrella, alumna, rival, general | Paneo con desenfoque a 0:53,7; una hoja roja cruza |
+
+**n03, 0:00–1:00: unos 43 planos, 1,4 s de media**
+
+| Tiempo | Plano | Qué se mueve y cámara |
+|---|---|---|
+| 0:00,0–0:03,5 | Viejo cerrando cerrojos: nuca, cerrojo, brazo, detalle, piernas, detalle | **6 planos de 0,6 s**; cada golpe trae destello blanco, anillo fino, gotas y nubecita |
+| 0:03,5–0:05,8 | Se apoya en la puerta, media pantalla negra | Empuje 1→1,26 con entrada y salida suaves; onda roja a 0:05,2 |
+| 0:05,8–0:07,4 | Ojo a pantalla llena; frente con línea roja | El anillo rojo cruza el iris |
+| 0:07,4–0:10,2 | Negro → **iris que se abre** sobre el coche | Se abre en 0,5 s y la cámara se endereza y aleja |
+| 0:10,2–0:14,7 | Detalle del visor, dos caras, nuca de los padres | Luces de la calle barriendo la cara |
+| 0:14,7–0:18,4 | Faros llenan la ventana, cristal que estalla | Ojos redondos de susto, fragmentos a cámara lenta y **corte a negro** |
+| 0:18,4–0:28,5 | Humo y coche blanco; hombre rubio | El faro parpadea y **cambia toda la paleta** de azul a rosa (0:25,9 y 0:26,7) |
+| 0:28,5–0:32,4 | Párpados desde dentro, lámpara, funeral | Fundido claro de 0,3 s |
+| 0:32,4–0:38,5 | Mazo, juez, "NOT GUILTY", sala | El rótulo cruza el corte y se apaga sobre el plano siguiente |
+| 0:38,5–0:52,3 | Fiscal, acusado, familia rubia | Empuje fuerte sobre el fiscal, 1→1,48; oscurece todo menos a ella (0:51) |
+| 0:52,3–1:00 | Blanco → abrigo gris → abrazo → fotógrafos | Tapado y salida a blanco; empuje 1→1,9 en el abrazo, sostenido 3 s |
+
+## 3. Ritmo [M]
+
+| | n02 | n03 |
+|---|---|---|
+| Planos detectados y revisados | 799 | 799 |
+| Media | 1,7 s | 1,6 s |
+| Mediana | 1,47 s | 1,17 s |
+| 10 % más cortos / 10 % más largos | <0,53 s / >3,1 s | <0,43 s / >2,9 s |
+| Cortes por minuto | 35 | 38 |
+| Menos de 1 s | 29 % de los planos | 40 % |
+| De 1 a 3 s | 60 % | 51 % |
+| Más de 5 s | 3 % | 3 % |
+| Primer minuto | 25 cortes | unos 42 |
+| Último minuto | unos 36 cortes | unos 37 |
+
+- Se descartó un 13–18 % de saltos falsos: destellos, faros, latigazos y fichas congeladas. En las escenas blancas de n03 se escapan algunos cortes, así que su ritmo real es algo más rápido. Error estimado: ±5 %.
+- No hay ritmo constante: hay minutos de 21 cortes y minutos de 57.
+- Los planos de más de 5 s existen, pero **pasa algo dentro**: ficha escrita, cámara que atraviesa, conteo, dibujo a tiza. El más quieto visto es un hombre que habla sentado unos 10 s (n03 11:29–11:39).
+- Patrón: ráfaga de 3 a 6 planos de 0,4–0,6 s y luego uno de 2–4 s.
+
+## 4. Transiciones y golpes, cuadro a cuadro [M]
+
+| Recurso | Dónde | Cómo es |
+|---|---|---|
+| Corte duro | casi todos | 1 cuadro |
+| Golpe con destello | n03 0:00,1 | Cuadros 0–2 normales; cuadro 3 con el fondo casi blanco (brillo medio 93→192); 169, 136 y 111 en los tres siguientes. **Un cuadro de subida y tres de bajada** |
+| Anillo de impacto | n02 0:00,8; n03 0:01,9 | Círculo fino claro que sale de cuadro en unos 5 cuadros |
+| Latigazo | n02 0:06,6, 0:40,9, 0:41,8 | 1–6 cuadros con desenfoque horizontal, luego frenada de 0,3–0,4 s |
+| Salir de la pupila | n02 0:03,3–0:04,2 | El fuego llena el cuadro, se ve el borde del ojo a 0:03,6 y la cara a 0:04,1 |
+| Atravesar la ventana | n02 0:13,6–0:14,4 | Empuje que acelera; el marco cercano sale borroso |
+| Ficha congelada | n02 0:10,5–0:13,6 y 0:34,5–0:35,8 | **En 1 cuadro**: todo parado, brillo de 151 a 112 (−26 %), misma saturación, marco crema irregular de 19 px. El texto empieza 0,25 s después |
+| Iris que se abre | n03 0:07,5–0:08,0 | Círculo de borde suave en unos 15 cuadros |
+| Tapado a blanco | n03 0:52,2 | 2–3 cuadros a blanco y 6–8 de vuelta |
+| Cambio de paleta sin corte | n03 0:25,9 | El faro tiñe el humo y el suelo en 1–2 cuadros |
+
+Ninguna cortinilla decorativa en lo visto.
+
+## 5. Dibujo [M]
+
+### Línea
+
+| Elemento | Plano | Grosor a 720 px | % del alto | Color |
+|---|---|---|---|---|
+| Cabeza del protagonista | medio, n02 0:09 | 10,1 px, constante (9,9–10,8) | **1,4 %** | `#271917` |
+| Igual | coche, n03 0:09 | 9,9 px | 1,4 % | `#120A1E` |
+| Igual | n02 8:00 | 6,7 px | 0,9 % | `#190B16` |
+| Igual | general, n02 0:31 | 3,7 px | 0,5 % | `#51453E` |
+| Rival, contorno exterior | medio, n02 0:55 | 4–6,5 px | 0,6–0,9 % | `#1E1319` |
+| Juez | medio, n03 0:35 | 2–3 px | 0,3–0,45 % | `#14040E` |
+| Bata de la mujer | n03 17:26 | 3,8 px | 0,5 % | `#0F0817` |
+| Sillares y esquinas | n02 0:31 | 1,3–2,3 px | 0,2–0,3 % | `#8A6E55`, `#927D67`, `#A18E7D` |
+| Fachada de noche | n03 10:20 | 1,5–2,2 px | 0,2–0,3 % | `#0C1233` |
+
+- En la cabeza del protagonista la línea mide siempre **3,3–3,9 % de su diámetro**: crece y mengua con él.
+- Secundarios: contorno más fuerte por fuera, interior muy fino (pliegues, dedos, pelo).
+- Punta de línea afinada en pliegues y pelo; en el protagonista, extremos redondos y grosor fijo.
+
+### Protagonista y secundarios
+- Cabeza y cuerpo: **3,8 cabezas de alto** de pie (n02 0:44,9 y n03 6:55); 3,4 visto desde arriba. Los adultos detallados, unas 5 o más.
+- La cara son cejas, ojos con párpado recto, boca. Sin nariz ni orejas. Susto = ojos redondos con aro (n03 0:16).
+- Su ropa sí tiene pliegues, dos tonos y borde claro. Lo mínimo es solo la cabeza.
+- Secundarios: nariz, orejas, arrugas, pecas, iris de color, uñas, pelo a mechones. Los del fondo pierden detalle y se desenfocan, pero **cada uno hace un gesto distinto**.
+
+### Sombras y color
+
+| Zona | Luz | Sombra |
+|---|---|---|
+| Cabeza, día | `#F6EFEE` | `#AA9DBC` |
+| Cabeza, aula general | `#FBEEE2` | `#B7A8B1` |
+| Cabeza, noche con lámpara | `#F7EAE8` | `#636488` |
+| Cabeza, coche de noche | `#F3E5DE` | `#837A9F` |
+| Sudadera, coche de noche | `#DFA849` | `#704818` |
+| Chaqueta, día | `#A07E66` | `#4F392D` |
+| Toga | `#282632` | `#0C0A16` |
+
+- El paso de luz a sombra dura unos 4 px en el plano medio: **corte limpio**, sin degradado de volumen.
+- Sobre blanco, la sombra baja más el rojo y el verde (×0,69 y ×0,66) que el azul (×0,81): por eso se ve violeta. Sobre amarillo se va a marrón.
+- Hay un borde claro irregular en ropa y manos. De noche es fuerte: contorno azul y blanco por el lado de la luz (n03 10:20).
+
+## 6. Fondos, luz y textura: por qué parece hecho a mano [M]
+1. **Aguadas.** Las paredes tienen manchas grandes de borde blando y algunas de borde seco, con 2–4 puntos de luminosidad de diferencia. En el aula solo el 14 % de las zonas sin línea es de verdad liso; en nuestra P8a, el 71 %.
+2. **Pieza a pieza.** Cada sillar o tabla lleva un tono un poco distinto (`#A89482` junto a `#9E8C81`).
+3. **Línea del mismo color.** Marrón claro sobre piedra. Se corta, no siempre llega a la esquina y no es del todo recta.
+4. **Línea doble** en marcos, ménsulas y ventanas: dos trazos finos a 4–8 px.
+5. **Vetas y marcas.** Madera con trazos largos, arañazos, equis grabadas en los pupitres, briznas en las copas.
+6. **Contacto oscuro.** Mancha sucia y suave alrededor de los objetos apoyados en la pared (n03 17:26).
+7. **Sombras proyectadas largas**, con forma reconocible, sobre suelo y pared.
+8. **Haces de luz** que aclaran la pared en diagonal y pintan el suelo: `#997F68` pasa a `#E4BB92`.
+9. **Grano: no se aprecia.** El ruido fino medido es el de la compresión y sale parecido al nuestro. No hay textura de papel encima. Lo hecho a mano está en las manchas, no en el grano.
+10. **Viñeta leve:** esquinas al 88 % del centro, de media en 160 fotogramas por video.
+11. **La línea no tiembla** de cuadro a cuadro en los planos mirados. El trazo es irregular, pero está fijo al objeto.
+12. Desenfoque de lente en el fondo de planos medios; la línea del personaje sigue nítida.
+
+**Variantes de acabado** (cambian con la historia)
+- **Plano azul:** todo azul `#142651` con las líneas en blanco, como un plano técnico. n02 1:22, 1:51, 16:52, 17:07.
+- **Blanco lavado:** recuerdos o pasillo secreto, casi sin relleno. n03 8:20, 9:39, 20:08.
+- **Gris de tiempo parado:** todo desaturado (n02 22:13–22:17) y el color vuelve barriendo desde un lado (22:18).
+- **Rojo de escucha:** monocromo rojo. n03 1:56.
+- **Dibujo a tiza sobre la pared** que se anima solo. n03 7:36–7:43.
+
+**Paletas medidas** (porcentaje de pantalla)
+
+| Escena | Colores |
+|---|---|
+| Aula de día, n02 0:31 | `#AA9888` 33, `#C3AB92` 16, `#75594A` 13, `#938072` 12, `#AD784D` 10, `#675C7A` 4 |
+| Medio en la ventana, n02 0:09 | `#AB9687` 38, `#D6C9B4` 17, `#9E754C` 8, `#8B3718` 3 |
+| Aula de noche, n02 8:00 | `#2D2B36` 28, `#483E42` 16, `#A9724F` 14, `#211A20` 13 |
+| Calle de noche, n03 10:20 | `#20294C` 44, `#2E365A` 22, `#141731` 11, `#796243` 6 |
+| Coche de noche, n03 0:09 | `#1F1835` 30, `#4F343D` 22, `#3F273A` 17, `#D9A045` 12 |
+| Tribunal, n03 0:35 | `#332424` 20, `#483732` 17, `#5C4539` 16, `#99785E` 15 |
+| Cocina, n03 17:26 | `#8A8175` 35, `#516064` 18, `#6E7B87` 13, `#77573B` 11 |
+
+La noche siempre tiene **una fuente cálida** que manda: lámpara, puerta, ventana.
+
+## 7. Movimiento [M]
+- **Gesto y pausa.** El rival sube al pupitre en 0,35 s, con un dibujo nuevo en cada cuadro, y se queda clavado 0,3 s antes de la ficha. Al hablar: tandas de 0,3–0,7 s moviéndose y 0,2–0,7 s casi quieto.
+- La boca alterna abierta y cerrada cada 2–4 cuadros (n02 0:08,6–0:09,3). No forma sílabas.
+- Mientras el protagonista habla solo cambian la boca, los ojos y algo la inclinación de la cabeza. El vapor de la taza y el fondo siguen vivos.
+- Marcha y agachado (n03 0:20,8 y 0:23,3): cambian en los 30 cuadros de cada segundo.
+- El fuego y las hojas también van a 30. El fuego tiene bandas planas de 4 tonos, no degradado.
+- Cada plano tiene algo pequeño moviéndose: papeles, hojas, motas, vapor, alumnos.
+
+## 8. Cámara [M]
+Medida sobre 1 de cada 4 planos de más de 0,7 s (162 en n02 y 145 en n03). Donde hay mucha gente moviéndose el valor es aproximado.
+
+| | n02 | n03 |
+|---|---|---|
+| Casi fija (menos de 1,2 %/s) | 4 % | 3 % |
+| Entra | 75 % | 72 % |
+| Sale | 17 % | 21 % |
+| Velocidad del zoom, mediana | 6,7 %/s | 10 %/s |
+| Un cuarto de los planos pasa de | 13 %/s | 22 %/s |
+
+**Curvas**
+
+| Plano | Escala |
+|---|---|
+| n02 0:08,4, conversación | 1→1,035 en 2 s, salida y llegada suaves |
+| n02 0:30,4, aula | 1→1,02→1,37→1,71 en 1,7 s, S marcada; después 1,5 %/s |
+| n03 0:03,6, viejo | quieto 0,4 s; 1→1,25 en 1,2 s en S; quieto |
+| n03 0:33,8, juez | 1→1,44 en 0,8 s, frena al final |
+| n03 0:38,7, fiscal | deriva 1,03; **1,03→1,41 en 0,5 s**; deriva 1,48 |
+| n03 0:55,6, abrazo | deriva 1,07; 1,07→1,9 en 1 s; quieto |
+
+Patrón útil: **deriva lenta, empujón en S en el momento clave, deriva lenta**. Nunca lineal.
+
+## 9. Letra [M]
+- **Ficha de personaje (n02):** mayúsculas a tiza, blanco cálido (alrededor de `#EEE4DB`), trazo de 5–6 px irregular, sin borde ni sombra. Título: 15–16 % del alto. Segunda línea: 9 %. Se escribe letra a letra en 2–2,5 s, a la izquierda y con el personaje al centro.
+- **"NOT GUILTY" (n03 0:36):** palo seco fino, gris azulado con degradado, 15 % del alto, arriba y centrado. Sigue sobre el corte siguiente, apagándose.
+- **Etiquetas pequeñas** arriba a la izquierda en el tramo del pasillo blanco: "TUESDAY", "FRIDAY, MIDNIGHT", "3 DAYS" (n03 9:10).
+- **Números gigantes dentro del espacio:** "4" (9:55), "30" (15:04).
+- Lo demás está en la escena: etiqueta de la botella, examen 7/10, letras de nevera, cartel.
+- **Sin subtítulos** en ningún fotograma mirado de n02 y n03.
+
+## 10. El principal, KucxF6NyP8k: solo Gemini, sin medir
+Marcas: [T] voz comprobada; [G2] visto por dos o más respuestas de Gemini; [G1] por una. Todo hex, grosor o corte es estimado.
+
+**Qué confirman o corrigen n02 y n03:** el diseño del protagonista, los secundarios detallados, el corte duro, el fondo desenfocado y el final que vuelve al inicio son rasgos del canal [M]. Los "Fija" de esta tabla **no son fiables**: en los videos medidos casi nada está fijo y Gemini no vio las derivas. Contador de miradas, líneas de mirada y congelado largo solo constan aquí.
+
+### 10.1 Gancho e introducción, 0:00–1:00
 
 | Tiempo | Voz | Plano y sujeto | Qué se mueve | Cámara | Gráfico y efecto | Respaldo |
 |---|---|---|---|---|---|---|
@@ -62,7 +271,7 @@
 - El mundo se explica **durante** la acción. No hay presentación, título ni saludo.
 - El objeto del segundo 0 vuelve a los 0:58 y al final.
 
-## 2. Final del principal, 19:45–20:53
+### 10.2 Final, 19:45–20:53
 
 | Tiempo | Voz [T] | Imagen |
 |---|---|---|
@@ -80,159 +289,13 @@
 - La última pregunta invita a volver a ver el video y a comentar. [T]
 - Hay menos cortes cuando habla la emoción: un plano de Niko llega a unos 4,7 s.
 
-## 3. Ritmo
+### 10.3 Pendiente de resolver en el principal
+- Si la lata golpea o la esquiva: la voz dice "Ow. Half a second late" y dos respuestas dicen que no toca.
+- Si el gris del tiempo parado es total o deja color en chaleco, líneas e iris. En n02 22:13 el gris es **casi total** [M].
+- Color de las líneas de mirada, letra y tamaño del contador, cortes exactos y curva del zoom a la pupila.
+- La mano **sube**: lo dice la voz [T].
 
-| Tramo | Planos | Media por plano | Nota |
-|---|---|---|---|
-| Principal 0:00–0:30 | 19 | 1,6 s | |
-| Principal 0:30–1:00 | 23 | 1,3 s | Lo más picado |
-| **Principal, primer minuto** | **42** | **1,4 s** (mediana 1,25; de 0,4 a 3,9) | ≈41 cortes/min |
-| Principal 3:15–4:15 (gimnasio) | 41 | 1,5 s | 40 cortes/min |
-| Principal, final | 38 | 1,8 s (de 0,1 a 5,0) | |
-| NYP8P8fESJE 0:00–0:30 | 11 | 2,7 s | |
-| I2k4pmuK2es 0:00–0:30 | 13 | 2,3 s | |
-| V7LOl7Q1atI 0:00–0:30 | 14 | 2,1 s | |
-| l_QqNhLzw7k 0:00–0:30 | 19 | 1,6 s | |
-
-Son conteos nuestros sobre las tablas de Gemini. Gemini suele saltarse planos muy cortos, así que el ritmo real puede ser mayor.
-
-- **Patrón:** 3–5 planos cortos (0,4–1 s) y uno largo (3–4 s) donde cae el chiste o la emoción.
-- El corte suele caer en la palabra clave: "43", "Vance", "hobby", "10 times", "Niko". [G2, T]
-- Se alternan tamaños: general → detalle → cara → general. Casi nunca dos planos iguales seguidos.
-- El plano sostenido se llena con algo que avanza (tachar nombres, contar fotos).
-
-## 4. Transiciones
-- **Corte duro**: casi el 100 % en todos los tramos vistos. [G2]
-- **Latigazo** con desenfoque horizontal: 0:30,4. Uso escaso, para presentar al rival. [G2]
-- **Entrar en el ojo**: zoom a la pupila y corte al iris con el reflejo, 0:13,8–0:15,1. [G1]
-- **Párpado como cortina**: 3:59,8. [G1]
-- **Parche de bombo a pantalla llena**: 3:28,2. [G1]
-- **Rebobinado** con rayas horizontales: 2:04, sobre "Want to see that again?". [G1; la voz, T]
-- **Cambio de color en el mismo corte**: apagado a 0:06,6, vuelta a 0:22. Hace de transición sin serlo. [G2]
-- No se vieron cortinillas, barridos decorativos ni fundidos largos.
-
-## 5. Dibujo
-- **Contorno:** negro, limpio, en personajes. [G2] Grosor ≈0,5–1 % de la altura, más fino con la distancia. [G1] Color ≈`#1A1A1E`.
-- **Fondo:** también lleva línea, según dos respuestas más sutil y según otra igual que la de los personajes.
-- **Protagonista:** cabeza blanca esférica, ojos negros con brillo, gafas redondas negras, mechón oscuro, chaleco amarillo mostaza, manos blancas. Cejas y boca son una sola línea. [G2]
-- **Los demás:** proporciones humanas, pelo y ropa detallados. [G2] El contraste simple/detallado **es** el estilo.
-- **Relleno:** dos tonos, base y una sombra de borde duro, sin grano. [G2]
-- Parece **3D pintado como 2D** o mezcla de ambos. [G2] No se puede confirmar sin fotogramas.
-
-## 6. Luz
-- Direccional, desde ventanas, con haces de sol y sombras duras en el suelo. [G2]
-- Luz de borde solo en momentos dramáticos. [G1]
-- Brillo contenido en el principal. En V7LOl7Q1atI es fuerte porque la energía es el tema.
-- La luz cuenta el tiempo: tarde a noche en un mismo plano (0:41,6–0:44,6); cuarto azul con puerta cálida (20:08). [G1]
-
-## 7. Fondos y paletas
-- Espacios reales con perspectiva de 1 o 2 puntos: pasillo, aula, cafetería, gimnasio, azotea. Capas con paralaje. [G1]
-- Fondo desenfocado en primeros planos, nítido en generales. [G2]
-- Los figurantes hacen algo: saludan, miran, graban. En el congelado se paran todos.
-
-Colores **estimados por Gemini, sin medir**:
-
-| Escena | Colores |
-|---|---|
-| Pasillo de día | suelo `#E4D7B5`, taquillas `#3D4C75`, pared `#C5CAD2`, sol `#FFF2C6` |
-| Tiempo parado | grises azulados; siguen vivos el chaleco mostaza, las líneas `#9AD4FF` y el iris |
-| Aula | `#4A4A68`, `#F0E1B9`, `#8B6F5B` |
-| Cafetería | `#E59344`, `#7E8B58`, `#5E7288` |
-| Noche | `#1B2238`, `#2A2845`, luz `#F3C148` |
-| Gimnasio | `#D89A4E`, `#7A2530`, `#F4E8D1` |
-
-## 8. Letra y gráficos
-- **Muy poco texto sobreimpreso.** Lo demás está dentro de la escena: etiqueta de la lata, carné, fotos, examen con "71", nombres en la palma. [G2]
-- **Contador:** ojo + número, arriba a la izquierda. Sans muy gruesa, blanca, borde negro, ≈5–7 % de la altura, quizá inclinada. [G2 la posición y el color; G1 el tamaño]
-- **Cómo cambia:** 0→43 (0:11,6), 61→30→8→1 (1:51), 0→806 (3:30), 806→1 (3:49). Rueda rápido y se para con la palabra. [T los números hablados]
-- **Líneas de mirada:** rectas, finas, de cada ojo a la cabeza del protagonista. Celestes en el pasillo; en cafetería y gimnasio Gemini las vio blancas.
-- **Esquemas blancos finos** encima de la imagen: anatomía de la risa (1:45–1:48), polígrafo (3:24). [G2]
-- Subtítulos continuos: sin confirmar (§11).
-
-## 9. Movimiento de personajes
-- Parece ir a **12 dibujos por segundo** con acciones a 24. [G2, sin medir]
-- **Quieto por defecto, exacto cuando actúa.** Niko mueve solo ojos, un dedo o la cabeza. Los demás exageran.
-- Anticipación y estirar/encoger en saltos y caídas: Vance corre y salta, 3:44–3:47. [G1]
-- Desenfoque de velocidad en objetos rápidos.
-- Boca simple, sin sincronía fina; parpadeo como gesto con intención. [G1]
-- Acción secundaria constante: el amigo mastica en casi todos sus planos. [G2]
-- Reacción **tarde** (≈0,5 s) como chiste; la voz lo dice: "Half a second late". [T]
-
-## 10. Cámara
-
-| Movimiento | Dónde | Duración | Curva |
-|---|---|---|---|
-| Fija | Más de la mitad del primer minuto | — | — |
-| Persecución de la lata | 0:00 y 0:03,6 | 0,9 s y 3 s | rápida / suave |
-| Empuje lento | 0:09,9, 0:11,6, 0:36,3 | 1,4–2,1 s | casi lineal [P] |
-| Órbita con tiempo parado | 0:06,6 | 1,8 s | muy lenta |
-| Zoom a la pupila | 0:13,8 | hasta 1,4 s | acelera [P] |
-| Latigazo | 0:30,4 | 0,4 s | seco |
-| Retroceso al caminar | 0:28,3, 0:30,8 | 1,7–2,3 s | suave |
-| Alejamiento desde arriba | 3:28,5 | 0,5 s | rápido |
-
-La regla: empuje lento = tensión; movimiento rápido = objeto o rival; fija = chiste y emoción.
-
-## 11. Contradicciones y lo descartado
-
-| Tema | Qué dijeron | Qué hacemos |
-|---|---|---|
-| ¿La lata golpea o la esquiva? | Dos respuestas: ladea la cabeza y no toca. La voz: "Ow. Half a second late", y al final "You said ow, then the ball hit you" | Sin resolver. La historia funciona con golpe. Medir 0:21–0:22,5 |
-| ¿La mano sube o baja? | Una dijo baja, otra sube | **Sube**: lo dice la voz |
-| ¿Gris total o parcial? | Una total, otra con chaleco, líneas e iris en color | Parcial, por ser la revisión dirigida. Medir |
-| ¿Primer plano: puerta rota o pasillo? | Una vio la lata romper un cristal antes de 0:00,6 | Sin resolver; podría haber un corte más |
-| ¿Hay subtítulos? | Una dijo que sí en 3:15–4:15; las otras no los citan | Sin resolver. No atribuirlos al estilo |
-| Líneas de mirada | Celestes o blancas | Celeste en el pasillo; medir |
-| Reloj de las 8:00 "exacto con la voz" | La voz lo dice hacia 19:46–19:48; Gemini pone el reloj en 19:50 | Descartada la sincronía |
-| Cortes por minuto de los secundarios | Dio 18–22, pero sus tablas ya traen hasta 19 planos en 30 s | Descartados; valen las tablas |
-| Nombre del chico | Gemini lo llamó "Mono" en un tramo | Es Niko/Nico, por la voz |
-
-## 12. Tres cosas por video
-
-**KucxF6NyP8k (principal)**
-1. 0:06,6–0:22: tiempo parado y color apagado mientras la voz piensa. [G2]
-2. 0:11,6: ojo + 43 y las líneas que convergen en la cabeza. [G2]
-3. 0:09,9: las manos que empujan las gafas desde dentro. [G2]
-
-**NYP8P8fESJE (profesor sin magia)**
-1. 0:00: bola de fuego directa a cámara; "That fireball is coming at your face". [G1]
-2. ≈0:11: "HUMAN MAGIC: 0" en blanco, tipo tiza, a la izquierda del profesor. [G2]
-3. 0:16: el profesor en miniatura, cabeza abajo, dentro de una botella. [G1]
-
-**I2k4pmuK2es (The Knock)**
-1. 0:00–0:05: cerrojos que se cierran uno a uno; "Five bolts. One judge". [G2]
-2. 0:05: ojo que refleja una onda roja y de ahí pasa al visor rojo en el coche. [G1]
-3. 0:14–0:18: faros llenan la ventana, cristal a cámara lenta y blanco. [G2]
-
-**V7LOl7Q1atI (Walking Supernova)**
-1. 0:01–0:05: costillas doradas que se ven dentro del pecho cuando el maestro lo toca con un dedo. [G2]
-2. "DAY 1,095" amarillo, fijo arriba a la izquierda, y a los ≈0:30 rebobina a "DAY 1". [G2 el rótulo]
-3. ≈0:30: columna de luz por la boca que se convierte en destello blanco. [G1]
-
-**l_QqNhLzw7k (The Barefoot Prince)**
-1. 0:00–0:03: zoom desde lo alto hasta la cara asustada con gota de sudor; "The war started four seconds ago". [G2]
-2. ≈0:06: tarjetas de combate comparando a los dos rivales, como en un juego. [G1]
-3. 0:09–0:13: dron de ojo rojo que pregunta si se rinde; rasguño y gota de sangre. [G2]
-
-## 13. Qué es común y qué es solo del principal
-
-**Los cinco comparten**
-- Protagonista de cabeza blanca redonda y cara mínima entre gente detallada.
-- Voz en segunda persona y arranque en mitad del peligro.
-- El mundo se explica entre los segundos 8 y 60, dentro de la acción.
-- Contorno negro, dos tonos y corte duro.
-- Un detalle de cara, ojo o mano antes de los 6 s.
-- Un dato gráfico simple que resume la situación: solo visto en cuatro; no en I2k4pmuK2es.
-
-**Solo del principal (en lo visto)**
-- Contador de miradas con líneas.
-- Congelado largo (≈15 s) con color apagado.
-- Tono de comedia escolar: gags literales y reacciones tardías.
-- Ritmo más picado junto con l_QqNhLzw7k.
-
-**Solo de los otros:** luz interior intensa y rótulo fijo (V7LOl7Q1atI), tarjetas de juego (l_QqNhLzw7k), letra de tiza (NYP8P8fESJE), noche de alto contraste y fundido a blanco (I2k4pmuK2es).
-
-## 14. Cómo pasarlo a vertical 9:16 centrado
+## 11. Cómo pasarlo a vertical 9:16 centrado
 Todo este apartado es **[P]**, propuesta a 1080×1920 y 30 fps.
 
 **Encuadre**
@@ -245,7 +308,7 @@ Todo este apartado es **[P]**, propuesta a 1080×1920 y 30 fps.
 
 **Personajes del dueño, sin rediseñarlos**
 - Nico, Don Ramiro y Manolo conservan forma, color y proporciones. No se les pone cabeza blanca, gafas redondas ni chaleco de Niko.
-- El contraste se logra al revés: figurantes simples, de pocos colores y con línea más fina, y ellos con todo el color.
+- El contraste se logra al revés: figurantes con línea más fina, medio desenfocados y dentro de la gama del fondo, y ellos con todo el color.
 - En el tiempo parado se apaga el fondo y Nico conserva su cortavientos mostaza.
 
 **Gancho de 22 s reducido a 12 s**
@@ -267,37 +330,108 @@ Todo este apartado es **[P]**, propuesta a 1080×1920 y 30 fps.
 
 | Pieza | Valor |
 |---|---|
-| Plano medio | 1,2–1,5 s; ninguno pasa de 4 s |
-| Dibujo del personaje | poses cada 2–3 cuadros (10–15 por segundo); cámara y fondo a 30 |
+| Plano medio | 1,2–1,5 s; ninguno pasa de 4 s (medido: mediana 1,2–1,5) |
+| Dibujo del personaje | **30 por segundo durante el gesto (0,3–0,6 s) y luego quieto**; solo la boca salta cada 2–4 cuadros |
 | Entrada al congelado | mundo ×0,03 en 3 cuadros; saturación 1→0,2 en 4 |
-| Salida del congelado | en 1 cuadro, más temblor de 8 px que muere en 6 cuadros |
-| Empuje lento | escala 1→1,06 en 1,5–2 s, casi lineal |
+| Golpe | fondo casi blanco en 1 cuadro que vuelve en 4 (§4). El temblor de 8 px es idea nuestra |
+| Empuje suave | 2–4 %/s, con entrada y salida suaves |
+| Empuje con intención | 1→1,25 o 1→1,45 en 0,8–1,5 s, curva en S, y sigue a la deriva 1–2 %/s |
 | Zoom a la pupila | escala 1→6 en 10–14 cuadros, acelerando; corte en el máximo |
-| Latigazo | 8–12 cuadros, desenfoque horizontal, corte en el centro |
+| Latigazo | 3–6 cuadros, 1–2 muy borrosos, y frenada suave |
 | Contador | de 0 al número en 14–18 cuadros, frena al final, rebote 1→1,12→1 |
 | Líneas de mirada | crecen en 6–8 cuadros, con 0–6 cuadros de desfase |
-| Contorno | 8–10 px en personaje cercano, 3–5 px en fondo |
-| Sombra | un solo tono, multiplicar 20–25 %, borde duro |
+| Contorno | personajes: el suyo, sin tocar. Fondo: 4–6 px (0,2–0,3 % del alto), en el tono oscuro del propio relleno |
+| Sombra | un tono, borde duro, **violeta en modo multiplicar** (`#B0A7C8` de día, `#8A80A8` de noche) |
 | Gota, dedo, parpadeo | 1 gesto por plano; lo demás quieto |
 
 **Final:** repetir el primer plano con otro resultado y terminar en una frase que encaje con la primera, para que el bucle no se note.
 
 **No copiar:** nombres, guion, lata "WHOOPS!", voz, diseño de Niko ni planos calcados. Se copian ritmo, estructura y tipo de recurso, con una idea y un gráfico propios.
 
-## 15. Lo que hay que medir cuando llegue la grabación
-Con la grabación de pantalla del dueño, por orden de importancia:
-1. Cortes exactos de 0:00–1:00 y de 20:41–20:53, cuadro a cuadro (`cuts.py`, `shots.py`).
-2. 0:21,0–0:22,5 cada 0,1 s: si la lata toca, si hay temblor o destello.
-3. 0:00,0–0:01,0: puerta, cristal o pasillo, y cuántos cortes.
-4. Entrada y salida del color apagado: cuadros, saturación y qué conserva color.
-5. Hex reales de cada paleta de §7, del contorno y de las líneas (`color.py`).
-6. Grosor de línea en primer plano, general y fondo, en % de la altura.
-7. Contador: tipo de letra, tamaño, posición, cuadros que tarda, rebote.
-8. Dibujos por segundo de los personajes frente a la cámara (`motion.py`).
-9. Curva y duración del zoom a la pupila, el latigazo y el empuje.
-10. Si hay subtítulos continuos.
-11. Desenfoque, luz de borde y brillo en un primer plano de día y uno de noche.
-12. Desfase entre corte y palabra (`sync.py`).
-13. Los cuatro secundarios: cortes reales del primer minuto y sus finales, que no se han visto.
+## 12. Nuestra prueba frente a la referencia
+Mirado: `prueba-estilo/cuadros/` (hoja final, P3 y P8a) contra n02 y n03. Orden: de lo que más delata a lo que menos.
+**Límite:** no se toca el diseño, los colores ni las proporciones de Nico, Don Ramiro y Manolo. Casi todo se arregla en el fondo y en la luz.
 
-Hasta entonces, la comparación lado a lado con nuestra prueba queda **pendiente**: no hay fotogramas con qué comparar.
+| # | Qué se ve | Referencia | Arreglo en código |
+|---|---|---|---|
+| 1 | **Superficies lisas de vector.** 71 % de zonas lisas en P8a | 14 % en el aula | `<filter>` con `feTurbulence` `fractalNoise`, `baseFrequency` 0,004–0,008, 3 octavas, semilla fija → `feColorMatrix` a gris → `feComponentTransfer` `table` con 3–4 escalones suaves → `multiply` al 12–18 % recortado a cada pared, techo y suelo. Segunda capa a 0,02 y 6 %. **Hornearlo una vez a PNG** y moverlo con la cámara |
+| 2 | **Línea del fondo casi negra, igual y perfecta** (`#424058`, `#0A1634`) | 0,2–0,3 % del alto, del tono del objeto, rota | `stroke` = relleno × 0,55–0,7. Trazar con `rough.js` o función propia: punto cada 60–90 px, desvío ±1,5 px, grosor ×0,7–1,2, huecos del 2–4 % y extremos que se pasan 3–6 px. **Semilla fija: no debe temblar.** Doble trazo a 6–10 px en columnas y marcos |
+| 3 | **Luz sin mancha.** Todo iluminado por igual en P8a | Haz diagonal, mancha en el suelo, sombras largas | 2–3 polígonos de luz (`#FFD9A0`, `screen` 25–35 %) con borde pasado por `feDisplacementMap` (escala 12–20). Suelo a `#E4BB92` donde pega. Sombra de cada personaje: su silueta en un color, `skewX` y `scaleY` 0,3–0,5, `multiply` `#8A80A8` 45 %, en vez de la elipse |
+| 4 | **Degradado de metal** en chaqueta, uniforme y piel (dibujo del dueño) | Color liso + sombra de borde duro | No cambiar el original. Capa encima, recortada a la silueta: sombra dura `#B0A7C8` en `multiply`, 1 forma por volumen, siempre del mismo lado que la luz del plano. **Quitar el degradado sería cambiar el diseño: preguntar al dueño** |
+| 5 | **Filete crema uniforme y completo** alrededor de los personajes: parece pegatina | Borde claro solo por el lado de la luz, irregular | Dejarlo en el arco de 90–140° que mira a la lámpara, grosor de 0 a 6 px, y quitarlo en P8a |
+| 6 | **Paleta de día muy limpia y repartida**: turquesa, coral, granate, amarillo y morado a la vez | Una gama por escena y un acento | Capa sobre el fondo: saturación ×0,65 y lavado `#B49C86` en `multiply` 20–25 %. El acento queda para el cortavientos de Nico |
+| 7 | **Paneles y prendas repetidos** | Cada pieza varía | Por elemento con semilla: luminosidad ±3 %, matiz ±4°, giro ±1,5°, ancho ±6 % y 1 de cada 5 con una marca |
+| 8 | **Movimiento a saltos cada 2–3 cuadros** | 30 por segundo y pausa | Interpolar cada gesto en 10–18 cuadros con frenada y sostener. A saltos solo la boca |
+| 9 | **Empuje corto y parejo** | Deriva + empujón en S | `interpolate` con `Easing.bezier(.65,0,.2,1)`: deriva 1–2 %/s, empujón 1,03→1,4 en 15 cuadros en 1 o 2 planos, y paralaje: fondo ×1, medio ×1,15, personaje ×1,3 |
+| 10 | **Fondo desenfocado también en general** (P8a) | Desenfoque solo en planos medios | Quitarlo en P8a y P3; subirlo en P2 y P5 dejando la línea del personaje nítida |
+| 11 | **Número Montserrat gruesa con borde de 12 px** | Tiza fina sin borde en n02/n03 | [P] Escribirlo a tiza: `stroke-dashoffset` y `feDisplacementMap` escala 3. El contador grueso solo tiene respaldo en el principal [G] |
+| 12 | **Congelado azulado por tinte** | Ficha: −26 % de brillo en 1 cuadro. Gris: casi sin color | Elegir uno: gris al 85–90 % o "plano azul" con líneas claras |
+| 13 | **Golpe con temblor** | Destello de fondo 1+3 cuadros y anillo fino | Blanco al 60, 40, 20 y 0 % solo sobre el fondo, y círculo de 3 px que crece en 5 cuadros |
+
+**Ya está bien:** luz única que manda de noche (P3), sombra dura en la cara de Manolo (P5), detalle de ojo a pantalla llena, fondo desenfocado en primer plano, duración de los planos.
+
+**No copiar aunque se pueda:** cabeza blanca, rizo, magos, ficha con el mismo texto o encuadre.
+
+**Cómo comprobarlo:** repetir la medida de zonas lisas en ventanas de 24×24 px sin línea. Objetivo: menos del 35 % en planos generales. Ojo: P1 y P3 ya dan 9 % y 20 %, pero por degradados lisos, no por manchas; hay que mirarlo también a ojo. Además, que la línea del fondo quede entre 0,2 y 0,3 % del alto.
+
+## 13. Cuadros patrón para comparar lado a lado
+En la carpeta temporal `niko_ref/patron/`, nunca en el repo. Los nombres llevan video, minuto, segundo y número de cuadro.
+
+| Archivo | Segundo | Sirve para |
+|---|---|---|
+| `n02_00m31.33s_f940.png` | 0:31,33 | **El principal.** General: aguadas, sillares, haz de luz, línea fina. Contra P3 y P8a |
+| `n02_00m09.00s_f270.png` | 0:09,00 | Protagonista en plano medio: línea, sombra violeta. Contra P2 |
+| `n02_00m55.00s_f1650.png` | 0:55,00 | Secundario detallado, fondo desenfocado. Contra P2 y P8b |
+| `n02_00m12.60s_f378.png` | 0:12,60 | Ficha congelada y letra de tiza. Contra el número de P3 |
+| `n02_08m00.07s_f14402.png` | 8:00,07 | Noche con lámpara y puerta cálida. Contra P1 |
+| `n03_00m02.80s_f84.png` | 0:02,80 | Detalle de manos, sombra proyectada. Contra las manos de Manolo |
+| `n03_00m09.00s_f270.png` | 0:09,00 | Dos personajes de noche. Contra P1 |
+| `n03_00m35.50s_f1065.png` | 0:35,50 | Frontal simétrico, media cara en sombra, madera. Contra P5 |
+| `n03_10m20.20s_f18606.png` | 10:20,20 | De espaldas, noche azul, borde de luz. Contra P3 |
+| `n03_17m26.43s_f31393.png` | 17:26,43 | Interior sencillo: manchas de pared y contacto oscuro. Contra P8a |
+
+## 14. Tres cosas por video
+
+**Canal Niko**
+
+*KucxF6NyP8k, principal (no está en la carpeta)*
+1. 0:06,6–0:22: tiempo parado y color apagado mientras la voz piensa. [G2]
+2. 0:11,6: ojo + 43 y líneas que convergen en la cabeza. [G2]
+3. 0:09,9: manos que empujan las gafas desde dentro. [G2]
+
+*n02, profesor sin magia* [M]
+1. 0:03,3–0:04,2: la bola de fuego llena el cuadro y resulta estar reflejada en su pupila.
+2. 0:10,5–0:13,6: se congela, se oscurece un 26 % y se escribe a tiza "HUMAN / MAGIC: 0".
+3. 0:16,5–0:17,7: el aula entera, cabeza abajo, dentro de la botella.
+- Final: 22:49 repite la bola de fuego y 22:54 repite la ventana con la taza.
+
+*n03, el vigilante* [M]
+1. 0:00–0:03,5: seis planos de medio segundo largo cerrando cerrojos, con destello en cada golpe.
+2. 0:14,7–0:18,4: los faros blanquean la ventana, el cristal estalla despacio y corta a negro.
+3. 0:25,9–0:27,0: el faro parpadea y toda la escena pasa de azul a rosa y vuelve.
+- Final: 20:32 repite el coche y los faros, y esta vez no hay choque en lo visto.
+
+*Otros dos del canal, vistos solo por Gemini*
+- V7LOl7Q1atI: 0:01–0:05 costillas doradas en el pecho; "DAY 1,095" fijo que a ≈0:30 vuelve a "DAY 1"; ≈0:30 columna de luz por la boca. [G]
+- l_QqNhLzw7k: 0:00–0:03 zoom desde lo alto a la cara; ≈0:06 tarjetas de combate; 0:09–0:13 dron de ojo rojo. [G]
+
+### Apéndice: los otros 8 videos. No es Niko, no se usa para el estilo
+Mirados a un cuadro por segundo de 0:00 a 1:00. [M]
+
+| Video | 1 | 2 | 3 |
+|---|---|---|---|
+| **n01** Humans Never Invented Clothes | 0:02–0:04 armario vacío con letrero "EMPTY" | 0:07–0:09 lista de inventos con la ropa tachada y sello "NEVER" | 0:21–0:23 la Tierra rebobina con contador de años |
+| **n04** Island of 100 Amazons | 0:07 lanzas apuntándole desde todos los lados | 0:28 contador de votos "/100" arriba | 0:41 piedra con "99 NOTCHES · 1 EMPTY" |
+| **n05** Crush Stuck in a Sauna | 0:12 puerta hinchada con flechas y "SWOLLEN" | 0:15–0:17 termómetro que sube de 91° a 98° | 0:46 gráfico "1 SAUNA : 2 PEOPLE" |
+| **n06** Crush Copied EVERYTHING | 0:05–0:12 el chico levanta los brazos en la cama | 0:16–0:19 ella hace lo mismo en el auditorio | 0:30–0:40 pantalla partida "YOU / HER" con foco |
+| **n07** CRUSH REGALO de Navidad | 0:06 flecha amarilla "LOS LENTES… ENCIMA" | 0:41 ella cabeza abajo, vista por las gafas de buceo | 0:54–0:56 "REBOBINANDO" repite lo anterior |
+| **n08** Ver Todo lo Que Hace tu CRUSH | 0:01 móvil con el chat en primera persona | 0:05–0:22 recuerdo en sepia en la biblioteca | 0:29–0:38 ve lo que ve ella, con forma de ojos |
+| **n09** tu CRUSH Pudiera Ver Todo | 0:06 cuarto en gran angular | 0:10–0:15 la cabeza se pone roja | 0:20–0:22 y 0:34–0:37 máscara de ojos: mirada ajena |
+| **n10** CRUSH se OBSESIONARA | 0:10–0:12 números 1, 2, 3 grandes junto al reloj y la cara | 0:17 ojos entre las lamas del armario | 0:52–0:55 pared de fotos con contador "817 → 900 FOTOS" |
+
+## 15. Lo que no se pudo ver
+- El principal: ni un fotograma. Faltan sus cortes, el gris, el contador y las líneas.
+- n02 y n03 se miraron enteros por muestras (un plano de cada 11), y a 4 cuadros por segundo solo el primer minuto. El último minuto, a uno por segundo.
+- El material es 720p comprimido: no se puede asegurar que no haya un grano muy fino en el original.
+- La cámara se midió con seguimiento de puntos: distingue bien empuje y deriva, pero no separa zoom de avance real.
+- Aquí no hay nada de sonido: está en `guia_audio.md`.
