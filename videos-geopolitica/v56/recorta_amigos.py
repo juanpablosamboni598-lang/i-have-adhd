@@ -5,7 +5,7 @@ cortes.json: línea del guion -> [personaje, inicio, fin] en segundos. Uso: pyth
 import sys, os, json, glob, subprocess
 import numpy as np, wave
 here = os.path.dirname(os.path.abspath(__file__)); SR = 24000
-DUR = {'S': 91.56, 'X': 116.77, 'K': 66.12, 'MT': 63.16, 'MA': 50.76}
+DUR = {'S': 91.56, 'X': 116.77, 'K': 66.12, 'MT': 63.16, 'MA': 50.76, 'N': 77.12}
 C = json.load(open(os.path.join(here, 'cortes.json'))); out = os.path.join(here, 'audio'); os.makedirs(out, exist_ok=True)
 fu = {}
 for f in glob.glob(os.path.join(sys.argv[1], '*')):
@@ -40,3 +40,7 @@ for i, (w, a, b) in C.items():
     x = np.tanh(x * 1.0 / 0.95) * 0.95; f = int(0.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-int(0.05 * SR):] *= np.linspace(1, 0, int(0.05 * SR))
     h = wave.open(os.path.join(out, f'l{int(i):03d}.wav'), 'wb'); h.setnchannels(1); h.setsampwidth(2); h.setframerate(SR); h.writeframes((np.clip(x, -1, 1) * 32767).astype('<i2').tobytes()); h.close()
 print('listas', len(C), 'frases')
+D = {}
+for i in C:
+    h = wave.open(os.path.join(out, f'l{int(i):03d}.wav')); D[int(i)] = round(h.getnframes() / SR, 3); h.close()
+json.dump(D, open(os.path.join(out, 'duraciones.json'), 'w'))

@@ -24,7 +24,7 @@ def gap(l):
 planos, voces, sfx, silencios, actos = [], [], [], [], []
 cur = 0.05; prev_set = None; prev_num = None; prev_reloj = None
 for i, l in enumerate(L):
-    d = D[i]; g = gap(l) + float(l.get('sil', 0))
+    d = D[i]; g = gap(l) + float(l.get('sil', 0)) + (0.24 if i > 10 else 0)   # las grabaciones reales van recortadas al ras: aire natural, menos en el gancho
     if l.get('sil'): silencios.append([round(cur + d, 3), round(cur + d + g, 3)])
     if l.get('musica'): actos.append([round(cur, 3), l['musica']])
     if l['txt'] in ('Se rompió.', 'Está vacío.'): g += 0.5          # respiro cómico (V1)
