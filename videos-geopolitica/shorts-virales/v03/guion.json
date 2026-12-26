@@ -1,0 +1,64 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "beto",
+   "t": "¡Mamá, no encuentro mi zapato!",
+   "e": "Gritando con flojera."
+  },
+  {
+   "id": "b1",
+   "q": "mama",
+   "t": "¿Y si voy y lo encuentro?",
+   "e": "Amenazante y lenta."
+  },
+  {
+   "id": "c1",
+   "q": "beto",
+   "t": "Te juro que ya busqué ahí.",
+   "e": "Nervioso."
+  },
+  {
+   "id": "d1",
+   "q": "mama",
+   "t": "¿Y esto qué es?",
+   "e": "Triunfal, sarcástica."
+  },
+  {
+   "id": "e1",
+   "q": "nico",
+   "t": "¡Mamá, se me perdió la tarea!",
+   "e": "Gritando."
+  },
+  {
+   "id": "e2",
+   "q": "mama",
+   "t": "Aquí está.",
+   "e": "Rápida, aburrida."
+  },
+  {
+   "id": "f1",
+   "q": "papa",
+   "t": "Mi amor, ¿y mi juventud?",
+   "e": "Nostálgico."
+  },
+  {
+   "id": "f2",
+   "q": "mama",
+   "t": "En el segundo cajón.",
+   "e": "Rápida, segura."
+  },
+  {
+   "id": "g1",
+   "q": "beto",
+   "t": "Mamá, ¿y mis ganas de estudiar?",
+   "e": "Curioso."
+  },
+  {
+   "id": "g2",
+   "q": "mama",
+   "t": "Mi amor… eso nunca lo has tenido.",
+   "e": "Con mucha ternura y lástima."
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# revisa.sh <video> <nombre> [carpeta para la hoja] (desde juegos25d): duración, volumen, congelados y hoja de cuadros
+ffprobe -v error -show_entries stream=nb_frames,duration -of csv=p=0 "$1"; python3 -c "import json;T=json.load(open('$2_tiempos.json'));print('esperados',sum(round(d*60) for _,d in T['planos']))"
+ffmpeg -hide_banner -nostats -i "$1" -vn -af ebur128=peak=true -f null - 2>&1 | tail -14 | grep -E "I:|Peak" & ffmpeg -hide_banner -nostats -i "$1" -vf scale=270:-1,freezedetect=n=-55dB:d=0.6 -an -f null - 2>&1 | grep freeze_st & ffmpeg -v error -y -i "$1" -vf "fps=1.5,scale=180:-1,tile=9x5" -frames:v 1 "${3:-/tmp}/r_$2.jpg" & wait 2>/dev/null

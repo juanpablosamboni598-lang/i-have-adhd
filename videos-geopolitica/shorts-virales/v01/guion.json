@@ -1,0 +1,76 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "beto",
+   "t": "En mi pueblo, si dices ya voy y no vas… te congelas.",
+   "e": "Contando un secreto, rápido y muy claro."
+  },
+  {
+   "id": "b1",
+   "q": "mama",
+   "t": "¡A comer, mi amor!",
+   "e": "Gritando desde lejos, alegre."
+  },
+  {
+   "id": "b2",
+   "q": "beto",
+   "t": "¡Ya voy, mamá!",
+   "e": "Distraído, con flojera."
+  },
+  {
+   "id": "c1",
+   "q": "beto",
+   "t": "Mi vecino lleva así desde el martes.",
+   "e": "Tranquilo, como si fuera normal."
+  },
+  {
+   "id": "d1",
+   "q": "mama",
+   "t": "¡Se enfría la comida!",
+   "e": "Gritando, ya molesta."
+  },
+  {
+   "id": "d2",
+   "q": "beto",
+   "t": "¡Que ya voy!",
+   "e": "Fastidiado."
+  },
+  {
+   "id": "e1",
+   "q": "beto",
+   "t": "Una partida más, y…",
+   "e": "Emocionado."
+  },
+  {
+   "id": "f1",
+   "q": "mama",
+   "t": "Uno… dos…",
+   "e": "Amenazante y muy lenta."
+  },
+  {
+   "id": "f2",
+   "q": "beto",
+   "t": "¡Ya vine, ya vine!",
+   "e": "Asustado y muy rápido."
+  },
+  {
+   "id": "g1",
+   "q": "beto",
+   "t": "Oye, ¿y mi papá?",
+   "e": "Curioso, con la boca llena."
+  },
+  {
+   "id": "g2",
+   "q": "mama",
+   "t": "Dijo que ya iba a arreglar la gotera.",
+   "e": "Resignada, suspirando."
+  },
+  {
+   "id": "h1",
+   "q": "papa",
+   "t": "Ya voy, mi amor…",
+   "e": "Muy lento y temblando de frío."
+  }
+ ]
+}

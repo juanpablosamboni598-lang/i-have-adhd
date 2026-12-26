@@ -1,0 +1,58 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "beto",
+   "t": "Soy el hermano del medio, y hoy me volví invisible.",
+   "e": "Triste, contando un secreto, muy claro."
+  },
+  {
+   "id": "b1",
+   "q": "mama",
+   "t": "¡Mi grande, qué buenas notas!",
+   "e": "Orgullosa y feliz."
+  },
+  {
+   "id": "b2",
+   "q": "mama",
+   "t": "¡Y mi chiquita ya dijo agua!",
+   "e": "Enternecida y feliz."
+  },
+  {
+   "id": "c1",
+   "q": "beto",
+   "t": "¡Mamá! ¡Mira mi trofeo!",
+   "e": "Muy emocionado."
+  },
+  {
+   "id": "d1",
+   "q": "beto",
+   "t": "Bueno… ser invisible tiene ventajas.",
+   "e": "Pícaro."
+  },
+  {
+   "id": "e1",
+   "q": "nico",
+   "t": "¡Ay, un fantasma!",
+   "e": "Grito cómico de terror."
+  },
+  {
+   "id": "f1",
+   "q": "mama",
+   "t": "Falta uno. ¿Dónde está mi Beto?",
+   "e": "Preocupada y tierna."
+  },
+  {
+   "id": "g1",
+   "q": "mama",
+   "t": "Este pastel era para ti.",
+   "e": "Con mucha ternura."
+  },
+  {
+   "id": "g2",
+   "q": "beto",
+   "t": "Ups.",
+   "e": "Apenado, bajito."
+  }
+ ]
+}

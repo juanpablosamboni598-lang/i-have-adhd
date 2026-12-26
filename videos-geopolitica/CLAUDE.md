@@ -111,16 +111,24 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
 - Estilo: animación 2D fluida con sensación 3D (capas con profundidad, cámara que se mueve, rebote, anticipación, expresiones). Todo lo importante centrado. Efectos bajos.
 - Referencias: virales de las últimas 2 semanas con muchas vistas para el tamaño de su canal. Se copia la fórmula y el estilo; guion, personajes, fondos y voces propios. Una voz inventada por personaje. Nada de clips, audio ni voces de otros.
 - Herramientas gratis primero; si algo cobra, decir el precio antes.
-- Motor: `juegos25d/` (canvas sin navegador, 60 fps, unos 50 ms por cuadro). `motor.cjs` cámara y cajas, `personajes.cjs` muñecos y caras, `piezas.cjs` decorado y efectos, `m03.cjs` ejemplo completo. Hoja de revisión: `node m03.cjs <voces> hoja <jpg> 4`. Montaje: `montar.sh`. Necesita `npm i @napi-rs/canvas` y `NODE_PATH`.
-- Referencias medidas: `shorts-virales/REFERENCIAS_2026-12-25.md`.
-- Aprendido con `m03`: renderizar en 16 tramos cortos (el canvas no suelta memoria y muere el proceso); un video de 30 s sale en 2 minutos. Tres personajes caben con x = ±0,7 y cámara a 5–6. Los gorros no llevan cara de abajo (taparía los ojos). En fuegos artificiales, los cubitos se pintan normales y solo el brillo en modo suma, o todo sale blanco.
-- Estado: `m03` "El cohete más chiquito" (30,8 s) enviado al dueño; espera su visto bueno. Nada programado todavía.
-- Límite: Buffer (Facebook) guarda 10 publicaciones programadas como máximo, unos 3 días.
+- **Estilo aprobado por el dueño el 26 dic 2026** (`m03`), con permiso para producir y programar los demás.
+- Referencias medidas: `shorts-virales/REFERENCIAS_2026-12-25.md`. Buscar nuevas: `herramientas/virales_yt.py` y `virales_top.py` (despacio; si sale 429, esperar).
+
+### Cómo se hace un video (motor `juegos25d/`, canvas sin navegador, 60 fps)
+1. **Guion** `shorts-virales/<v>/guion.json` (id, personaje, texto, emoción). 24–31 s, 7–13 planos, remate visual exagerado o giro al final. Frases de 4 palabras o más: los gritos cortos ("¡Ya voy!", "¡A comer!") salen mal en Qwen.
+2. **Voces**: `herramientas/voz_disenada.py ../voces_reparto.json ../<v>/guion.json <tomas> 1` (venv con `qwen-tts` y torch CPU; ~1 min por frase; nunca dos a la vez). Comprobar con `oir_voces.py <carpeta>` y repetir las que no se entiendan. Limpiar con `limpia_voces.py`.
+3. **Animación** `juegos25d/<v>.cjs` + `<v>_tiempos.json`. `corredor.cjs` pone boca, parpadeo y subtítulos; `personajes.cjs` el reparto (beto, nico, vale, lola, mama, papa, policia, alcalde, tendero, vecina, viejo; `redondo()` = estilo Roblox); `lugares.cjs` los sitios (calle, cocina, sala, oficina, celda, corral); `piezas.cjs` los efectos (hielo, trozos, gallina, fantasma, pastel, humo, fuegos).
+4. **Revisar** `node <v>.cjs <voces> hoja <jpg> 4`: nadie tapa a quien habla, caras lejos del borde (tres personajes: x ±0,7–0,8 y cámara a 6), nada asoma bajo el piso.
+5. **Sonidos** `shorts-virales/<v>/sonidos.json` y `montar.sh <v> <voces> <tmp> <salida>` (16 tramos: el canvas no suelta memoria). `P=2` si a la vez corren voces. Luego `revisa.sh`: cuadros completos, -14 LUFS, sin congelados.
+6. **Programar**: YouTube con Zernio `posts_create_post` (enlace prefirmado; pública, no para niños, contenido sintético sí). Facebook con Buffer: subir antes a Zernio y pasar ese enlace a `upload_asset` (`uploads.buffer.com` está bloqueado aquí), tipo `reel`. Buffer guarda 10 publicaciones como máximo. Anotar en `<v>/publicacion.json`.
+- Subtítulos por palabras solo en los narrados y de tema viral; los de Minecraft con diálogo van sin texto, como la referencia.
+- Instalar en un contenedor nuevo: `npm i @napi-rs/canvas` (y `NODE_PATH`), venv con `qwen-tts==0.1.1` y torch CPU.
+- Hechos: m03 cohete, m04 gallinas, m05 pan, r03 aburrirse ilegal, v01 "ya voy", v02 hermano del medio, v03 mamá encuentra todo, v04 "ya nos vamos".
 
 ## Shorts de Roblox y Minecraft (24 dic 2026)
 - Skills: `roblox-video` y `minecraft-video` (en `.claude/skills/`). Léelas antes de hacer uno; ahí están el patrón, el estilo, los comandos y la lista de revisión.
 - Referencias (10 virales medidos): `shorts-virales/REFERENCIAS_JUEGOS_2026-12-23.md`.
-- Pruebas hechas: `r01` "POV: Mamá te dejó cuidando su planta" (Roblox, 41,5 s) y `m01` "Monstruos cuando tienes cama" (Minecraft, 27 s). Con permiso del dueño: r01 publicado el 24 dic a las 8:02 pm (Bogotá) en YouTube jxseng (https://www.youtube.com/watch?v=CSxwy6d4Ads) y Facebook Quatoom; m01 programado el 25 dic a las 7:00 pm en YouTube y 7:01 pm en Facebook; datos en su `publicacion.json`. Los videos y las voces no van al repo.
+- Pruebas hechas: `r01` "POV: Mamá te dejó cuidando su planta" (Roblox, 41,5 s) y `m01` "Monstruos cuando tienes cama" (Minecraft, 27 s). Con permiso del dueño: r01 publicado el 24 dic a las 8:02 pm (Bogotá) en YouTube jxseng (https://www.youtube.com/watch?v=CSxwy6d4Ads) y Facebook Quatoom; m01 publicado el 25 dic a las 7:00 pm en YouTube (https://www.youtube.com/watch?v=3mTkNFN6Wyg) y 7:03 pm en Facebook; datos en su `publicacion.json`. Los videos y las voces no van al repo.
 - **Versión Blender (25 dic 2026), la más fiel a los virales:** `m02` "Las galletas de la abuela" (referencia C0bShSrWXxw) y `r02` "La tarea" (referencia EerLPf3As_A). Código en `blender/juegos/`, tablas en `shorts-virales/TABLAS_M02_R02.md`, pasos en las skills. Regla del dueño: 3 fotogramas junto a la referencia y su OK antes de animar todo. Hechos y sin publicar.
 - Motores 2D/web: `remotion/src/juegos/` (`roblox3d.jsx`, `mine2d.jsx`). Render con `shorts-virales/herramientas/render_rapido.cjs`, no con `remotion render` (redibujaba el 3D unas 10 veces por cuadro).
 - Voces: inventadas desde una descripción con Qwen3-TTS VoiceDesign (`herramientas/voz_disenada.py`, local y gratis). No clonan a nadie. Decisión del dueño: "voces según los virales".

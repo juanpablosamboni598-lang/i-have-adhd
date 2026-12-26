@@ -1,0 +1,58 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "vale",
+   "t": "En este pueblo, aburrirse es ilegal.",
+   "e": "Seria, contando un secreto, muy claro."
+  },
+  {
+   "id": "b1",
+   "q": "vale",
+   "t": "Si bostezas, suena la alarma.",
+   "e": "Misteriosa."
+  },
+  {
+   "id": "c1",
+   "q": "policia",
+   "t": "¡Alto ahí! ¡Diviértase!",
+   "e": "Gritando una orden."
+  },
+  {
+   "id": "d1",
+   "q": "vale",
+   "t": "A mi hermano le dieron cinco años de karaoke.",
+   "e": "Seria, con lástima."
+  },
+  {
+   "id": "d2",
+   "q": "nico",
+   "t": "¡Lalala, lalalá!",
+   "e": "Cantando muy desafinado y fuerte."
+  },
+  {
+   "id": "e1",
+   "q": "vale",
+   "t": "Pero el alcalde nunca se aburre.",
+   "e": "Con sospecha."
+  },
+  {
+   "id": "f1",
+   "q": "vale",
+   "t": "O eso creíamos.",
+   "e": "Bajito, con misterio."
+  },
+  {
+   "id": "g1",
+   "q": "policia",
+   "t": "Señor alcalde… ¡queda arrestado!",
+   "e": "Muy solemne."
+  },
+  {
+   "id": "h1",
+   "q": "alcalde",
+   "t": "¿Y hay karaoke?",
+   "e": "Despertándose, muy ilusionado."
+  }
+ ]
+}

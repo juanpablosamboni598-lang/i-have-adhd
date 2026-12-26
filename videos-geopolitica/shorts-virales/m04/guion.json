@@ -1,0 +1,58 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "papa",
+   "t": "Solo una gallina. ¿Oíste?",
+   "e": "Serio, advirtiendo."
+  },
+  {
+   "id": "b1",
+   "q": "beto",
+   "t": "Sí, papá.",
+   "e": "Inocente."
+  },
+  {
+   "id": "c1",
+   "q": "beto",
+   "t": "Bueno… una más.",
+   "e": "Pícaro, bajito."
+  },
+  {
+   "id": "d1",
+   "q": "beto",
+   "t": "¡Otra gallina! ¡Y otra más!",
+   "e": "Cada vez más emocionado."
+  },
+  {
+   "id": "e1",
+   "q": "beto",
+   "t": "Uy.",
+   "e": "Bajito, asustado."
+  },
+  {
+   "id": "f1",
+   "q": "papa",
+   "t": "Beto, ¿cuántas gallinas hay?",
+   "e": "Sospechando, despacio."
+  },
+  {
+   "id": "g1",
+   "q": "beto",
+   "t": "Solo una… y todas sus amigas.",
+   "e": "Nervioso."
+  },
+  {
+   "id": "h1",
+   "q": "papa",
+   "t": "¡Noooo!",
+   "e": "Grito largo y cómico."
+  },
+  {
+   "id": "i1",
+   "q": "papa",
+   "t": "Bueno… están bonitas.",
+   "e": "Rendido y tierno."
+  }
+ ]
+}
