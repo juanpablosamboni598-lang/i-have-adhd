@@ -1,128 +1,87 @@
-# HANDOFF: sesión jxseng / Quatoom, estilo nuevo (19 dic 2026)
+# HANDOFF: rama `estilo-referencia` (26 dic 2026)
 
-Rama: `videos-geopolitica`. Todo el trabajo está en `videos-geopolitica/`. Antes de cada push: `git fetch -q origin videos-geopolitica && git merge -q --no-edit FETCH_HEAD`. Cada commit termina con las líneas de coautoría y sesión (sin nombres de modelo).
+Lee esto antes de todo. Después, el inicio de `videos-geopolitica/CLAUDE.md` y las dos guías de `videos-geopolitica/analisis/`.
+Al dueño se le responde en español, corto y directo, con un resumen 📢 de 50 palabras o menos al final, sin rutas ni IDs.
 
-**Lee primero:** `videos-geopolitica/CLAUDE.md`. Es largo; lee solo las secciones que necesites. Son las reglas del canal y de seguridad, y la lista de publicados.
+## 1. Encargo del dueño (vigente)
 
-## 1. Objetivo
-- **Proyecto:** videos animados "¿Qué pasaría si…?" con Xeno, Sofía y compañía.
-  - Se publican en jxseng (YouTube, cuenta Zernio `6ae95d70993b6de3f0101d16`).
-  - Y en la página de Facebook Quatoom (Buffer: canal `6af68dae62b70b94b0146956`, organización `6aebf8952a050bbf040f37de`).
-  - Las respuestas al dueño van en español, cortas, y terminan con un resumen 📢 de 50 palabras o menos, sin rutas ni IDs.
-- **Objetivo de esta etapa:** cambiar el estilo al 100 %, copiando el video NUEVO de Navidad de MasterBlox. Se rehace todo menos la ropa, los accesorios y el estilo de los personajes.
-- Después se hace con ese estilo un video de Navidad nuevo de 8 a 10 minutos y se publica directo.
-- **Esta sesión NO sube Shorts.** Los publica otra sesión.
+**Objetivo:** videos verticales que copien el estilo del canal de Niko (@NikoIf) y de estas referencias:
 
-## 2. Dónde quedamos (último paso terminado)
-- **Motor:** `remotion/src/nuevo/estiloN4.jsx`, con la escena de prueba `ESCENA-1`.
-  - 8 s a 60 fps en la sala navideña: 5 planos con acercamientos, golpe de zoom con el texto "¡¿A MÍ?!", círculo amarillo y destello blanco al final.
-  - Los personajes respiran, parpadean, mueven la cabeza, mueven la boca al hablar y cambian de pose suavemente.
-- **Último commit (`7501919`):** Sofía delgada, como en las capturas de la referencia.
-  - Torso, piernas y cintura al 72 % de ancho. La cintura es alta y marcada, y la cadera se abre bajo la chaqueta.
-  - Sin busto (es adolescente). Brazos un poco separados para que se vea la cintura. Manos al 80 %.
-- Se le mandó al dueño la comparación y el video de la escena. **Falta su respuesta:** si la cintura está bien y si se hace el video completo.
+| Video | Título | Papel |
+|---|---|---|
+| https://youtu.be/KucxF6NyP8k | What If You Were the Strongest Assassin Hiding as a School Nerd? | **Principal** |
+| https://youtu.be/NYP8P8fESJE | What If You Became a MAGIC Teacher WITHOUT Magic? | Referencia |
+| https://youtu.be/I2k4pmuK2es | What If You Became the Vigilante the Rich FEARED? | Referencia |
+| https://youtu.be/V7LOl7Q1atI | What If You Were Born With MORE POWER Than A Human Body Can HOLD? | Referencia |
+| https://youtu.be/l_QqNhLzw7k | What If You Were the ONLY SOLDIER in Your Country? | Referencia |
 
-## 3. Qué falta, en orden
-1. **Respuesta del dueño sobre Sofía y la escena.** Si pide cambios, se corrigen en `estiloN4.jsx` y se vuelve a comparar con la referencia.
-2. **Guion nuevo de Navidad** (el dueño eligió "una nueva de Navidad").
-   - De 8 a 10 minutos. El control de calidad de CLAUDE.md dice 5 a 9 min; apuntar a 8–9.
-   - Seguir `ANALISIS-VIRALES.md` y las reglas del 13 dic en CLAUDE.md: frase 1 en presente, peligro antes del segundo 15, pagar la miniatura antes de 0:40, 4 decorados o más en el primer minuto, gag que vuelve, giro y gancho de parte 2.
-3. **Video completo con el motor nuevo**, aplicando las dos fichas (estilo y movimiento).
-   - Faltan decorados nuevos aparte de la sala: hoy solo existen `SalaFondo`, `Sofa`, `Arbol` y `Regalo`.
-   - Hay que conectar voz y boca sincronizada: tomar el pipeline de voz de `pipeline50.sh`/`pipeline51` (Qwen3-TTS con la voz de Marco) y faster-whisper para las palabras.
-   - Faltan subtítulos y SFX.
-4. **Control de calidad** con `qc_video.py`: 16:9, menos de 100 MB, 0 congelados, audio sin bucles. Si no pasa, no se sube y se avisa al dueño.
-5. **Publicar directo** (el dueño lo autorizó):
-   - YouTube a las 8:00 am Bogotá con Zernio, con `containsSyntheticMedia: true`, idioma es/es y miniatura (render THUMB del motor).
-   - Facebook 5–6 h después con Buffer, tipo post.
-6. **Reactivar la tarea diaria** `trig_01QgeX6hbxmh1WsEHHSmWMAU` (hoy en pausa) y actualizar `TAREA-DIARIA-JXSENG.md` y el prompt de la tarea para que usen el motor nuevo.
-7. **Pendientes viejos:**
-   - Medir v50 (hacia el 20 dic) y v51 (hacia el 21 dic) y anotarlo en `INFORME_VIRAL.md`.
-   - Preguntar si Sofía también lleva gorro de Navidad.
+El primer intento falló porque usó el estilo viejo. **No reutilizarlo.**
 
-## 4. Decisiones ya tomadas
-**Estilo visual:** ficha `estilo-nuevo/FICHA_ESTILO_REFERENCIA.md`.
-- Contorno café #5A4446 de 3,5–4 px, halo crema (filtro `rim3`), piel #FDFBF9.
-- Ojos con iris en degradado y 2 brillos, rubor #FF9DB4.
-- Fondos pintados y desenfocados, con luz cálida y viñeta. Personajes grandes en pantalla.
-- **Xeno:** robusto, con gorro de Navidad y cabeza redonda.
-- **Sofía:** delgada, con cintura marcada.
-- Todo dibujado con código. No se usan imágenes de IA, porque el dueño eligió "seguir con código".
+**Qué se copia:** gancho, introducción, final, ritmo, cortes, tipo de animación, movimientos, cámara, transiciones, subtítulos, tipo de voz, música y el momento de cada efecto. 2D fluido con sensación 3D, nada mediocre.
 
-**Movimiento:** ficha `estilo-nuevo/FICHA_MOVIMIENTO.md`.
-- Planos de 1,9 s en promedio.
-- Acercamiento de 4–20 % por plano y golpe de zoom (1→1,12 en 0,15 s) en las reacciones.
-- Cortes secos y destello blanco.
-- Nadie queda quieto: boca, parpadeo cada 3–4 s, cabeceo, un gesto por frase.
-- Detalles vivos: nieve, luces del árbol, bokeh, texto que salta, círculo amarillo y letrero de lugar.
-- 60 fps.
+**Qué es nuestro:** Nico, Don Ramiro y Manolo, sin cambiar su diseño, colores ni proporciones. Guion y fondos propios. Sin clips, audio ni voces de otros, ni clonarlas.
 
-**Descartados:**
-- N1, N2 y N3 (`estiloN1-3.jsx`).
-- `personajes.jsx`, la versión "profesional": el dueño pidió volver a la anterior.
+**Subagentes** (`.claude/agents/`): `analista-virales` y `analista-audio` analizan; `disenador` y `programador` diseñan y programan; al final los dos analistas comparan con la referencia y se corrige.
 
-**Voz:**
-- Narrador: solo Marco (Qwen3-TTS 1.7B, muestra `marco3_narr`, `VOZUNICA=1 TONOS=0 PROSODIA=0 TEMPO=1.0`) o el dueño.
-- Personajes: edge-tts.
-- ElevenLabs prohibido. Las grabaciones no se suben.
+**Reglas:** todo centrado, nada en los bordes. Efectos bajos. Herramientas gratis; si algo cobra, decir cuánto antes. NexLev solo de respaldo. No esquivar bloqueos. Claves, videos descargados y enlaces privados nunca van al repo, que es público. No subir nada a redes.
 
-**SFX:** siempre bajos, nunca encima de la voz. Están en `assets/sfx/`.
+**Prueba que hay que entregar:** 3 cosas concretas por video con su segundo; `analisis/guia_estilo.md` y `analisis/guia_audio.md`; prueba de 5 a 10 s con fotogramas lado a lado. Después, esperar la aprobación del dueño.
 
-**Encuadre:** todo lo importante va centrado. En 9:16, nada cerca de los bordes ni de los botones de TikTok, Reels y Shorts.
+**Preguntas ya respondidas por el dueño (no repetirlas):** tema = la fórmula de la referencia con historia propia; voz = la suya; canal = Sin resolver.
 
-**Herramientas:**
-- Gratis: Remotion, ffmpeg, Qwen3-TTS, edge-tts, faster-whisper y Pillow.
-- Para publicar: Zernio y Buffer.
-- De pago, solo diciendo el precio y con un sí: vidIQ, NexLev, fal.
+## 2. Dónde vamos
 
-**Contenido:**
-- Romance con buen gusto, nada sexualizado (son adolescentes).
-- Ganchos honestos.
-- No cambiar videos ya publicados sin preguntar.
+1. Hecho: rama, reglas nuevas y los cuatro agentes.
+2. Hecho: primera versión de las dos guías, con lo que vio y oyó Gemini (sin medir).
+3. Hecho: prueba 1, "No parpadees" (`prueba-estilo/`). **No sirve como estilo final**, ver sección 5.
+4. Hecho: el dueño entregó 10 videos por Dropbox. Dos son de Niko.
+5. **En marcha:** los dos analistas rehacen las guías midiendo fotogramas y audio reales. Lo medido lleva la marca [M].
+6. Falta: rediseñar y reanimar la prueba con la lista de diferencias de la guía de estilo.
+7. Falta: comparación lado a lado, corrección y envío al dueño. Esperar su aprobación.
 
-## 5. Archivos clave
-Rutas desde `videos-geopolitica/`:
+## 3. Qué se vio
 
-| Ruta | Qué es |
-| --- | --- |
-| `remotion/src/nuevo/estiloN4.jsx` | Motor vigente. Composiciones `ESCENA-1`, `PRUEBA-XENO` y `DEMO-N4`. Componentes `Cuerpo`, `Cabeza`, `Brazo`, `Mano`, `POSE`, `TOR`/`TORS` (torso de Xeno y de Sofía), `SalaFondo`, `Sofa`, `Arbol`, `Regalo`, `PLANOS1`, `TextoReac`, `Circulo` y `Rotulo` |
-| `estilo-nuevo/FICHA_ESTILO_REFERENCIA.md` | Ficha de estilo (colores, proporciones, sección 5 del cuerpo) |
-| `estilo-nuevo/FICHA_MOVIMIENTO.md` | Ficha de movimiento |
-| `estilo-nuevo/ESTILO_NUEVO.md` | Historial de versiones N1–N4 |
-| `estilo-nuevo/FICHA_COMPETENCIA.md` | Análisis de los 7 videos de la competencia |
-| `remotion/public/fonts/` | Lilita One y Fredoka (OFL) |
-| `CLAUDE.md` | Reglas del canal y lista de publicados |
-| `TAREA-DIARIA-JXSENG.md` | Instrucciones de la tarea diaria (por actualizar) |
-| `ANALISIS-VIRALES.md`, `INFORME_VIRAL.md` | Reglas virales y mediciones |
-| `pipeline50.sh`, `remotion/src/indexV50.jsx`, `v51/` | Pipeline y motor del estilo viejo, para copiar la parte de voz, palabras y ensamblado |
-| `qc_video.py` | Control de calidad |
+**Canal de Niko:** historias "What If You…" en inglés, de 20 a 24 minutos, horizontales, narradas en segunda persona. El protagonista es siempre el mismo: cabeza blanca, redonda y mínima, en un mundo de gente dibujada con detalle. Dibujo con aspecto de hecho a mano: línea irregular, sombras duras, fondos pintados y otros a medio colorear.
 
-**Referencias del dueño.** No se suben, porque el repo es público. Están en la carpeta temporal y se pueden perder si el contenedor se reinicia:
-- `/tmp/claude-0/s/774991896612/scratchpad/comp/dbx2/nav.mp4`: el video de Navidad de MasterBlox.
-- `comp/dbx/v/c1..c7.mp4`: los otros 7 videos.
-- Si faltan, pedirle al dueño el link de Dropbox.
+**Tres cosas por video** (de Gemini; las de los dos entregados se vuelven a comprobar con fotogramas en la guía):
+- **Asesino (KucxF6NyP8k):** 0:00 una lata vuela a la nuca, "Don't catch it". 0:12 fondo gris, líneas de mirada y contador "43". 0:22 vuelven de golpe el color y la velocidad.
+- **Profesor (NYP8P8fESJE):** 0:12 rótulo "HUMAN MAGIC: 0". 0:26 apagan una bola de fuego con sonido de congelación. 0:35 rótulo "MAGNUS 900 YEARS OF FIRE".
+- **Vigilante (I2k4pmuK2es):** 0:03 cerrojos metálicos y aro rojo sobre el juez, "Five bolts. One judge." 0:15 luz blanca en la ventana y vidrios en cámara lenta. 0:35 "NOT GUILTY" en mayúsculas blancas.
+- **Más poder (V7LOl7Q1atI):** 0:02 "DAY 1,095" y costillas doradas que se rompen. 0:30 un "10" dorado, destello y el contador vuelve a "DAY 1". 0:44 cartel "WALKING SUPERNOVA / DO NOT APPROACH".
+- **Único soldado (l_QqNhLzw7k):** 0:01 zoom desde arriba de la arena a la cara. 0:09 dron con lente rojo, "First blood". 0:57 recuerdo oscuro con bordes gastados.
 
-## 6. Problemas pendientes y lo ya intentado
-- **No se pueden bajar videos de YouTube.** YouTube pide "confirma que no eres un bot" y no se esquiva. NexLev gratis no extrae cuadros, y claudetube y yt-mcp no sirven aquí. **Solución:** el dueño manda los videos por Dropbox (se bajan con `dl=1` y se descomprimen con zipfile de Python).
-- **En modo automático no se pueden leer archivos `.mp4` con Read.** Usar ffmpeg para sacar cuadros u hojas de contacto.
-- **Renderizar siempre con `--concurrency=1`.** Con más, Chrome mezcla cuadros.
-- **Si una tarea en segundo plano muere al límite de 2 h, no reiniciarla sola:** avisar al dueño.
-- **Hook "Fact-Forcing Gate":** bloquea crear archivos nuevos y los comandos destructivos. Se resuelve diciendo qué reemplaza el archivo, quién lo usa y la orden del dueño, y repitiendo.
-- **Sofía sin revisar en todas las poses:** `cara` se ve bien. Faltan `saluda`, `arriba` y `celu`.
-- **Personajes siempre de frente:** la referencia los gira un poco de lado. Pendiente.
+**Fórmula del principal:** primera frase como orden y con el peligro encima; tiempo congelado y sin color mientras la voz explica el dilema; un solo gráfico propio que mide el peligro; chiste visual mudo; silencio; golpe con vuelta del color; final que repite la primera escena con otro resultado y deja una pregunta. La voz va a unas 182 palabras por minuto al inicio y 134 al final.
 
-## 7. Comandos
-```bash
-cd videos-geopolitica/remotion
-S=/tmp/claude-0/s/774991896612/scratchpad/mov
-npx remotion bundle src/nuevo/estiloN4.jsx --out-dir=$S/b
-# un cuadro
-npx remotion still $S/b ESCENA-1 $S/cuadro.png --frame=60 --browser-executable=/opt/pw-browsers/chromium
-# video completo de la escena (60 fps)
-npx remotion render $S/b ESCENA-1 $S/escena1.mp4 --concurrency=1 --browser-executable=/opt/pw-browsers/chromium
-# hoja de cuadros cada 0,2 s, nuestra y de la referencia (mismo tramo)
-ffmpeg -v error -y -i $S/escena1.mp4 -vf "fps=5,scale=384:-1,tile=8x5" -frames:v 1 $S/e1_hoja.jpg
-ffmpeg -v error -y -ss 28 -i /tmp/claude-0/s/774991896612/scratchpad/comp/dbx2/nav.mp4 -t 8 -vf "fps=5,scale=384:-1,tile=8x5" -frames:v 1 $S/ref_hoja.jpg
-# control de calidad del video final
-python3 videos-geopolitica/qc_video.py <video.mp4>
-```
+**Los 10 videos de Dropbox:** solo `n02` (profesor) y `n03` (vigilante) son de Niko, comprobado con los títulos en YouTube. Los otros 8 (ropa, amazonas, sauna, crush que copia, regalo de Navidad, dos de "ver todo lo que hace", crush obsesionada) son de otros canales con otro dibujo: se analizan aparte y **no se mezclan en el estilo**. El dueño lo recalcó: "De Niko, acuérdate de eso".
+
+## 4. Qué falta por ver
+- El principal, el de "más poder" y el del soldado: no hay archivo, solo lo que vio Gemini. Sus colores y duraciones no están medidos. Si el dueño los sube a su carpeta, se miden.
+- Dudas del principal: si la lata golpea a Niko o la esquiva (Gemini se contradice), si lleva subtítulos continuos y el color de las líneas de mirada.
+- Audio de los tres anteriores: el principal solo se oyó al inicio y al final; los otros dos, nada.
+
+## 5. Qué falló y qué se aprendió
+- **Intento 1 (rama `verticales-sin-resolver`):** usó el estilo viejo. Rechazado. No tomar nada de ahí.
+- **Prueba 1, "No parpadees":** la estructura copia la fórmula y pasó la revisión técnica (10,47 s, 1080x1920, 30 fps, −15 LUFS, sin cuadros rotos), pero **el dibujo se ve vectorial y limpio, no hecho a mano como Niko**. Hay que rehacer el acabado: línea, sombras, textura, fondos y secundarios. El dueño la recibió y todavía no ha opinado.
+- El plano de la lámpara tenía 4 destellos en medio segundo: se dejó en 2. Más de 3 por segundo puede dañar a personas fotosensibles.
+- Nico de espaldas, el ojo gigante y varias poses son dibujos nuevos: el dueño todavía no los ha aprobado.
+- **YouTube** no deja descargar desde aquí: pide confirmar que no es un bot. No se esquiva, tampoco con páginas de descarga ni cookies, aunque el dueño dé permiso. `vk bajar` y `vk analizar` con enlaces no sirven; con archivos sí.
+- **Gemini** funciona con `GEMINI_API_KEY=puesta-por-el-proxy vk gemini`, pero son unas 20 consultas al día por modelo y a veces da 503. Cambiar de modelo con `KIT_GEMINI_MODEL`. Se contradice en detalles: comprobar siempre con fotogramas o transcripción.
+- **Dropbox:** `www.dropbox.com` está permitido, pero los archivos salen de una dirección que cambia en cada pedido (`uc….dl.dropboxusercontent.com`) y hay que pedir permiso para cada una. El dueño puede evitarlo agregando `*.dl.dropboxusercontent.com` en los ajustes de red del entorno.
+- **Disco:** queda poco (entre 1 y 3 GB). Borrar cuadros y paquetes temporales al terminar.
+- **Render:** un navegador por proceso y un cuadro a la vez. Con `--concurrency` mayor que 1 salen mosaicos.
+
+## 6. Dónde está cada cosa
+| Qué | Dónde |
+|---|---|
+| Guías | `videos-geopolitica/analisis/guia_estilo.md`, `guia_audio.md` |
+| Medidores | `videos-geopolitica/analisis/*.py` |
+| Prueba 1 | `videos-geopolitica/prueba-estilo/` (`DISENO.md`, `src/`, `montar.sh`, `cuadros/hoja_final.jpg`) |
+| Comprobar que los personajes no cambian | `node comprobar_personajes.mjs` en `prueba-estilo/` (57 piezas idénticas) |
+| Diseño de personajes | `videos-geopolitica/sr01/personaje_nico.py`, `personajes_sr.py` |
+
+**No están en el repo y se pierden si el contenedor se borra:** los videos de referencia y sus fotogramas, las muestras de voz del dueño (`tts/mivoz/sr_*.wav`), los audios y el mp4 de la prueba, y los entornos de voz (`/home/user/tools/`). En una sesión nueva hay que pedirle al dueño el enlace de la carpeta y las muestras de voz.
+Don Ramiro habla con edge-tts `es-MX-JorgeNeural` (−14 Hz, −6 %). El narrador se genera con Qwen3-TTS local.
+
+## 7. Siguiente paso
+Cuando los analistas entreguen, guardar las guías y pasar la lista de diferencias a `disenador` y `programador`. Al terminar: comparar con los "cuadros patrón" de la guía, corregir, mandarle al dueño la prueba y la imagen lado a lado (la imagen no va al repo) y esperar.
+Fuera de esta rama sigue pendiente el video diario del terremoto (sr13, rama `videos-geopolitica`): render parado en 6 de 9 escenas, a la espera del sí del dueño.

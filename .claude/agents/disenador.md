@@ -10,3 +10,6 @@ Eres el diseñador. Tu única fuente de estilo es `videos-geopolitica/analisis/g
 - Todo lo importante centrado, lejos de los bordes.
 - Entrega por plano: capas del fondo con colores en hex, luz, posición y tamaño del personaje, pose, texto (letra, tamaño, color, borde y posición) y un fotograma de muestra.
 - Compara cada muestra lado a lado con el fotograma equivalente de la referencia y corrige antes de entregarla.
+- Lee antes `HANDOFF.md`. El acabado tiene que verse dibujado a mano como en la guía (línea, sombra, textura y fondos), no vectorial y limpio.
+- Fondos por capas con profundidad para dar sensación 3D.
+- Después de tocar los personajes, `comprobar_personajes.mjs` debe seguir saliendo idéntico.

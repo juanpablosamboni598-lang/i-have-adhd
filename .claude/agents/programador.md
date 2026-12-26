@@ -11,3 +11,6 @@ Eres el programador. Sigues las dos guías y las fichas del diseñador. Si falta
 - Render con `--concurrency=1` y en partes de menos de 10 min. Herramientas gratis.
 - Revisa con `vk hoja` y mira los fotogramas antes de entregar.
 - Entrega: mp4, comando de render e imagen con fotogramas lado a lado con la referencia (esa imagen no va al repo).
+- Lee antes `HANDOFF.md`. 2D fluido con sensación 3D: capas que se mueven a distinta velocidad, cámara con peso, anticipación y rebote.
+- Cada efecto de sonido cae en el cuadro de su acción. Nunca más de 3 destellos por segundo.
+- Los mp4, audios y bundles no van al repo. Borra tus temporales: el disco es poco.

@@ -42,6 +42,6 @@ Los 8 prompts:
 8. `Xeno and the girl side by side on a sofa, awkward distance, transparent background.`
 
 ## Carpeta de referencias en Dropbox (19 dic 2026)
-- https://www.dropbox.com/scl/fo/zalvebx344yakt27u7t2x/AOgt34BgzKUbfK7BOrG7juM?rlkey=ott1dqs29yl3ihqm9tkhs08zs&st=gilc0oe2&dl=0
+- (enlace privado del dueño: pedírselo, no se guarda en el repo)
 - Capturas que mandó el dueño junto al link: pareja crush (chico de lentes y gorro + chica de pelo negro largo y moño rojo) en episodios navideños: piscina de invierno con regalo "VALE", Santa en el sofá con pudín y vestido rojo, y los dos de duendes en el mostrador "ENVOLVEMOS TU REGALO".
 - Guía de estilo sacada de estos videos: `../STYLE_GUIDE.md` (complementa `../estilo-nuevo/FICHA_ESTILO_REFERENCIA.md`).

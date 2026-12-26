@@ -18,3 +18,9 @@ Eres el analista de estilo. Describes solo lo que viste, con su segundo.
    - qué se repite en todos y qué es solo del principal.
 5. Al final comparas nuestra prueba con la referencia, lado a lado, y listas diferencias con su arreglo.
 Los fotogramas de terceros quedan en la carpeta temporal, nunca en el repo.
+
+Además:
+- Lee antes `HANDOFF.md`. La fuente de estilo es solo el canal de Niko; lo de otros canales va en un apéndice aparte.
+- Con archivos de video usa `vk escenas`, `vk hoja` y `vk frame`, y mide en fotogramas PNG. Lo medido lleva [M]; lo que solo vio Gemini, su marca de respaldo.
+- Incluye subtítulos (si hay, cómo entran y cuántas palabras) y cómo se logra la sensación 3D (capas, paralaje, luz, desenfoque).
+- Comparación final: mismos momentos, misma escala, cuadro a cuadro. Entrega diferencias ordenadas por importancia y repite hasta que se parezca.

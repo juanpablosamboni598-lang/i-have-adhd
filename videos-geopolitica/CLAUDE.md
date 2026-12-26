@@ -1,3 +1,5 @@
+**Lee HANDOFF.md antes de todo** (está en la raíz del repo).
+
 # Reglas de la rama `estilo-referencia` (pedido del dueño, 26 dic 2026)
 
 **El estilo lo define `analisis/guia_estilo.md`.** El audio lo define `analisis/guia_audio.md`.
@@ -6,11 +8,11 @@
 - Lo único que se conserva son los personajes del dueño, sin cambiar su diseño, colores ni proporciones: Nico (`sr01/personaje_nico.py`), Don Ramiro y Manolo (`sr01/personajes_sr.py`). Se adaptan poses, expresiones y movimientos.
 - Video principal de referencia: https://youtu.be/KucxF6NyP8k. Las demás: NYP8P8fESJE, I2k4pmuK2es, V7LOl7Q1atI y l_QqNhLzw7k.
 - Si no se puede ver la imagen y oír el audio de la referencia, parar y decir qué falta. No inventar el estilo ni volver al anterior. No esquivar bloqueos. NexLev solo diciendo antes lo que gasta.
-- Orden de trabajo con los subagentes de `.claude/agents/`: `analista-virales` → `analista-audio` → `disenador` → `programador`.
+- Orden de trabajo con los subagentes de `.claude/agents/`: `analista-virales` → `analista-audio` → `disenador` → `programador` → los dos analistas comparan con la referencia y se corrige.
 - Guion y fondos propios. Sin clips, audio ni voz de esos canales. Voz: la del dueño. Canal: Sin resolver.
 - Todo centrado, nada en los bordes. Efectos de sonido bajos. Herramientas gratis primero; si algo cobra, decir cuánto antes.
 - Antes de mostrar una prueba: comparar fotogramas lado a lado con la referencia y corregir si no se parece.
-- No subir nada a redes sin la aprobación del dueño. Los fotogramas y el audio de terceros no van al repo.
+- No subir nada a redes sin la aprobación del dueño. Claves, videos descargados, fotogramas y audio de terceros y enlaces privados nunca van al repo, que es público.
 - Trabajar solo en esta rama; no cambiar las demás.
 
 ## Técnica (no es estilo)

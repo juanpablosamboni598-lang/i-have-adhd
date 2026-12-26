@@ -1,3 +1,5 @@
+**Lee HANDOFF.md antes de todo.**
+
 # Reglas de ahorro de tokens (las 3 sesiones)
 1. Responde corto: resultado + lo mínimo. Sin narrar el proceso ni resúmenes largos al final.
 2. Haz solo lo pedido. Nada de extras, refactors ni archivos "por si acaso".
