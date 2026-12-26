@@ -233,7 +233,7 @@
   "tipo": "planos",
   "titulo": "",
   "voz": "narr",
-  "texto": "Día ocho. Quedan cuatro litros de agua. Y los grifos solo escupen aire. Sin agua, una persona aguanta unos tres días. Y nosotros ya vamos tarde. Revisas el plano del edificio. En el sótano, detrás de los vestuarios: la piscina cubierta. Bajan con linternas. La piscina está llena hasta la mitad. Agua con cloro, pero agua. La hierven un minuto en la cocina de gas del kiosco, y la cuelan con camisetas. Doscientos litros. El agua, resuelta. Y esa noche, otra vez: el marcador se prende solo. Veintinueve, cero, cero. Te dije que no lo toques. Es un cable suelto. Pero el marcador no está conectado a nada. Don Ramiro lo desconectó hace un año.",
+  "texto": "Día ocho. Quedan cuatro litros de agua. Y los grifos solo escupen aire. Sin agua, una persona aguanta unos tres días. Y nosotros ya vamos tarde. Revisas el plano del edificio. En el sótano, detrás de los vestuarios, están los calentadores de las duchas. Bajan con linternas. Dos tanques enormes, cerrados y llenos. Agua limpia, guardada desde antes del terremoto. La sacan por la llave de abajo, la hierven un minuto en la cocina de gas y la guardan tapada. Doscientos litros. El agua, resuelta. Y esa noche, otra vez: el marcador se prende solo. Veintidós, cero, cero. Te dije que no lo toques. Es un cable suelto. Pero el marcador no está conectado a nada. Don Ramiro lo desconectó hace un año.",
   "amb": "noche",
   "planos": [
    {
@@ -248,19 +248,19 @@
    },
    {
     "v": "conserje;N=pensando@0.5;pp;obj:plano",
-    "f": "Revisas el plano del edificio. En el sótano, detrás de los vestuarios: la piscina cubierta."
+    "f": "Revisas el plano del edificio. En el sótano, detrás de los vestuarios, están los calentadores de las duchas."
    },
    {
-    "v": "escalera;N=decidido@0.5;pm;kw:LA PISCINA",
-    "f": "Bajan con linternas. La piscina está llena hasta la mitad. Agua con cloro, pero agua."
+    "v": "escalera;N=decidido@0.5;pm;kw:LOS CALENTADORES",
+    "f": "Bajan con linternas. Dos tanques enormes, cerrados y llenos. Agua limpia, guardada desde antes del terremoto."
    },
    {
     "v": "cocina;N=sorprendido@0.5;pp;ui:AGUA +200 L",
-    "f": "La hierven un minuto en la cocina de gas del kiosco, y la cuelan con camisetas. Doscientos litros. El agua, resuelta."
+    "f": "La sacan por la llave de abajo, la hierven un minuto en la cocina de gas y la guardan tapada. Doscientos litros. El agua, resuelta."
    },
    {
-    "v": "gimnasio;N=asustado@0.5;pm;kw:29:00",
-    "f": "Y esa noche, otra vez: el marcador se prende solo. Veintinueve, cero, cero."
+    "v": "gimnasio;N=asustado@0.5;pm;kw:22:00",
+    "f": "Y esa noche, otra vez: el marcador se prende solo. Veintidós, cero, cero."
    },
    {
     "v": "gimnasio;G=enojado@0.5;pp;et:G=CONFIANZA 20%#r",
@@ -291,23 +291,23 @@
     "pop"
    ],
    [
-    0.246,
+    0.231,
     "pop"
    ],
    [
-    0.367,
+    0.368,
     "impacto"
    ],
    [
-    0.507,
+    0.508,
     "pop"
    ],
    [
-    0.68,
+    0.701,
     "impacto"
    ],
    [
-    0.803,
+    0.817,
     "ding"
    ]
   ]
@@ -460,7 +460,7 @@
   "tipo": "planos",
   "titulo": "",
   "voz": "susp",
-  "texto": "Día veintitrés. Linternas en la calle. Un grupo busca agua y comida entre los escombros. Si ven que somos dos, entran. Y se llevan la piscina en baldes. Entonces que vean que somos tres. Le ponen a Manolo los guantes de boxeo y una capucha, y lo paran en la ventana con una linterna detrás. Las linternas de afuera se quedan quietas. Miran la sombra gigante. Y se van. Ese muñeco da más miedo que yo. Pero el gas de la cocina se acaba. Quedan cuatro días para hervir agua. Y faltan siete.",
+  "texto": "Día veintitrés. Linternas en la calle. Un grupo busca agua y comida entre los escombros. Si ven que somos dos, entran. Y se llevan el agua en baldes. Entonces que vean que somos tres. Le ponen a Manolo los guantes de boxeo y una capucha, y lo paran en la ventana con una linterna detrás. Las linternas de afuera se quedan quietas. Miran la sombra gigante. Y se van. Ese muñeco da más miedo que yo. Pero el gas de la cocina se acaba. Quedan cuatro días para hervir agua. Y faltan siete.",
   "amb": "noche",
   "planos": [
    {
@@ -469,7 +469,7 @@
    },
    {
     "v": "entrada;nite;G=asustado@0.5;pp;kw:¡VIENEN!",
-    "f": "Si ven que somos dos, entran. Y se llevan la piscina en baldes.",
+    "f": "Si ven que somos dos, entran. Y se llevan el agua en baldes.",
     "dice": "G",
     "mente": "G"
    },

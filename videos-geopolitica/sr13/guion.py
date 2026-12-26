@@ -63,10 +63,10 @@ esc('narr', [
 esc('narr', [
   ('cocina;N=asustado@0.5;gp;ui:AGUA 4 L', 'Día ocho. Quedan cuatro litros de agua. Y los grifos solo escupen aire.'),
   ('cocina;G=preocupado@0.5;pp', '@G Sin agua, una persona aguanta unos tres días. Y nosotros ya vamos tarde.'),
-  ('conserje;N=pensando@0.5;pp;obj:plano', 'Revisas el plano del edificio. En el sótano, detrás de los vestuarios: la piscina cubierta.'),
-  ('escalera;N=decidido@0.5;pm;kw:LA PISCINA', 'Bajan con linternas. La piscina está llena hasta la mitad. Agua con cloro, pero agua.'),
-  ('cocina;N=sorprendido@0.5;pp;ui:AGUA +200 L', 'La hierven un minuto en la cocina de gas del kiosco, y la cuelan con camisetas. Doscientos litros. El agua, resuelta.'),
-  ('gimnasio;N=asustado@0.5;pm;kw:29:00', 'Y esa noche, otra vez: el marcador se prende solo. Veintinueve, cero, cero.'),
+  ('conserje;N=pensando@0.5;pp;obj:plano', 'Revisas el plano del edificio. En el sótano, detrás de los vestuarios, están los calentadores de las duchas.'),
+  ('escalera;N=decidido@0.5;pm;kw:LOS CALENTADORES', 'Bajan con linternas. Dos tanques enormes, cerrados y llenos. Agua limpia, guardada desde antes del terremoto.'),
+  ('cocina;N=sorprendido@0.5;pp;ui:AGUA +200 L', 'La sacan por la llave de abajo, la hierven un minuto en la cocina de gas y la guardan tapada. Doscientos litros. El agua, resuelta.'),
+  ('gimnasio;N=asustado@0.5;pm;kw:22:00', 'Y esa noche, otra vez: el marcador se prende solo. Veintidós, cero, cero.'),
   ('gimnasio;G=enojado@0.5;pp;et:G=CONFIANZA 20%#r', '@G Te dije que no lo toques. Es un cable suelto.'),
   ('gimnasio;N=pensando@0.5;pp', 'Pero el marcador no está conectado a nada. Don Ramiro lo desconectó hace un año.'),
 ], chip=C('8'), mus='suave', amb='noche', seed=4)
@@ -95,7 +95,7 @@ esc('narr', [
 # 6 DÍA 23: saqueadores → Manolo boxeador
 esc('susp', [
   ('calle;nite;N=asustado@0.5;gp;fx:ceniza;gente;kw:¡LINTERNAS AFUERA!', 'Día veintitrés. Linternas en la calle. Un grupo busca agua y comida entre los escombros.'),
-  ('entrada;nite;G=asustado@0.5;pp;kw:¡VIENEN!', '@G Si ven que somos dos, entran. Y se llevan la piscina en baldes.'),
+  ('entrada;nite;G=asustado@0.5;pp;kw:¡VIENEN!', '@G Si ven que somos dos, entran. Y se llevan el agua en baldes.'),
   ('entrada;nite;N=decidido@0.5;MQ=normal@0.72;pp;kw:PLAN MANOLO', '@N Entonces que vean que somos tres.'),
   ('gimnasio;nite;MQ=normal@0.5;pm;obj:linterna', 'Le ponen a Manolo los guantes de boxeo y una capucha, y lo paran en la ventana con una linterna detrás.'),
   ('pasillo;nite;N=asustado@0.42;G=asustado@0.58;pm', 'Las linternas de afuera se quedan quietas. Miran la sombra gigante. Y se van.'),
