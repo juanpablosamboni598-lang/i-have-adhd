@@ -84,7 +84,7 @@ El primer intento falló porque usó el estilo viejo. **No reutilizarlo.**
 Don Ramiro habla con edge-tts `es-MX-JorgeNeural` (−14 Hz, −6 %). El narrador se genera con Qwen3-TTS local.
 
 ## 7. Siguiente paso
-**27 dic 2026:** prueba 3 enviada al dueño, provisional (9,83 s, sin narrador) y **a la espera de su aprobación**. Fondos y animación corregidos comparando con fotogramas reales de n02 y n03. Detalles y comandos en `prueba-estilo/DISENO.md`.
+**27 dic 2026:** prueba 3 enviada al dueño, provisional (9,83 s, sin narrador). **ESTILO APROBADO por el dueño el 27 dic 2026:** es la base de los próximos videos verticales. No implica permiso para publicar. Fondos y animación corregidos comparando con fotogramas reales de n02 y n03. Detalles y comandos en `prueba-estilo/DISENO.md`.
 **Decidido por el dueño:** los personajes no se cambian (se quedan sus degradados) y la prueba dura de 5 a 10 s; por eso salió "Y te arden los ojos".
 **Falta:** sus muestras de voz (`PRUEBA_TMP=<carpeta> ./montar.sh final <voz.wav>`, y revisar otra vez P3 y P8) y el video del asesino, que no está en su carpeta: son los mismos 10 videos.
 **Flojo:** los personajes son piezas que giran y Niko redibuja cada pose; se nota en P8.
