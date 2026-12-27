@@ -72,6 +72,29 @@ Qué separa a los que pegan [E]:
 2. 1:28 [G, dos pasadas]: título «THE ACCORD» en negro con borde blanco.
 3. ~11:58 y ~13:46 [G los segundos; M la imagen]: contrapicado de un robot naranja en un estadio con cielo azul; y primerísimo plano del protagonista con media cara en sombra gris de borde curvo y un anciano desenfocado detrás.
 
+### Segunda pasada con Gemini (27 dic, modelos flash 3.5 y 3.7, no «lite») [G2]
+Sigue sin haber archivo: G2 es lectura de Gemini, no medida. Úsese para historia y estructura, no para cuadros exactos.
+
+**KucxF6NyP8k (principal), 20:54, inglés.**
+- Gancho: orden negativa («no la atrapes») → quién eres → peligro → 43 testigos → «haz lo más difícil: nada» → golpe 0:21 (ya van dos pasadas que lo ponen ahí; el 0:12 se descarta).
+- 0:12: el pasillo queda en gris y salen 43 líneas celestes de los ojos de la gente hacia él. El contador es un icono de ojo + número arriba a la izquierda y se usa todo el video (43 → 1 → 61 → 812 → 1 → 43).
+- 1:30: caída en cámara lenta; una silueta blanca ensaya varias formas de caer.
+- 13:35–13:58: vehículo verde frenado con una mano. G2 dice camión, la primera pasada autobús; sin resolver.
+- Regla: si alguien ve lo que hace su mano, pierde esa vida antes de medianoche. Objeto que vuelve: la lata (0:00, 0:58, 20:41). El amigo lo sabía desde el principio. Cierra con pregunta y contador.
+
+**V7LOl7Q1atI, 21:35, inglés.**
+- Empieza en el clímax (DAY 1,095), cuenta atrás de 10 s, y a 0:32 vuelve al DAY 1. El contador de días marca los saltos.
+- 0:21: ojo del maestro con iris de arcoíris y una figura que sostiene el cielo.
+- 0:39–0:43: le quema la mano a su madre al tocarla; al final puede tocarla sin quemarla (promesa y pago).
+- 6:48: hoja verde en la palma; las venas se vuelven doradas y laten. Cierra con pregunta al público.
+
+**l_QqNhLzw7k, 23:52, inglés.**
+- Gancho: «La guerra empezó hace cuatro segundos. El ejército entero de tu país eres tú». Lo que está en juego se ve en 0:19: una niña con el cuenco vacío.
+- 1:28 «THE ACCORD» (tercera pasada que coincide). 2:06: física de la esquiva explicada con muñecos de palitos y «0.4 SEC».
+- 3:41: derriba al robot con el pie descalzo en la articulación. Rótulo final 23:46: PART 2 SOON.
+
+**Lo que comparten los tres:** «tú» y presente desde la primera palabra; un número en pantalla antes de 0:15 (43 / 1,095 y 10) en dos de tres; la regla del mundo explicada con dibujo de tiza o palitos; un objeto humilde que vuelve (lata, farolillos, pies y arroz); última frase que abre otra cosa (pregunta en dos, parte 2 en uno).
+
 ## 3. Gancho, plano por plano (0:00–0:45) [M]
 
 ### VIG: unos 31 cortes en 45 s = un plano cada 1,45 s
@@ -347,7 +370,7 @@ Con código: un círculo recortando otro círculo desplazado da la luna de sombr
 15. Todo lo importante en x 130–950, y 260–1460; el objeto que resuelve el final sale antes de 0:10.
 
 ## 13. No pude comprobar
-- KucxF6NyP8k (el principal), V7LOl7Q1atI y l_QqNhLzw7k: sin archivo. Solo tres cuadros públicos de cada uno y Gemini flash-lite, que se contradice (golpe de la lata a 0:12 o 0:21; en l_QqNhLzw7k da un final a 24:42 cuando el video dura 23:52). Los modelos buenos respondieron 429 o 503.
+- KucxF6NyP8k (el principal), V7LOl7Q1atI y l_QqNhLzw7k: sin archivo. Solo tres cuadros públicos de cada uno y Gemini flash-lite, que se contradice (golpe de la lata a 0:12 o 0:21; en l_QqNhLzw7k da un final a 24:42 cuando el video dura 23:52). Los modelos buenos respondieron 429 o 503. El 27 dic se repitió con modelos mejores (ver «Segunda pasada» en la sección 2): aclara historia y estructura, pero el ritmo sigue sin medirse, porque Gemini junta planos cortos.
 - Ritmo, cámara y transiciones de esos tres: supongo que son iguales a VIG y MAG, pero no está medido.
 - Los cuadros públicos no traen segundo; los que doy vienen de Gemini y pueden fallar por varios segundos.
 - Con qué programa lo hacen. «3D con trazo» sale de mirar la imagen, no de una fuente.

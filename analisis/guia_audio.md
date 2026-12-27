@@ -153,6 +153,13 @@ El tiempo, la duración y los dB son [M]; la causa sale de cruzar con los cuadro
 ### PRINCIPAL [G, dos consultas; los tiempos no coinciden del todo entre sí]
 0:00 lata que vuela (viento) · ≈0:06 golpe metálico contra el casillero · ≈0:12 tono eléctrico (miradas) · ≈0:20 golpe o chasquido · 0:35 obturador · 0:42 marcador · 1:04 anilla · 1:06 chorro de espuma. Úsese solo como orientación.
 
+Segunda pasada (27 dic, modelo flash 3.5) [G2]: 0:00 silbido de la lata · 0:12 pulsos eléctricos, uno por línea de mirada · 0:20 micropausa · 0:21 golpe metálico hueco · 0:35 pitido de grabación · 0:43 marcador. Coincide con la primera en lata, miradas (0:12), grabación (0:35) y marcador (0:42–0:43). Música: tensión grave 0:00–0:21, cambia a ambiente relajado tras el golpe, vientos festivos al entrar el matón (0:28) y suspenso desde 0:40.
+
+### V7LOl7Q1atI y l_QqNhLzw7k [G2, una sola pasada, sin comprobar]
+- V7LO: 0:03 crujido de hueso · 0:27 el fondo casi desaparece antes de la orden del maestro · 0:30 golpe grave con el «10» · 0:32 entra piano · 0:39 chisporroteo de piel · 0:47 tiza.
+- l_Qq: 0:00 disparo · 0:22 chispazo · 0:26 risas del estadio, la música baja · 0:28 pulso tipo latido · 0:40 el pulso se corta con el «No» · 0:44 carga del cañón y percusión rápida.
+- Idea común a los tres: la música cambia con la escena y se aparta justo antes de la frase o el golpe clave.
+
 **Patrón del primer minuto** [M]: VIG, 3 golpes de más de −6 dB, 7 medianos (−6 a −14) y 25 leves. MAG, 8, 27 y 7: la acción y la música de comedia lo llenan más. Los fuertes caen casi siempre **sin voz encima**.
 
 ## 5. Silencios a propósito
@@ -241,8 +248,8 @@ Uso: `a_nivel(cola(golpe()), rel=-6)` para un cerrojo fuerte; `a_nivel(clic(), r
 10. Menos del 25 % de los efectos cae en un corte: cada uno responde a algo que se ve moverse. El motivo sonoro del inicio vuelve al final.
 
 ## 9. Lo que no se pudo comprobar
-- **PRINCIPAL:** no hay medidas (ni volumen, ni tono, ni tiempos exactos). Solo respuestas de modelos Gemini «lite», que se contradicen: una dice música continua, otra la cambia a los 21 s.
-- V7LOl7Q1atI y l_QqNhLzw7k: audio no analizado.
+- **PRINCIPAL:** no hay medidas (ni volumen, ni tono, ni tiempos exactos). Solo respuestas de modelos Gemini «lite», que se contradicen: una dice música continua, otra la cambia a los 21 s (la pasada del 27 dic, con mejor modelo, también la cambia a los 21 s).
+- V7LOl7Q1atI y l_QqNhLzw7k: solo una pasada de Gemini, sin medidas.
 - El timbre real, el acento exacto y si la voz es humana, sintética o doblaje automático. Gemini dice «humana», pero no es prueba. Por eso el ritmo en español de VIG puede ser el de un doblaje.
 - Los instrumentos exactos: el espectro da notas, no nombres. «Caja de música» y «bocina» son inferencias a partir de notas, forma e imagen.
 - Solo se separó voz y fondo en 3 minutos por video; música y efectos del resto quedan sin tabla. La separación puede mandar algún grito o risa al lado equivocado.
