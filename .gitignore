@@ -11,3 +11,4 @@ node_modules/
 referencias_privadas/
 comparaciones/
 out/
+__pycache__/
