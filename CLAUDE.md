@@ -30,4 +30,5 @@ trend-researcher → storytelling-director → scriptwriter → voice-producer �
 - Ver y oír referencias: `vk` y Gemini. La clave va por el proxy: `GEMINI_API_KEY=puesta-por-el-proxy`. Cupo gratis de 20 consultas al día por modelo; si da 429, `KIT_GEMINI_MODEL=gemini-3.5-flash-lite`, que también acepta video.
 
 ## Estado
-- 27 dic: rama, agentes y 8 fichas hechos. Rediseño de Xeno en marcha.
+- 27 dic: rama, agentes y 8 fichas hechos. Xeno rediseñado en 3D (`motor/muneco.py`, `motor/dibujos.py`; hoja con `personaje/hoja.py`, comparación en `personaje/xeno_antes_despues.jpg`). Falta el visto bueno del dueño, una grabación limpia de Marco y el Short de prueba.
+- Tiempo de render: 40 s por imagen de 900x1200 con 32 muestras. Antes del Short hay que probar una forma más rápida.
