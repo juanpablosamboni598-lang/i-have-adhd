@@ -1,0 +1,52 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "nico",
+   "t": "Te presto mi pico de diamante. No lo rompas.",
+   "e": "Muy serio, advirtiendo."
+  },
+  {
+   "id": "b1",
+   "q": "beto",
+   "t": "Tranquilo, yo lo cuido.",
+   "e": "Inocente y feliz."
+  },
+  {
+   "id": "d1",
+   "q": "nico",
+   "t": "Oye, ¿y mi pico?",
+   "e": "Sospechando."
+  },
+  {
+   "id": "e1",
+   "q": "beto",
+   "t": "Aquí está, como nuevo.",
+   "e": "Nervioso, fingiendo."
+  },
+  {
+   "id": "e2",
+   "q": "nico",
+   "t": "Pero esto es solo un palo.",
+   "e": "Incrédulo, a punto de llorar."
+  },
+  {
+   "id": "f1",
+   "q": "beto",
+   "t": "Tranquilo, te hice otro mejor.",
+   "e": "Orgulloso."
+  },
+  {
+   "id": "g1",
+   "q": "nico",
+   "t": "¿Esto es de pan?",
+   "e": "Con la voz quebrada."
+  },
+  {
+   "id": "g2",
+   "q": "beto",
+   "t": "Y está calientito.",
+   "e": "Feliz, orgulloso."
+  }
+ ]
+}

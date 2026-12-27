@@ -1,0 +1,52 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "beto",
+   "t": "Minecraft, pero no puedo tocar el verde.",
+   "e": "Emocionado, presentando un reto, muy claro."
+  },
+  {
+   "id": "a2",
+   "q": "nico",
+   "t": "Si lo tocas, pastelazo.",
+   "e": "Amenazante y burlón."
+  },
+  {
+   "id": "b1",
+   "q": "beto",
+   "t": "Eso está facilísimo.",
+   "e": "Confiado, presumido."
+  },
+  {
+   "id": "c1",
+   "q": "beto",
+   "t": "¡Todo el piso es verde!",
+   "e": "Asustado, dándose cuenta."
+  },
+  {
+   "id": "d1",
+   "q": "beto",
+   "t": "Casi, casi, ya casi llego.",
+   "e": "Concentrado, con esfuerzo, casi susurrando."
+  },
+  {
+   "id": "e1",
+   "q": "beto",
+   "t": "¡Lo logré! ¡No toqué nada verde!",
+   "e": "Feliz, celebrando."
+  },
+  {
+   "id": "f1",
+   "q": "nico",
+   "t": "¿Y de qué color son tus ojos?",
+   "e": "Malvado, lento, disfrutándolo."
+  },
+  {
+   "id": "g1",
+   "q": "beto",
+   "t": "Ay, no puede ser.",
+   "e": "Resignado, bajito."
+  }
+ ]
+}

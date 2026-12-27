@@ -1,0 +1,64 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "beto",
+   "t": "En mi casa, ningún frasco dice la verdad.",
+   "e": "Contando un secreto, muy claro."
+  },
+  {
+   "id": "b1",
+   "q": "beto",
+   "t": "Mira, galletas de mantequilla.",
+   "e": "Ilusionado."
+  },
+  {
+   "id": "b2",
+   "q": "beto",
+   "t": "Son hilos y agujas.",
+   "e": "Decepcionado, plano."
+  },
+  {
+   "id": "c1",
+   "q": "beto",
+   "t": "Aquí hay helado de fresa.",
+   "e": "Ilusionado otra vez."
+  },
+  {
+   "id": "c2",
+   "q": "beto",
+   "t": "Son frijoles congelados.",
+   "e": "Muy decepcionado."
+  },
+  {
+   "id": "d1",
+   "q": "beto",
+   "t": "Ya no confío en nadie.",
+   "e": "Dramático, triste."
+  },
+  {
+   "id": "e1",
+   "q": "beto",
+   "t": "¿Y esta caja que dice impuestos?",
+   "e": "Curioso."
+  },
+  {
+   "id": "f1",
+   "q": "beto",
+   "t": "¡Está llena de chocolates!",
+   "e": "Maravillado, casi gritando."
+  },
+  {
+   "id": "g1",
+   "q": "mama",
+   "t": "Encontraste mi escondite.",
+   "e": "Lenta, amenazante."
+  },
+  {
+   "id": "g2",
+   "q": "beto",
+   "t": "Mamá, yo no vi nada.",
+   "e": "Asustado, bajito."
+  }
+ ]
+}

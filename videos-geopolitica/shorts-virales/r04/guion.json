@@ -1,0 +1,58 @@
+{
+ "lineas": [
+  {
+   "id": "a1",
+   "q": "vale",
+   "t": "En este pueblo, a los doce te llama tu yo de ochenta.",
+   "e": "Contando un secreto, muy claro."
+  },
+  {
+   "id": "b1",
+   "q": "nico",
+   "t": "¿Aló? ¿Quién habla?",
+   "e": "Curioso, contestando el teléfono."
+  },
+  {
+   "id": "b2",
+   "q": "betoviejo",
+   "t": "Soy tú. Escúchame bien.",
+   "e": "Serio, sin aire, corriendo."
+  },
+  {
+   "id": "c1",
+   "q": "betoviejo",
+   "t": "No te comas ese helado.",
+   "e": "Muy serio, suplicando."
+  },
+  {
+   "id": "c2",
+   "q": "nico",
+   "t": "¿Por qué? ¿Tiene veneno?",
+   "e": "Asustado."
+  },
+  {
+   "id": "d1",
+   "q": "betoviejo",
+   "t": "Peor. Es el de mamá.",
+   "e": "Aterrado, susurrando."
+  },
+  {
+   "id": "e1",
+   "q": "nico",
+   "t": "Uy, ya me lo comí.",
+   "e": "Bajito, asustado."
+  },
+  {
+   "id": "f1",
+   "q": "mama",
+   "t": "¿Quién se comió mi helado?",
+   "e": "Furiosa, lenta, amenazante."
+  },
+  {
+   "id": "g1",
+   "q": "betoviejo",
+   "t": "¡Llevo sesenta y ocho años corriendo!",
+   "e": "Gritando sin aire, desesperado y cómico."
+  }
+ ]
+}
