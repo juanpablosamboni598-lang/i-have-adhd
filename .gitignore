@@ -1,0 +1,17 @@
+# El repo es público: nada de referencias, medios ni claves
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.ogg
+referencias/
+comparaciones/
+tmp/
+node_modules/
+__pycache__/
+*.py[cod]
+.env*
+*.blend1

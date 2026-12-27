@@ -1,0 +1,33 @@
+# Shorts virales de Xeno (rama `shorts-virales`)
+
+Rama hecha desde cero el 27 dic 2026 por encargo del dueño. No reutiliza estilo, código ni plantillas de otras ramas, y no las cambia. Respuestas al dueño: en español, cortas, primero el resultado.
+
+## Decisiones del dueño (27 dic 2026)
+- **Personaje:** Xeno, el de jxseng, siempre protagonista. No se crean otros protagonistas. Conserva quién es y su ropa; se rediseñó desde cero en el estilo de las referencias.
+- **Canales:** YouTube `jxseng` y Facebook `Quatoom`.
+- **Diarios anteriores:** detenidos (Roblox, Minecraft y Reels). Lo que ya estaba programado para el 27 y 28 sale igual.
+- **Voz:** la de Marco, con su permiso para jxseng y Quatoom. Sus grabaciones nunca van al repo.
+- **Hora de creación:** 7:43 pm, hora Colombia. La tarea diaria nueva se crea solo cuando el dueño apruebe el Short de prueba.
+- **Nada se sube ni se programa sin su aprobación.**
+
+## Xeno: rasgos fijos
+Gorra negra con visera y botón amarillos y un "?" amarillo; pelo negro que sale por los lados; piel blanca; ojos ámbar; mejillas rosadas; una rayita blanca en la ceja; buzo verde con cuello alto, cordones blancos, "?" verde oscuro y bolsillo con costura; jean azul oscuro; tenis blancos con suela verde.
+
+## Formato
+`fichas/FORMATO.md` es la guía; el detalle está en `fichas/ref01.md` a `ref08.md`. Referencias: solo los 8 videos que el dueño envió en la sesión. Ni los videos ni sus enlaces o cuadros van al repo.
+
+## Reglas
+- Se copia el formato; el guion, los secundarios, los decorados y los sonidos son propios. Sin clips, audio ni voces de otros.
+- Vertical 1080x1920, todo lo importante centrado, efectos bajos, -14 LUFS.
+- Herramientas gratis. Si algo cobra, se dice cuánto antes. NexLev solo de respaldo. No se esquivan bloqueos.
+- Repo público: nada de claves, datos personales, medios ni material de terceros.
+
+## Agentes (`.claude/agents/`) y orden de trabajo
+trend-researcher → storytelling-director → scriptwriter → voice-producer → character-designer (y visual-researcher si hace falta) → animator → sound-designer → video-editor → shorts-optimizer → quality-controller (puede vetar) → aprobación del dueño → publisher → performance-analyst a las 48 horas. `viral-analyzer` entra cuando el dueño envía una referencia. Si la sesión no los reconoce, se lanzan agentes generales que lean esos archivos.
+
+## Herramientas
+- Imagen: Blender como módulo de Python (`bpy`), Cycles por CPU. Código en `motor/`.
+- Ver y oír referencias: `vk` y Gemini. La clave va por el proxy: `GEMINI_API_KEY=puesta-por-el-proxy`. Cupo gratis de 20 consultas al día por modelo; si da 429, `KIT_GEMINI_MODEL=gemini-3.5-flash-lite`, que también acepta video.
+
+## Estado
+- 27 dic: rama, agentes y 8 fichas hechos. Rediseño de Xeno en marcha.
