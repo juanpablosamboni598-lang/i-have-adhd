@@ -1,0 +1,13 @@
+# Repo público: nada de videos, audios, fotogramas de terceros, claves ni enlaces privados
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.zip
+.env*
+node_modules/
+referencias_privadas/
+comparaciones/
+out/
