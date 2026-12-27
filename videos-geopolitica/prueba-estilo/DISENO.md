@@ -17,7 +17,7 @@ Posición = centro de la cabeza. Escala 1 = 1010 px de alto. Zona útil: x 140�
 
 | Plano | Fondo y luz | Personajes y pose | Texto | Sombra y borde de luz |
 |---|---|---|---|---|
-| **P1** | `g1`: sastrería de noche, cámara girada 25° a la derecha, desenfoque 2. Lámpara de mesa cálida a la derecha | Manolo (535, 650) ×1,52, inclinado 7°, una mano en la coronilla de Nico y la otra rodeándole la cabeza. Nico de espaldas (505, 1230) ×1,02, inclinado −4°, codo izquierdo abierto | — | `#857AA6` a la izquierda; borde crema `#FFE3B0` a la derecha |
+| **P1** | `g1`: sastrería de noche, cámara girada 25° a la derecha, desenfoque 2. Lámpara de mesa cálida a la derecha | Manolo (535, 650) ×1,52, inclinado 7°. Empieza con las manos en alto y acaba con una mano en la coronilla de Nico y la otra rodeándole la cabeza. Nico de espaldas (505, 1230) ×1,02, inclinado −4°, codo izquierdo abierto | — | `#857AA6` a la izquierda; borde crema `#FFE3B0` a la derecha |
 | **P2** | `g1`, desenfoque 7. Al final, congelado | Nico (530, 905) ×2,45, cuerpo 4°, cabeza −9°, puño agarrado a la correa. Manos de Manolo borrosas a los lados | — | Igual que P1 |
 | **P3** | `g2`: galería de noche, cámara girada −9°, fuga descentrada; escaparate encendido a la izquierda y su reflejo en el suelo. Congelado | Nico de espaldas (428, ~1060) ×0,80, mano en la cadera, cabeza ladeada. Manolo a 10 m (645, ~790), mano en la cadera y otra saludando | **10 m**, y 385 | `#857AA6` a la derecha; borde a la izquierda |
 | **P4** | `g3`: galería, cámara girada 10°, foco a 5 (o 10) m. Congelado | Manolo a 5 m (540), inclinado 5°, un brazo abajo y el otro en alto. Párpados de Nico en sombra | **5 m**, y 385 | Igual que P3 |
@@ -48,14 +48,16 @@ Dos lugares propios en metros, con semilla fija: una **sastrería** y una **gale
 | `zoom`, `dx`, `dy` | todos | Cámara con paralaje: fondo ×1, medio ×1,15, personaje ×1,3, cerca ×1,5 solo en P8 (`PROF` en `Fondo.jsx`). En P3 Manolo va con el fondo |
 | `foco` 0…1 | P1 | La lámpara falla |
 | `avance`, `manos` 0…1 | P1 | Manolo se viene encima; las manos bajan (al cuadrado: con 0,5 siguen casi arriba) |
-| `apagado` 0…1 | P2, P3 | Entra el congelado: marco crema y −26 % de brillo |
-| `escrito` 0…1 | P3 | El número se escribe a tiza |
+| `apagado` 0…1,1 | P2–P5 | Entra el congelado: marco crema y −26 % de brillo |
+| `escrito` 0…1, `numero` | P3–P5 | El número se escribe a tiza; `numero` es fijo aunque `metros` (el largo de la cinta) cambie |
+| `hombros`, `gotas` | P1 | Nico se encoge; gotas de susto (cuadros desde el golpe) |
 | `cinta`, `metros`, `rebote` | P3–P5 | Cinta y contador |
 | `cierre` | P4, P5, P7 | Párpados: 0 abierto, 1 cerrado, < 0 fuera de cuadro |
 | `distancia` | P4 | Más de 7 m usa la luz de 10; si no, la de 5 |
-| `caida`, `rojez`, `tiembla`, `lagrima` | P6 | Igual que antes |
+| `caida`, `rojez`, `tiembla`, `lagrima`, `esfuerzo`, `sudor` | P6 | Párpado, venas, temblor, lágrima, empuje de los minis y gotas |
 | `destello` 0,6→0, `anillo` 0→1 | P8 | Golpe |
-| `asoma`, `tocar`, `brazo`, `ramiroTarde`, `nicoTarde`, `ang` | P8 | Manolo sale de detrás de Ramiro; −36° apunta la linterna a Nico (por dentro se le suman 100°, porque Nico ahora está a la izquierda). `brazo` baja también las manos de Nico |
+| `asoma`, `tocar`, `brazo`, `ramiroTarde`, `nicoTarde`, `ang` | P8 | Manolo sale de detrás de Ramiro; −36° apunta la linterna a Nico (por dentro se le suman 100°, porque Nico ahora está a la izquierda). `brazo` baja la linterna |
+| `brazoNico`, `brazoNico2`, `planN`, `planR`, `qN`, `qR`, `giroM`, `cabM`, `nubeN`, `nubeM` | P8 | Brazos de Nico por separado, inclinación y aplastado desde los pies, giro de Manolo y polvo |
 
 ## Comandos
 - `PRUEBA_TMP=<carpeta> ./montar.sh provisional`: sin narrador, con tiempos estimados. `PRUEBA_TMP=<carpeta> ./montar.sh final voz.wav`: con la voz del dueño; recalcula todos los cortes. `ARDEN=1` y `ESCALA=0.5` (borrador) son opcionales.
@@ -64,11 +66,19 @@ Dos lugares propios en metros, con semilla fija: una **sastrería** y una **gale
 - `node cuadros.mjs [P1 …]` rehace muestras y hoja. `node comprobar_personajes.mjs`: 57 piezas idénticas.
 - `python medir.py cuadros/P3.png` mide las zonas lisas (umbral ajustado a los tres valores de la guía).
 
-## Pendiente para el programador
-- P2 y P3: el marco puede entrar con un pequeño rebote; hoy solo aparece por opacidad. En P3 el número ya se puede escribir con `escrito`.
-- P2: con el zoom del final (1,4) el pelo toca el marco; probar 1,25.
-- P8: `yNico` y `yRamiro` están pensados para figuras más grandes; bajarlos a unas dos terceras partes. `miradaNico` se usa en valor absoluto en x (mira a la derecha).
-- Archivos de `src/pintura/` que ya nadie usa: `g1_luz_dia`, `g1_haz_dia`, `g2_medio`, `g2_cerca`, `g3_fondo`, `g3_medio` y `tiza`.
+## Animación (versión 3, medida contra n02 y n03)
+Todo está en `src/montaje.jsx`; los segundos salen de `src/tiempos.json`.
+- **Gesto y pausa:** en n02 un brazo cruza en 3–5 cuadros y se queda clavado. Aquí igual: anticipación de 2 cuadros, gesto de 3–5, se pasa un poco y se para (`golpeA`, `clave`).
+- **Marco:** en n02 0:10,5 entra desde fuera del cuadro en 2–3 cuadros. `marco()`: 0,45 · 0,95 · 1,10 · 1,03 · 0,99 · 1. En `Congelado`, `a` = 0 fuera, 1 en su sitio, más de 1 se pasa hacia dentro.
+- **P1:** las dos manos en alto a distinta altura; la lámpara falla en 6–13 y las manos caen en el cuadro 14. Nico se encoge y saltan gotas.
+- **P2:** todo parado un cuadro antes del empujón; Nico crece ×1,2 y va centrado. El pelo queda a unos 25 px del marco.
+- **P3:** un trazo cada 4 cuadros, con la barrita de tiza en la punta; la cinta corre por el suelo hasta Manolo. `audio.py` pone un golpecito por trazo. En P4 y P5 el número nuevo también se escribe.
+- **P5:** los párpados se abren y Manolo llega en 3 cuadros, se pasa y se clava; después solo se mueve la cámara. El golpe grave cae en ese cuadro 3.
+- **P6:** el párpado baja, lo levantan de un tirón (cuadro 9), tiemblan con sudor y pierden (cuadro 19).
+- **P8:** Ramiro baja la linterna antes de que salga Manolo, que asoma la cabeza, espera, sale y toca el hombro. Ramiro lo ve primero, Nico después, y salta. Inclinaciones y aplastados con los pies clavados (`Planta`).
+- **Tiempos:** 9,83 s; silencio de 1,07 s; P7 dura 13 cuadros; de la salida de Manolo al corte hay 30.
+
+Archivos de `src/pintura/` que ya nadie usa: `g1_luz_dia`, `g1_haz_dia`, `g2_medio`, `g2_cerca`, `g3_fondo`, `g3_medio` y `tiza`.
 
 ## Dibujos añadidos que el dueño debería mirar
 Los `.py` no los traen: **Nico de espaldas**, poses `empuja`/`susto` de Nico, `acecha`/`garra` de Manolo, manos de Manolo en primer término y el ojo ampliado.

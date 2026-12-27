@@ -31,7 +31,7 @@
   "P5": 157,
   "P6": 180,
   "P7": 207,
-  "P8": 222
+  "P8": 220
  },
  "w": {
   "mueve": 52,
@@ -39,11 +39,11 @@
   "parpadeaste": 112,
   "veces": 139,
   "uno": 171,
-  "manolo": 258
+  "manolo": 256
  },
  "calla": 188,
- "golpe": 222,
- "asoma": 260,
+ "golpe": 220,
+ "asoma": 258,
  "vuelta": 288,
  "fin": 295,
  "boca": [

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rehace el video de principio a fin y lo deja en $PRUEBA_TMP/prueba_estilo_2.mp4 (los audios y el mp4 no van al repo).
+# Rehace el video de principio a fin y lo deja en $PRUEBA_TMP/prueba_estilo_3.mp4 (los audios y el mp4 no van al repo).
 #   PRUEBA_TMP=<carpeta> ./montar.sh provisional      sin narrador: tiempos estimados
 #   PRUEBA_TMP=<carpeta> ./montar.sh final [voz.wav]  con la voz del dueño. Sin archivo usa $PRUEBA_TMP/voz/narrador.wav o, si falta, la genera (QWEN_PATH y MIVOZ)
 # ARDEN=1 incluye "Y te arden los ojos" (por defecto 0: ese plano va mudo). ESCALA=0.5 hace un borrador.
@@ -18,5 +18,5 @@ esac
 "$V/stt-venv/bin/python" audio.py "$modo"
 "$V/stt-venv/bin/python" audio.py mezcla
 node render.mjs 1 "${ESCALA:-1}"
-ffmpeg -y -v error -framerate 30 -i "$T/cuadros/%04d.jpg" -i "$T/mezcla.wav" -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v libx264 -preset slow -crf 16 -c:a aac -b:a 256k -movflags +faststart "$T/prueba_estilo_2.mp4"
-ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate,nb_frames:format=duration,size -of compact "$T/prueba_estilo_2.mp4"
+ffmpeg -y -v error -framerate 30 -i "$T/cuadros/%04d.jpg" -i "$T/mezcla.wav" -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v libx264 -preset slow -crf 16 -c:a aac -b:a 256k -movflags +faststart "$T/prueba_estilo_3.mp4"
+ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate,nb_frames:format=duration,size -of compact "$T/prueba_estilo_3.mp4"

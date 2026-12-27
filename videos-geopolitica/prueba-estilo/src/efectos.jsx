@@ -23,8 +23,9 @@ export const Motas = ({ n = 26, deriva = 0, color = '#CFE3FF' }) => <g>{Array.fr
 const MX = [52, 1028], MY = [96, 1824], lado = (a, b, s, amp) => Array.from({ length: 25 }, (_, i) => { const t = i / 24, n = (ruido1(s, t * 7) + 0.4 * ruido1(s + 3, t * 23)) * amp; return a[0] === b[0] ? [a[0] + n, a[1] + (b[1] - a[1]) * t] : [a[0] + (b[0] - a[0]) * t, a[1] + n]; });
 const aro = (g, s, amp) => { const [x0, x1] = [MX[0] + g, MX[1] - g], [y0, y1] = [MY[0] + g, MY[1] - g]; return `M${[...lado([x0, y0], [x1, y0], s, amp), ...lado([x1, y0], [x1, y1], s + 1, amp), ...lado([x1, y1], [x0, y1], s + 2, amp), ...lado([x0, y1], [x0, y0], s + 4, amp)].join('L')}Z`; };
 export const Congelado = ({ a = 1, children }) => <>
-  <AbsoluteFill style={{ isolation: 'isolate', filter: a ? `brightness(${1 - 0.26 * a})` : undefined }}>{children}</AbsoluteFill>
-  {a > 0 ? <Capa><path d={`${aro(0, 3, 7)} ${aro(24, 9, 9)}`} fillRule="evenodd" fill="#F4EADB" opacity={a} /><path d={aro(29, 9, 9)} fill="none" stroke="#2A1F2C" strokeWidth="2.5" opacity={0.55 * a} /></Capa> : null}
+  <AbsoluteFill style={{ isolation: 'isolate', filter: a > 0 ? `brightness(${1 - 0.26 * Math.min(1, a)})` : undefined }}>{children}</AbsoluteFill>
+  {/* el marco viene de fuera del cuadro, como en la referencia: a = 0 fuera, 1 en su sitio, > 1 se pasa hacia dentro */}
+  {a > 0 ? <Capa><g transform={`translate(540 960) scale(${1 + 0.13 * (1 - a)}) translate(-540 -960)`}><path d={`${aro(0, 3, 7)} ${aro(24, 9, 9)}`} fillRule="evenodd" fill="#F4EADB" /><path d={aro(29, 9, 9)} fill="none" stroke="#2A1F2C" strokeWidth="2.5" opacity="0.55" /></g></Capa> : null}
 </>;
 
 // Vista desde los ojos de Nico: los párpados entran por arriba y por abajo, con las esquinas fuera de cuadro y en sombra (abiertos en almendra y color piel parecían una boca). Plano: relleno liso, una sombra de borde duro, línea y pocas pestañas hacia fuera.
@@ -89,3 +90,9 @@ export const HazLinterna = ({ x, y, x2, y2, r1 = 22, r2 = 190, op = 1, id = 'hz'
     {foco ? <circle cx={x} cy={y} r={r1 * 0.9} fill="#FFFFFF" /> : null}</g>; };
 // Anillo fino del golpe: círculo de 3 px que crece y sale de cuadro en 5 cuadros. t 0…1
 export const Anillo = ({ cx = 540, cy = 800, t = 0 }) => (t > 0 && t < 1 ? <path d={trazo(Array.from({ length: 121 }, (_, i) => { const a = (i / 120) * 6.4 - 1, r = 180 + 1050 * t; return [cx + Math.cos(a) * r, cy + Math.sin(a) * r]; }), 5, 3, { amp: 3, paso: 160 })} fill="#FFFDF4" opacity={0.95 - 0.35 * t} /> : null);
+
+// Gotas de susto que saltan de la cabeza y nubecita de polvo en los pies. t = cuadros desde el golpe (30 por segundo), e = escala
+export const Gotas = ({ x, y, t, e = 1, n = 5, abre = 1 }) => (t < 0 || t > 11 ? null : <g>{Array.from({ length: n }, (_, i) => { const u = (i / (n - 1) - 0.5) * 2, vx = u * 15 * abre + (azar(i + 3) - 0.5) * 4, vy = -21 - 7 * azar(i + 7), X = x + e * (u * 62 * abre + vx * t), Y = y + e * (vy * t + 1.75 * t * t), a = (Math.atan2(vy + 3.5 * t, vx) * 180) / Math.PI + 90, k = e * (0.8 + 0.5 * azar(i + 1)) * Math.min(1, (12 - t) / 4);
+  return <path key={i} d="M0 -17 Q11 4 6 12 Q0 18 -6 12 Q-11 4 0 -17Z" transform={`translate(${X} ${Y}) rotate(${a}) scale(${k})`} fill="#F6FBFF" stroke={OUT} strokeWidth="4" />; })}</g>);
+export const Nubecita = ({ x, y, t, e = 1, lado = 1, color = '#EADCC6' }) => { if (t < 0 || t > 13) return null; const g = 1 - (1 - Math.min(1, (t + 1) / 6)) ** 2, f = Math.max(0, 1 - Math.max(0, t - 6) / 7);
+  return <g transform={`translate(${x + lado * e * 46 * g} ${y - e * 10 * g}) scale(${lado * e} ${e})`}>{[[0, 0, 24], [27, -9, 30], [58, 2, 21], [84, 8, 12]].map(([a, b, r], i) => <circle key={i} cx={a * g} cy={b * g - t * 0.8} r={r * g * f + 3} fill="#8E7A78" />)}{[[0, 0, 24], [27, -9, 30], [58, 2, 21], [84, 8, 12]].map(([a, b, r], i) => <circle key={`c${i}`} cx={a * g} cy={b * g - t * 0.8} r={r * g * f} fill={color} />)}</g>; };

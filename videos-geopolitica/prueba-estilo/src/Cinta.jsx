@@ -19,21 +19,25 @@ export const Tiza = ({ texto, y = 0, alto = 168, color = BLANCO, grosor = 11, es
   const S = []; let x = 0; for (const c of texto) { if (c === ' ') { x += .34; continue; } const [w, ...P] = G[c]; P.forEach((p) => S.push(p.map(([a, b]) => [(a + x) * alto, b * alto]))); x += w + .13; }
   const an = (x - .13) * alto, X = -an / 2, n = S.length;
   const trazos = (g, dx = 0) => S.map((p, i) => { const t = Math.min(1, Math.max(0, escrito * n - i)); return t > 0 ? <path key={`${i}_${g}`} d={curva(p.map(([a, b]) => [a + X + dx, b + y]))} pathLength="1" strokeDasharray="1 1.1" strokeDashoffset={1 - t} strokeWidth={g} /> : null; });
+  // la barrita de tiza va en la punta del trazo mientras se escribe
+  const ia = Math.min(n - 1, Math.floor(escrito * n)), pa = S[ia].map(([a, b]) => [a + X, b + y]), L = [0]; for (let i = 1; i < pa.length; i++) L.push(L[i - 1] + Math.hypot(pa[i][0] - pa[i - 1][0], pa[i][1] - pa[i - 1][1]));
+  const d = (escrito * n - ia) * L[L.length - 1]; let j = 0; while (j < L.length - 2 && L[j + 1] < d) j++; const u = Math.min(1, (d - L[j]) / Math.max(1e-6, L[j + 1] - L[j])), bx = pa[j][0] + (pa[j + 1][0] - pa[j][0]) * u, by = pa[j][1] + (pa[j + 1][1] - pa[j][1]) * u;
   return <g>
     <defs><filter id={`${id}f`} x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.14" numOctaves="2" seed="4" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G" /></filter></defs>
     {/* trazo continuo y seco: solo el borde es áspero. Una sombra leve por detrás para que se lea, sin contorno */}
     <g fill="none" stroke="#15101E" strokeLinecap="round" opacity="0.28" style={{ filter: 'blur(9px)' }}>{trazos(grosor * 2.2)}</g>
     <g filter={`url(#${id}f)`} fill="none" stroke={color} strokeLinecap="round" strokeLinejoin="round">{trazos(grosor)}</g>
+    {escrito > 0 && escrito < 1 ? <path d={`M${bx} ${by} l24 -40`} stroke="#FFFDF6" strokeWidth="17" strokeLinecap="round" /> : null}
   </g>;
 };
 const H = 46, onda = (x, k) => ruido1(k, x / 130) * 7;
 // HUD centrado. metros puede ser decimal mientras rueda; rebote = escala del número (1 → 1,12 → 1)
-export const Cinta = ({ metros = 10, y = 385, rebote = 1, opacidad = 1, rojo, escrito = 1 }) => {
+export const Cinta = ({ metros = 10, y = 385, rebote = 1, opacidad = 1, rojo, escrito = 1, numero }) => {
   const largo = 72 * metros, x0 = 540 - largo / 2, x1 = 540 + largo / 2, cerca = rojo ?? metros <= 1.5, yb = y + 78, n = Math.max(2, Math.ceil(largo / 24));
   const X = Array.from({ length: n + 1 }, (_, i) => x0 + (largo * i) / n), arr = X.map((x) => [x, yb + onda(x, 3)]), aba = X.map((x) => [x, yb + H + onda(x, 3) + onda(x, 8) * 0.35]);
   const cuerpo = `M${arr.join('L')}L${[...aba].reverse().join('L')}Z`, tapa = (x, s) => { const d = onda(x, 3), P = [[x - 12, yb - 9 + d], [x + 11, yb - 7 + d], [x + 12, yb + H + 9 + d], [x - 11, yb + H + 7 + d], [x - 12, yb - 9 + d]]; return <g key={s}><path d={`M${P.join('L')}Z`} fill="#B9B3AE" /><path d={`M${[[x + 1, yb - 8 + d], P[1], P[2], [x + 3, yb + H + 8 + d]].join('L')}Z`} fill="#8A7F92" /><path d={trazo(P, 5, s, { amp: 1.2 })} fill={LIN} /></g>; };
   return <g opacity={opacidad}>
-    <g transform={`translate(540 ${y}) scale(${rebote})`}><Tiza texto={`${Math.round(metros)} m`} y={-112} color={cerca ? ROJO : BLANCO} escrito={escrito} id="tzH" /></g>
+    <g transform={`translate(540 ${y}) scale(${rebote})`}><Tiza texto={`${Math.round(numero ?? metros)} m`} y={-112} color={cerca ? ROJO : BLANCO} escrito={escrito} id="tzH" /></g>
     <defs><clipPath id="ciC"><path d={cuerpo} /></clipPath></defs>
     <path d={cuerpo} fill="#15101E" opacity="0.35" transform="translate(5 9)" style={{ filter: 'blur(5px)' }} />
     <path d={cuerpo} fill={AM} />

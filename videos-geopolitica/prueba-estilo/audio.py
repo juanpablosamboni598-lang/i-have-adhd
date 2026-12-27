@@ -51,7 +51,7 @@ if sys.argv[1] in ('tiempos', 'provisional'):
         return [(norm(p.word), p.start - 0.25) for s in m.transcribe(np.frombuffer(y, np.float32), language='es', word_timestamps=True)[0] for p in s.words]
     g = niv(trozos(lee(os.path.join(TMP, 'voz/ramiro.mp3'), f'rubberband=tempo={TEMPO_G}:formant=preserved,{EQ}'), hueco=0.6)[0])
     # del golpe al final: Ramiro habla, Manolo sale al oír su nombre, Nico lo mira tarde, se va la luz y vuelve la escena del principio
-    manolo = c(COLA + next((t for p, t in oye(g) if p.startswith('manol')), len(g) / SR * 0.68)); asoma = manolo + 2; vuelta = max(asoma + 28, c(COLA + len(g) / SR) + 7); cola = vuelta + 7
+    manolo = c(COLA + next((t for p, t in oye(g) if p.startswith('manol')), len(g) / SR * 0.68)); asoma = manolo + 2; vuelta = max(asoma + 30, c(COLA + len(g) / SR) + 7); cola = vuelta + 7
     if real:
         crudo = os.path.join(TMP, 'voz/narrador.wav')
         def parte(tempo):
@@ -81,7 +81,7 @@ if sys.argv[1] in ('tiempos', 'provisional'):
     W = {'mueve': pal(1, 'mueve'), 'diez': pal(2, 'diez', '10'), 'parpadeaste': c(P[3]), 'veces': pal(3, 'veces'), 'uno': pal(4, 'uno', '1'), 'manolo': golpe + manolo}
     C = {f'P{k + 1}': (0 if k == 0 else c(P[k] - 0.03)) for k in range(5)}
     # con frase, P6 dura lo que ella y su pausa; sin frase entra al acabar "uno" y el párpado cae ya en silencio
-    C['P6'], C['P7'], C['P8'] = (c(P[5] - 0.03), calla, golpe) if ARDEN else (c(acaba) + 1, golpe - 15, golpe)
+    C['P6'], C['P7'], C['P8'] = (c(P[5] - 0.03), calla, golpe) if ARDEN else (c(acaba) + 1, golpe - 13, golpe)
     v = pista(list(zip(P, F)) + [(golpe / FPS + COLA, g)], fin / FPS + 1); guarda(os.path.join(TMP, 'voz_montada.wav'), v)
     e = rms(g, 1 / FPS); e = e / np.percentile(e, 90); boca = [0.0] * c(COLA) + [round(float(min(1, x)), 2) for x in e] + [0.0]
     json.dump({'modo': 'final' if real else 'provisional', 'arden': ARDEN, 'frases': [[round(p, 3), round(p + d, 3)] for p, d in zip(P, D)], 'cortes': C, 'w': W, 'calla': calla, 'golpe': golpe, 'asoma': golpe + asoma, 'vuelta': golpe + vuelta, 'fin': fin, 'boca': boca}, open(os.path.join(AQUI, 'src/tiempos.json'), 'w'), indent=1)
@@ -93,7 +93,7 @@ else:
     T = json.load(open(os.path.join(AQUI, 'src/tiempos.json'))); C, W = T['cortes'], T['w']; s = lambda f: f / FPS
     N = int(round(T['fin'] / FPS * SR)); tt = np.arange(N) / SR; rng = np.random.default_rng(7)
     voz = lee(os.path.join(TMP, 'voz_montada.wav'))[:N]; voz = np.pad(voz, (0, N - len(voz)))
-    f_cong, f_calla, f_golpe, f_luz = s(W['mueve']), s(T['calla']) - 0.02, s(T['golpe']), s(T['vuelta'] - 3)
+    f_cong, f_calla, f_golpe, f_luz = s(W['mueve']), s(T['calla']) - 0.02, s(T['golpe']), s(T['vuelta'] - 2)
     def pb(a, fc, orden=2):   # paso bajo por FFT, sin desfase (y sin costura: el ruido empalma en bucle)
         X = np.fft.rfft(a, axis=0); fr = np.fft.rfftfreq(len(a), 1 / SR); H = 1 / np.sqrt(1 + (fr / fc) ** (2 * orden)); return np.fft.irfft(X * (H if a.ndim == 1 else H[:, None]), len(a), axis=0)
     def nota(m, d, tipo):
@@ -132,16 +132,16 @@ else:
     x = np.arange(int(0.22 * SR)) / SR; a = pb(np.sign(np.sin(2 * np.pi * 100 * x)) * (rng.random(len(x)) > 0.3) * (np.sin(2 * np.pi * 17 * x) > -0.2), 2600)
     suma('lámpara que falla', s(6), bordes(a / np.max(np.abs(a))), 0.16)
     arch('congelado', 'mecanicos/air-hiss-01.mp3', f_cong, 0.30, ini=0.1, dur=0.45, af='lowpass=f=2500,afade=t=in:d=0.05,afade=t=out:st=0.2:d=0.33')
-    # contador: cinco golpecitos sobre la misma curva del número en P3 (montaje.jsx); el último, al llegar a 10
-    k0 = max(C['P3'], W['diez'] - 14)
-    for j in range(5): arch('contador', 'ui-pops-clicks/ready-pop-01.mp3', s(k0) + 0.6 * (1 - (1 - (0.15, 0.4, 0.65, 0.85, 0.997)[j]) ** (1 / 3)), 0.18 if j == 4 else 0.10)
+    # tiza: un golpecito por trazo del "10 m" de P3 (montaje.jsx: un trazo cada 4 cuadros); el último, al acabarlo
+    k0 = C['P3'] + max(2, W['diez'] - C['P3'] - 14)
+    for j in range(5): arch('tiza', 'ui-pops-clicks/ready-pop-01.mp3', s(k0 + 4 * j + (3 if j == 4 else 0)), 0.18 if j == 4 else 0.10)
     n = int(0.13 * SR); a = pb(rng.normal(size=n), 900) * np.sin(np.pi * np.arange(n) / n) ** 2; b = np.arange(int(0.12 * SR)) / SR; p = np.zeros(int(0.25 * SR)); p[:n] = a / np.max(np.abs(a)) * 0.7
     h = np.sin(2 * np.pi * (70 + 60 * np.exp(-b * 60)) * b) * np.exp(-b * 34) * np.minimum(1, b / 0.003); i = int(0.1 * SR); p[i:i + len(h)] += h
     suma('parpadeo', s(max(C['P4'] + 3, W['parpadeaste'] + 5)), p, 0.30)
-    x = np.arange(int(0.9 * SR)) / SR; suma('Manolo a un metro', s(C['P5']), np.sin(2 * np.pi * (44 + 22 * np.exp(-x * 7)) * x) * np.exp(-x * 4) * np.minimum(1, x / 0.004), 0.17)
+    x = np.arange(int(0.9 * SR)) / SR; suma('Manolo a un metro', s(C['P5'] + 3), np.sin(2 * np.pi * (44 + 22 * np.exp(-x * 7)) * x) * np.exp(-x * 4) * np.minimum(1, x / 0.004), 0.17)
     arch('GOLPE', 'transiciones-whoosh/short-video-impact-01.mp3', f_golpe, 0.45); arch('luces', 'mecanicos/growth-ebc3167dc5a581b1bc4f9861-part-1-v1.mp3', f_golpe + 0.07, 0.25)
     arch('Manolo asoma', 'transiciones-whoosh/short-video-whoosh-01.mp3', s(T['asoma'] - 4), 0.30)
-    pp = nota(50, 0.35, 'pizz'); suma('Nico lo mira', s(T['asoma'] + 14), pp / np.max(np.abs(pp)), 0.17)
+    pp = nota(50, 0.35, 'pizz'); suma('Nico lo mira', s(T['asoma'] + 16), pp / np.max(np.abs(pp)), 0.17)
     # --- ambiente: aire de tienda distinto en cada oído, 24 dB bajo la voz; callado en el silencio
     amb = pb(rng.normal(size=(N, 2)), 380); amb = amb / np.sqrt(np.mean(amb ** 2)) + 0.5 * np.sin(2 * np.pi * 100 * tt)[:, None]
     # --- niveles frente a la voz y bajada automática

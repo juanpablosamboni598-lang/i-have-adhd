@@ -84,8 +84,12 @@ El primer intento falló porque usó el estilo viejo. **No reutilizarlo.**
 Don Ramiro habla con edge-tts `es-MX-JorgeNeural` (−14 Hz, −6 %). El narrador se genera con Qwen3-TTS local.
 
 ## 7. Siguiente paso
-**27 dic 2026:** prueba 2 rediseñada (acabado pintado) y reanimada, en provisional: 9,83 s, sin narrador. Detalles y comandos en `prueba-estilo/DISENO.md`. **No se ha comparado con Niko:** en el contenedor nuevo faltan los videos.
-Pendiente del dueño: enlace nuevo de Dropbox (y permitir `*.dl.dropboxusercontent.com` en la red del entorno), sus muestras de voz, si se quita "Y te arden los ojos" (con ella dura unos 11 s) y si se quitan los brillos metálicos de sus personajes (mientras no responda, no se tocan).
-Después: `PRUEBA_TMP=<carpeta> ./montar.sh final <voz.wav>`, comparar con los "cuadros patrón" de la guía (la imagen lado a lado no va al repo), corregir, enviársela y esperar su aprobación. No publicar nada.
+**27 dic 2026:** prueba 3 enviada al dueño, provisional (9,83 s, sin narrador) y **a la espera de su aprobación**. Fondos y animación corregidos comparando con fotogramas reales de n02 y n03. Detalles y comandos en `prueba-estilo/DISENO.md`.
+**Decidido por el dueño:** los personajes no se cambian (se quedan sus degradados) y la prueba dura de 5 a 10 s; por eso salió "Y te arden los ojos".
+**Falta:** sus muestras de voz (`PRUEBA_TMP=<carpeta> ./montar.sh final <voz.wav>`, y revisar otra vez P3 y P8) y el video del asesino, que no está en su carpeta: son los mismos 10 videos.
+**Flojo:** los personajes son piezas que giran y Niko redibuja cada pose; se nota en P8.
+**Gemini:** la clave sirve (va por la cabecera `x-goog-api-key`), pero ese día dio 503 en el modelo principal y 429 (20 al día) en los otros. No se rehizo el análisis con Gemini.
+**Dropbox:** la dirección de descarga cambia en cada pedido; guardar la redirección, pedir permiso para ese host exacto y bajar con la misma dirección.
+No publicar nada.
 Herramientas en un contenedor nuevo: no vienen instaladas. Se crean los entornos en `/home/user/tools/` con pip (`qwen-tts==0.1.1`, `edge-tts`, `faster-whisper` con `av<17`), `npm ci` en `remotion/`, y `vk.py` sale de la rama `kit-video`.
 Fuera de esta rama sigue pendiente el video diario del terremoto (sr13, rama `videos-geopolitica`): render parado en 6 de 9 escenas, a la espera del sí del dueño.
