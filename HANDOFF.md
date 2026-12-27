@@ -86,7 +86,8 @@ Don Ramiro habla con edge-tts `es-MX-JorgeNeural` (−14 Hz, −6 %). El narrado
 ## 7. Siguiente paso
 **27 dic 2026:** prueba 3 enviada al dueño, provisional (9,83 s, sin narrador). **ESTILO APROBADO por el dueño el 27 dic 2026:** es la base de los próximos videos verticales. No implica permiso para publicar. Fondos y animación corregidos comparando con fotogramas reales de n02 y n03. Detalles y comandos en `prueba-estilo/DISENO.md`.
 **Decidido por el dueño:** los personajes no se cambian (se quedan sus degradados) y la prueba dura de 5 a 10 s; por eso salió "Y te arden los ojos".
-**Falta:** sus muestras de voz (`PRUEBA_TMP=<carpeta> ./montar.sh final <voz.wav>`, y revisar otra vez P3 y P8) y el video del asesino, que no está en su carpeta: son los mismos 10 videos.
+**Voz (27 dic):** el dueño mandó su grabación (51 s, con las cinco frases y su permiso para Sin resolver). Se usa la grabación real, sin clonar; no va al repo. El audio de 6:39 del 22 nov coincide con el de Marco y no vale para este canal. Render final con `./montar.sh final` (9,87 s) en marcha; falta revisarlo y enviarlo.
+**Falta:** el video del asesino, que no está en su carpeta: son los mismos 10 videos.
 **Flojo:** los personajes son piezas que giran y Niko redibuja cada pose; se nota en P8.
 **Gemini:** la clave sirve (va por la cabecera `x-goog-api-key`), pero ese día dio 503 en el modelo principal y 429 (20 al día) en los otros. No se rehizo el análisis con Gemini.
 **Dropbox:** la dirección de descarga cambia en cada pedido; guardar la redirección, pedir permiso para ese host exacto y bajar con la misma dirección.
