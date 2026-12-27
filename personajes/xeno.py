@@ -10,6 +10,7 @@ class Xeno(Vestido):
     R = .208; TR = .0056                       # radio de la bola y del trazo de la cara (0,028 D de grosor)
     PELO = ('#2E2838', '#17111F'); VERDE = ('#3FAE5C', '#1F6B52', '#62C878'); AMAR = ('#FFC93C', '#C9822B')
     base_x = dict(ojo='normal', mira=(0, 0), ab=(1, 1), ceja=(0, 0), ceja_giro=(0, 0), boca='nervioso', tam_boca=1., boca_x=0., gota=0, rubor=0, u={}, mandibula=0)
+    IRIS = ('#D08A2E', '#FFE9B8'); CEJA = '#17111F'; gc = 1.55; orejas = True; pest = False; eo = (.052, .082)
     K = 2.0                                     # contorno respecto a los secundarios
     def _forma(s, c): s.wcab = c.peso_rama('head'); s.E = {}
     # ---- piel: cuello y manos del cuerpo, cabeza propia
@@ -23,7 +24,7 @@ class Xeno(Vestido):
         cu = sum(W0[:, HUESO[f'neck0{i}']] for i in (1, 2, 3)); ok = CENEFA & (cab < .7) & (V[:, 2] > zc - .09) & (abs(V[:, 0]) < .07); F, u, _ = s._region(ok); s._pieza('cuello', V[u], F, W0[u], [s.mpiel], sub=1, contorno=2, grueso=s.K)
         mano_ = sum(W0[:, HUESO[f'lowerarm02.{l}']] + c.peso_rama(f'wrist.{l}') for l in 'LR'); F, u2, _ = s._region(CENEFA & (mano_ > .5)); s.umano = u2; s.manos = s._pieza('manos', V[u2], F, W0[u2], [s.mpiel], sub=1, contorno=1.6, grueso=s.K)
         s._unas()
-        for sg in (1, -1):                                                 # orejas
+        for sg in (1, -1) if s.orejas else ():                             # orejas
             q, Fq = casquete(24, 6); r = np.linalg.norm(q, axis=1); o = s.punto(sg * 92, -14, -.008); d = s.dirp(sg * 92, -14); e1 = np.array([0, -1., 0]); al = .022 * np.sqrt(np.maximum(0, 1 - r ** 2)) + .012
             Ve = np.vstack([o + d * al[:, None] + e1 * q[:, [0]] * .032 + np.array([0, 0, 1.]) * q[:, [1]] * .044, o - d * .012 + e1 * q[:, [0]] * .032 + np.array([0, 0, 1.]) * q[:, [1]] * .044]); k = len(q); an = np.arange(k - 24, k); F2 = np.vstack([Fq, np.stack([an, np.roll(an, -1), np.roll(an, -1) + k, an + k], 1)])
             if normales(Ve, F2)[0] @ d < 0: F2 = np.where(F2[:, [3]] < 0, np.stack([F2[:, 0], F2[:, 2], F2[:, 1], F2[:, 3]], 1), F2[:, ::-1])
@@ -49,25 +50,31 @@ class Xeno(Vestido):
         if n in s.m2: s.m2[n].pon(V); s.m2[n].ver(True)
         else: s.m2[n] = Malla(n, V, F, [plano(color)], contorno=0, grueso=0, sombra=False)
         s.usado.add(n)
+    def _pestana(s, l, sg, cx, cz, a, b, r, M):
+        """parpado de arriba marcado y dos pestanas hacia afuera"""
+        s._trazo('parpado ' + l, [(cx - sg * a * 1.02, cz + b * .55), (cx - sg * a * .55, cz + b * .93), (cx, cz + b * 1.06), (cx + sg * a * .62, cz + b * .90), (cx + sg * a * 1.12, cz + b * .48)], r * 1.05, M, m=.0028)
+        for i, (u, v, du, dv) in enumerate(((1.06, .52, .50, .20), (.80, .82, .42, .34))): s._trazo(f'pest {l}{i}', [(cx + sg * a * u, cz + b * v), (cx + sg * a * (u + du * .6), cz + b * v + a * dv * .4), (cx + sg * a * (u + du), cz + b * v + a * dv)], r * .62, M, k=12, m=.0028)
     def expresion(s, x):
         # ceja_giro positivo = fruncir, igual que en los demas
         M = s.M; s.usado = set(); r = s.TR; ov = lambda cx, cz, a, b, g=0, n=40: np.array([(cx + a * math.cos(t) * math.cos(g) - b * math.sin(t) * math.sin(g), cz + a * math.cos(t) * math.sin(g) + b * math.sin(t) * math.cos(g)) for t in np.linspace(0, 2 * math.pi, n, endpoint=False)]); mx, mz = x['mira'][0] * .035, x['mira'][1] * .03; ez = -.045
         for j, sg in enumerate((1, -1)):
             ex = sg * .165; o = x['ojo']; ab = x['ab'][j]; l = 'lr'[j]; o = 'cerrado' if ab < .12 and o == 'normal' else o; by = ez + .135 + x['ceja'][j] * .05
             if o == 'normal':
-                a, b = .052, .082 * ab; s._mancha('ojo ' + l, ov(ex + mx, ez + mz, a, b), '#2A1822', M); q = ov(ex + mx, ez + mz, a * .74, b * .80); q[:, 1] = np.minimum(q[:, 1], ez + mz - b * .16 + .30 * (q[:, 0] - ex - mx) ** 2 / a); s._mancha('ambar ' + l, q, '#D08A2E', M, .0014)
-                s._mancha('pupila ' + l, ov(ex + mx, ez + mz - b * .05, a * .52, b * .52), '#170E16', M, .0018); s._mancha('brillo ' + l, ov(ex + mx - .018, ez + mz + b * .42, .0165, .0195 * min(1, ab * 1.2)), '#FFFFFF', M, .0024); s._mancha('brillito ' + l, ov(ex + mx + .021, ez + mz - b * .48, .0075, .0085), '#FFE9B8', M, .0024)
-                if ab < .8: s._trazo('parpado ' + l, [(ex + mx - a * 1.25, ez + mz + b * .80), (ex + mx, ez + mz + b * 1.02), (ex + mx + a * 1.25, ez + mz + b * .80)], r, M)
+                a, b = s.eo[0], s.eo[1] * ab; s._mancha('ojo ' + l, ov(ex + mx, ez + mz, a, b), '#2A1822', M); q = ov(ex + mx, ez + mz, a * .74, b * .80); q[:, 1] = np.minimum(q[:, 1], ez + mz - b * .16 + .30 * (q[:, 0] - ex - mx) ** 2 / a); s._mancha('ambar ' + l, q, s.IRIS[0], M, .0014)
+                s._mancha('pupila ' + l, ov(ex + mx, ez + mz - b * .05, a * .52, b * .52), '#170E16', M, .0018); s._mancha('brillo ' + l, ov(ex + mx - .018, ez + mz + b * .42, .0165, .0195 * min(1, ab * 1.2)), '#FFFFFF', M, .0024); s._mancha('brillito ' + l, ov(ex + mx + .021, ez + mz - b * .48, .0075, .0085), s.IRIS[1], M, .0024)
+                if s.pest: s._pestana(l, sg, ex + mx, ez + mz, a, b, r, M)
+                elif ab < .8: s._trazo('parpado ' + l, [(ex + mx - a * 1.25, ez + mz + b * .80), (ex + mx, ez + mz + b * 1.02), (ex + mx + a * 1.25, ez + mz + b * .80)], r, M)
             elif o == 'susto':
                 a = .100; s._mancha('blanco ' + l, ov(ex, ez, a, a * 1.06), '#FFFDF9', M); c_ = ov(ex, ez, a, a * 1.06); s._trazo('aro ' + l, np.vstack([c_, c_[:1]]), r * .72, M, k=60); s._mancha('pupila2 ' + l, ov(ex + mx, ez + mz, .026, .030), '#2A1822', M, .0014); s._mancha('brillo3 ' + l, ov(ex + mx - .008, ez + mz + .010, .008, .009), '#FFFFFF', M, .002); by += .055
             elif o == 'feliz': s._trazo('arco ' + l, [(ex - .062, ez - .012), (ex - .035, ez + .030), (ex, ez + .044), (ex + .035, ez + .030), (ex + .062, ez - .012)], r * 1.1, M)
             elif o == 'apretado': s._trazo('ang1 ' + l, [(ex + sg * .052, ez + .045), (ex - sg * .045, ez), (ex + sg * .052, ez - .042)], r * 1.05, M, k=40)
             else: s._trazo('cerrado ' + l, [(ex - .058, ez + .004), (ex, ez - .018), (ex + .058, ez + .004)], r * 1.05, M)
-            g = -x['ceja_giro'][j] * .045; s._trazo('ceja ' + l, [(ex - sg * .066, by + g), (ex - sg * .010, by + .020 + g * .1), (ex + sg * .066, by - .006 - g * .6)], r * 1.55, M, s.PELO[1])
+            g = -x['ceja_giro'][j] * .045; s._trazo('ceja ' + l, [(ex - sg * .066, by + g), (ex - sg * .010, by + .020 + g * .1), (ex + sg * .066, by - .006 - g * .6)], r * s.gc, M, s.CEJA)
         k = x['tam_boca']; bx, bz = x['boca_x'], -.215; b = x['boca']; q = lambda P: [(bx + u * k, bz + v * k) for u, v in P]
         if b == 'raya': s._trazo('raya', q([(-.050, 0), (0, -.004), (.050, 0)]), r * .95, M)
         elif b == 'triste': s._trazo('raya', q([(-.052, -.016), (0, .008), (.052, -.016)]), r * .95, M)
         elif b == 'nervioso': s._trazo('onda', q([(-.088, .008), (-.060, -.012), (-.030, .010), (0, -.013), (.030, .010), (.060, -.012), (.088, .004)]), r * .72, M, k=50)
+        elif b == 'picara': s._trazo('curva p', q([(-.062, -.004), (-.030, -.016), (.012, -.012), (.052, .012), (.074, .036)]), r * .95, M); s._trazo('com p', q([(.062, .044), (.078, .038), (.088, .026)]), r * .7, M)
         elif b == 'sonrisa': s._trazo('curva', q([(-.080, .020), (-.045, -.012), (0, -.022), (.045, -.012), (.080, .020)]), r * .95, M); s._trazo('com', q([(.070, .028), (.084, .020), (.092, .008)]), r * .7, M)
         else:
             if b == 'abierta': P = q([(-.060, .030), (0, .042), (.060, .030), (.062, -.010), (.036, -.052), (0, -.062), (-.036, -.052), (-.062, -.010)])
