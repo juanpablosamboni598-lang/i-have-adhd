@@ -84,5 +84,8 @@ El primer intento falló porque usó el estilo viejo. **No reutilizarlo.**
 Don Ramiro habla con edge-tts `es-MX-JorgeNeural` (−14 Hz, −6 %). El narrador se genera con Qwen3-TTS local.
 
 ## 7. Siguiente paso
-Pasar a `disenador` y `programador` las diferencias (sección 12 de la guía de estilo) y los arreglos de mezcla (final de la guía de audio). Pendiente del dueño: si se quitan los brillos metálicos de sus personajes; mientras no responda, no se tocan. Al terminar: comparar con los "cuadros patrón" de la guía, corregir, mandarle al dueño la prueba y la imagen lado a lado (la imagen no va al repo) y esperar.
+**27 dic 2026:** prueba 2 rediseñada (acabado pintado) y reanimada, en provisional: 9,83 s, sin narrador. Detalles y comandos en `prueba-estilo/DISENO.md`. **No se ha comparado con Niko:** en el contenedor nuevo faltan los videos.
+Pendiente del dueño: enlace nuevo de Dropbox (y permitir `*.dl.dropboxusercontent.com` en la red del entorno), sus muestras de voz, si se quita "Y te arden los ojos" (con ella dura unos 11 s) y si se quitan los brillos metálicos de sus personajes (mientras no responda, no se tocan).
+Después: `PRUEBA_TMP=<carpeta> ./montar.sh final <voz.wav>`, comparar con los "cuadros patrón" de la guía (la imagen lado a lado no va al repo), corregir, enviársela y esperar su aprobación. No publicar nada.
+Herramientas en un contenedor nuevo: no vienen instaladas. Se crean los entornos en `/home/user/tools/` con pip (`qwen-tts==0.1.1`, `edge-tts`, `faster-whisper` con `av<17`), `npm ci` en `remotion/`, y `vk.py` sale de la rama `kit-video`.
 Fuera de esta rama sigue pendiente el video diario del terremoto (sr13, rama `videos-geopolitica`): render parado en 6 de 9 escenas, a la espera del sí del dueño.

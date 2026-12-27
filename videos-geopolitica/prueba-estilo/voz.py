@@ -4,7 +4,7 @@ tts-venv:   python voz.py ramiro                                -> Don Ramiro: v
 Mismos parámetros que tts/multivoz.py con VOZPRE=dueno. MIVOZ = carpeta con sr_*.wav."""
 import os, sys
 D = os.path.join(os.environ['PRUEBA_TMP'], 'voz'); os.makedirs(D, exist_ok=True)
-GUION = 'No parpadees. Ese maniquí se mueve. Estaba a diez metros. Parpadeaste dos veces. Está a uno. Y te arden los ojos.'
+GUION = 'No parpadees. Ese maniquí se mueve. Estaba a diez metros. Parpadeaste dos veces. Está a uno.' + (' Y te arden los ojos.' if os.environ.get('ARDEN') == '1' else '')
 if sys.argv[1] == 'narr':
     import torch, soundfile as sf, numpy as np
     from qwen_tts import Qwen3TTSModel

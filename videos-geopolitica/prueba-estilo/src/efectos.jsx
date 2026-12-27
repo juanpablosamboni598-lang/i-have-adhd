@@ -1,8 +1,8 @@
 import React from 'react';
 import { OUT, COLOR } from './personajes';
-import { azar, mezcla } from './mundo';
+import { azar } from './mundo';
 import { AGUADA } from './Fondo';
-import { trazo, ruido1 } from './mano';
+import { trazo } from './mano';
 import { VIOLETA } from './sombras';
 const SK = COLOR.NICO.SK;
 
@@ -18,48 +18,29 @@ export const Aguada = ({ y = 0, op = 1, clip }) => <g clipPath={clip ? `url(#${c
 // Motas quietas en el aire: cuentan que el tiempo está parado. deriva en px (0 = congelado).
 export const Motas = ({ n = 26, deriva = 0, color = '#CFE3FF' }) => <g>{Array.from({ length: n }, (_, i) => { const x = 70 + azar(i) * 940, y = 480 + azar(i + 50) * 1100 + deriva * (0.5 + azar(i + 9)), r = 2.5 + azar(i + 90) * 5; return <circle key={i} cx={x} cy={y} r={r} fill={color} opacity={0.25 + 0.5 * azar(i + 20)} />; })}</g>;
 
-// Vista desde los ojos de Nico: dos párpados con pliegue, borde húmedo, pestañas y sombra blanda sobre la escena.
-// cierre 0 abierto … 1 cerrado (las dos líneas de pestañas se juntan en una curva hacia abajo); < 0 los saca del cuadro.
-export const Parpados = ({ cierre = 0.3 }) => {
-  const c = cierre, UC = 60 + 1030 * c, US = 330 + 655 * c, LC = 1698 - 608 * c, LS = 1509 - 524 * c;
-  const p1 = mezcla(SK[2], '#141A3C', 0.12), p2 = mezcla(SK[2], '#141A3C', 0.42), p3 = mezcla(SK[2], '#141A3C', 0.72), claro = mezcla(SK[1], SK[2], 0.35);
-  const arco = (yc, ys, d = 0) => `M-60 ${ys + d} Q540 ${2 * yc - ys + d} 1140 ${ys + d}`;
-  const en = (yc, ys, t) => { const q = 2 * yc - ys, y = (1 - t) ** 2 * ys + 2 * (1 - t) * t * q + t * t * ys; return [-60 + 1200 * t, y]; };
-  // pliegue de grosor variable: grueso en el centro y afinado en las puntas
-  const pliegue = (yc, ys, g) => `M20 ${en(yc, ys, 0.067)[1]} Q540 ${2 * yc - ys - g} 1060 ${en(yc, ys, 0.933)[1]} Q540 ${2 * yc - ys + g} 20 ${en(yc, ys, 0.067)[1]}Z`;
-  // pestaña: cuña curva; largo mayor en el centro, abierta hacia fuera
-  const pestana = (yc, ys, t, l, w, abre) => { const [x, y] = en(yc, ys, t), u = (t - 0.5) * 2, dx = u * l * abre, k = u * l * 0.22; return `M${x - w} ${y - 6} Q${x + dx * 0.35 - w * 0.4 - k} ${y + l * 0.62} ${x + dx} ${y + l} Q${x + dx * 0.35 + w * 0.8 - k} ${y + l * 0.55} ${x + w} ${y - 6}Z`; };
-  const arriba = Array.from({ length: 17 }, (_, i) => { const t = 0.07 + i * 0.05375; return pestana(UC, US, t, (92 + 34 * Math.sin(Math.PI * t)) * (0.86 + 0.24 * azar(i + 3)), 12, 0.62); });
-  const abajo = Array.from({ length: 12 }, (_, i) => { const t = 0.1 + i * 0.0727; return pestana(LC, LS, t, 52 * (0.82 + 0.34 * azar(i + 31)), 7.5, 0.7); });
-  const dp = 118 + 46 * Math.max(0, c); // al cerrar, la piel se estira y el pliegue se aleja del borde
-  // banda de borde irregular entre el párpado y su sombra: el defecto viaja con la piel
-  const borde = (yc, ys, d, k, a = 26) => Array.from({ length: 41 }, (_, i) => { const t = i / 40, [x, y] = en(yc, ys, t); return [x, y + d * (0.75 + 0.5 * Math.sin(Math.PI * t)) + ruido1(k, i / 3.2) * a + ruido1(k + 9, i * 0.9) * a * 0.4]; });
-  const banda = (yc, ys, d, k, fin, a) => `M${borde(yc, ys, d, k, a).join('L')}L1140 ${fin}L-60 ${fin}Z`;
+// Vista desde los ojos de Nico: abertura en almendra (lagrimal a la izquierda, pico alto descentrado), párpado oscuro y fuera de foco.
+// Las pestañas salen del borde HACIA FUERA, sobre la piel: finas, curvas, pocas y desiguales. Hacia dentro parecerían dientes.
+// cierre 0 abierto … 1 cerrado; < 0 los saca del cuadro.
+export const Parpados = ({ cierre = 0 }) => {
+  const c = Math.min(1, cierre), IZ = [8, 1004], DE = [1072, 872], U = 505 + 505 * c, L = 1398 - 376 * c, fuera = c < 0 ? -c * 900 : 0;
+  const k = (y) => (y - 0.25 * 938) / 0.75, cub = (P) => (t) => { const u = 1 - t; return [0, 1].map((i) => u * u * u * P[0][i] + 3 * u * u * t * P[1][i] + 3 * u * t * t * P[2][i] + t * t * t * P[3][i]); };
+  const sup = cub([IZ, [216, k(U) + 40], [690, k(U) - 40], DE]), inf = cub([IZ, [360, k(L) - 20], [830, k(L) + 20], DE]);
+  const pts = (F, dy = 0) => Array.from({ length: 41 }, (_, i) => { const [x, y] = F(i / 40); return [x, y + dy]; });
+  const zona = (F, y, dy = 0) => `M-200 ${y} L-200 ${IZ[1] + 40} L${pts(F, dy).join('L')} L1280 ${DE[1] - 40} L1280 ${y}Z`;
+  // pestaña: nace en el borde, sale en abanico y se curva hacia arriba (o hacia abajo) y afuera
+  const pestana = (F, t, l, w, s) => { const [x, y] = F(t), a = (t - 0.47) * 2, X = x + a * l * 0.95, Y = y - s * l * (1 - 0.3 * Math.abs(a)), mx = x + a * l * 0.18, my = y - s * l * 0.5; return `M${x - w} ${y + s * 5} Q${mx - w * 0.7} ${my} ${X} ${Y} Q${mx + w * 0.9} ${my + s * 6} ${x + w} ${y + s * 5}Z`; };
+  const arriba = [0.14, 0.23, 0.3, 0.4, 0.49, 0.6, 0.67, 0.77, 0.85, 0.91], abajo = [0.3, 0.44, 0.55, 0.69, 0.8];
+  const pliegue = (F, s, d, g) => trazo(Array.from({ length: 31 }, (_, i) => { const t = 0.05 + (i / 30) * 0.9, [x, y] = F(t); return [x, y - s * d * (0.35 + 0.65 * Math.sin(Math.PI * t))]; }), g, 5, { amp: 3, punta: 160 });
+  const piel = (F, s, id) => <g transform={`translate(0 ${-s * fuera})`}>
+    <path d={zona(F, s > 0 ? -1000 : 2900, s * 26)} fill="#0E0812" opacity="0.55" style={{ filter: 'blur(26px)' }} />
+    <g style={{ filter: 'blur(6px)' }}><path d={zona(F, s > 0 ? -1000 : 2900)} fill={`url(#${id})`} />
+      <path d={trazo(pts(F, -s * 9), 36, 7, { amp: 3, punta: 60 })} fill="#0D0812" /></g>
+    <path d={pliegue(F, s, s > 0 ? 262 - 60 * Math.max(0, c) : 124, s > 0 ? 24 : 13)} fill="#120A14" opacity="0.75" style={{ filter: 'blur(5px)' }} />
+    <path d={(s > 0 ? arriba : abajo).map((t, i) => pestana(F, t, (s > 0 ? 142 : 74) * (0.68 + 0.62 * azar(i * 3 + (s > 0 ? 2 : 7))), s > 0 ? 8.5 : 5.5, s)).join('')} fill="#0B0710" style={{ filter: 'blur(1.8px)' }} />
+  </g>;
   return <g>
-    <defs><Pulso id="paP" escala={10} frec={0.012} />
-      <clipPath id="paCS"><path d={`${arco(UC, US)} V-900 H-60Z`} /></clipPath><clipPath id="paCI"><path d={`${arco(LC, LS)} V2900 H-60Z`} /></clipPath></defs>
-    {/* sombra dura que el párpado y sus pestañas echan sobre lo que se ve */}
-    <path d={`${arco(UC, US, 46)} V-900 H-60Z`} fill={VIOLETA.noche} opacity="0.75" style={{ mixBlendMode: 'multiply' }} filter="url(#paP)" /><path d={`${arco(LC, LS, -20)} V2900 H-60Z`} fill={VIOLETA.noche} opacity="0.7" style={{ mixBlendMode: 'multiply' }} filter="url(#paP)" />
-    {/* párpado de abajo: tono, dos sombras duras, aguada y arrugas */}
-    <path d={`${arco(LC, LS)} V2900 H-60Z`} fill={claro} />
-    <g clipPath="url(#paCI)" style={{ isolation: 'isolate' }}><path d={`${arco(LC, LS)} V2900 H-60Z`} fill={claro} />
-      <path d={banda(LC, LS, 66, 3, 2900)} fill={p1} /><path d={banda(LC, LS, 168, 4, 2900, 44)} fill={p2} /><path d={banda(LC, LS, 330, 5, 2900, 60)} fill={p3} />
-      <Aguada y={LC - 1200} /><Aguada y={LC - 1000} op={0.6} />
-      <path d={pliegue(LC + 84, LS + 70, 11)} fill="#4A2A22" opacity="0.8" filter="url(#paP)" /><path d={pliegue(LC + 182, LS + 130, 7)} fill="#4A2A22" opacity="0.5" filter="url(#paP)" />
-      <path d={trazo(borde(LC, LS, 20, 12, 5), 13, 2)} fill="#F2B7A0" opacity="0.85" />
-    </g>
-    <path d={trazo(borde(LC, LS, 0, 15, 4), 15, 7, { amp: 2 })} fill={OUT} />
-    <path d={abajo.join('')} fill={OUT} filter="url(#paP)" />
-    {/* párpado de arriba: luz junto al borde, pliegue hondo y sombra */}
-    <path d={`${arco(UC, US)} V-900 H-60Z`} fill={claro} />
-    <g clipPath="url(#paCS)" style={{ isolation: 'isolate' }}><path d={`${arco(UC, US)} V-900 H-60Z`} fill={claro} />
-      <path d={banda(UC, US, -88, 6, -900)} fill={p1} /><path d={banda(UC, US, -dp - 40, 7, -900, 40)} fill={p2} /><path d={banda(UC, US, -dp - 260, 8, -900, 70)} fill={p3} />
-      <Aguada y={UC - 1500} /><Aguada y={UC - 1100} op={0.6} />
-      <path d={pliegue(UC - dp, US - dp * 0.8, 18)} fill="#33191A" opacity="0.92" filter="url(#paP)" /><path d={pliegue(UC - dp - 96, US - dp - 40, 8)} fill="#4A2A22" opacity="0.6" filter="url(#paP)" />
-      <path d={trazo(borde(UC, US, -25, 16, 5), 12, 4)} fill="#F2B7A0" opacity="0.8" />
-    </g>
-    <path d={trazo(borde(UC, US, 0, 18, 5), 30, 11, { amp: 2 })} fill={OUT} />
-    <path d={arriba.join('')} fill={OUT} filter="url(#paP)" />
+    <defs>{[['paU', 0, 1], ['paL', 1, 0]].map(([id, y1, y2]) => <linearGradient key={id} id={id} gradientUnits="userSpaceOnUse" x1="0" x2="0" y1={id === 'paU' ? U - 520 : L + 520} y2={id === 'paU' ? U + 260 : L - 260}><stop offset="0" stopColor="#1B1220" /><stop offset="0.55" stopColor="#4A2F38" /><stop offset="1" stopColor="#3A2530" /></linearGradient>)}</defs>
+    {piel(inf, -1, 'paL')}{piel(sup, 1, 'paU')}
   </g>;
 };
 
@@ -96,12 +77,14 @@ export const OjoGigante = ({ cx = 540, cy = 930, r = 15.4, caida = 0.06, rojez =
     {children}
   </g>;
 };
-// Haz de linterna: cono con centro más claro, borde marcado y polvo dentro. de (x,y) a (x2,y2) con radio r2
-export const HazLinterna = ({ x, y, x2, y2, r1 = 22, r2 = 190, op = 1, id = 'hz', polvo = 0 }) => { const a = Math.atan2(y2 - y, x2 - x) + Math.PI / 2, c = Math.cos(a), s = Math.sin(a);
-  const g = (a * 180) / Math.PI, h = (m) => `M${x + c * r1 * m} ${y + s * r1 * m} L${x - c * r1 * m} ${y - s * r1 * m} L${x2 - c * r2 * m} ${y2 - s * r2 * m} A${r2 * m} ${r2 * m * 0.9} ${g} 0 1 ${x2 + c * r2 * m} ${y2 + s * r2 * m}Z`;
-  return <g opacity={op}><defs><filter id={`${id}w`} filterUnits="userSpaceOnUse" x="0" y="300" width="1080" height="1300"><feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="3" seed="9" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="15" xChannelSelector="R" yChannelSelector="G" /><feGaussianBlur stdDeviation="1.6" /></filter><linearGradient id={id} gradientUnits="userSpaceOnUse" x1={x} y1={y} x2={x2 + (x2 - x) * 0.45} y2={y2 + (y2 - y) * 0.45}><stop offset="0" stopColor="#FFF9DC" stopOpacity="0.95" /><stop offset="0.45" stopColor="#FFE58A" stopOpacity="0.62" /><stop offset="1" stopColor="#FFD65A" stopOpacity="0.34" /></linearGradient></defs>
-    <g filter={`url(#${id}w)`}><path d={h(1)} fill={`url(#${id})`} /><path d={h(0.6)} fill={`url(#${id})`} opacity="0.75" /></g>
-    {polvo ? Array.from({ length: 9 }, (_, i) => { const t = 0.2 + 0.7 * azar(i + 4), k = (azar(i + 40) - 0.5) * 1.5, r = r1 + (r2 - r1) * t; return <circle key={i} cx={x + (x2 - x) * t + c * r * k} cy={y + (y2 - y) * t + s * r * k - polvo * (0.4 + azar(i))} r={2.5 + 3 * azar(i + 8)} fill="#FFFFFF" opacity="0.85" />; }) : null}
-    <circle cx={x} cy={y} r={r1 * 1.7} fill="#FFF3B0" opacity="0.45" /><circle cx={x} cy={y} r={r1 * 0.95} fill="#FFFFFF" opacity="0.9" /></g>; };
+// Haz de linterna pintado: tres aguadas de borde irregular que se van apagando, con polvo dentro. De (x,y) a (x2,y2) con radio r2
+export const HazLinterna = ({ x, y, x2, y2, r1 = 22, r2 = 190, op = 1, id = 'hz', polvo = 0, foco = true }) => { const a = Math.atan2(y2 - y, x2 - x) + Math.PI / 2, c = Math.cos(a), s = Math.sin(a);
+  const g = (a * 180) / Math.PI, h = (m) => `M${x + c * r1 * m} ${y + s * r1 * m} L${x - c * r1 * m} ${y - s * r1 * m} L${x2 - c * r2 * m} ${y2 - s * r2 * m} A${r2 * m} ${r2 * m * 0.8} ${g} 0 1 ${x2 + c * r2 * m} ${y2 + s * r2 * m}Z`;
+  const filtro = (n, sc, b) => <filter id={`${id}w${n}`} filterUnits="userSpaceOnUse" x="-100" y="200" width="1280" height="1500" colorInterpolationFilters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed={9 + n} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={sc} xChannelSelector="R" yChannelSelector="G" /><feGaussianBlur stdDeviation={b} /></filter>;
+  return <g opacity={op}><defs>{filtro(1, 44, 11)}{filtro(2, 34, 5)}{filtro(3, 26, 3)}
+      <radialGradient id={id} gradientUnits="userSpaceOnUse" cx={x} cy={y} r={Math.hypot(x2 - x, y2 - y) * 1.32}><stop offset="0" stopColor="#FFF6D6" stopOpacity="0.95" /><stop offset="0.4" stopColor="#FFE9AE" stopOpacity="0.6" /><stop offset="0.78" stopColor="#FFDD94" stopOpacity="0.3" /><stop offset="1" stopColor="#FFD98A" stopOpacity="0" /></radialGradient></defs>
+    <path d={h(1.06)} fill={`url(#${id})`} opacity="0.42" filter={`url(#${id}w1)`} /><path d={h(0.82)} fill={`url(#${id})`} opacity="0.42" filter={`url(#${id}w2)`} /><path d={h(0.45)} fill={`url(#${id})`} opacity="0.4" filter={`url(#${id}w3)`} />
+    {polvo ? Array.from({ length: 9 }, (_, i) => { const t = 0.2 + 0.7 * azar(i + 4), k = (azar(i + 40) - 0.5) * 1.4, r = r1 + (r2 - r1) * t; return <circle key={i} cx={x + (x2 - x) * t + c * r * k} cy={y + (y2 - y) * t + s * r * k - polvo * (0.4 + azar(i))} r={1.8 + 2.4 * azar(i + 8)} fill="#FFFDF2" opacity="0.75" />; }) : null}
+    {foco ? <><circle cx={x} cy={y} r={r1 * 2.1} fill="#FFF0B8" opacity="0.4" style={{ filter: 'blur(7px)' }} /><circle cx={x} cy={y} r={r1 * 0.8} fill="#FFFFFF" opacity="0.9" style={{ filter: 'blur(1.5px)' }} /></> : null}</g>; };
 // Anillo fino del golpe: círculo de 3 px que crece y sale de cuadro en 5 cuadros. t 0…1
 export const Anillo = ({ cx = 540, cy = 800, t = 0 }) => (t > 0 && t < 1 ? <path d={trazo(Array.from({ length: 121 }, (_, i) => { const a = (i / 120) * 6.4 - 1, r = 180 + 1050 * t; return [cx + Math.cos(a) * r, cy + Math.sin(a) * r]; }), 5, 3, { amp: 3, paso: 160 })} fill="#FFFDF4" opacity={0.95 - 0.35 * t} /> : null);
