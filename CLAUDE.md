@@ -30,5 +30,7 @@ trend-researcher → storytelling-director → scriptwriter → voice-producer �
 - Ver y oír referencias: `vk` y Gemini. La clave va por el proxy: `GEMINI_API_KEY=puesta-por-el-proxy`. Cupo gratis de 20 consultas al día por modelo; si da 429, `KIT_GEMINI_MODEL=gemini-3.5-flash-lite`, que también acepta video.
 
 ## Estado
-- 27 dic: rama, agentes y 8 fichas hechos. Xeno rediseñado en 3D (`motor/muneco.py`, `motor/dibujos.py`; hoja con `personaje/hoja.py`, comparación en `personaje/xeno_antes_despues.jpg`). Falta el visto bueno del dueño, una grabación limpia de Marco y el Short de prueba.
-- Tiempo de render: 40 s por imagen de 900x1200 con 32 muestras. Antes del Short hay que probar una forma más rápida.
+- 27 dic: rama, agentes y 8 fichas hechos. El dueño aprobó el estilo 3D ("ese estilo está bien") y pidió copiar mejor a los personajes de las referencias.
+- 27 dic: Xeno v2 con medidas de las referencias: cabeza cilíndrica, torso de 1,85 cabezas de ancho, brazos y manos de bloque, juntas negras, tela pintada y sol duro. Vecinos propios: Tila (abuela), Toño (panadero) y Nina (niña). Código en `motor/`; prueba con `personaje/reparto.py`; imagen `personaje/xeno_v2.jpg`. Falta el visto bueno.
+- Falta una grabación limpia de Marco (10 a 20 s) y el Short de prueba.
+- Render: 60 s por imagen de 1080x1920 con 20-24 muestras. Son demasiadas horas para un Short entero: hay que bajar tamaño y muestras y ampliar después.

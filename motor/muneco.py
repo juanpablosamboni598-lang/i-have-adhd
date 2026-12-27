@@ -74,71 +74,88 @@ class Muneco:
         if not os.path.exists(ruta): D.cara_xeno(ruta, **k)
         s.car.active_material.node_tree.nodes[s.car.active_material['img']].image = bpy.data.images.load(ruta, check_existing=True)
 
+ZC, ZT, AN = 1.10, 2.10, 1.28   # cadera, hombros y ancho del torso: 1,85 cabezas, medido en las referencias
+def cuerpo(n, piel, torso, pierna, zapato, suela, puno=None, manga=None, alto=1., linea='#0B0A10'):
+    """Cuerpo de bloques común: torso ancho en dos piezas, brazos gruesos, mano del ancho del brazo, junta negra entre piezas."""
+    s = Muneco(); s.n = n; J = s.J = {}; s.z0 = ZC; s.P = P = {}; neg = mat(linea, .8); s.piel = mat(piel, .72, .05); T, L = mat(torso, .82, .17), mat(pierna, .82, .17); M = mat(manga, .82, .17) if manga else T; s.T = T
+    for k, p in dict(raiz=(0, 0, 0), cadera=(0, 0, ZC), torso=(0, 0, ZC), cabeza=(0, 0, ZT), hombroI=(-.80, 0, 1.96), hombroD=(.80, 0, 1.96), codoI=(-.965, 0, 1.55), codoD=(.965, 0, 1.55), piernaI=(-.325, 0, 1.08), piernaD=(.325, 0, 1.08), rodillaI=(-.325, 0, .60), rodillaD=(.325, 0, .60)).items(): J[k] = vacio(n + '_' + k, p); P[k] = []
+    for l, q in (('I', -1), ('D', 1)):
+        x = .325*q; s.__dict__['muslo'+l] = a = bloque('muslo', (x, 0, .853), (.625, .60, .486), L, .045, seg=4); s.__dict__['canilla'+l] = b = bloque('canilla', (x, 0, .405), (.625, .60, .39), L, .045, seg=4)
+        P['pierna'+l] += [a, bloque('junta', (x, 0, .605), (.60, .57, .05), neg, .01)]; s.__dict__['zapato'+l] = t = bloque('zapato', (x, -.05, .135), (.635, .72, .16), mat(zapato, .6), .05); P['rodilla'+l] += [b, t, bloque('suela', (x, -.055, .035), (.655, .76, .07), mat(suela, .7), .02), bloque('junta', (x, 0, .205), (.605, .58, .035), neg, .01)]
+        x = .965*q; w = .60; P['hombro'+l] += [bloque('brazo', (x, 0, 1.808), (w, .60, .548), M, .05, (.98, .98), 4)]
+        P['codo'+l] += [bloque('antebrazo', (x, 0, 1.32), (w*.985, .59, .405), M, .045, seg=4), bloque('junta', (x, 0, 1.54), (.56, .56, .06), neg, .01), bloque('junta', (x, 0, 1.11), (.575, .565, .04), neg, .01), bloque('mano', (x, 0, .962), (.58, .57, .285), s.piel, .05, (.93, .93), 4)]
+        if puno: P['codo'+l].append(bloque('puno', (x, 0, 1.165), (.615, .61, .09), mat(puno, .8, .1), .025))
+    s.torso = bloque('torso', (0, 0, 1.695), (AN, .62, .83), T, .05, (.985, .985), 4); s.cintura = bloque('cintura', (0, 0, 1.177), (AN*.985, .61, .186), T, .04, seg=4); P['torso'] += [s.torso, bloque('junta', (0, 0, 1.28), (AN*.95, .585, .05), neg, .01), s.cintura]
+    # cabeza: cilindro de cantos redondos, no una bola
+    s.cab = superelipse('cabeza', (0, 0, ZT + .345), (.74, .72, .71), s.piel, .36, .86, K=44); P['cabeza'] += [s.cab, bloque('cuello', (0, 0, ZT + .01), (.40, .38, .10), s.piel, .04)]; return s
+def arma(s):
+    for k, o in s.P.items(): cuelga(o, s.J[k])
+    for h, p in [('cadera', 'raiz'), ('torso', 'cadera'), ('cabeza', 'torso'), ('hombroI', 'torso'), ('hombroD', 'torso'), ('codoI', 'hombroI'), ('codoD', 'hombroD'), ('piernaI', 'cadera'), ('piernaD', 'cadera'), ('rodillaI', 'piernaI'), ('rodillaD', 'piernaD')]: cuelga([s.J[h]], s.J[p])
+    return s
+def frente_torso(s, ruta): s.P['torso'].append(pega('ropa', ruta, s.torso, (0, 0, 1.70), AN*.985, .80, N=60))
+def ponle_cara(s, ruta): s.car = pega('cara', ruta, s.cab, (0, 0, ZT + .30), .72, .5766, N=70); s.P['cabeza'].append(s.car)
+def mechon(s, p, l, m, r, g=.12, an=1, punta=2.6, dobla=.2):
+    """Mechón grueso de punta roma, como el pelo de una sola pieza de las referencias."""
+    N, K = 20, 14; v, f = [], []
+    for i in range(K + 1):
+        u = i / K; w = g * max(0, 1 - u**punta)**.62 * (.86 + .3*u*(1-u))
+        for j in range(N): a = 2*pi*j/N; v.append((w*cos(a) + l*dobla*u*u, w*.66*sin(a), -l*u))
+    for i in range(K):
+        for j in range(N): f.append((i*N+j, i*N+(j+1) % N, (i+1)*N+(j+1) % N, (i+1)*N+j)[::-1])
+    o = _malla('mechon', v, f, m); o.location = p; o.rotation_euler = [math.radians(z) for z in r]; o.scale.x = an; s.P['cabeza'].append(o); return o
+
 def xeno():
-    s = Muneco(); s.n = 'xeno'; J = s.J = {}
-    piel, verde, verde2, azul, pelo, gorra, ama, bl, sue = mat('#FBF3EF', .5), mat('#22A650', .72, .10), mat('#12763A', .75, .08), mat('#2B3C7E', .8, .14), mat('#2A2436', .42), mat('#211D29', .62, .10), mat('#FFC21F', .45), mat('#F4F4F6', .5), mat('#1FA04C', .55)
-    zc = 1.12; s.z0 = zc
-    for n, p in dict(raiz=(0, 0, 0), cadera=(0, 0, zc), torso=(0, 0, zc), cabeza=(0, 0, 2.10), hombroI=(-.66, 0, 1.93), hombroD=(.66, 0, 1.93), codoI=(-.80, 0, 1.52), codoD=(.80, 0, 1.52), piernaI=(-.285, 0, 1.1), piernaD=(.285, 0, 1.1), rodillaI=(-.285, 0, .62), rodillaD=(.285, 0, .62)).items(): J[n] = vacio('xeno_' + n, p)
-    P = {k: [] for k in J}
-    # piernas y tenis
+    verde, verde2, azul, bl, sue, negro, ama = '#1FA84C', '#0F6E34', '#2A3E8C', '#F3F3F5', '#1E9C49', '#1D1A25', '#FFC21A'
+    s = cuerpo('xeno', '#F7EFEA', verde, azul, bl, sue, verde2); P = s.P; H = P['cabeza']; Z = ZT + .345; pelo = mat('#221D2C', .5, .12); neg = mat('#07060A', .8)
+    frente_torso(s, D.buzo_frente(f'{TMP}/buzo.png')); P['torso'].append(superelipse('cuello', (0, -.01, ZT + .0), (.62, .56, .15), mat(verde2, .82, .12), .45, .8))
     for l, q in (('I', -1), ('D', 1)):
-        x = .285 * q; a = bloque('muslo', (x, 0, .86), (.555, .56, .62), azul, .07); b = bloque('canilla', (x, 0, .41), (.55, .55, .54), azul, .07); P['pierna'+l] += [a]; P['rodilla'+l] += [b]
-        r1, r2 = D.jean(f'{TMP}/jean{l}', q); P['pierna'+l].append(pega('jean', r1, a, (x, 0, .86), .53, .60)); P['rodilla'+l].append(pega('jean', r2, b, (x, 0, .42), .53, .50))
-        P['rodilla'+l] += [bloque('doblez', (x, 0, .20), (.575, .575, .11), mat('#1D2A5E', .8, .1), .04), bloque('suela', (x, -.115, .05), (.60, .88, .10), sue, .045)]
-        t = bloque('tenis', (x, -.11, .16), (.565, .84, .20), bl, .09); P['rodilla'+l] += [t, pega('cordon', D.tenis(f'{TMP}/tenis.png'), t, (x, -.385, .2), .40, .25, (0, 0, -1), (0, 1, 0))]
-    # buzo
-    t = bloque('torso', (0, 0, 1.60), (1.16, .64, 1.0), verde, .115, (1.03, 1.03)); P['torso'] += [t, pega('buzo', D.buzo_frente(f'{TMP}/buzo.png'), t, (0, 0, 1.585), 1.12, .97, N=60)]
-    P['torso'] += [superelipse('cuello', (0, -.01, 2.10), (.74, .64, .24), verde2, .55, .75)]
-    for q in (-1, 1): P['torso'] += [tubo('cordon', [(q*.15, -.30, 2.05), (q*.165, -.352, 1.98), (q*.16, -.350, 1.84), (q*.165, -.345, 1.73)], .017, bl), superelipse('nudo', (q*.165, -.352, 1.715), (.055, .05, .075), bl, .8, .8)]
-    # brazos
-    for l, q in (('I', -1), ('D', 1)):
-        a = bloque('brazo', (q*.80, 0, 1.75), (.43, .47, .60), verde, .10); b = bloque('antebrazo', (q*.805, 0, 1.33), (.42, .46, .46), verde, .09); P['hombro'+l] += [a]; P['codo'+l] += [b, bloque('puno', (q*.805, 0, 1.115), (.435, .475, .10), verde2, .04), bloque('mano', (q*.805, 0, .965), (.385, .42, .27), piel, .095)]
-    # cabeza: bloque muy redondeado
-    cb = superelipse('cabeza', (0, 0, 2.62), (1.06, .98, .96), piel, .42, .52); P['cabeza'] += [cb]
-    s.car = pega('cara', D.cara_xeno(f'{TMP}/xeno_base.png'), cb, (0, 0, 2.535), .99, .793, N=70); P['cabeza'] += [s.car]
-    for q in (-1, 1): P['cabeza'] += [superelipse('oreja', (q*.525, .02, 2.52), (.10, .20, .24), piel, .7, .7)]
-    # pelo: casco por detrás + mechones
-    P['cabeza'] += [superelipse('nuca', (0, .085, 2.67), (1.12, .92, .94), pelo, .5, .55, -.80)]
-    def mechon(p, l, an, r, g=.13):
-        N = 14; v, f = [], []; 
-        for i in range(9):
-            u = i / 8; w = g * (1 - u**1.7) * (.8 + .5*u*(1-u)); 
-            for j in range(N): a = 2*pi*j/N; v.append((w*cos(a) + l*.28*u*u, w*.62*sin(a), -l*u))
-        for i in range(8):
-            for j in range(N): f.append((i*N+j, i*N+(j+1)%N, (i+1)*N+(j+1)%N, (i+1)*N+j)[::-1])
-        o = _malla('mechon', v, f, pelo); o.location = p; o.rotation_euler = [math.radians(z) for z in r]; o.scale.x = an; P['cabeza'].append(o)
-    for q in (-1, 1): # mechones cortos que asoman por los lados
-        for p, l, r, g in [((.49, -.27, 2.84), .30, (4, 2, -20), .115), ((.525, -.10, 2.80), .32, (0, -12, 0), .125), ((.545, .10, 2.74), .36, (0, -17, 10), .13), ((.535, .28, 2.66), .36, (0, -15, 30), .13), ((.45, .42, 2.60), .36, (10, -8, 55), .13)]: mechon((q*p[0], p[1], p[2]), l, q, (r[0], r[1]*q, r[2]*q), g)
-    for x, l, an, ry in [(-.36, .20, -1, 14), (-.20, .17, -1, 8), (-.04, .13, 1, 0), (.13, .16, 1, -6), (.30, .20, 1, -14)]: mechon((x, -.455, 2.965), l, an, (-6, ry, 0), .105)
-    for x in (-.32, -.11, .11, .32): mechon((x, .47, 2.62), .42, 1 if x > 0 else -1, (16, -x*20, 0), .16)
-    # gorra
-    zg = 2.93; cap = superelipse('gorra', (0, .02, zg), (1.17, 1.10, .80), gorra, .72, .66, 0.); P['cabeza'] += [cap, superelipse('banda', (0, .02, zg + .012), (1.185, 1.115, .075), mat('#17141D', .7, .05), .4, .66)]
-    def sup(u, w): Pw = lambda v, e: math.copysign(abs(v)**e, v); return (.588*Pw(cos(u), .72)*Pw(cos(w), .66), .02 + .553*Pw(cos(u), .72)*Pw(sin(w), .66), zg + .402*Pw(sin(u), .72))
-    for w in [pi/2 + k*pi/3 + pi/6 for k in range(6)]: P['cabeza'].append(tubo('costura', [sup(u*pi/2/14*.995, w) for u in range(15)], .0085, mat('#0B0910', .7)))
-    P['cabeza'] += [superelipse('boton', (0, .02, zg + .405), (.17, .17, .085), ama, .8, .8), pega('signo', D.signo_gorra(f'{TMP}/signo.png'), cap, (0, 0, zg + .205), .37, .41)]
-    # visera amarilla curva
-    v, f = [], []; NA, NR = 40, 10
+        a, b = D.jean(f'{TMP}/jean{l}', q); P['pierna'+l].append(pega('jean', a, s.__dict__['muslo'+l], (.325*q, 0, .86), .61, .49)); P['rodilla'+l].append(pega('jean', b, s.__dict__['canilla'+l], (.325*q, 0, .40), .61, .39)); P['rodilla'+l].append(pega('cordon', D.tenis(f'{TMP}/tenis.png'), s.__dict__['zapato'+l], (.325*q, 0, .14), .42, .14))
+        P['torso'] += [tubo('cordon', [(q*.13, -.285, ZT + .01), (q*.15, -.335, ZT - .05), (q*.15, -.332, ZT - .20), (q*.155, -.328, ZT - .30)], .019, mat(bl, .6)), superelipse('nudo', (q*.155, -.330, ZT - .315), (.06, .05, .08), mat(bl, .6), .6, .8)]
+    P['torso'].append(pega('resorte', D.resorte(f'{TMP}/resorte.png'), s.cintura, (0, 0, 1.177), AN*.97, .18, N=50)); ponle_cara(s, D.cara_xeno(f'{TMP}/xeno_base.png'))
+    # pelo en bloque, con mechones gruesos
+    H += [superelipse('nuca', (0, .075, Z + .03), (.80, .70, .66), pelo, .42, .8, -.78)]
+    for q in (-1, 1): # capas pegadas a la cabeza, con punta, que se abren un poco abajo
+        for p, l, r, g in [((.335, -.215, .22), .27, (3, 3, -35), .085), ((.365, -.10, .20), .33, (0, -5, -8), .10), ((.375, .04, .19), .37, (0, -9, 6), .105), ((.365, .18, .17), .40, (0, -8, 28), .11), ((.30, .30, .13), .40, (4, -6, 50), .115)]: mechon(s, (q*p[0], p[1], Z + p[2]), l, pelo, (r[0], r[1]*q, r[2]*q), g, q, 1.75, .26)
+    for x in (-.18, -.02, .15): mechon(s, (x, .37, Z + .10), .42, pelo, (8, -x*22, 0), .125, 1 if x > 0 else -1, 1.9)
+    for x, l, a, ry in [(-.24, .20, -1, 12), (-.09, .16, -1, 4), (.07, .15, 1, -2), (.23, .20, 1, -12)]: mechon(s, (x, -.325 + abs(x)*.12, Z + .30), l, pelo, (-3, ry, x*60), .085, a)
+    # gorra: seis gajos, costura negra, visera ancha
+    zg = Z + .235; A, B, HH, e1, e2 = .86, .85, .62, .62, .88; g = mat(negro, .8, .14); cap = superelipse('gorra', (0, .015, zg), (A, B, HH), g, e1, e2, 0.); H += [cap, superelipse('banda', (0, .015, zg + .015), (A*1.012, B*1.012, .085), mat('#0E0C13', .8), .35, e2)]
+    Pw = lambda v, e: math.copysign(abs(v)**e, v); sup = lambda u, w: (A*.503*Pw(cos(u), e1)*Pw(cos(w), e2), .015 + B*.503*Pw(cos(u), e1)*Pw(sin(w), e2), zg + HH*.503*Pw(sin(u), e1))
+    for k in range(6): w = pi/2 + k*pi/3 + pi/6; H.append(tubo('costura', [sup(u*pi/2/14*.995, w) for u in range(15)], .008, neg))
+    H += [superelipse('boton', (0, .015, zg + HH*.5 + .003), (.13, .13, .065), mat(ama, .6), .7, .9), pega('signo', D.signo_gorra(f'{TMP}/signo.png'), cap, (0, 0, zg + .165), .27, .30)]
+    v, f = [], []; NA, NR = 48, 10; W = NA + 1; T = (NR + 1)*W
     for lado in (0, 1):
         for i in range(NR + 1):
-            for j in range(NA + 1):
-                a = pi * (.09 + .82*j/NA); u = i/NR; ex = .66; bx, by = .575*math.copysign(abs(cos(a))**ex, cos(a)), -.535*abs(sin(a))**ex
-                fx = bx * (1 + .035*u*sin(a)); fy = by - .40*u*max(0, sin(a) - .28)**.62; z = -.115*(abs(cos(a))**2.4)*(.35 + .65*u) - .055*u*u
-                v.append((fx, fy + .02, zg + .012 + z - lado*.034))
-    W = NA + 1; T = (NR + 1) * W
+            for j in range(W): a = pi*(.06 + .88*j/NA); u = i/NR; bx, by = A*.495*Pw(cos(a), e2), .015 - B*.495*Pw(sin(a), e2); sa = max(0, sin(a) - .18)/.82; v.append((bx*(1 + .06*u*sa), by - .345*u*sa**.6, zg + .018 - .075*abs(cos(a))**2*(.3 + .7*u) - .045*u*u - lado*.038))
     for i in range(NR):
         for j in range(NA): k = i*W + j; f += [(k, k+W, k+W+1, k+1), (T+k, T+k+1, T+k+W+1, T+k+W)]
-    for j in range(NA): k = NR*W + j; f.append((k, T+k, T+k+1, k+1)); f.append((j, j+1, T+j+1, T+j))
-    vis = _malla('visera', v, f, ama); b = vis.modifiers.new('b', 'BEVEL'); b.width = .018; b.segments = 4; b.limit_method = 'ANGLE'; b.angle_limit = .9; P['cabeza'].append(vis)
-    pesp = []
-    for j in range(3, NA - 2): k = int(NR*.86)*W + j; pesp.append((v[k][0], v[k][1], v[k][2] + .002))
-    for j in range(0, len(pesp) - 1, 2): P['cabeza'].append(tubo('puntada', [pesp[j], pesp[j+1]], .006, mat('#B87A08', .7)))
-    for k, o in P.items(): cuelga(o, J[k])
-    for h, p in [('cadera', 'raiz'), ('torso', 'cadera'), ('cabeza', 'torso'), ('hombroI', 'torso'), ('hombroD', 'torso'), ('codoI', 'hombroI'), ('codoD', 'hombroD'), ('piernaI', 'cadera'), ('piernaD', 'cadera'), ('rodillaI', 'piernaI'), ('rodillaD', 'piernaD')]: cuelga([J[h]], J[p])
-    return s
+    for j in range(NA): k = NR*W + j; f += [(k, T+k, T+k+1, k+1), (j, j+1, T+j+1, T+j)]
+    vis = _malla('visera', v, f, mat(ama, .7, .08)); b = vis.modifiers.new('b', 'BEVEL'); b.width = .012; b.segments = 3; b.limit_method = 'ANGLE'; b.angle_limit = .9; H.append(vis)
+    H.append(tubo('puntada', [(v[k][0], v[k][1], v[k][2] + .002) for k in range(int(NR*.8)*W + 4, int(NR*.8)*W + W - 4)], .0045, mat('#7A4E04', .8)))
+    return arma(s)
+
+def vecino(n, piel, torso, pierna, zapato, pelo, tipo, ca, cb='#FFFFFF', cara={}, peinado='corto', manga=None, alto=1.):
+    """Secundarios propios, sencillos: ojos de punto y una silueta distinta cada uno."""
+    s = cuerpo(n, piel, torso, pierna, zapato, '#1A1620', manga=manga); H = s.P['cabeza']; Z = ZT + .345; m = mat(pelo, .6, .12)
+    frente_torso(s, D.pecho(f'{TMP}/{n}_p.png', tipo, ca, cb)); ponle_cara(s, D.cara_vecino(f'{TMP}/{n}_c.png', **cara))
+    if peinado != 'calvo': H += [superelipse('pelo', (0, .055, Z + .06), (.83, .76, .72), m, .46, .82, -.55 if peinado in ('mono', 'corto', 'gorro') else -.8)]
+    if peinado == 'mono':
+        H += [superelipse('mono', (0, .06, Z + .50), (.40, .40, .34), m, .8, .9)]
+        for q in (-1, 1): mechon(s, (q*.10, -.30, Z + .33), .34, m, (-4, -q*52, 0), .15, q, 3, .1)
+    if peinado == 'coletas':
+        for q in (-1, 1): H.append(superelipse('liga', (q*.42, .02, Z + .10), (.13, .15, .15), mat(ca, .6), .7, .8)); mechon(s, (q*.46, .02, Z + .16), .56, m, (0, -q*16, 0), .17, q, 4, .08)
+        for x, a in ((-.17, -1), (.02, 1), (.20, 1)): mechon(s, (x, -.31, Z + .33), .23, m, (-4, -x*50, 0), .125, a, 3.4)
+    if peinado == 'corto':
+        for x, a in ((-.24, -1), (-.08, -1), (.09, 1), (.25, 1)): mechon(s, (x, -.29, Z + .37), .22, m, (-8, 26 - x*20, 0), .13, a, 3.4)
+    if peinado == 'gorro':
+        b = mat('#FAF6EC', .85, .06); H += [superelipse('banda', (0, .01, Z + .33), (.80, .78, .22), b, .3, .9)]
+        for k in range(7): a = 2*pi*k/7; H.append(superelipse('copa', (.20*cos(a), .01 + .20*sin(a), Z + .56), (.46, .46, .42), b, .9, 1))
+        H.append(superelipse('copa', (0, .01, Z + .63), (.52, .52, .44), b, .9, 1))
+    s = arma(s); s.J['raiz'].scale = (alto,)*3; return s
 
 def escena(w=1080, h=1920, muestras=48, cielo='#BFD9F2', fuerza=.9):
     bpy.ops.wm.read_factory_settings(use_empty=True); _mat.clear(); s = bpy.context.scene; s.render.engine = 'CYCLES'; c = s.cycles; c.device = 'CPU'; c.samples = muestras; c.use_denoising = True; c.max_bounces = 4; c.transparent_max_bounces = 12
-    s.render.resolution_x, s.render.resolution_y = w, h; s.view_settings.view_transform = 'Standard'; s.render.film_transparent = False; W = s.world = bpy.data.worlds.new('w'); W.use_nodes = True; b = W.node_tree.nodes['Background']; b.inputs[0].default_value = rgb(cielo); b.inputs[1].default_value = fuerza; return s
+    s.render.resolution_x, s.render.resolution_y = w, h; s.view_settings.view_transform = 'Standard'; s.render.film_transparent = False; W = s.world = bpy.data.worlds.new('w'); W.use_nodes = True; b = W.node_tree.nodes['Background']; b.inputs[0].default_value = rgb(cielo); b.inputs[1].default_value = fuerza; N, L = W.node_tree.nodes, W.node_tree.links; c2 = N.new('ShaderNodeBackground'); c2.inputs[0].default_value = rgb(cielo); lp = N.new('ShaderNodeLightPath'); mx = N.new('ShaderNodeMixShader'); L.new(lp.outputs[0], mx.inputs[0]); L.new(b.outputs[0], mx.inputs[1]); L.new(c2.outputs[0], mx.inputs[2]); L.new(mx.outputs[0], N['World Output'].inputs[0]); return s
 def luz(n, tipo, p, mira, e, col='#FFFFFF', t=2.):
     l = bpy.data.lights.new(n, tipo); l.energy = e; l.color = rgb(col)[:3]; o = bpy.data.objects.new(n, l); bpy.context.collection.objects.link(o); o.location = p; o.rotation_euler = (Vector(mira) - Vector(p)).to_track_quat('-Z', 'Y').to_euler()
     if tipo == 'AREA': l.size = t

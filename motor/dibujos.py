@@ -28,25 +28,24 @@ def cara_xeno(ruta, ojos='normal', boca='sonrisa', cejas='normal', mira=(0, 0), 
     """Cara de Xeno, 1024x820. Ojos ámbar, rubor y la rayita blanca de la ceja: rasgos fijos."""
     L = Lienzo(1024, 820); ox = 205; cx = 512; ey = 330
     if rubor:
-        for q in (-1, 1): L.suave(cx + q * 330, ey + 165, 88, 52, (255, 128, 138, 175), 18)
+        for q in (-1, 1): L.suave(cx + q * 330, ey + 165, 88, 52, (255, 120, 130, 150), 12)
     for q in (-1, 1):
         x = cx + q * ox
         if ojos in ('normal', 'grande', 'medio', 'chico'):
-            rx, ry = dict(normal=(84, 112), grande=(104, 136), medio=(84, 112), chico=(84, 112))[ojos]
-            L.elipse(x, ey, rx, ry, NEG); L.elipse(x, ey + 3, rx - 13, ry - 13, (255, 255, 255, 255))
-            mx, my = mira[0] * 24, mira[1] * 34; k = dict(normal=1, grande=.80, medio=1, chico=.5)[ojos]; X, Y = x + mx, ey + 8 + my
-            L.elipse(X, Y, 58*k, 76*k, (168, 88, 10, 255)); L.elipse(X, Y + 7*k, 51*k, 66*k, (244, 158, 26, 255)); L.elipse(X, Y + 26*k, 36*k, 40*k, (255, 198, 74, 255))
-            L.elipse(X, Y, 29*k, 40*k, NEG); L.elipse(X - 19*k, Y - 30*k, 18*k, 21*k, (255, 255, 255, 255)); L.elipse(X + 17*k, Y + 28*k, 8*k, 9*k, (255, 255, 255, 235))
+            rx, ry = dict(normal=(96, 118), grande=(112, 136), medio=(96, 118), chico=(96, 118))[ojos]
+            L.elipse(x, ey, rx, ry, NEG); L.elipse(x, ey + 2, rx - 18, ry - 18, (255, 255, 255, 255))
+            mx, my = mira[0] * 24, mira[1] * 34; k = dict(normal=1, grande=.80, medio=1, chico=.5)[ojos]; X, Y = x + mx, ey + 6 + my
+            L.elipse(X, Y, 62*k, 80*k, (190, 98, 8, 255)); L.elipse(X, Y + 5*k, 53*k, 70*k, (255, 172, 30, 255)); L.elipse(X, Y, 31*k, 43*k, NEG); L.elipse(X - 20*k, Y - 32*k, 19*k, 23*k, (255, 255, 255, 255))
             if ojos == 'medio':
                 L.poli([(x - rx - 14, ey - ry - 14), (x + rx + 14, ey - ry - 14), (x + rx + 14, ey - 22), (x - rx - 14, ey - 22)], (0, 0, 0, 0)); L.linea([(x - rx - 4, ey - 22), (x + rx + 4, ey - 22)], NEG, 15)
-        elif ojos == 'feliz': L.curva((x - 82, ey + 34), (x, ey - 96), (x + 82, ey + 34), NEG, 21)
-        elif ojos == 'cerrado': L.curva((x - 80, ey), (x, ey + 56), (x + 80, ey), NEG, 19)
+        elif ojos == 'feliz': L.curva((x - 82, ey + 34), (x, ey - 96), (x + 82, ey + 34), NEG, 28)
+        elif ojos == 'cerrado': L.curva((x - 80, ey), (x, ey + 56), (x + 80, ey), NEG, 26)
         elif ojos == 'apretado': L.linea([(x - q*-60, ey - 52), (x - q*62, ey), (x - q*-60, ey + 52)], NEG, 20)
     # cejas: (altura, inclinación) ; la rayita blanca corta la de la derecha
     al, inc = dict(normal=(0, 0), arriba=(-34, 0), triste=(-6, -26), bravo=(20, 30), duda=(0, 0))[cejas]
     for q in (-1, 1):
         x = cx + q * ox; y = ey - 178 + al - (34 if cejas == 'duda' and q == 1 else 0); a = (x - 70, y + (inc if q > 0 else -inc) * 1.0 + 10); b = (x, y - 22); c = (x + 70, y + (-inc if q > 0 else inc) + 10)
-        L.curva(a, b, c, (38, 30, 46, 255), 30)
+        L.curva(a, b, c, (30, 24, 38, 255), 36)
         if q == 1: L.linea([(x + 22, y - 34), (x + 38, y + 30)], (0, 0, 0, 0), 15)
     L.curva((cx - 20, ey + 128), (cx, ey + 146), (cx + 20, ey + 128), (206, 140, 122, 255), 11)
     my = ey + 268; R = (124, 26, 44, 255); T = (250, 112, 124, 255); B = (255, 255, 255, 255)
@@ -55,42 +54,85 @@ def cara_xeno(ruta, ojos='normal', boca='sonrisa', cejas='normal', mira=(0, 0), 
         g = Image.new('L', L.im.size, 0); gd = ImageDraw.Draw(g); P = [(x*S, y*S) for x, y in pts]; gd.polygon(P, fill=255)
         c = Lienzo(L.w, L.h); c.d.rectangle([0, 0, L.w*S, L.h*S], fill=R); c.elipse(cx, my + h*.62, w*.66, h*.42, T)
         if dientes: c.d.rectangle(c.p(cx - w, my - h*.45, cx + w, my - h*.45 + h*.24), fill=B)
-        L.im.paste(c.im, (0, 0), g); L.d = ImageDraw.Draw(L.im); L.linea(pts + [pts[1]], NEG, 13)
-    if boca == 'sonrisa': L.curva((cx - 78, my - 18), (cx, my + 56), (cx + 78, my - 18), NEG, 17)
-    elif boca == 'lado': L.curva((cx - 50, my + 12), (cx + 30, my + 34), (cx + 84, my - 26), NEG, 17)
-    elif boca == 'seria': L.linea([(cx - 56, my), (cx + 56, my)], NEG, 17)
-    elif boca == 'triste': L.curva((cx - 68, my + 26), (cx, my - 46), (cx + 68, my + 26), NEG, 17)
+        L.im.paste(c.im, (0, 0), g); L.d = ImageDraw.Draw(L.im); L.linea(pts + [pts[1]], NEG, 19)
+    if boca == 'sonrisa': L.curva((cx - 78, my - 18), (cx, my + 56), (cx + 78, my - 18), NEG, 25)
+    elif boca == 'lado': L.curva((cx - 50, my + 12), (cx + 30, my + 34), (cx + 84, my - 26), NEG, 25)
+    elif boca == 'seria': L.linea([(cx - 56, my), (cx + 56, my)], NEG, 25)
+    elif boca == 'triste': L.curva((cx - 68, my + 26), (cx, my - 46), (cx + 68, my + 26), NEG, 25)
     elif boca == 'risa': abierta(122, 128)
     elif boca == 'a': abierta(88, 100)
     elif boca == 'e': abierta(98, 58)
     elif boca == 'o': L.elipse(cx, my + 8, 47, 62, NEG); L.elipse(cx, my + 8, 35, 50, R); L.elipse(cx, my + 34, 24, 20, T)
-    elif boca == 'm': L.linea([(cx - 42, my), (cx + 42, my)], NEG, 17)
+    elif boca == 'm': L.linea([(cx - 42, my), (cx + 42, my)], NEG, 25)
     elif boca == 'grito': L.elipse(cx, my + 10, 96, 96, NEG); L.elipse(cx, my + 10, 83, 83, R); L.elipse(cx, my + 62, 54, 30, T)
-    elif boca == 'ondas': L.linea([(cx - 90 + 30*i, my + (16 if i % 2 else -16)) for i in range(7)], NEG, 16)
+    elif boca == 'ondas': L.linea([(cx - 90 + 30*i, my + (16 if i % 2 else -16)) for i in range(7)], NEG, 23)
     if extra == 'sudor': L.elipse(cx + 400, ey - 60, 26, 34, (120, 200, 255, 255)); L.poli([(cx + 376, ey - 74), (cx + 424, ey - 74), (cx + 400, ey - 130)], (120, 200, 255, 255)); L.elipse(cx + 391, ey - 52, 7, 11, B)
     if extra == 'lagrima':
         for q in (-1, 1): L.elipse(cx + q*ox + q*50, ey + 150, 22, 32, (110, 196, 255, 255)); L.poli([(cx + q*ox + q*50 - 20, ey + 140), (cx + q*ox + q*50 + 20, ey + 140), (cx + q*ox + q*50, ey + 84)], (110, 196, 255, 255))
     return L.guarda(ruta)
 
+NG = (6, 26, 14, 255)
 def buzo_frente(ruta):
-    L = Lienzo(1100, 960); O = (8, 58, 30, 255); C = (176, 244, 196, 255)
-    L.texto('?', 550, 395, 330, (9, 84, 42, 255), 13, (122, 230, 152, 255))
-    B = [(300, 660), (800, 660), (905, 868), (195, 868)]; L.poli(B, (24, 138, 66, 255)); L.linea(B + [B[0]], O, 9)
-    L.guiones([(312, 688), (788, 688)], C, 6); L.guiones([(322, 700), (243, 846)], C, 6); L.guiones([(778, 700), (857, 846)], C, 6)
-    L.linea([(20, 895), (1080, 895)], O, 9)
-    for i in range(36): x = 32 + i * 29.6; L.linea([(x, 908), (x, 954)], (12, 92, 44, 255), 7)
-    for q in (-1, 1): # pliegues
-        X = lambda v: 550 + q * v
-        L.curva((X(520), 120), (X(430), 170), (X(395), 265), O, 7); L.curva((X(525), 330), (X(470), 350), (X(430), 400), O, 6); L.curva((X(520), 780), (X(470), 770), (X(425), 730), O, 6)
+    """Todo el frente del torso: costuras negras, "?" y bolsillo. 1200x1000."""
+    L = Lienzo(1200, 1000); C = (150, 232, 172, 255); X = lambda q, v: 600 + q * v
+    for q in (-1, 1):
+        L.curva((X(q, 250), 8), (X(q, 215), 120), (600, 150), NG, 13) # cuello
+        L.curva((X(q, 575), 150), (X(q, 470), 200), (X(q, 430), 330), NG, 9); L.curva((X(q, 580), 420), (X(q, 500), 445), (X(q, 455), 520), NG, 8); L.curva((X(q, 575), 700), (X(q, 520), 690), (X(q, 480), 640), NG, 8)
+        L.suave(X(q, 520), 560, 60, 330, (4, 60, 28, 90), 26)
+    L.suave(600, 930, 520, 60, (4, 60, 28, 120), 24)
+    L.texto('?', 600, 400, 350, (7, 74, 36, 255), 15, (120, 226, 148, 255))
+    B = [(350, 690), (850, 690), (970, 930), (230, 930)]; L.poli(B, (22, 128, 60, 255)); L.linea(B + [B[0], B[1]], NG, 13); L.guiones([(366, 720), (834, 720)], C, 7); L.guiones([(376, 734), (284, 908)], C, 7); L.guiones([(824, 734), (916, 908)], C, 7)
     return L.guarda(ruta)
+def resorte(ruta):
+    L = Lienzo(1200, 200)
+    for i in range(40): x = 15 + i * 30; L.linea([(x, 16), (x, 186)], (8, 76, 36, 255), 9)
+    L.suave(600, 190, 600, 30, (4, 60, 28, 120), 12); return L.guarda(ruta)
 def signo_gorra(ruta): L = Lienzo(500, 560); L.texto('?', 250, 280, 470, (255, 202, 38, 255), 26, (18, 14, 22, 255)); return L.guarda(ruta)
 def jean(ruta, q=1):
-    """Dos dibujos: muslo (bolsillo) y canilla (costura, pliegues)."""
-    O = (12, 20, 52, 255); C = (232, 176, 84, 255); X = lambda v: 250 + q * v; L = Lienzo(500, 560)
-    L.curva((X(235), 150), (X(110), 165), (X(85), 12), O, 9); L.guiones([(X(228), 172), (X(150), 170), (X(108), 120), (X(100), 30)], C, 6); L.guiones([(X(205), 230), (X(205), 550)], C, 6)
-    L.curva((X(-200), 60), (X(-120), 95), (X(-60), 80), O, 6); L.curva((X(-190), 470), (X(-90), 500), (X(20), 470), O, 7); a = L.guarda(ruta + 'a.png')
-    L = Lienzo(500, 480); L.guiones([(X(205), 10), (X(205), 400)], C, 6); L.curva((X(-170), 60), (X(-60), 95), (X(60), 60), O, 7); L.curva((X(-150), 300), (X(-40), 330), (X(80), 296), O, 6); return a, L.guarda(ruta + 'b.png')
+    """Frente de la pierna: a = muslo (bolsillo), b = canilla (costura y pliegues)."""
+    O = (8, 13, 38, 255); C = (238, 176, 74, 255); X = lambda v: 300 + q * v; L = Lienzo(600, 560)
+    L.curva((X(285), 170), (X(120), 190), (X(95), 0), O, 14); L.guiones([(X(275), 196), (X(170), 190), (X(122), 130), (X(116), 10)], C, 8); L.linea([(X(240), 200), (X(240), 560)], O, 10); L.guiones([(X(218), 240), (X(218), 550)], C, 7)
+    L.curva((X(-290), 60), (X(-190), 105), (X(-110), 90), O, 9); L.curva((X(-250), 470), (X(-120), 510), (X(20), 470), O, 10); L.suave(X(-250), 300, 50, 240, (8, 13, 60, 110), 22); a = L.guarda(ruta + 'a.png')
+    L = Lienzo(600, 420); L.linea([(X(240), 0), (X(240), 420)], O, 10); L.guiones([(X(218), 10), (X(218), 410)], C, 7); L.curva((X(-230), 70), (X(-90), 115), (X(70), 70), O, 10); L.curva((X(-200), 290), (X(-60), 330), (X(100), 285), O, 9); L.suave(X(-250), 200, 50, 180, (8, 13, 60, 110), 22); return a, L.guarda(ruta + 'b.png')
 def tenis(ruta):
     L = Lienzo(500, 320); G = (74, 84, 130, 255)
     for i in range(3): L.linea([(150, 70 + i*78), (350, 70 + i*78)], G, 26)
     L.curva((110, 300), (90, 60), (150, 8), (176, 180, 196, 255), 8); L.curva((390, 300), (410, 60), (350, 8), (176, 180, 196, 255), 8); return L.guarda(ruta)
+
+def cara_vecino(ruta, ojos='punto', boca='sonrisa', bigote=None, rubor=None, gafas=False, cejas='#3A2A22'):
+    """Cara sencilla de los secundarios: ojos de punto y boca de línea. 1024x820."""
+    L = Lienzo(1024, 820); h = lambda c: tuple(int(c[i:i+2], 16) for i in (1, 3, 5)) + (255,)
+    for q in (-1, 1):
+        x = 512 + q * 175
+        if rubor: L.suave(512 + q*300, 500, 74, 44, h(rubor)[:3] + (170,), 12)
+        if ojos == 'punto': L.elipse(x, 335, 38, 68, NEG); L.elipse(x - 11, 306, 12, 17, (255, 255, 255, 255))
+        elif ojos == 'feliz': L.curva((x - 66, 362), (x, 262), (x + 66, 362), NEG, 25)
+        elif ojos == 'aro': L.elipse(x, 335, 84, 96, NEG); L.elipse(x, 335, 64, 76, (255, 255, 255, 255)); L.elipse(x, 340, 26, 32, NEG)
+        L.curva((x - 62, 196), (x, 164), (x + 62, 200), h(cejas), 22)
+        if gafas: L.d.ellipse(L.p(x - 118, 217, x + 118, 453), outline=(70, 46, 40, 255), width=17*S)
+    if gafas: L.linea([(455, 325), (569, 325)], (70, 46, 40, 255), 17)
+    if boca == 'sonrisa': L.curva((400, 540), (512, 650), (624, 540), NEG, 25)
+    elif boca == 'o': L.elipse(512, 590, 52, 64, NEG); L.elipse(512, 594, 32, 44, (124, 26, 44, 255))
+    elif boca == 'risa':
+        L.d.pieslice(L.p(392, 440, 632, 700), 0, 180, fill=NEG); L.d.pieslice(L.p(416, 462, 608, 678), 0, 180, fill=(150, 34, 50, 255)); L.elipse(512, 658, 52, 22, (250, 112, 124, 255)); L.d.rectangle(L.p(424, 572, 600, 594), fill=(255, 255, 255, 255))
+    if bigote:
+        for q in (-1, 1): L.poli([(512, 486), (512 + q*90, 462), (512 + q*200, 520), (512 + q*236, 486), (512 + q*196, 578), (512 + q*90, 570), (512, 540)], h(bigote))
+    return L.guarda(ruta)
+def pecho(ruta, tipo, a, b='#FFFFFF'):
+    """Ropa de los secundarios sobre el frente del torso. 1200x1000."""
+    L = Lienzo(1200, 1000); h = lambda c, o=255: tuple(int(c[i:i+2], 16) for i in (1, 3, 5)) + (o,); N = (26, 18, 26, 255); X = lambda q, v: 600 + q*v
+    if tipo == 'saco':
+        L.poli([(420, 0), (780, 0), (600, 430)], h(b)); L.poli([(560, 40), (640, 40), (660, 330), (600, 420), (540, 330)], h(a)); L.linea([(560, 40), (540, 330), (600, 420), (660, 330), (640, 40)], N, 10); L.linea([(600, 430), (600, 1000)], N, 12)
+        for q in (-1, 1): L.linea([(X(q, 200), 0), (X(q, 250), 170), (X(q, 180), 215), (600, 440)], N, 14); L.linea([(X(q, 330), 660), (X(q, 540), 640)], N, 13)
+        for y in (560, 720, 880): L.elipse(640, y, 19, 19, N); L.elipse(640, y, 12, 12, h('#E8C35A'))
+    elif tipo == 'delantal':
+        P = [(330, 0), (870, 0), (870, 300), (980, 420), (980, 1000), (220, 1000), (220, 420), (330, 300)]; L.poli(P, h(b)); L.linea(P[4:] + P[:1] + P[1:5], N, 13); L.poli([(420, 560), (780, 560), (780, 800), (420, 800)], h(a, 70)); L.linea([(420, 560), (780, 560), (780, 800), (420, 800), (420, 560)], N, 11)
+    elif tipo == 'chaleco':
+        L.poli([(400, 0), (800, 0), (600, 380)], h(b)); L.linea([(400, 0), (600, 380), (800, 0)], N, 13); L.linea([(600, 380), (600, 1000)], N, 12)
+        for y in (480, 650, 820): L.elipse(600, y, 26, 26, N); L.elipse(600, y, 17, 17, h(a))
+        for q in (-1, 1): L.linea([(X(q, 250), 700), (X(q, 500), 700), (X(q, 500), 880), (X(q, 250), 880), (X(q, 250), 700)], N, 11)
+    elif tipo == 'peto':
+        P = [(330, 330), (870, 330), (900, 1000), (300, 1000)]; L.poli(P, h(a)); L.linea(P + [P[0], P[1]], N, 13); L.poli([(480, 520), (720, 520), (720, 720), (480, 720)], h(b)); L.linea([(480, 520), (720, 520), (720, 720), (480, 720), (480, 520)], N, 11)
+        for q in (-1, 1): L.poli([(X(q, 240), 340), (X(q, 180), 340), (X(q, 250), 0), (X(q, 320), 0)], h(a)); L.linea([(X(q, 180), 340), (X(q, 250), 0)], N, 11); L.linea([(X(q, 240), 340), (X(q, 320), 0)], N, 11); L.elipse(X(q, 212), 372, 34, 34, N); L.elipse(X(q, 212), 372, 23, 23, h('#F4C542'))
+    for q in (-1, 1): L.curva((X(q, 580), 420), (X(q, 510), 445), (X(q, 470), 520), N, 8); L.suave(X(q, 540), 560, 46, 330, (20, 10, 30, 70), 26)
+    return L.guarda(ruta)
