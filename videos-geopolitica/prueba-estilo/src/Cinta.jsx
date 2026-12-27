@@ -1,7 +1,7 @@
 // Gráfico propio: la CINTA MÉTRICA DE SASTRE. Se recoge cada vez que Manolo se acerca: 10 → 5 → 1. El número va escrito a tiza.
 import React from 'react';
 import { trazo, ruido1 } from './mano';
-import { AGUADA, TIZA } from './Fondo';
+import { AGUADA } from './Fondo';
 const AM = '#F2C541', LIN = '#4A3216', BLANCO = '#F3EADF', ROJO = '#F0606A';
 
 // Letra de tiza propia: cada signo es una o dos pasadas, en una caja de 1 de alto
@@ -15,17 +15,15 @@ const G = {
 };
 const curva = (P) => { let d = `M${P[0]}`; for (let i = 0; i < P.length - 1; i++) { const a = P[i - 1] || P[i], b = P[i], c = P[i + 1], e = P[i + 2] || c; d += `C${b[0] + (c[0] - a[0]) / 6} ${b[1] + (c[1] - a[1]) / 6} ${c[0] - (e[0] - b[0]) / 6} ${c[1] - (e[1] - b[1]) / 6} ${c}`; } return d; };
 // escrito 0…1: se traza signo a signo (stroke-dashoffset)
-export const Tiza = ({ texto, y = 0, alto = 168, color = BLANCO, grosor = 15, escrito = 1, id = 'tz' }) => {
+export const Tiza = ({ texto, y = 0, alto = 168, color = BLANCO, grosor = 11, escrito = 1, id = 'tz' }) => {
   const S = []; let x = 0; for (const c of texto) { if (c === ' ') { x += .34; continue; } const [w, ...P] = G[c]; P.forEach((p) => S.push(p.map(([a, b]) => [(a + x) * alto, b * alto]))); x += w + .13; }
   const an = (x - .13) * alto, X = -an / 2, n = S.length;
   const trazos = (g, dx = 0) => S.map((p, i) => { const t = Math.min(1, Math.max(0, escrito * n - i)); return t > 0 ? <path key={`${i}_${g}`} d={curva(p.map(([a, b]) => [a + X + dx, b + y]))} pathLength="1" strokeDasharray="1 1.1" strokeDashoffset={1 - t} strokeWidth={g} /> : null; });
   return <g>
-    <defs><filter id={`${id}f`} x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="4" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" /></filter>
-      <mask id={`${id}m`} maskUnits="userSpaceOnUse" x="-540" y={y - 90} width="1080" height="512"><image href={TIZA} x="-512" y={y - 90} width="1024" height="512" /></mask></defs>
-    {/* pizca de polvo oscuro para que se lea sobre cualquier fondo: no es un borde */}
-    <g fill="none" stroke="#15101E" strokeLinecap="round" opacity="0.5" style={{ filter: 'blur(13px)' }}>{trazos(grosor * 2.6)}</g>
-    <g mask={`url(#${id}m)`}><g filter={`url(#${id}f)`} fill="none" stroke={color} strokeLinecap="round" strokeLinejoin="round">{trazos(grosor)}</g></g>
-    <g filter={`url(#${id}f)`} fill="none" stroke={color} strokeLinecap="round" opacity="0.42">{trazos(grosor * 0.55, 1.5)}</g>
+    <defs><filter id={`${id}f`} x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.14" numOctaves="2" seed="4" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G" /></filter></defs>
+    {/* trazo continuo y seco: solo el borde es áspero. Una sombra leve por detrás para que se lea, sin contorno */}
+    <g fill="none" stroke="#15101E" strokeLinecap="round" opacity="0.28" style={{ filter: 'blur(9px)' }}>{trazos(grosor * 2.2)}</g>
+    <g filter={`url(#${id}f)`} fill="none" stroke={color} strokeLinecap="round" strokeLinejoin="round">{trazos(grosor)}</g>
   </g>;
 };
 const H = 46, onda = (x, k) => ruido1(k, x / 130) * 7;
@@ -45,9 +43,9 @@ export const Cinta = ({ metros = 10, y = 385, rebote = 1, opacidad = 1, rojo, es
   </g>;
 };
 // La misma cinta, tirada en el suelo del pasillo entre zA y zB (metros).
-export const CintaSuelo = ({ cam, zA, zB, x = 0.42, ancho = 0.075 }) => {
+export const CintaSuelo = ({ cam, zA, zB, x = 0.42, ancho = 0.075, sesgo = 0 }) => {
   const marcas = []; for (let z = Math.ceil(zA * 2) / 2; z < zB; z += 0.5) marcas.push(z);
-  const dx = (z) => ruido1(5, z / 1.7) * 0.07, q = (X, z) => cam.p(X + dx(z), 0, z), Z = Array.from({ length: 41 }, (_, i) => zA + (zB - zA) * (i / 40) ** 2.1), I = Z.map((z) => q(x - ancho, z)), D = Z.map((z) => q(x + ancho, z)), M = Z.map((z) => q(x + ancho * 0.45, z)), d = `M${I.join('L')}L${[...D].reverse().join('L')}Z`;
+  const dx = (z) => ruido1(5, z / 1.7) * 0.07, q = (X, z) => cam.p(X + sesgo * z + dx(z), 0, z), Z = Array.from({ length: 41 }, (_, i) => zA + (zB - zA) * (i / 40) ** 2.1), I = Z.map((z) => q(x - ancho, z)), D = Z.map((z) => q(x + ancho, z)), M = Z.map((z) => q(x + ancho * 0.45, z)), d = `M${I.join('L')}L${[...D].reverse().join('L')}Z`;
   return <g><defs><clipPath id="csC"><path d={d} /></clipPath></defs>
     <path d={d} fill="#1B1626" opacity="0.4" transform="translate(9 5)" style={{ filter: 'blur(4px)' }} /><path d={d} fill={AM} />
     <g clipPath="url(#csC)"><path d={d} fill={AM} /><path d={`M${M.join('L')}L${[...D].reverse().join('L')}Z`} fill="#C08A2E" opacity="0.7" /><image href={AGUADA} width="1080" height="1920" style={{ mixBlendMode: 'multiply' }} /></g>

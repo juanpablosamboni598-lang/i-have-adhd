@@ -2,10 +2,10 @@
 // Cámara: zoom, dx y dy mueven cada capa según su profundidad (fondo ×1 · medio ×1,15 · personaje ×1,3 · cerca ×1,5).
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
-import { enSuelo } from './mundo';
+import { enSuelo, enPantalla } from './mundo';
 import { Fondo, HazDelante, Cerca, CAM, PROF } from './Fondo';
 import { Cinta, CintaSuelo } from './Cinta';
-import { Capa, Vineta, Motas, Parpados, OjoGigante, HazLinterna, Anillo, Aguada, Pulso } from './efectos';
+import { Capa, Vineta, Motas, Parpados, OjoGigante, HazLinterna, Anillo, Aguada, Pulso, Congelado } from './efectos';
 import { BordeLuz, SombraSuelo, VIOLETA } from './sombras';
 import { trazo } from './mano';
 import { Nico, DonRamiro, Manolo, OUT, COLOR } from './personajes';
@@ -15,73 +15,78 @@ const Contacto = ({ x, y, r }) => <ellipse cx={x} cy={y} rx={r} ry={r * 0.17} fi
 // Mano de Manolo por delante de alguien: la misma elipse del diseño (18×22), a la escala que toque
 const ManoManolo = ({ x, y, e, giro = 0, lado = 1 }) => <g transform={`translate(${x} ${y}) rotate(${giro}) scale(${e})`}><ellipse rx="18" ry="22" fill="#EADBC4" stroke={OUT} strokeWidth="4" /><path d="M-10 -12 Q-2 -18 8 -14" stroke="#FFF6E8" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M3 20 Q19 10 16 -8 Q9 8 -6 19Z" transform={`scale(${lado} 1)`} fill={VIOLETA.noche} style={{ mixBlendMode: 'multiply' }} /></g>;
 
-// P1 · "No parpadees." Peligro en el cuadro 0: Manolo detrás y arriba, con las garras en alto; Nico delante y abajo, de espaldas.
+const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+const brazoN = (n) => [`M${n[0]} ${n[1]} Q${n[2]} ${n[3]} ${n[4]} ${n[5]}`, [n[6], n[7]]];   // brazo de Nico o Ramiro en 8 números: se pueden mezclar dos poses
+
+// P1 · "No parpadees." Peligro en el cuadro 0: Manolo detrás y arriba, con las garras en alto; Nico delante y abajo, de espaldas. Lámpara a la derecha.
 // avance 0…1 = se le viene encima (crece y se inclina) · manos 0…1 = bajan hasta la cabeza de Nico. A oscuras le brillan los ojos.
 // Ningún tramo del brazo queda horizontal: un degradado sobre una línea horizontal sale como barra negra.
 const Brillo = ({ cx, cy, e, giro, op = 1 }) => { const g = (giro * Math.PI) / 180; return <g opacity={op}>{[-34, 34].map((ox) => { const X = cx + e * (ox * Math.cos(g) + 76 * Math.sin(g)), Y = cy + e * (110 + ox * Math.sin(g) - 76 * Math.cos(g)); return <g key={ox}><circle cx={X} cy={Y} r={e * 9} fill="#FFF3C4" opacity="0.28" /><circle cx={X} cy={Y} r={e * 4.2} fill="#FFF9DC" /></g>; })}</g>; };
 export const P1 = ({ zoom = 1, dx = 0, dy = 0, avance = 1, manos = 1, foco = 1, giroCabeza = -10, giroCuerpo = 0, giroNico = 0, yNico = 0 }) => {
-  const c = { zoom, dx, dy }, y = 560 + avance * 95, e = 1.63 + avance * 0.29, luz = foco < 1 ? `brightness(${(0.36 + 0.64 * foco).toFixed(3)})` : undefined, S = { lado: 1, color: VIOLETA.noche };
-  const m = manos, mk = Math.min(1, Math.max(0, m)), codo = [170 - 6 * m, 74 + 2 * m], mano = [200 - 106 * m + 48 * Math.sin(Math.PI * mk), -52 + 312 * m], em = e * (1.12 + 0.3 * m + 0.35 * Math.sin(Math.PI * mk)), gc = (giroCuerpo * Math.PI) / 180;
-  const pose = [-1, 1].map((s) => [[s * 86, 150], [s * codo[0], codo[1]], [s * mano[0], mano[1]]]);
-  const px = ([X, Y]) => [540 + e * (X * Math.cos(gc) - (Y + 40) * Math.sin(gc)), y + e * (X * Math.sin(gc) + (Y + 40) * Math.cos(gc))];
+  const c = { zoom, dx, dy }, xm = 545 - 10 * avance, y = 590 + avance * 60, e = 1.28 + avance * 0.24, gg = giroCuerpo + 4 + 3 * avance, luz = foco < 1 ? `brightness(${(0.36 + 0.64 * foco).toFixed(3)})` : undefined, S = { lado: -1, color: VIOLETA.noche };
+  const m = manos < 1 ? manos * Math.abs(manos) : manos, mk = Math.min(1, Math.max(0, m)), gc = (gg * Math.PI) / 180, XN = 505, YN = 1230 + yNico, EN = 1.02;
+  const px = ([X, Y]) => [xm + e * (X * Math.cos(gc) - (Y + 40) * Math.sin(gc)), y + e * (X * Math.sin(gc) + (Y + 40) * Math.cos(gc))], inv = (X, Y) => { const u = (X - xm) / e, v = (Y - y) / e; return [u * Math.cos(gc) + v * Math.sin(gc), -u * Math.sin(gc) + v * Math.cos(gc) - 40]; };
+  // dos gestos distintos: una mano cae sobre la coronilla, la otra le rodea la cabeza por fuera
+  const meta = [inv(XN - 92, YN - 72), inv(XN + 112, YN - 14)], alto = [[-196, -34], [206, -78]], codoA = [[-178, 84], [182, 66]], codoB = [[-150, 168], [196, 118]];
+  const pose = [-1, 1].map((s, i) => { const h = mix(alto[i], meta[i], m), arc = Math.sin(Math.PI * mk); return [[s * 86, 150], mix(codoA[i], codoB[i], m), [h[0] + s * 44 * arc, h[1]]]; });
+  const em = e * (0.95 + 0.25 * m + 0.2 * Math.sin(Math.PI * mk));
   return <Escena>
-    <Fondo g="g1" luz="noche" foco={foco} {...c} desenfoque={4} brillo={1.18} />
-    <Capa {...c} prof={PROF.medio}><defs><BordeLuz id="l1" ang={-125} px={6} escala={e} color="#FFD596" op={0.9 * foco} /></defs>
-      <g style={{ filter: luz }}><Manolo id="m1" x={540} y={y} escala={e} giro={giroCuerpo} giroCabeza={giroCabeza} luz="l1" sombra={S} pose={pose} /></g>
-      {foco < 0.7 ? <Brillo cx={540} cy={y} e={e} giro={giroCabeza + giroCuerpo} op={Math.min(1, (0.7 - foco) * 3)} /> : null}
+    <Fondo g="g1" foco={foco} {...c} desenfoque={2} brillo={1.12} haz={0.16} />
+    <Capa {...c} prof={PROF.medio}><defs><BordeLuz id="l1" ang={-40} px={7} escala={e} op={foco} /></defs>
+      <g style={{ filter: luz }}><Manolo id="m1" x={xm} y={y} escala={e} giro={gg} giroCabeza={giroCabeza} luz="l1" sombra={S} pose={pose} /></g>
+      {foco < 0.7 ? <Brillo cx={xm} cy={y} e={e} giro={giroCabeza + gg} op={Math.min(1, (0.7 - foco) * 3)} /> : null}
     </Capa>
-    <Capa {...c} prof={PROF.personaje}><defs><BordeLuz id="l1n" ang={-95} px={5} escala={1.3} color="#FFD596" op={0.9 * foco} /></defs>
-      <g style={{ filter: luz }}><Nico id="n1" deEspaldas x={540} y={1325 + yNico} escala={1.3} giroCabeza={giroNico} luz="l1n" sombra={{ ...S, modo: 'contra', color: '#A89EC4' }} pose="normal" /></g></Capa>
-    <Capa {...c} prof={PROF.medio}><g style={{ filter: luz }}>{[-1, 1].map((s, i) => { const [X, Y] = px(pose[i][2]); return <ManoManolo key={s} x={X} y={Y} e={em} giro={s * (10 + 22 * m)} lado={1} />; })}</g></Capa>
-    <Vineta op={0.5} />
+    <Capa {...c} prof={PROF.personaje}><defs><BordeLuz id="l1n" ang={-40} px={7} escala={EN} op={foco} /></defs>
+      <g style={{ filter: luz }}><Nico id="n1" deEspaldas x={XN} y={YN} escala={EN} giro={-4} giroCabeza={giroNico + 7} luz="l1n" sombra={S} pose={[brazoN([-86, 150, -176, 226, -170, 318, -172, 342]), brazoN([86, 150, 168, 236, 122, 372, 116, 394])]} /></g></Capa>
+    <Capa {...c} prof={PROF.medio}><g style={{ filter: luz }}>{[-1, 1].map((s, i) => { const [X, Y] = px(pose[i][2]); return <ManoManolo key={s} x={X} y={Y} e={em} giro={s * (10 + 22 * m)} lado={-1} />; })}</g></Capa>
+    <Vineta op={0.3} />
   </Escena>;
 };
 
-// P2 · "Ese maniquí se mueve." Cara de Nico; a mitad de plano entra el congelado (apagado 0 → 1).
+// P2 · "Ese maniquí se mueve." Cara de Nico; a mitad de plano se para el tiempo (apagado 0 → 1): marco crema y −26 % de brillo, con todo su color.
 export const P2 = ({ apagado = 1, zoom = 1.0, dx = 0, dy = 0, mirada = [0, -3], parpadeo = 0, deriva = 0, giroCabeza = 0, sube = 0, manos = 0 }) => { const c = { zoom, dx, dy };
-  return <Escena>
-    <Fondo g="g1" luz="noche" {...c} apagado={apagado} desenfoque={10} brillo={1.05 + 0.35 * apagado} reencuadre="scale(1.12)" />
-    <Capa apagado={apagado}><Motas deriva={deriva} n={30} color="#EFE4D2" /></Capa>
-    <Capa {...c} prof={PROF.personaje}><defs><BordeLuz id="l2" ang={-130} px={6} escala={2.85} color="#FFDFA6" /></defs>
-      <Nico id="n2" x={540} y={880 + sube} escala={2.85} giroCabeza={giroCabeza} exp="asustado" pose="normal" mirada={mirada} parpadeo={parpadeo} luz="l2" sombra={{ lado: 1, color: '#9C92B8' }} /></Capa>
+  return <Escena><Congelado a={apagado}>
+    <Fondo g="g1" {...c} desenfoque={7} brillo={1.2} haz={0.16} reencuadre="translate(-40px,60px) scale(1.12)" />
+    <Capa><Motas deriva={deriva} n={9} color="#EFE4D2" /></Capa>
+    <Capa {...c} prof={PROF.personaje}><defs><BordeLuz id="l2" ang={-40} px={9} escala={2.45} /></defs>
+      <Nico id="n2" x={530} y={905 + sube} escala={2.45} giro={4} giroCabeza={giroCabeza - 9} exp="asustado" mirada={mirada} parpadeo={parpadeo} luz="l2" sombra={{ lado: -1, color: VIOLETA.noche }} pose={[brazoN([-86, 150, -146, 262, -124, 394, -120, 414]), brazoN([86, 150, 178, 300, 50, 246, 22, 236])]} /></Capa>
     {/* los hombros y las manos de Manolo, fuera de foco, a los dos lados: el espectador está en su sitio */}
-    <Capa {...c} prof={PROF.cerca} apagado={apagado} desenfoque={12} brillo={0.62}>{[-1, 1].map((s) => <g key={s} transform={`translate(540 ${-46 * manos}) scale(${s} 1) translate(${-84 * manos} 0)`}><path d="M620 1500 Q500 1420 450 1290" stroke={OUT} strokeWidth="150" fill="none" strokeLinecap="round" /><path d="M620 1500 Q500 1420 450 1290" stroke="#C9B494" strokeWidth="118" fill="none" strokeLinecap="round" /><ellipse cx="436" cy="1216" rx="78" ry="98" fill="#EADBC4" stroke={OUT} strokeWidth="14" /></g>)}</Capa>
-    <Vineta op={0.5} />
+    <Capa {...c} prof={PROF.cerca} desenfoque={9} brillo={0.62}>{[-1, 1].map((s) => <g key={s} transform={`translate(540 ${-46 * manos + (s > 0 ? -70 : 20)}) scale(${s} 1) translate(${-84 * manos} 0)`}><path d="M660 1560 Q540 1470 486 1330" stroke={OUT} strokeWidth="150" fill="none" strokeLinecap="round" /><path d="M660 1560 Q540 1470 486 1330" stroke="#B9A48C" strokeWidth="122" fill="none" strokeLinecap="round" /><ellipse cx="470" cy="1250" rx="78" ry="98" fill="#DCCBB2" stroke={OUT} strokeWidth="13" /></g>)}</Capa>
+    <Vineta op={0.25} /></Congelado>
   </Escena>;
 };
 
-// P3 · "Estaba a diez metros." General de espaldas con la distancia real en el suelo. Todo nítido: es un general.
-export const P3 = ({ metros = 10, zoom = 1, dx = 0, dy = 0, rebote = 1, cinta = 1, escrito = 1, deriva = 0, respira = 0, giroNico = 0 }) => {
-  const cam = CAM.g2, zM = 10, c = { zoom, dx, dy, origen: `540px ${CAM.g2.vy}px` }, m = enSuelo(cam, 'manolo', 0, zM), [px, py] = cam.p(0, 0, zM), n = enSuelo(cam, 'nico', 0, 0), [nx, ny] = cam.p(0, 0, 0);
-  return <Escena>
-    <Fondo g="g2" {...c} apagado={1} brillo={1.62} haz={0.24} suelo={<><Contacto x={px} y={py} r={44} /><SombraSuelo id="m3" x={px} y={py} k={-0.16} alto={-0.55}><Manolo id="m3s" {...m} pose="normal" /></SombraSuelo><SombraSuelo id="n3" x={nx} y={ny} k={0.1} alto={-0.3}><Nico id="n3s" deEspaldas {...n} pose="normal" /></SombraSuelo></>} />
-    <Capa {...c}><CintaSuelo cam={cam} zA={0.1} zB={0.1 + (zM - 0.35) * cinta} /></Capa>
-    <Capa {...c} apagado={1}><defs><BordeLuz id="l3" ang={-110} px={2.2} escala={m.escala} color="#FFF3DC" /></defs><Manolo id="m3" {...m} pose="normal" luz="l3" sombra={{ lado: 1 }} /></Capa>
-    <HazDelante g="g2" op={0.1} apagado={1} {...c} />
-    <Capa apagado={1}><Motas n={18} deriva={deriva} color="#EFE4D2" /></Capa>
-    <Capa {...c} prof={PROF.personaje}><defs><BordeLuz id="l3n" ang={-92} px={5} escala={n.escala} color="#FFE9C4" /></defs><Nico id="n3" deEspaldas {...n} y={n.y + respira} giroCabeza={giroNico} pose="normal" luz="l3n" sombra={{ modo: 'contra', color: '#B2A9CA' }} /></Capa>
-    <Cerca g="g2" {...c} apagado={1} brillo={0.42} />
-    <Vineta op={0.4} /><Capa><Cinta metros={metros} rebote={rebote} rojo={false} escrito={escrito} /></Capa>
+// P3 · "Estaba a diez metros." General de espaldas, galería en tres cuartos, con la distancia real en el suelo. Todo nítido: es un general.
+export const P3 = ({ metros = 10, zoom = 1, dx = 0, dy = 0, rebote = 1, cinta = 1, escrito = 1, deriva = 0, respira = 0, giroNico = 0, apagado = 1 }) => {
+  const cam = CAM.g2, zM = 10, c = { zoom, dx, dy, origen: `540px ${CAM.g2.vy}px` }, m = enSuelo(cam, 'manolo', 0, zM), [px, py] = cam.p(0, 0, zM), n = enSuelo(cam, 'nico', 0.47, 0), [nx, ny] = cam.p(0.47, 0, 0), pm = [[[-86, 150], [-128, 262], [-84, 356]], [[86, 150], [150, 74], [172, -26]]], pn = [brazoN([-86, 150, -190, 250, -96, 366, -84, 378]), brazoN([86, 150, 140, 270, 128, 392, 126, 412])];
+  return <Escena><Congelado a={apagado}>
+    <Fondo g="g2" {...c} brillo={1.3} haz={0.2} suelo={<><Contacto x={px} y={py} r={36} /><SombraSuelo id="n3" x={nx} y={ny} k={-0.5} alto={-0.32}><Nico id="n3s" deEspaldas {...n} pose={pn} /></SombraSuelo></>} />
+    <Capa {...c}><CintaSuelo cam={cam} x={0.98} sesgo={-0.062} zA={0.1} zB={0.1 + (zM - 0.35) * cinta} /></Capa>
+    <Capa {...c}><defs><BordeLuz id="l3" ang={-110} px={2.6} escala={m.escala} /></defs><Manolo id="m3" {...m} pose={pm} giro={2} giroCabeza={-9} luz="l3" sombra={{ lado: 1 }} /></Capa>
+    <HazDelante g="g2" op={0.07} {...c} />
+    <Capa><Motas n={6} deriva={deriva} color="#EFE4D2" /></Capa>
+    <Capa {...c} prof={PROF.personaje}><defs><BordeLuz id="l3n" ang={-150} px={6} escala={n.escala} /></defs><Nico id="n3" deEspaldas {...n} y={n.y + respira} giro={3} giroCabeza={giroNico - 6} pose={pn} luz="l3n" sombra={{ lado: 1 }} /></Capa>
+    <Vineta op={0.25} /></Congelado><Capa><Cinta metros={metros} rebote={rebote} rojo={false} escrito={escrito} /></Capa>
   </Escena>;
 };
 
 // P4 · "Parpadeaste dos veces." Desde los ojos de Nico. cierre 0→1→0.3 y al abrir Manolo ya está en `distancia` (10 o 5: la luz cambia con él).
-export const P4 = ({ distancia = 5, metros = 5, cierre = 0, rebote = 1, pose = 'acecha', giroCabeza = 9, giro = 0, zoom = 1, dx = 0, dy = 0 }) => { const cam = CAM.g3, c = { zoom, dx, dy, origen: `540px ${CAM.g3.vy}px` }, m = enSuelo(cam, 'manolo', 0, distancia), [px, py] = cam.p(0, 0, distancia), luz = distancia > 7 ? 10 : 5;
-  return <Escena>
-    <Fondo g="g3" luz={luz} {...c} apagado={1} brillo={1.5} haz={0.24} suelo={<><Contacto x={px} y={py} r={cam.esc(distancia) * 0.4} /><SombraSuelo id="m4" x={px} y={py} k={-0.2} alto={-0.32}><Manolo id="m4s" {...m} pose={pose} /></SombraSuelo></>} />
-    <Capa {...c} prof={PROF.medio} apagado={1}><defs><BordeLuz id="l4" ang={-115} px={4} escala={m.escala} color="#FFF3DC" /></defs><Manolo id="m4" {...m} pose={pose} giro={giro} giroCabeza={giroCabeza} luz="l4" sombra={{ lado: 1 }} /></Capa>
-    <HazDelante g="g3" luz={luz} op={0.1} apagado={1} {...c} />
-    <Capa><Parpados cierre={cierre} /></Capa><Vineta op={0.4} />
+const ACECHA = [[[-86, 150], [-182, 206], [-150, 322]], [[86, 150], [190, 96], [164, -22]]];
+export const P4 = ({ distancia = 5, metros = 5, cierre = 0, rebote = 1, pose = 'acecha', giroCabeza = 9, giro = 0, zoom = 1, dx = 0, dy = 0 }) => { const cam = CAM.g3, c = { zoom, dx, dy, origen: `540px ${CAM.g3.vy}px` }, m = enSuelo(cam, 'manolo', 0, distancia), [px, py] = cam.p(0, 0, distancia), luz = distancia > 7 ? 10 : 5, P = pose === 'acecha' ? ACECHA : pose, G = pose === 'acecha' ? 5 : 0;
+  return <Escena><Congelado>
+    <Fondo g="g3" luz={luz} {...c} brillo={1.25} haz={0.2} suelo={<><Contacto x={px} y={py} r={cam.esc(distancia) * 0.4} /><SombraSuelo id="m4" x={px} y={py} k={-0.3} alto={-0.2}><Manolo id="m4s" {...m} pose={P} /></SombraSuelo></>} />
+    <Capa {...c} prof={PROF.medio}><defs><BordeLuz id="l4" ang={-125} px={5} escala={m.escala} /></defs><Manolo id="m4" {...m} pose={P} giro={giro + G} giroCabeza={giroCabeza - 2 * G} luz="l4" sombra={{ lado: 1 }} /></Capa>
+    <HazDelante g="g3" luz={luz} op={0.08} {...c} /><Vineta op={0.25} /><Capa><Parpados cierre={cierre} /></Capa></Congelado>
     <Capa><Cinta metros={metros} rebote={rebote} /></Capa>
   </Escena>; };
 
 // P5 · "Está a uno." Cara de Manolo a un metro. Quieto del todo: solo empuja la cámara.
 export const P5 = ({ metros = 1, zoom = 1, dx = 0, dy = 0, rebote = 1, giroCabeza = -8, cierre = -1 }) => { const c = { zoom, dx, dy };
-  return <Escena>
-    <Fondo g="g3" luz={5} {...c} apagado={1} desenfoque={10} brillo={1.35} haz={0.2} reencuadre="translateY(-190px) scale(1.3)" />
-    <Capa {...c} prof={PROF.personaje} apagado={1} brillo={0.97} origen="540px 950px"><defs><BordeLuz id="l5" ang={-130} px={6} escala={2.75} color="#FFF6E6" /></defs>
-      <Manolo id="m5" x={540} y={985} escala={2.75} giroCabeza={giroCabeza} pose={[[[-86, 150], [-122, 274], [-112, 392]], [[86, 150], [122, 274], [112, 392]]]} luz="l5" sombra={{ lado: 1, color: '#7D7399' }} /></Capa>
-    <Vineta op={0.55} />{cierre > -0.45 ? <Capa><Parpados cierre={cierre} /></Capa> : null}<Capa><Cinta metros={metros} rebote={rebote} /></Capa>
+  return <Escena><Congelado>
+    <Fondo g="g3" luz={5} {...c} desenfoque={8} brillo={1.3} haz={0.16} reencuadre="translate(60px,-120px) scale(1.25)" />
+    <Capa {...c} prof={PROF.personaje} origen="540px 950px"><defs><BordeLuz id="l5" ang={-140} px={9} escala={2.6} /></defs>
+      <Manolo id="m5" x={545} y={965} escala={2.6} giro={-7} giroCabeza={giroCabeza - 2} pose={[[[-86, 150], [-132, 270], [-120, 392]], [[86, 150], [112, 276], [92, 392]]]} luz="l5" sombra={{ lado: 1, modo: 'media', color: '#7D7399' }} /></Capa>
+    <Vineta op={0.3} />{cierre > -0.45 ? <Capa><Parpados cierre={cierre} /></Capa> : null}</Congelado><Capa><Cinta metros={metros} rebote={rebote} /></Capa>
   </Escena>; };
 
 // P6 · "Y te arden los ojos." Gag literal: dos Nicos diminutos sostienen el párpado como si fuera un techo.
@@ -92,20 +97,17 @@ export const P6 = ({ caida = 0.07, rojez = 1, tiembla = 0, lagrima = 0, esfuerzo
   const mini = (id, x, s, exp) => <g transform={`translate(${x} ${pie + baja}) scale(${1 + (1 - sy) * 0.45} ${sy}) translate(${-x} ${-pie})`}><Nico id={id} x={x} y={cy - 240} escala={0.55} pose="empuja" exp={exp} giro={s * 3 + tiembla * 0.4 + s * esfuerzo * 1.6} giroCabeza={s * (6 + esfuerzo * 5)} sombra={{ lado: 1, color: VIOLETA.dia }} /></g>;
   return <Escena fondo={SB}>
     <Capa zoom={zoom} dx={dx} dy={dy} origen="540px 900px">
-      <defs><Pulso id="p6" escala={26} frec={0.006} /><clipPath id="p6r">{RIZOS.map(([x, y, R]) => <circle key={x} cx={x} cy={y} r={R} />)}</clipPath></defs>
+      <defs><Pulso id="p6" escala={18} frec={0.004} /><clipPath id="p6r">{RIZOS.map(([x, y, R]) => <circle key={x} cx={x} cy={y} r={R} />)}</clipPath></defs>
       <rect x="-60" y="-60" width="1200" height="2040" fill={SB} />
       {/* piel en tres tonos de borde duro, los del diseño: luz arriba a la izquierda, sombra abajo a la derecha */}
       <g filter="url(#p6)"><path d="M-60 300 Q200 420 420 360 Q250 700 210 1000 Q190 1400 330 1700 Q120 1640 -60 1700Z" fill={SA} opacity="0.75" /><path d="M1140 420 Q1010 800 1010 1120 Q980 1480 700 1700 Q560 1830 420 1990 L1140 1990Z" fill={SC} opacity="0.62" /><path d="M1140 900 Q1090 1300 930 1620 Q850 1790 760 1990 L1140 1990Z" fill={VIOLETA.dia} opacity="0.75" style={{ mixBlendMode: 'multiply' }} />
         <path d="M-60 -60 H1140 V230 Q960 420 760 315 Q560 440 330 325 Q140 420 -60 300Z" fill={SC} opacity="0.95" /><path d="M-60 -60 H1140 V200 Q960 350 760 270 Q560 380 330 280 Q140 350 -60 250Z" fill={VIOLETA.dia} style={{ mixBlendMode: 'multiply' }} /></g>
-      <Aguada /><Aguada y={-150} op={0.5} />
-      {/* arrugas y poros: la misma piel, trazo fino */}
+      <Aguada op={0.6} />
+      {/* arrugas: la misma piel, trazo fino */}
       {[[[210, 1330], [330, 1420], [520, 1452]], [[250, 1385], [370, 1462], [500, 1492]], [[905, 640], [960, 600], [1000, 540]], [[915, 1150], [965, 1190], [1000, 1250]]].map((p, i) => <path key={i} d={trazo(p, 7, i + 3, { amp: 3 })} fill="#9A5A3C" opacity="0.6" />)}
-      {[[210, 1560, 27, 22], [420, 1640, 24, 25], [640, 1590, 28, 23], [860, 1650, 23, 26], [330, 1760, 25, 21], [740, 1770, 27, 24]].map(([x, y, a, b]) => <g key={x} filter="url(#p6)"><ellipse cx={x} cy={y} rx={a} ry={b} fill="#B5683E" opacity="0.5" /><ellipse cx={x + 3} cy={y + 3} rx={a * 0.6} ry={b * 0.55} fill="#A2552E" opacity="0.4" /></g>)}
       {/* ceja y rizos del diseño, ampliados */}
-      <g filter="url(#p6)"><path d="M170 392 Q520 292 900 330" stroke={COLOR.NICO.HAIR2} strokeWidth="78" fill="none" strokeLinecap="round" />
-        {Array.from({ length: 15 }, (_, i) => { const t = i / 14, x = 180 + 700 * t, y = 392 - 150 * t * (1 - t) - 62 * t; return <path key={i} d={trazo([[x - 70, y + 16 - (i % 4) * 14], [x, y + 2 - (i % 4) * 14], [x + 90, y - 8 - (i % 4) * 12]], 6, i, { amp: 2, punta: 60 })} fill={i % 3 ? COLOR.NICO.HAIR : COLOR.NICO.HAIRH} opacity="0.8" />; })}</g>
-      <g filter="url(#p6)">{RIZOS.map(([x, y, R]) => <g key={x}><circle cx={x} cy={y} r={R} fill={COLOR.NICO.HAIR} stroke={OUT} strokeWidth="20" /><path d={`M${x + R * 0.3} ${y - R} Q${x + R * 1.3} ${y} ${x + R * 0.1} ${y + R} Q${x + R * 0.8} ${y + R * 0.2} ${x + R * 0.3} ${y - R}Z`} fill={COLOR.NICO.HAIR2} /><path d={`M${x - R * 0.5} ${y + R * 0.35} q${R * 0.5} ${-R * 0.4} ${R} 0`} stroke={COLOR.NICO.HAIRH} strokeWidth="24" fill="none" strokeLinecap="round" />
-        {[0.55, 0.72, 0.86].map((k, i) => <path key={k} d={trazo(Array.from({ length: 9 }, (_, j) => { const a = 0.5 + j * 0.26; return [x + Math.cos(a) * R * k, y + Math.sin(a) * R * k]; }), 6, i + x, { amp: 3 })} fill={i % 2 ? COLOR.NICO.HAIRH : COLOR.NICO.HAIR2} opacity="0.75" />)}</g>)}</g>
+      <g filter="url(#p6)"><path d="M170 392 Q520 292 900 330" stroke={COLOR.NICO.HAIR2} strokeWidth="78" fill="none" strokeLinecap="round" /></g>
+      <g filter="url(#p6)">{RIZOS.map(([x, y, R]) => <g key={x}><circle cx={x} cy={y} r={R} fill={COLOR.NICO.HAIR} stroke={OUT} strokeWidth="20" /><path d={`M${x + R * 0.3} ${y - R} Q${x + R * 1.3} ${y} ${x + R * 0.1} ${y + R} Q${x + R * 0.8} ${y + R * 0.2} ${x + R * 0.3} ${y - R}Z`} fill={COLOR.NICO.HAIR2} /><path d={`M${x - R * 0.5} ${y + R * 0.35} q${R * 0.5} ${-R * 0.4} ${R} 0`} stroke={COLOR.NICO.HAIRH} strokeWidth="24" fill="none" strokeLinecap="round" /></g>)}</g>
       <Aguada clip="p6r" />
       <OjoGigante cy={cy} r={r} caida={caida} rojez={rojez} tiembla={tiembla} reflejo={<g><rect x="380" y="800" width="320" height="320" fill="#1B2050" /><Manolo id="m6" x={540 + tiembla} y={925} escala={0.42} giroCabeza={-8} pose="acecha" sombra={{ lado: 1 }} /></g>}>
         {caida < 0.84 ? <>{mini('na', 312, -1, 'llorando')}{mini('nb', 768, 1, 'asustado')}</> : null}
@@ -117,41 +119,42 @@ export const P6 = ({ caida = 0.07, rojez = 1, tiembla = 0, lagrima = 0, esfuerzo
   </Escena>;
 };
 
-// P7 · silencio. Nico parpadeó: el mismo pasillo de P4, vacío. Solo queda la cinta suelta.
+// P7 · silencio. Nico parpadeó: la misma galería de P4, vacía. Solo queda la cinta suelta.
 export const P7 = ({ cierre = 0, zoom = 1, dx = 0, dy = 0 }) => { const c = { zoom, dx, dy, origen: `540px ${CAM.g3.vy}px` };
-  return <Escena>
-    <Fondo g="g3" luz={5} {...c} apagado={1} brillo={1.38} haz={0.26} suelo={<g transform="translate(24 -8) scale(0.86)" opacity="0.8" style={{ filter: 'blur(5px)' }}><path d={RIZADA} stroke="#5A5078" strokeWidth="34" fill="none" strokeLinecap="round" /></g>} />
-    <Capa {...c}><g transform="translate(24 -18) scale(0.86)"><CintaRizada /></g></Capa>
-    <Capa><Parpados cierre={cierre} /></Capa><Vineta op={0.45} />
+  return <Escena><Congelado>
+    <Fondo g="g3" luz={5} {...c} brillo={1.25} haz={0.24} suelo={<g transform="translate(24 -58) scale(0.86)" opacity="0.7"><path d={RIZADA} stroke="#5A5078" strokeWidth="30" fill="none" strokeLinecap="round" /></g>} />
+    <Capa {...c}><g transform="translate(24 -68) scale(0.86)"><CintaRizada /></g></Capa><Vineta op={0.25} /><Capa><Parpados cierre={cierre} /></Capa></Congelado>
   </Escena>; };
 const RIZADA = 'M470 1385 C560 1330 690 1372 650 1424 C612 1470 530 1428 590 1398 C650 1370 740 1392 770 1420';
 const CintaRizada = () => <g fill="none" strokeLinecap="round"><defs><Pulso id="cr" escala={7} frec={0.03} /></defs><g filter="url(#cr)"><path d={RIZADA} stroke="#4A3216" strokeWidth="33" /><path d={RIZADA} stroke="#F2C541" strokeWidth="23" /><path d={RIZADA} stroke="#C08A2E" strokeWidth="7" transform="translate(0 7)" opacity="0.8" /><path d={RIZADA} stroke="#4A3216" strokeWidth="12" strokeDasharray="3 19" strokeLinecap="butt" /></g></g>;
 
-// P8 · golpe: se encienden las luces, vuelve el color. Nico delante y abajo; Ramiro detrás y arriba. asoma 0…1 = Manolo sale de detrás de Ramiro y le toca el hombro a Nico (chiste tarde).
-// brazo = 0 linterna en alto … 1 brazo abajo · nicoTarde / ramiroTarde = cada uno reacciona a su tiempo · destello 0,6→0 y anillo 0→1 = golpe
-const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
-export const P8 = ({ destello = 0, anillo = 0, foco = 1, giroCuerpoR = 0, tocar = asoma > 0.5 ? 1 : 0, asoma = 0, bocaRamiro = 'abierta', ramiroTarde = asoma > 0.5, nicoTarde = asoma > 0.5, brazo = asoma > 0.5 ? 1 : 0, giroRamiro = 0, yRamiro = 0, ang = -36, miradaNico, parpadeoNico = 0, giroNico = 0, yNico = 0, parpadeoRamiro = 0, polvo = 1, zoom = 1, dx = 0, dy = 0, expNico, bocaNico }) => {
-  const c = { zoom, dx, dy }, XR = 650, YR = 590 + yRamiro, ER = 1.22, XN = 540, YN = 1190 + yNico, EN = 1.3, XM = 640 - 285 * asoma, YM = 862, EM = 1.15;
-  const gr = (giroCuerpoR * Math.PI) / 180, H0 = [-94, 156], codo = mix([-202, 160], [-160, 268], brazo), mano = mix([-306, 62], [-128, 384], brazo), palma = mix(mano, codo, -0.17), px = (p) => [XR + ER * (p[0] * Math.cos(gr) - (p[1] + 40) * Math.sin(gr)), YR + ER * (p[0] * Math.sin(gr) + (p[1] + 40) * Math.cos(gr))];
-  const A = ((ang + brazo * 35 + giroCuerpoR) * Math.PI) / 180, [mx, my] = px(palma), lx = mx - Math.sin(A) * 88, ly = my + Math.cos(A) * 88, tx = lx - Math.sin(A) * 400, ty = ly + Math.cos(A) * 400, luzOn = Math.max(0, 1 - brazo * 2.5);
-  const gm = (1.5 * asoma * Math.PI) / 180, S = { lado: 1, color: VIOLETA.dia }, pie = (y, e) => y + 870 * e, poseR = [[`M${H0} L${codo} L${mano}`, palma, codo, H0], ['M94 156 Q170 290 104 380', [96, 392]]], k1 = Math.min(1, tocar / 0.55), k2 = Math.max(0, (tocar - 0.55) / 0.45), sv = (t) => t * t * (3 - 2 * t), mR = k2 > 0 ? mix([26, 336], [70, 424], k2 * k2) : mix([100, 392], [26, 336], sv(k1)), poseM = [[[-86, 150], [-104, 280], [-100, 400]], [[86, 150], [128, 270], mR]], luzP = foco < 1 ? { filter: `brightness(${(0.36 + 0.64 * foco).toFixed(3)})` } : undefined;
+// P8 · golpe: entra el día por el escaparate y vuelve el color. Sastrería en tres cuartos: Nico a la izquierda, Ramiro a la derecha y más atrás. asoma 0…1 = Manolo sale de detrás de Ramiro y le toca el hombro a Nico (chiste tarde).
+// brazo = 0 linterna en alto … 1 brazo abajo (y Nico baja las manos) · nicoTarde / ramiroTarde = cada uno reacciona a su tiempo · destello 0,6→0 y anillo 0→1 = golpe
+export const P8 = ({ destello = 0, anillo = 0, foco = 1, giroCuerpoR = 0, asoma = 0, tocar = asoma > 0.5 ? 1 : 0, bocaRamiro = 'abierta', ramiroTarde = asoma > 0.5, nicoTarde = asoma > 0.5, brazo = asoma > 0.5 ? 1 : 0, giroRamiro = 0, yRamiro = 0, ang = -36, miradaNico, parpadeoNico = 0, giroNico = 0, yNico = 0, parpadeoRamiro = 0, polvo = 1, zoom = 1, dx = 0, dy = 0, expNico, bocaNico }) => {
+  const cam = CAM.g4, c = { zoom, dx, dy }, r = enPantalla(cam, 'ramiro', 768, 2.3), n = enPantalla(cam, 'nico', 330, 1.92), mm = enPantalla(cam, 'manolo', 768 - 210 * asoma, 2.42), XR = r.x, YR = r.y + yRamiro, ER = r.escala, XN = n.x, YN = n.y + yNico, EN = n.escala, XM = mm.x, YM = mm.y, EM = mm.escala, gR = giroCuerpoR + 3;
+  const gr = (gR * Math.PI) / 180, H0 = [-94, 156], codo = mix([-168, 246], [-158, 270], brazo), mano = mix([-218, 128], [-120, 384], brazo), palma = mix(mano, codo, -0.17), px = (p) => [XR + ER * (p[0] * Math.cos(gr) - (p[1] + 40) * Math.sin(gr)), YR + ER * (p[0] * Math.sin(gr) + (p[1] + 40) * Math.cos(gr))];
+  const AL = ang + 100 - brazo * 64, A = ((AL + gR) * Math.PI) / 180, [mx, my] = px(palma), lx = mx - Math.sin(A) * 60, ly = my + Math.cos(A) * 60, tx = lx - Math.sin(A) * 250, ty = ly + Math.cos(A) * 250, luzOn = Math.max(0, 1 - brazo * 2.5);
+  const gm = (-3 * asoma * Math.PI) / 180, S = { lado: 1, color: VIOLETA.dia }, poseR = [[`M${H0} L${codo} L${mano}`, palma, codo, H0], brazoN([94, 156, 214, 258, 104, 372, 92, 382])], k1 = Math.min(1, tocar / 0.55), k2 = Math.max(0, (tocar - 0.55) / 0.45), sv = (t) => t * t * (3 - 2 * t);
+  const hombro = [XN + EN * 84, YN + EN * 176], u = (hombro[0] - XM) / EM, v = (hombro[1] - YM) / EM, meta = [u * Math.cos(gm) + v * Math.sin(gm), -u * Math.sin(gm) + v * Math.cos(gm) - 40];
+  const mL = k2 > 0 ? mix([-96, 236], meta, k2 * k2) : mix([-100, 392], [-96, 236], sv(k1)), poseM = [[[-86, 150], mix([-104, 280], [-150, 236], sv(k1)), mL], [[86, 150], [160, 258], [88, 352]]];
+  const poseN = [brazoN(mix([-86, 150, -176, 200, -164, 300, -168, 322], [-86, 150, -194, 250, -98, 366, -86, 378], brazo)), brazoN(mix([86, 150, 196, 206, 142, 78, 134, 58], [86, 150, 142, 270, 126, 392, 124, 412], brazo))], luzP = foco < 1 ? { filter: `brightness(${(0.36 + 0.64 * foco).toFixed(3)})` } : undefined;
   return <Escena fondo="#B7A08A">
-    <Fondo g="g1" luz="dia" foco={foco} {...c} brillo={1.2} haz={0.2} destello={destello} suelo={<>
-      <Contacto x={XR} y={pie(YR, ER)} r={150} /><SombraSuelo id="g8" x={XR} y={pie(YR, ER)} k={0.62} alto={0.3}><DonRamiro id="g8s" x={XR} y={YR} escala={ER} pose={poseR} /></SombraSuelo>
-      {asoma > 0.02 ? <><Contacto x={XM} y={pie(YM, EM)} r={140} /><SombraSuelo id="m8" x={XM} y={pie(YM, EM)} k={0.62} alto={0.3}><Manolo id="m8s" x={XM} y={YM} escala={EM} pose={poseM} /></SombraSuelo></> : null}</>} />
+    <Fondo g="g4" luz="dia" foco={foco} {...c} haz={0.2} destello={destello} suelo={<>
+      <SombraSuelo id="g8" x={XR} y={r.pie} k={1.35} alto={0.24}><DonRamiro id="g8s" x={XR} y={r.y} escala={ER} pose={poseR} /></SombraSuelo><SombraSuelo id="n8" x={XN} y={n.pie} k={1.35} alto={0.24}><Nico id="n8s" x={XN} y={n.y} escala={EN} pose={poseN} /></SombraSuelo>
+      {asoma > 0.02 ? <SombraSuelo id="m8" x={XM} y={mm.pie} k={1.35} alto={0.24}><Manolo id="m8s" x={XM} y={YM} escala={EM} pose={poseM} /></SombraSuelo> : null}</>} />
     <Capa><Anillo cy={820} t={anillo} /></Capa>
     <Capa {...c} prof={PROF.medio}><g style={luzP}>
-      {asoma > 0.02 ? <Manolo id="m8" x={XM} y={YM} escala={EM} giro={1.5 * asoma} giroCabeza={8} sombra={S} pose={poseM} /> : null}
-      <DonRamiro id="g8" x={XR} y={YR} escala={ER} giro={giroCuerpoR} exp={ramiroTarde ? 'sorprendido' : 'decidido'} giroCabeza={giroRamiro} parpadeo={parpadeoRamiro} boca={ramiroTarde ? undefined : bocaRamiro} mirada={ramiroTarde ? [-9, 6] : [-6, 5]} sombra={S} linterna={{ ang: ang + brazo * 35 }} pose={poseR} />
-      {luzOn > 0 ? <HazLinterna id="hz1" x={lx} y={ly} x2={tx} y2={ty} r1={16} r2={150} op={luzOn} polvo={polvo} /> : null}</g>
-      {foco < 0.7 ? <Brillo cx={XM} cy={YM} e={EM} giro={8 + 1.5 * asoma} op={Math.min(1, (0.7 - foco) * 3)} /> : null}
+      {asoma > 0.02 ? <Manolo id="m8" x={XM} y={YM} escala={EM} giro={-3 * asoma} giroCabeza={-9 * asoma} sombra={S} pose={poseM} /> : null}
+      <DonRamiro id="g8" x={XR} y={YR} escala={ER} giro={gR} exp={ramiroTarde ? 'sorprendido' : 'decidido'} giroCabeza={giroRamiro - 7} parpadeo={parpadeoRamiro} boca={ramiroTarde ? undefined : bocaRamiro} mirada={ramiroTarde ? [-9, 4] : [-8, 3]} sombra={S} linterna={{ ang: AL }} pose={poseR} />
+      {luzOn > 0 ? <HazLinterna id="hz1" x={lx} y={ly} x2={tx} y2={ty} r1={13} r2={96} op={luzOn * 0.8} polvo={polvo} /> : null}</g>
+      {foco < 0.7 ? <Brillo cx={XM} cy={YM} e={EM} giro={-12 * asoma} op={Math.min(1, (0.7 - foco) * 3)} /> : null}
     </Capa>
     <Capa {...c} prof={PROF.personaje}><g style={luzP}>
-      <Nico id="n8" x={XN} y={YN} escala={EN} exp={expNico || (nicoTarde ? 'asustado' : 'sorprendido')} giroCabeza={giroNico} parpadeo={parpadeoNico} mirada={miradaNico || (nicoTarde ? [-12, 0] : [5, -9])} boca={nicoTarde ? 'ondulada' : bocaNico} pose="normal" sombra={S} />
-      {luzOn > 0 ? <HazLinterna id="hz2" x={lx} y={ly} x2={tx} y2={ty} r1={16} r2={150} op={0.3 * luzOn} foco={false} /> : null}
+      <Nico id="n8" x={XN} y={YN} escala={EN} giro={-5 + 3 * brazo} exp={expNico || (nicoTarde ? 'asustado' : 'sorprendido')} giroCabeza={giroNico + 8 - 4 * brazo} parpadeo={parpadeoNico} mirada={miradaNico ? [Math.abs(miradaNico[0]), miradaNico[1] * 0.5] : nicoTarde ? [12, 2] : [9, -3]} boca={nicoTarde ? 'ondulada' : bocaNico} sombra={S} pose={poseN} />
     </g></Capa>
     {/* la mano pasa por delante justo cuando está al lado de Nico, sin taparlo: así no aparece de golpe */}
-    {k2 > 0 ? <Capa {...c} prof={PROF.medio}><g style={luzP}><ManoManolo x={XM + EM * (mR[0] * Math.cos(gm) - (mR[1] + 40) * Math.sin(gm))} y={YM + EM * (mR[0] * Math.sin(gm) + (mR[1] + 40) * Math.cos(gm))} e={EM * (1 + 0.35 * k2)} giro={12 + 14 * k2} /></g></Capa> : null}
+    {k2 > 0 ? <Capa {...c} prof={PROF.medio}><g style={luzP}><ManoManolo x={XM + EM * (mL[0] * Math.cos(gm) - (mL[1] + 40) * Math.sin(gm))} y={YM + EM * (mL[0] * Math.sin(gm) + (mL[1] + 40) * Math.cos(gm))} e={EM * (1 + 0.25 * k2)} giro={-12 - 14 * k2} /></g></Capa> : null}
+    <Cerca g="g4" foco={foco} {...c} />
   </Escena>;
 };
 

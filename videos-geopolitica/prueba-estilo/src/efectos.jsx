@@ -1,14 +1,15 @@
 import React from 'react';
+import { AbsoluteFill } from 'remotion';
 import { OUT, COLOR } from './personajes';
 import { azar } from './mundo';
 import { AGUADA } from './Fondo';
-import { trazo } from './mano';
+import { trazo, ruido1 } from './mano';
 import { VIOLETA } from './sombras';
 const SK = COLOR.NICO.SK;
 
-// Una capa a pantalla completa. prof = profundidad (paralaje: zoom y dx se multiplican por ella). apagado 0…1 = congelado: gris casi sin color (88 %).
-export const Capa = ({ children, apagado = 0, desenfoque = 0, zoom = 1, dx = 0, dy = 0, prof = 1, origen = '540px 800px', brillo = 1 }) => {
-  const f = [brillo !== 1 ? `brightness(${brillo})` : '', apagado ? `grayscale(${0.88 * apagado})` : '', desenfoque ? `blur(${desenfoque}px)` : ''].join(' ').trim();
+// Una capa a pantalla completa. prof = profundidad (paralaje: zoom y dx se multiplican por ella).
+export const Capa = ({ children, desenfoque = 0, zoom = 1, dx = 0, dy = 0, prof = 1, origen = '540px 800px', brillo = 1 }) => {
+  const f = [brillo !== 1 ? `brightness(${brillo})` : '', desenfoque ? `blur(${desenfoque}px)` : ''].join(' ').trim();
   return <svg viewBox="0 0 1080 1920" width="1080" height="1920" style={{ position: 'absolute', left: 0, top: 0, overflow: 'hidden', filter: f || undefined, transform: `translate(${dx * prof}px,${dy * prof}px) scale(${1 + (zoom - 1) * prof})`, transformOrigin: origen }}>{children}</svg>;
 };
 export const Vineta = ({ op = 0.6, color = '#0A0C22', cy = 0.46 }) => <Capa><defs><radialGradient id="vin" cx="0.5" cy={cy} r="0.72"><stop offset="0.5" stopColor={color} stopOpacity="0" /><stop offset="1" stopColor={color} stopOpacity={op} /></radialGradient></defs><rect width="1080" height="1920" fill="url(#vin)" /></Capa>;
@@ -18,30 +19,32 @@ export const Aguada = ({ y = 0, op = 1, clip }) => <g clipPath={clip ? `url(#${c
 // Motas quietas en el aire: cuentan que el tiempo está parado. deriva en px (0 = congelado).
 export const Motas = ({ n = 26, deriva = 0, color = '#CFE3FF' }) => <g>{Array.from({ length: n }, (_, i) => { const x = 70 + azar(i) * 940, y = 480 + azar(i + 50) * 1100 + deriva * (0.5 + azar(i + 9)), r = 2.5 + azar(i + 90) * 5; return <circle key={i} cx={x} cy={y} r={r} fill={color} opacity={0.25 + 0.5 * azar(i + 20)} />; })}</g>;
 
-// Vista desde los ojos de Nico: abertura en almendra (lagrimal a la izquierda, pico alto descentrado), párpado oscuro y fuera de foco.
-// Las pestañas salen del borde HACIA FUERA, sobre la piel: finas, curvas, pocas y desiguales. Hacia dentro parecerían dientes.
+// Tiempo parado: la imagen conserva el color, baja un 26 % de brillo y aparece un marco crema irregular. a 0…1. Lo que va fuera de aquí (tiza, cinta) no se oscurece.
+const MX = [52, 1028], MY = [96, 1824], lado = (a, b, s, amp) => Array.from({ length: 25 }, (_, i) => { const t = i / 24, n = (ruido1(s, t * 7) + 0.4 * ruido1(s + 3, t * 23)) * amp; return a[0] === b[0] ? [a[0] + n, a[1] + (b[1] - a[1]) * t] : [a[0] + (b[0] - a[0]) * t, a[1] + n]; });
+const aro = (g, s, amp) => { const [x0, x1] = [MX[0] + g, MX[1] - g], [y0, y1] = [MY[0] + g, MY[1] - g]; return `M${[...lado([x0, y0], [x1, y0], s, amp), ...lado([x1, y0], [x1, y1], s + 1, amp), ...lado([x1, y1], [x0, y1], s + 2, amp), ...lado([x0, y1], [x0, y0], s + 4, amp)].join('L')}Z`; };
+export const Congelado = ({ a = 1, children }) => <>
+  <AbsoluteFill style={{ isolation: 'isolate', filter: a ? `brightness(${1 - 0.26 * a})` : undefined }}>{children}</AbsoluteFill>
+  {a > 0 ? <Capa><path d={`${aro(0, 3, 7)} ${aro(24, 9, 9)}`} fillRule="evenodd" fill="#F4EADB" opacity={a} /><path d={aro(29, 9, 9)} fill="none" stroke="#2A1F2C" strokeWidth="2.5" opacity={0.55 * a} /></Capa> : null}
+</>;
+
+// Vista desde los ojos de Nico: los párpados entran por arriba y por abajo, con las esquinas fuera de cuadro y en sombra (abiertos en almendra y color piel parecían una boca). Plano: relleno liso, una sombra de borde duro, línea y pocas pestañas hacia fuera.
 // cierre 0 abierto … 1 cerrado; < 0 los saca del cuadro.
 export const Parpados = ({ cierre = 0 }) => {
-  const c = Math.min(1, cierre), IZ = [8, 1004], DE = [1072, 872], U = 505 + 505 * c, L = 1398 - 376 * c, fuera = c < 0 ? -c * 900 : 0;
+  const c = Math.min(1, cierre), IZ = [-190, 1000], DE = [1270, 930], U = 285 + 725 * c, L = 1600 - 578 * c, fuera = c < 0 ? -c * 900 : 0;
   const k = (y) => (y - 0.25 * 938) / 0.75, cub = (P) => (t) => { const u = 1 - t; return [0, 1].map((i) => u * u * u * P[0][i] + 3 * u * u * t * P[1][i] + 3 * u * t * t * P[2][i] + t * t * t * P[3][i]); };
-  const sup = cub([IZ, [216, k(U) + 40], [690, k(U) - 40], DE]), inf = cub([IZ, [360, k(L) - 20], [830, k(L) + 20], DE]);
-  const pts = (F, dy = 0) => Array.from({ length: 41 }, (_, i) => { const [x, y] = F(i / 40); return [x, y + dy]; });
-  const zona = (F, y, dy = 0) => `M-200 ${y} L-200 ${IZ[1] + 40} L${pts(F, dy).join('L')} L1280 ${DE[1] - 40} L1280 ${y}Z`;
-  // pestaña: nace en el borde, sale en abanico y se curva hacia arriba (o hacia abajo) y afuera
+  const sup = cub([IZ, [190, k(U) + 30], [760, k(U) - 30], DE]), inf = cub([IZ, [320, k(L) - 20], [860, k(L) + 20], DE]);
+  const pts = (F, dy = 0) => Array.from({ length: 41 }, (_, i) => { const [x, y] = F(i / 40); return [x, y + dy * Math.sin((Math.PI * i) / 40)]; });
+  const zona = (F, y, dy = 0) => `M-260 ${y} L-260 ${IZ[1]} L${pts(F, dy).join('L')} L1340 ${DE[1]} L1340 ${y}Z`, franja = (F, a, b) => `M${pts(F, a).join('L')}L${pts(F, b).reverse().join('L')}Z`;
   const pestana = (F, t, l, w, s) => { const [x, y] = F(t), a = (t - 0.47) * 2, X = x + a * l * 0.95, Y = y - s * l * (1 - 0.3 * Math.abs(a)), mx = x + a * l * 0.18, my = y - s * l * 0.5; return `M${x - w} ${y + s * 5} Q${mx - w * 0.7} ${my} ${X} ${Y} Q${mx + w * 0.9} ${my + s * 6} ${x + w} ${y + s * 5}Z`; };
-  const arriba = [0.14, 0.23, 0.3, 0.4, 0.49, 0.6, 0.67, 0.77, 0.85, 0.91], abajo = [0.3, 0.44, 0.55, 0.69, 0.8];
-  const pliegue = (F, s, d, g) => trazo(Array.from({ length: 31 }, (_, i) => { const t = 0.05 + (i / 30) * 0.9, [x, y] = F(t); return [x, y - s * d * (0.35 + 0.65 * Math.sin(Math.PI * t))]; }), g, 5, { amp: 3, punta: 160 });
-  const piel = (F, s, id) => <g transform={`translate(0 ${-s * fuera})`}>
-    <path d={zona(F, s > 0 ? -1000 : 2900, s * 26)} fill="#0E0812" opacity="0.55" style={{ filter: 'blur(26px)' }} />
-    <g style={{ filter: 'blur(6px)' }}><path d={zona(F, s > 0 ? -1000 : 2900)} fill={`url(#${id})`} />
-      <path d={trazo(pts(F, -s * 9), 36, 7, { amp: 3, punta: 60 })} fill="#0D0812" /></g>
-    <path d={pliegue(F, s, s > 0 ? 262 - 60 * Math.max(0, c) : 124, s > 0 ? 24 : 13)} fill="#120A14" opacity="0.75" style={{ filter: 'blur(5px)' }} />
-    <path d={(s > 0 ? arriba : abajo).map((t, i) => pestana(F, t, (s > 0 ? 142 : 74) * (0.68 + 0.62 * azar(i * 3 + (s > 0 ? 2 : 7))), s > 0 ? 8.5 : 5.5, s)).join('')} fill="#0B0710" style={{ filter: 'blur(1.8px)' }} />
-  </g>;
-  return <g>
-    <defs>{[['paU', 0, 1], ['paL', 1, 0]].map(([id, y1, y2]) => <linearGradient key={id} id={id} gradientUnits="userSpaceOnUse" x1="0" x2="0" y1={id === 'paU' ? U - 520 : L + 520} y2={id === 'paU' ? U + 260 : L - 260}><stop offset="0" stopColor="#1B1220" /><stop offset="0.55" stopColor="#4A2F38" /><stop offset="1" stopColor="#3A2530" /></linearGradient>)}</defs>
-    {piel(inf, -1, 'paL')}{piel(sup, 1, 'paU')}
-  </g>;
+  const arriba = [0.22, 0.31, 0.41, 0.52, 0.62, 0.71, 0.8], abajo = [0.36, 0.5, 0.66];
+  const piel = (F, s) => { const pl = s > 0 ? 150 - 20 * Math.max(0, c) : 70; return <g transform={`translate(0 ${-s * fuera})`}>
+    <path d={zona(F, s > 0 ? -1000 : 2900)} fill="#4A3440" />
+    <path d={franja(F, 0, -s * pl)} fill="#34232F" />
+    <path d={trazo(pts(F, -s * pl), s > 0 ? 9 : 6, 5, { amp: 2, punta: 160 })} fill={OUT} opacity="0.85" />
+    <path d={(s > 0 ? arriba : abajo).map((t, i) => pestana(F, t, (s > 0 ? 96 : 46) * (0.8 + 0.4 * azar(i * 3 + (s > 0 ? 2 : 7))), s > 0 ? 9 : 6, s)).join('')} fill={OUT} />
+    <path d={trazo(pts(F, -s * 4), s > 0 ? 24 : 15, 7, { amp: 1.5, punta: 90 })} fill={OUT} />
+  </g>; };
+  return <g>{piel(inf, -1)}{piel(sup, 1)}</g>;
 };
 
 // Primerísimo del ojo de Nico (mismo ojo del diseño: óvalo 22×27, iris verde, dos brillos), con trazo afinado.
@@ -77,14 +80,12 @@ export const OjoGigante = ({ cx = 540, cy = 930, r = 15.4, caida = 0.06, rojez =
     {children}
   </g>;
 };
-// Haz de linterna pintado: tres aguadas de borde irregular que se van apagando, con polvo dentro. De (x,y) a (x2,y2) con radio r2
-export const HazLinterna = ({ x, y, x2, y2, r1 = 22, r2 = 190, op = 1, id = 'hz', polvo = 0, foco = true }) => { const a = Math.atan2(y2 - y, x2 - x) + Math.PI / 2, c = Math.cos(a), s = Math.sin(a);
-  const g = (a * 180) / Math.PI, h = (m) => `M${x + c * r1 * m} ${y + s * r1 * m} L${x - c * r1 * m} ${y - s * r1 * m} L${x2 - c * r2 * m} ${y2 - s * r2 * m} A${r2 * m} ${r2 * m * 0.8} ${g} 0 1 ${x2 + c * r2 * m} ${y2 + s * r2 * m}Z`;
-  const filtro = (n, sc, b) => <filter id={`${id}w${n}`} filterUnits="userSpaceOnUse" x="-100" y="200" width="1280" height="1500" colorInterpolationFilters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed={9 + n} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={sc} xChannelSelector="R" yChannelSelector="G" /><feGaussianBlur stdDeviation={b} /></filter>;
-  return <g opacity={op}><defs>{filtro(1, 44, 11)}{filtro(2, 34, 5)}{filtro(3, 26, 3)}
-      <radialGradient id={id} gradientUnits="userSpaceOnUse" cx={x} cy={y} r={Math.hypot(x2 - x, y2 - y) * 1.32}><stop offset="0" stopColor="#FFF6D6" stopOpacity="0.95" /><stop offset="0.4" stopColor="#FFE9AE" stopOpacity="0.6" /><stop offset="0.78" stopColor="#FFDD94" stopOpacity="0.3" /><stop offset="1" stopColor="#FFD98A" stopOpacity="0" /></radialGradient></defs>
-    <path d={h(1.06)} fill={`url(#${id})`} opacity="0.42" filter={`url(#${id}w1)`} /><path d={h(0.82)} fill={`url(#${id})`} opacity="0.42" filter={`url(#${id}w2)`} /><path d={h(0.45)} fill={`url(#${id})`} opacity="0.4" filter={`url(#${id}w3)`} />
-    {polvo ? Array.from({ length: 9 }, (_, i) => { const t = 0.2 + 0.7 * azar(i + 4), k = (azar(i + 40) - 0.5) * 1.4, r = r1 + (r2 - r1) * t; return <circle key={i} cx={x + (x2 - x) * t + c * r * k} cy={y + (y2 - y) * t + s * r * k - polvo * (0.4 + azar(i))} r={1.8 + 2.4 * azar(i + 8)} fill="#FFFDF2" opacity="0.75" />; }) : null}
-    {foco ? <><circle cx={x} cy={y} r={r1 * 2.1} fill="#FFF0B8" opacity="0.4" style={{ filter: 'blur(7px)' }} /><circle cx={x} cy={y} r={r1 * 0.8} fill="#FFFFFF" opacity="0.9" style={{ filter: 'blur(1.5px)' }} /></> : null}</g>; };
+// Haz de linterna: dos conos planos de borde limpio que se apagan a lo largo. De (x,y) a (x2,y2) con radio r2
+export const HazLinterna = ({ x, y, x2, y2, r1 = 22, r2 = 190, op = 1, id = 'hz', polvo = 0, foco = true }) => { const a = Math.atan2(y2 - y, x2 - x) + Math.PI / 2, c = Math.cos(a), s = Math.sin(a), g = (a * 180) / Math.PI;
+  const h = (m) => `M${x + c * r1 * m} ${y + s * r1 * m} L${x - c * r1 * m} ${y - s * r1 * m} L${x2 - c * r2 * m} ${y2 - s * r2 * m} A${r2 * m} ${r2 * m * 0.4} ${g} 0 ${1} ${x2 + c * r2 * m} ${y2 + s * r2 * m}Z`;
+  return <g opacity={op}><defs><radialGradient id={id} gradientUnits="userSpaceOnUse" cx={x} cy={y} r={Math.hypot(x2 - x, y2 - y) * 1.15}><stop offset="0" stopColor="#FFF6D6" stopOpacity="0.9" /><stop offset="0.5" stopColor="#FFEDBE" stopOpacity="0.62" /><stop offset="1" stopColor="#FFE6AC" stopOpacity="0.2" /></radialGradient></defs>
+    <path d={h(1)} fill={`url(#${id})`} opacity="0.5" /><path d={h(0.6)} fill={`url(#${id})`} opacity="0.45" />
+    {polvo ? Array.from({ length: 5 }, (_, i) => { const t = 0.25 + 0.6 * azar(i + 4), k = (azar(i + 40) - 0.5) * 1.2, r = r1 + (r2 - r1) * t; return <circle key={i} cx={x + (x2 - x) * t + c * r * k} cy={y + (y2 - y) * t + s * r * k - polvo * (0.4 + azar(i))} r={1.8 + 2 * azar(i + 8)} fill="#FFFDF2" opacity="0.7" />; }) : null}
+    {foco ? <circle cx={x} cy={y} r={r1 * 0.9} fill="#FFFFFF" /> : null}</g>; };
 // Anillo fino del golpe: círculo de 3 px que crece y sale de cuadro en 5 cuadros. t 0…1
 export const Anillo = ({ cx = 540, cy = 800, t = 0 }) => (t > 0 && t < 1 ? <path d={trazo(Array.from({ length: 121 }, (_, i) => { const a = (i / 120) * 6.4 - 1, r = 180 + 1050 * t; return [cx + Math.cos(a) * r, cy + Math.sin(a) * r]; }), 5, 3, { amp: 3, paso: 160 })} fill="#FFFDF4" opacity={0.95 - 0.35 * t} /> : null);
