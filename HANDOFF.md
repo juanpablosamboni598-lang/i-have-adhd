@@ -9,8 +9,8 @@ Sale de `estilo-niko`. Reglas del dueño: `CLAUDE.md`. Detalle fino: `analisis/`
 | Paso | Estado |
 |---|---|
 | Análisis de 5 videos y del canal | Hecho. Solo 2 medidos con archivo; los otros 3, incluido el principal, solo con Gemini |
-| Personajes | Rediseñados con cabeza lisa. El dueño dijo «Si está mejor» sobre Sofía y pidió seguir con los otros tres. **Falta su aprobación expresa del grupo completo** |
-| Tema, voz y canal | **Sin respuesta.** Recomendado: poderes e injusticia en el colegio, voz real, canal jxseng |
+| Personajes | **APROBADOS por el dueño el 28 dic 2026:** Xeno y Sofía con cabeza lisa; Mateo, Bruno y la mamá con cara detallada |
+| Tema, voz y canal | El dueño aprobó los personajes sin objetar la propuesta: poderes e injusticia en el colegio, voz real, canal jxseng. La prueba va sin su voz porque aún no la ha grabado |
 | Prueba de 5 a 10 s | **No empezada.** `produccion/escenas/ejemplo.py` solo comprueba que el motor funciona |
 | Videos completos con este estilo | **Ninguno.** Las secciones 2 a 5 son lo medido en la referencia más las decisiones de arriba, no una receta ya probada en un video publicado |
 
@@ -23,11 +23,11 @@ Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `person
 |---|---|---|---|
 | Xeno | protagonista, 15 años, nervioso y tierno | gorra negra con «?» y visera amarilla, buzo verde, ojos ámbar | `xeno.py` |
 | Sofía | le gusta a Xeno; dulce, lista y pícara | pelo negro largo, estrella amarilla, saco lila, ojos verdes | `sofia.py` |
-| Mateo | mejor amigo, exagerado y gracioso | gorro morado con parche de pizza, rizos, buzo celeste, dos dientitos | `mateo.py` |
+| Mateo | mejor amigo, exagerado y gracioso | gorro morado con parche de pizza, rizos, buzo celeste | `mateo.py` |
 | Bruno | rival presumido, en el fondo inseguro | cresta roja, curita, arete, chaqueta de cuero, camiseta con rayo | `bruno.py` |
 | Mamá | alegre y metida en todo | mechón blanco, aros dorados, lunar, delantal verde con corazón | `mama.py` |
 
-- **Construcción:** cabeza de bola lisa (sin nariz ni labios), cara de trazo, cuerpo con huesos, contorno grueso. Entre 4,1 y 4,5 cabezas de alto.
+- **Construcción:** Xeno y Sofía, cabeza de bola lisa y cara de trazo, ~4 cabezas de alto. Mateo, Bruno y la mamá, proporción humana y cara detallada, 6–7 cabezas. Es el contraste «simple contra detallado» de la referencia. Las claves de expresión son **distintas** en cada grupo (ver `diseno.md`).
 - **Expresiones listas** (`CARAS` en `hoja.py`): Xeno nervioso, susto, feliz, decidido · Sofía dulce, pícara, risa, preocupada · Mateo contento, asombro, carcajada, sospecha · Bruno presumido, burla, furia, inseguro · Mamá alegre, sorpresa, regaño, ternura. Con las mismas claves se arman más.
 - **Poses listas:** `natural()`, `pose_frente`, `pose_tres`; 8 manos: relajada, abierta, puno, senala, garra, cadera, agarra, pulgar.
 
@@ -37,7 +37,8 @@ Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `person
 |---|---|
 | `gesto(t, t0, dur)` | brazo, giro o golpe con anticipación de 3 cuadros, rebase de 3 % y asiento. Golpe: 3–6 cuadros. Gesto: 12–18 |
 | `parpadeo(t, semilla)` | multiplica `ab`; dura 5 cuadros y es irregular. Semilla distinta por personaje |
-| `boca(t, [(t0, t1)])` | abre y cierra cada 2–4 cuadros solo mientras habla |
+| `boca(t, [(t0, t1)])` | Xeno y Sofía: abre y cierra cada 2–4 cuadros solo mientras habla |
+| `habla(t, [(t0, t1)])` | Mateo, Bruno y mamá: grados de `mandibula` mientras habla |
 | `respira(t, fase)` | movimiento mínimo de espalda; nadie queda congelado |
 | `empuje(t, t0, t1, .05)` | cámara que se acerca 5 % por segundo |
 | `suave`, `lerp` | mezclas con entrada y salida suaves |
@@ -172,10 +173,10 @@ Orden: analistas → diseñador → programador → analistas comparan → se co
 
 ## 8. PENDIENTES
 **Falta**
-1. Respuesta del dueño: aprobar los 5 personajes, tema, voz y canal.
+1. Grabación de la voz real y permiso que nombre el canal.
 2. La prueba de 5 a 10 s.
 3. Fondos propios detallados, letra, fichas de tiza y contadores, desenfoque de fondo, melodía propia.
-4. Pulir personajes: manchitas de brillo en la ropa, bajos del pantalón algo dentados, puntitos en el cuello de Bruno y Xeno, pelo largo de Sofía sin movimiento propio (sigue a la cabeza y la espalda).
+4. Pulir personajes: manchitas de brillo en la ropa, bajos del pantalón algo dentados, puntitos en el cuello de Bruno y Xeno, Bruno se ve algo mayor, pelo largo de Sofía sin movimiento propio (sigue a la cabeza y la espalda).
 5. Medir el video principal (`KucxF6NyP8k`): hace falta que el dueño ponga el archivo en su carpeta.
 6. **v55** «Primera cita que se repite 12 veces» (estilo anterior, aprobado): faltan los audios de sus amigos. Guion, tiempos y decorados en la rama `videos-geopolitica`, carpeta `videos-geopolitica/v55/`. Hojas para grabar, copiadas aquí: `pendientes/v55/hojas/`. Después: cortar audios como `v56/recorta_amigos.py`, música, mezcla, composición V55, miniatura y render (~3 h).
 7. **v56** (tu crush recibe lo que borras): terminado y subido **en privado** a YouTube jxseng, https://www.youtube.com/watch?v=QpV8pyWtyR4. Falta que el dueño diga si se hace público (Zernio, post `6b2efe7ee364ed9ccac39cc3`, `posts_update_post_metadata`, `privacy_status: public`). Solo YouTube, no Facebook. Datos en `videos-geopolitica/v56/`.
@@ -183,11 +184,10 @@ Orden: analistas → diseñador → programador → analistas comparan → se co
 **Falló y cómo se arregló**
 | Qué pasó | Arreglo |
 |---|---|
-| Caras realistas: Sofía rara y Bruno parecía adulto | cabeza lisa para los cinco |
+| Sofía con cara realista se veía rara | cabeza lisa como Xeno. Se probó también en los otros tres y el dueño prefirió dejarlos detallados (los lisos quedan en el historial, commit `bfccc17`) |
 | Contorno todo negro en Blender | el factor del casco es (rayo de cámara − cara trasera) |
 | EEVEE sin tarjeta gráfica, lentísimo | Cycles, 12 muestras, sin rebotes |
 | Líneas del pelo dentadas | puntos interpolados en `hebra()`, no el vértice más cercano |
-| Rizos de Mateo tapaban las cejas | gorro más alto |
 | Gemini 429 / 502 / 503 | 429 = se acabó el cupo (unas 20 al día por modelo, se renueva hacia las 3:00 am de Colombia); 502 y 503 = saturado, probar otro modelo. Los «lite» se contradicen: no fiarse |
 | Hugging Face 429 al bajar el modelo de voz | esperar unos minutos y repetir; ya bajado, usar `HF_HUB_OFFLINE=1` |
 | YouTube pide confirmar que no es un bot | no se esquiva; se analiza con Gemini o con archivos del dueño |

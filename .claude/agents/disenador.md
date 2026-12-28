@@ -13,7 +13,7 @@ Lee `analisis/guia_estilo.md` y mira los fotogramas de referencia que te den (ca
 - Se conserva quiénes son, su personalidad y su estilo de ropa. Todo lo demás se rehace desde cero en la técnica de la referencia: cara, ojos, boca, pelo, manos, proporciones, trazo, sombreado, detalle de la ropa, expresiones y poses.
 - No son copias: ningún peinado, color, accesorio o silueta que haga reconocer a un personaje de la referencia. Prueba de silueta: en negro, los 5 se distinguen entre sí y de los de la referencia.
 - Son adolescentes (la mamá, adulta): nada sexualizado.
-- **Decisión del dueño (27 dic 2026): los 5 llevan la cabeza lisa de bola, como Xeno** (sin nariz ni labios realistas). Ya están hechos en `personajes/`; no rehacerlos sin que lo pida. Ver `analisis/diseno.md`.
+- **Diseños aprobados por el dueño (28 dic 2026):** Xeno y Sofía con cabeza lisa de bola; Mateo, Bruno y la mamá con cara detallada. Ya están en `personajes/`; no rehacerlos sin que lo pida. Ver `analisis/diseno.md`.
 - Cada personaje: de frente, tres cuartos y perfil; 8 expresiones; manos con dedos en 5 poses; partes separadas y con pivote para animar.
 
 ## Fondos, color y textos

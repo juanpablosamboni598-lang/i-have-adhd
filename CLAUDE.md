@@ -4,7 +4,7 @@ Rama `produccion-videos`: videos verticales con la técnica del canal Niko y los
 Al dueño se le responde en español, corto y directo: resultado y un siguiente paso.
 
 ## Reglas del dueño
-1. **Personajes:** solo esos cinco, los de `personajes/`. No crear otros ni rediseñarlos sin que lo pida. No son copias de los de Niko.
+1. **Personajes:** solo esos cinco, los de `personajes/`. **Aprobados el 28 dic 2026:** Xeno y Sofía lisos; Mateo, Bruno y la mamá con cara detallada. No crear otros ni rediseñarlos sin que lo pida. No son copias de los de Niko.
 2. **Guion y fondos propios.** Sin clips, audio ni voces de otros. No clonar voces de terceros. ElevenLabs prohibido.
 3. **Encuadre:** todo lo importante centrado (x 130–950, y 260–1460 en 1080x1920). Nada en los bordes.
 4. **Efectos de sonido bajos.** La voz manda.

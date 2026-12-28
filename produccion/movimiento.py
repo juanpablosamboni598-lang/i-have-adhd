@@ -31,6 +31,11 @@ def boca(t, tramos, callada='raya', abierta='abierta', semilla=3):
                 if t < q: return abierta if ab else callada
                 ab = not ab
     return callada
+def habla(t, tramos, grados=(0, 7, 14, 5, 11), semilla=5):
+    """grados de `mandibula` para Mateo, Bruno y la mama; cambia cada 2-3 cuadros, con paso intermedio"""
+    for a, b in tramos:
+        if a <= t < b: i = int((t - a) * FPS / 2.5); r = random.Random(semilla + i); s = random.Random(semilla + i + 1); k = ((t - a) * FPS / 2.5) % 1; return lerp(r.choice(grados), s.choice(grados), k)
+    return 0.
 def empuje(t, t0, t1, por_seg=.05):
     """factor de distancia de camara: se acerca por_seg (3-7 %/s) con arranque y frenada suaves"""
     return 1 / (1 + por_seg * (t1 - t0) * suave(t, t0, t1))
