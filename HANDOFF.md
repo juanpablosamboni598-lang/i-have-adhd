@@ -14,7 +14,7 @@ Sale de `estilo-niko`. Reglas del dueño: `CLAUDE.md`. Detalle fino: `analisis/`
 | Prueba de 5 a 10 s | **ESTILO APROBADO por el dueño el 28 dic 2026** con la prueba 1, «Tres segundos» (`produccion/escenas/prueba1.py`). Todo video nuevo tiene que verse así |
 | Video completo | «Tres segundos»: guion y hojas de voz en `pendientes/tres_segundos/`. **Espera su sí al guion y las grabaciones** |
 
-**Siguiente paso:** con el guion aprobado y las voces, medir cada voz, animar por escenas (cafetería por construir en `fondos.py`), borrador, comparar, corregir y render. El narrador de la prueba es inventado y provisional.
+**Siguiente paso:** con el guion aprobado y las voces, medir cada voz, animar por escenas (la cafetería ya está en `fondos.py`), borrador, comparar, corregir y render. El narrador de la prueba es inventado y provisional.
 
 ## 1. PERSONAJES
 Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `personajes/`; colores exactos, medidas, huesos y claves, en `analisis/diseno.md`. Imágenes: `personajes/hojas/` (`elenco_nuevo.png`, `<nombre>.png`, `<nombre>_caras.png`).
@@ -49,7 +49,7 @@ La cara cambia **de golpe, en 1 cuadro**; el cuerpo tarda. Los ojos y cejas se m
 Guía completa con números: `analisis/guia_estilo.md`. Quince reglas para revisar: su sección 12.
 
 - **Dibujo:** 3D con sombreado de cómic: 2 tonos por material, sombra de borde duro y sombra proyectada. Contorno `#1C142E`, nunca negro puro. Cabeza: trazo de 0,028 de su diámetro. Las sombras van a morado o azul, nunca gris.
-- **Fondos:** `produccion/fondos.py` (`pasillo()` de colegio; `Cajas` para construir otros). Reglas: propios, altos, con fuga detrás de la cabeza; líneas moradas o marrones de 3–6 px; una familia de color en ~80 % y un acento de hasta 10 %. En primer plano, desenfoque sigma 6–12 px; en general, nítidos. Mínimo 4 capas de profundidad.
+- **Fondos:** `produccion/fondos.py` (`pasillo()` de colegio y `cafeteria()`; `Cajas` para construir otros). Reglas: propios, altos, con fuga detrás de la cabeza; líneas moradas o marrones de 3–6 px; una familia de color en ~80 % y un acento de hasta 10 %. En primer plano, desenfoque sigma 6–12 px; en general, nítidos. Mínimo 4 capas de profundidad.
 - **Letra** [P]: Cabin Sketch Bold (OFL, en `assets/letras/`) para contadores y tiza, con borde `#1C142E`. Se usa con `acabado.tiza`.
 - **Acabado** (`produccion/acabado.py`): si la escena define `acabado(gente, fondo, t)`, `animar.py` rinde dos capas y ahí se añaden desenfoque del fondo, mundo congelado sin color, pincel, luz cálida, haz, motas, tiza, líneas de velocidad, destello y viñeta.
 - **Subtítulos:** la referencia **no usa** [M]. Si el dueño los pide: una línea de 2–4 palabras en y 1300–1420.
@@ -106,7 +106,7 @@ $ENT/medir/bin/python analisis/medidores/medir_audio.py TMP/voz/n1.wav es       
 - Frases de 4 palabras o más: los gritos muy cortos salen mal. El modelo corta a unos 7 s por frase (`max_new_tokens=90`).
 - La semilla es fija (100 + número de toma): la misma frase vuelve a dar la misma toma. Entre frases la voz puede cambiar un poco: elegir tomas parecidas.
 - **Permisos ya dados** por los 5 amigos (y el narrador) para v55 y v56: solo canal **jxseng**; solo el narrador nombra también Quatoom; **ninguno permite copias con IA**. Si alguno es menor, falta el permiso del acudiente.
-- **Narrador de «Tres segundos»: el dueño mandó el 28 dic la muestra larga de Marco** (6:39, texto de entrenamiento; no va al repo). Se copia con `voces/voz_copiada.py`. Su permiso de copia vale solo para jxseng y Quatoom: **no publicar este video en otro canal** y marcar contenido sintético.
+- **Narrador de «Tres segundos»: el dueño mandó el 28 dic la muestra larga de Marco** (6:39, texto de entrenamiento; no va al repo). Se copia con `voces/voz_copiada.py`. Su permiso de copia vale solo para jxseng y Quatoom: **no publicar este video en otro canal** y marcar contenido sintético. Hecho: 36 tomas entendidas sin errores (81–114 Hz). Muestra usada: segundos 172 a 192 del audio. Tomas elegidas, de la frase 1 a la 12: 2, 2, 0, 1, 0, 0, 0, 1, 1, 1, 2, 0, a velocidad 1,0. La misma semilla las repite. Falta que el dueño las oiga.
 - Voz de Marco: solo jxseng y Quatoom. ElevenLabs, prohibido.
 
 ## 5. SONIDO

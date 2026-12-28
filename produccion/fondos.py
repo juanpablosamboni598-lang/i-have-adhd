@@ -51,3 +51,27 @@ def pasillo(largo=13., ancho=1.55, alto=3.1, desde=-4.):
     for x in (-.97, -.03, .91): fo.caja(x, x + .06, L - .10, L - .05, 0, 2.55, toon('#8C5A62', '#6A4258'))
     for z in (1.0, 2.5): fo.caja(-.97, .97, L - .10, L - .05, z, z + .06, toon('#8C5A62', '#6A4258'))
     fo.cierra('final', 1.5); return Malla.todas[n0:]
+def cafeteria(ancho=3.4, prof=6.5, alto=3.2):
+    """cafeteria: mesas con bancos, ventanal calido a la izquierda, barra con vitrina al fondo, lamparas, bandejas"""
+    n0 = len(Malla.todas); W = ancho; pi = Cajas(); a, b, luz = toon('#D9C2A6', '#A38488'), toon('#CDB295', '#96777F'), toon('#FFE9C0', '#B7979A'); d = .7
+    for i in range(-6, int(prof / d) + 1):
+        for j in range(-5, 5): x, y = j * d, i * d; pi.cara([(x, y, 0), (x + d, y, 0), (x + d, y + d, 0), (x, y + d, 0)], a if (i + j) % 2 else b)
+    for y in (-1.6, .6, 2.8): pi.cara([(-2.6, y, .002), (.5, y + 1.1, .002), (.5, y + 2.2, .002), (-2.6, y + 1.3, .002)], luz)
+    ju = toon('#A98C82', '#7C6068')
+    for i in range(-6, int(prof / d) + 1): pi.cara([(-W, i * d - .005, .003), (W, i * d - .005, .003), (W, i * d + .005, .003), (-W, i * d + .005, .003)], ju)
+    pi.cierra('piso'); pa = Cajas(); mu, zo = toon('#EBD3B4', '#C19C94'), toon('#7FA59A', '#577680'); pa.cara([(-W, prof, 0), (W, prof, 0), (W, prof, alto), (-W, prof, alto)], toon('#EBD3B4', '#EBD3B4')); pa.cara([(-W, -4, 0), (-W, prof, 0), (-W, prof, alto), (-W, -4, alto)], mu); pa.cara([(W, prof, 0), (W, -4, 0), (W, -4, alto), (W, prof, alto)], mu); pa.cara([(-W, -4, alto), (-W, prof, alto), (W, prof, alto), (W, -4, alto)], toon('#BFA79E', '#9E8688'))
+    for x0, x1 in ((-W, -W + .02), (W - .02, W)): pa.caja(x0, x1, -4, prof, 0, 1.0, zo)
+    pa.caja(-W, W, prof - .02, prof, 0, 1.0, zo); pa.cierra('paredes')
+    ob = Cajas(); ma, me, tu, vi = toon('#C98A54', '#8E5850'), toon('#E8B57A', '#A87762'), toon('#6A6486', '#47406A'), plano('#FFF3D2')
+    for y in (-.6, 1.5, 3.6): ob.caja(-W, -W + .05, y, y + 1.6, 1.15, 2.75, ma); ob.caja(-W, -W + .06, y + .08, y + .77, 1.23, 2.67, vi); ob.caja(-W, -W + .06, y + .83, y + 1.52, 1.23, 2.67, vi)
+    def mesa(cx, cy):
+        ob.caja(cx - .75, cx + .75, cy - .36, cy + .36, .72, .77, me)
+        for s in (-1, 1): ob.caja(cx - .72, cx + .72, cy + s * .62 - .13, cy + s * .62 + .13, .42, .46, me); ob.caja(cx + s * .55 - .03, cx + s * .55 + .03, cy - .60, cy + .60, .40, .43, tu); ob.caja(cx + s * .55 - .03, cx + s * .55 + .03, cy - .04, cy + .04, 0, .72, tu)
+        ob.caja(cx - .45, cx - .12, cy - .14, cy + .12, .77, .79, toon('#D9584F', '#93394B')); ob.caja(cx - .35, cx - .22, cy - .06, cy + .06, .79, .87, toon('#F7F1E5', '#B9AEC6')); ob.caja(cx + .20, cx + .27, cy - .03, cy + .04, .77, .93, toon('#7FB2D9', '#4F6FA0'))
+    for q in ((-1.75, 2.0), (1.75, 2.0), (-1.75, 4.1), (.35, 4.1), (2.35, 4.1)): mesa(*q)
+    ob.caja(-1.9, 1.9, prof - .75, prof - .1, 0, 1.05, zo); ob.caja(-1.95, 1.95, prof - .8, prof - .05, 1.05, 1.10, me); ob.caja(-1.7, 1.7, prof - .55, prof - .12, 1.12, 1.55, toon('#C7DCE0', '#94A9C0'))
+    ob.caja(-1.2, 1.2, prof - .05, prof - .02, 1.95, 2.65, toon('#4A4468', '#4A4468'))
+    for k, w in enumerate((.8, .55, .7, .45)): ob.caja(-1.0, -1.0 + w, prof - .06, prof - .04, 2.48 - k * .13, 2.515 - k * .13, plano('#EDE4DA')); ob.caja(.3, .3 + w * .8, prof - .06, prof - .04, 2.48 - k * .13, 2.515 - k * .13, plano('#F2C879'))
+    for x in (-1.6, 0, 1.6):
+        for y in (1.2, 3.6): ob.caja(x - .01, x + .01, y - .01, y + .01, 2.55, alto, tu); ob.caja(x - .2, x + .2, y - .2, y + .2, 2.42, 2.56, toon('#D9584F', '#93394B')); ob.caja(x - .15, x + .15, y - .15, y + .15, 2.40, 2.42, vi)
+    ob.cierra('objetos', 2.2); return Malla.todas[n0:]
