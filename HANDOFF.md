@@ -92,5 +92,6 @@ Don Ramiro habla con edge-tts `es-MX-JorgeNeural` (−14 Hz, −6 %). El narrado
 **Gemini:** la clave sirve (va por la cabecera `x-goog-api-key`), pero ese día dio 503 en el modelo principal y 429 (20 al día) en los otros. No se rehizo el análisis con Gemini.
 **Dropbox:** la dirección de descarga cambia en cada pedido; guardar la redirección, pedir permiso para ese host exacto y bajar con la misma dirección.
 No publicar nada.
+**28 dic 2026:** el dueño pidió "Haz el video": versión larga de "No parpadees" en `videos-geopolitica/no-parpadees/` (`GUION.md`, `DISENO.md`, `montar.sh`). 41,6 s, 28 planos, voz del dueño clonada con Qwen3-TTS desde su grabación (permiso para Sin resolver) y "No parpadees" con su voz real. Enviada; **espera su visto bueno para publicar**. Las voces no van al repo.
 Herramientas en un contenedor nuevo: no vienen instaladas. Se crean los entornos en `/home/user/tools/` con pip (`qwen-tts==0.1.1`, `edge-tts`, `faster-whisper` con `av<17`), `npm ci` en `remotion/`, y `vk.py` sale de la rama `kit-video`.
 Fuera de esta rama sigue pendiente el video diario del terremoto (sr13, rama `videos-geopolitica`): render parado en 6 de 9 escenas, a la espera del sí del dueño.
