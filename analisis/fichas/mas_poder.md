@@ -145,3 +145,25 @@ Puede fallar en segundos y detalles. Si contradice lo de arriba, manda lo de arr
 * **11:18:** `3,500,000 atm` (anotación de presión del núcleo terrestre).
 * **17:14:** `MINNEAPOLIS` y `< 0 dB` (diagrama de la cámara anecoica).
 * **21:15:** `Nikolf` (cartel del puesto de comida callejera).
+
+## Narración, giros y bucle
+Marcas como arriba; todo lo de esta sección es [G] (gemini-3.8-flash, una pasada, 28 dic) salvo lo marcado. La traducción a Shorts está en `analisis/plantilla_niko.md`.
+
+| Fase | Tiempo | % | Qué se cuenta | Voz | Música y efectos |
+|---|---|---|---|---|---|
+| Gancho | 0:00–0:31 | 2 | el maestro le rompe las costillas; quedan 10 s | urgente y solemne, media-rápida | grave espacial, crujido, cuenta |
+| Inicio | 0:32–1:21 | 4 | mundo de 2140; quema lo que toca | íntima, melancólica, media | cuerdas, chisporroteo |
+| Desarrollo | 1:22–16:48 | 72 | doce maestros que enseñan y desaparecen | constante, cada vez más emotiva | percusión, viento, latigazos |
+| Clímax | 16:48–20:47 | 18 | la última ciudad cae; usa todo lo aprendido | rápida al pelear, lenta por dentro | silencio repentino, cristal, crescendo |
+| Final | 20:48–21:23 | 3 | abraza a su madre sin quemarla | cálida, media | gente, farolillos |
+| Bucle | 21:24–21:35 | 1 | pregunta al espectador | lenta, cómplice | acorde que se apaga |
+
+**Giros** (se creía → es): 0:05 el anciano lo ataca → lo obliga a soltar · 1:17 lo encerrarán → le dan de comer · 4:45 va a estallar → aprende a vaciar el calor · 8:42 los maestros se retiran a meditar → se desvanecen · 15:45 estaban vivos → eran sombras que le dieron lo que les quedaba · 18:55 el enemigo solo destruye → él lo había enviado allí · 19:20 el enemigo lo invade → él lo atrajo para salvarlo.
+
+**Intriga:** por qué le rompe el pecho 0:01→0:07 y del todo en 10:44 · por qué quema 0:40→1:21 · el asiento sin animal 2:20→7:33 y 20:01 · adónde van los maestros 5:23→15:55 · qué se come las ciudades 7:03→7:33 · quién lo envió 18:55→19:01. **Doble pago:** una respuesta parcial pronto y la completa mucho después. El gancho es una escena del minuto 10 contada antes de tiempo.
+
+**Quién habla:** narrador en «tú»; presente, con pasado para antecedentes. Voces de personaje distintas; la primera a 0:28, una orden corta. Largo de frase y palabras por segundo: sin medir.
+**Pausas:** ocho de 3 a 6 s: 0:29, 4:54, 7:22, 10:54, 11:31, 17:25, 19:40 (~6 s) y 20:44. Casi todas en cambio de lugar o tras una cuenta.
+**Énfasis:** una misma pregunta del maestro («Still holding it?») vuelve en 2:56, 4:24, 9:48, 16:32 y 20:30: pasa de examen a cariño. El contador de días marca cada salto.
+**Preguntas al espectador:** solo dos, y son las dos últimas frases (21:30 y 21:31).
+**Final y bucle:** el narrador pregunta por el signo del espectador. No repite la primera frase: enlaza por el tema (doce maestros al abrir, el que falta al cerrar). Es más invitación a comentar que bucle.

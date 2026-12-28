@@ -169,3 +169,26 @@ Se identificaron los siguientes textos (distinguiendo entre superpuestos no dieg
 * **`11` (`15:26`) y `1`, `2`, `3`, `4` (`15:29`–`15:32`):** Números superpuestos (no diegéticos) durante el combate de 4 segundos contra el guardia gigante. Tipografía *sans-serif* alta y gruesa, color blanco con fino contorno oscuro; `11` en el tercio medio-izquierdo y `1–4` en el tercio superior-derecho.
 * **`GUILTY` (`16:14`):** Texto diegético con letras tridimensionales redondeadas/infladas de varios colores (rojo, amarillo, azul, verde) colocado sobre una fachada amarilla debajo de la ventana donde asoma el hombre barbudo.
 * **`LOST AT SEA` / `FOUND` (`18:28`–`18:37`):** Texto diegético en placas doradas bajo los retratos enmarcados del salón; mayúsculas *sans-serif* negras/oscuras (`LOST AT SEA`) que se transforman/superponen con letras azules/verdes tridimensionales (`FOUND`, visible en animación a las `18:31`–`18:34`).
+
+## Narración, giros y bucle
+Marcas como arriba; números y tiempos [M] (transcripción con tiempos); el corte en fases y la elección de giros son míos [E]. La traducción a Shorts está en `analisis/plantilla_niko.md`.
+
+| Fase | Tiempo | % | Qué se cuenta | Palabras/s con pausas · sin pausas |
+|---|---|---|---|---|
+| Gancho | 0:00–0:07 | 0,6 | el juez se encierra; no está solo | 1,5 · 3,5 |
+| Inicio | 0:07–1:36 | 7 | 74 noches antes: choque, veredicto, una palabra que quiere oír | 2,5 · 3,5; el tramo 1:00–1:30 sube a 3,0 · 4,0 |
+| Desarrollo | 1:36–14:08 | 60 | testigo, juez, casa rica, prisioneros, trampa | 2,6 · 3,6 (medido 9:26–11:26) |
+| Clímax | 14:08–19:57 | 28 | nadie sale, confesiones, la hermana | 2,0–2,1 con pausas |
+| Final | 19:57–20:37 | 3 | los ricos se encierran solos | 1,9–2,3 · 3,6 |
+| Bucle | 20:37–20:51 | 1 | mismo sándwich, pregunta sobre la ley | ídem |
+
+**Giros principales** (unos 20, uno por minuto): 0:05 hay alguien dentro · 0:30 tres ataúdes · 0:35 absuelto · 1:12 la foto se tomó desde dentro · 3:47 nunca frenó · 3:54 hay otros · 4:49 la confesión solo la oyó él · 5:21 el culpable tenía 10 años · 8:02 la señora estuvo en el choque · 8:27 los muertos viven · 8:31 una puerta «para él» · 8:54 son los padres · 10:20 la policía está comprada · 11:29 cambian todas las cerraduras · 13:34 la hermana habló · 14:38 nadie puede salir · 15:12 el parche era una ventaja · 16:31 los frenos sirven · 19:05 la puerta era para ella · 20:03 el villano se encierra solo.
+
+**Intriga:** quién acecha al juez 0:05→4:28 · oirá su palabra 1:23→4:45 a medias y 16:00 del todo · qué pasó con los otros 3:54→8:27 · quién tarareaba 0:25→8:02 y 17:31 · los tres toques de las nueve 3:06→19:12 · la puerta del fondo 8:31→19:05. La mayor (los toques) recibe a mitad una **respuesta falsa y razonable** (12:13–12:31, el duelo) para que se deje de sospechar.
+
+**Quién habla:** narrador en «tú» y presente; antecedentes en pasado. Diálogo de 4–5 % al principio y al medio, más en el final. Réplicas de 1 a 6 palabras.
+**Frases:** 423; media 7,2 palabras y mediana 6; 37 % de 4 o menos y 8 % de más de 14. Con marca de «tú», 26 %; con número, 22 %; con negación, 17 %. Empiezan con «pero» 1 %, con «y» 4 %, con «entonces / así que / luego» 4 %.
+**Pausas:** unas 20 por minuto, mediana 0,5–0,6 s entre palabras. En 2 minutos, 12–17 de más de 0,6 s y 5–9 de más de 1 s. Las mayores: 3,4 s (0:04), 4,5 s (9:51), 5,4 s (19:24) y 7,5 s (19:36).
+**Énfasis:** frase larga y remate mínimo; un número donde iría un adjetivo; frases que vuelven con otro sentido: la del hombre con miedo y su cerradura (1:44, 4:33 y 20:03) y la de «los cuatro» segundos (9:51 perdidos, 15:18 ganados).
+**Preguntas:** 28 (7 % de las frases, una cada 45 s), casi todas de personajes. Al espectador, solo la del final, 20:48.
+**Final y bucle:** vuelven los faros en la ventana y el brazo que protege (0:13 → 20:33), ahora sin choque. El cierre pregunta quién tenía razón y repite el lema del video. Enlaza por imagen y motivo, no por la primera frase.

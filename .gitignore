@@ -14,3 +14,5 @@ out/
 __pycache__/
 # Efectos libres (CC0), con su licencia en MANIFEST.csv
 !assets/sfx/**/*.mp3
+node_modules
+videos-geopolitica/

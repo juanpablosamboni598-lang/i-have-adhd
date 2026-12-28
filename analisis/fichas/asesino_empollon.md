@@ -139,3 +139,26 @@ Puede fallar en segundos y detalles. Si contradice lo de arriba, manda lo de arr
 * **19:53** — Nombres escritos en la palma de Vance: `"Owen"`, `"Samir"`, `"Ravi"`, `"Milan"`, `"Felix"`, `"Hugo"`, `"Luis"`, `"Eric"`, `"Marco"`, `"Jonah"`, `"Toby"`, `"Denis"`, `"TEDDY"`, `"NIKO"`.
 * **20:41** — Ícono de Ojo + `"1"`.
 * **20:48** — Ícono de Ojo + `"43"` (Contador final en el pasillo).
+
+## Narración, giros y bucle
+Marcas como arriba; todo lo de esta sección es [G] (gemini-3.8-flash, una pasada, 28 dic) salvo lo marcado. La traducción a Shorts está en `analisis/plantilla_niko.md`.
+
+| Fase | Tiempo | % | Qué se cuenta | Voz | Música y efectos |
+|---|---|---|---|---|---|
+| Gancho | 0:00–0:27 | 2 | la lata viene y no puede atraparla | urgente, confidencial, media-rápida | viento, golpe amortiguado |
+| Inicio | 0:27–2:30 | 10 | regla: pasar por mediocre; rival y amigo | serena, explicativa, media | escolar ligera, risas, platos |
+| Desarrollo | 2:30–16:22 | 66 | vida doble, reto, entrenamiento, camión | didáctica y cada vez más tensa | balones, percusión, metal |
+| Clímax | 16:22–19:40 | 16 | el partido y el último tiro | casi susurro en lo clave; lenta al decidir, rápida al jugar | latidos, silencio súbito, ovación |
+| Final | 19:40–20:44 | 5 | el amigo siempre lo supo; conserva el nombre | cálida, media-lenta | piano, lluvia |
+| Bucle | 20:44–20:54 | 1 | otra vez el pasillo y la lata | cómplice | melodía que se apaga |
+
+**Giros** (se creía → es): 0:20 la atrapará → se deja golpear · 1:05 el matón devuelve la lata → estaba agitada · 4:02 lo humillan → el aro vibra y cae el matón · 4:54 romperá la puerta → el amigo lo frena · 10:23 ejercicio de contar → prueba de atención · 13:51 esquivará → para el camión y queda expuesto · 16:00 quien vigila es el rival → es el amigo · 19:25 usará su poder → el amigo le pide que no · 20:13 el amigo no sabe nada → lo supo desde el primer día · 20:42 se dejará golpear → ahora sí la atrapa.
+
+**Intriga:** por qué no atraparla 0:00→0:15 · por qué siempre la misma nota 1:20→1:24 · quién es el único que sigue mirando 1:55→19:20 · cómo ganarán 6:48→17:15–19:38 · tendrá que irse 16:10→20:38 · desde cuándo lo sabe el amigo 20:12→20:25. Hay relojes de segundos, de minutos y de todo el video; la que más tarda se planta como un detalle.
+
+**Quién habla:** narrador en «tú» y presente. Personajes con voces distintas; la primera frase de otro llega a 0:23 y es muy corta. Largo de frase y palabras por segundo: sin medir (no hay archivo).
+**Pausas:** ocho de 4 a 10 s, siempre con acción o tensión: 2:44, 3:59, 9:59, 10:14, 13:52, 14:13, 18:07 y la mayor en 19:27 (~10 s, el balón en el aro).
+**Énfasis:** una orden de una palabra («Don't») vuelve en 5:03, 19:25 y 20:42: primero es miedo, luego lealtad y al final la desobedece.
+**Preguntas al espectador:** cuatro: 2:04, 10:23, 18:11 y 20:50. Le piden volver a mirar: convierten la distracción en juego.
+**Final y bucle:** 20:50, narrador: reta a contar cuántas veces lo cubrió el amigo. Enlaza por el doble sentido del verbo «catch» y por el mismo pasillo, golpe y contador de testigos. Invita a verlo de nuevo.
+**Contradicción entre pasadas:** el golpe de la lata sale en 0:20–0:21 en las dos últimas y en 0:12 en la primera; lo más probable es 0:20 [E].

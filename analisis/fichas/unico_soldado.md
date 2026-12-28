@@ -124,3 +124,25 @@ Puede fallar en segundos y detalles. Si contradice lo de arriba, manda lo de arr
 * **21:12:** Cronómetro en `0:00`
 * **22:46:** Pantalla gigante `AURELIA • HALF. / VALLEN • EVERYTHING.`
 * **23:46:** Cartel final `PART 2 SOON`
+
+## Narración, giros y bucle
+Marcas como arriba; todo lo de esta sección es [G] (gemini-3.8-flash, una pasada, 28 dic) salvo lo marcado. La traducción a Shorts está en `analisis/plantilla_niko.md`.
+
+| Fase | Tiempo | % | Qué se cuenta | Voz | Música y efectos |
+|---|---|---|---|---|---|
+| Gancho | 0:00–0:46 | 3 | herido, descalzo, tres robots; no se rinde | tensa, desafiante, media | pulso electrónico, dron, disparos |
+| Inicio | 0:47–1:50 | 4 | las guerras se deciden entre campeones | solemne, media | épica suave, público que cuenta |
+| Desarrollo | 1:51–18:30 | 70 | gana, le cortan la comida, descubre el veneno | analítica y emotiva | acción, silencio, fuego, nieve |
+| Clímax | 18:31–22:25 | 16 | diez rivales, veneno y seis minutos | urgente, rápida a media | tictac, percusión, jadeos |
+| Final | 22:26–23:40 | 5 | su pueblo come; entra de noche donde el rey | pausada, sombría | fiesta que se apaga, pasos |
+| Bucle | 23:41–23:51 | 1 | anuncio de la parte 2 | misteriosa, lenta | casi silencio |
+
+**Giros** (se creía → es): 1:09 esquiva por rápido → lee el hombro · 3:41 está perdido → golpea en el parpadeo · 7:05 rival invisible → la siente con los pies · 12:28 gigante invencible → su propio peso lo rompe · 13:50 el padre perdió → lo envenenaron · 15:31 el arroz amargo era mala cocina → era dosis para protegerlo · 19:00 beber es suicidio → lo usa como reloj · 22:06 está aplastado → usa el peso del rival contra él.
+
+**Intriga:** cómo sobrevive sin armas 0:05→2:15 · por qué va descalzo 0:27→7:05 · qué le pasó al rey anterior 2:32→13:51 · por qué el arroz amarga 5:03→15:32 · por qué tiembla la mano del tutor 9:03→15:55 · cómo ganará en seis minutos 19:20→22:25. Las pistas largas se plantan como **costumbres sin importancia** (un sabor, un temblor).
+
+**Quién habla:** narrador en «tú»; presente, con pasado para antecedentes. Hablan muchos personajes: doce intervenciones antes de 3:24. Voces distintas; el dron, robótico. Largo de frase y palabras por segundo: sin medir.
+**Pausas:** ocho de 3 a 4 s: 0:01, 2:22, 3:06, 3:45, 10:03, 10:46, 14:58 y 22:18. La primera llega en el segundo 1, tras la frase inicial.
+**Énfasis:** la pregunta de rendirse vuelve en 0:11, 4:16, 7:11 y 21:28; quien la hace y lo que significa va cambiando. Una crítica del tutor (8:43) vuelve como elogio (22:40).
+**Preguntas al espectador:** ninguna; todas son entre personajes, sobre todo del príncipe al tutor.
+**Final y bucle:** 23:41, narrador: el rey no sabe que empieza su última guerra. La primera frase también habla de una guerra que empieza: abre en público y cierra en secreto. Termina en suspenso, no en bucle.
