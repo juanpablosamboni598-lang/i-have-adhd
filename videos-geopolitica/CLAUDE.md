@@ -105,6 +105,21 @@ Detalle completo, con links y segundos: `ANALISIS-VIRALES.md` (jxseng) y `ANALIS
   3. Hacer 3 fotogramas de prueba y compararlos lado a lado con la referencia, corrigiendo hasta que sean prácticamente iguales.
   4. Al final, comparar en los mismos segundos y entregar solo si el estilo es igual.
 
+## Shorts de Xeno en 3D de bloques: 3 al día (encargo del dueño, 27 dic 2026) — VIGENTE
+**Pedido:** Shorts lo más exactos posible a las referencias (gancho, estructura, duración, ritmo, cortes, letra, cámara, transiciones, tipo de voz, música y momento de cada efecto), con personajes y guion propios. Nada de clips, audio ni voces de otros. Herramientas gratis; si algo cobra, decir cuánto antes.
+**Horario (Colombia):** 7:00 a. m., 12:30 p. m. y 7:00 p. m. (12:00, 17:30 y 00:00 UTC).
+**Estado:** el primero (x01) se le muestra al dueño. HASTA QUE LO APRUEBE Y CONFIRME EL CANAL no se sube, no se programa y no se crea la tarea diaria. Después: producir y programar sin pedir permiso por cada uno. Si uno no pasa la calidad, no se sube y se avisa.
+**Referencias:** fichas 01-08 y `FORMATO.md` de la rama `shorts-virales` (solo leerla: es de otra sesión). x01 usa la 07: 106,8 s, 30 fps, 77 planos (media 1,39 s), 440 palabras.
+**Equipo (`.claude/agents/`):** investigador, guionista, critico-viral, voces, ilustrador, animador, audio, revisor, publicador.
+**Cómo se hace uno (carpeta `shorts-virales/xNN` y motor `xeno3d/`, three.js por código, sin IA de imágenes):**
+1. `python3 xNN/arma_guion.py` (guion con emoción y pausas; pasa por `critico-viral`).
+2. `xNN/graba.sh` (narrador autorizado + personajes inventados; ~1 h). El audio va en `voz/`, que git ignora.
+3. `xNN/monta.sh`: elige tomas, transcribe, ritmo a ~240-248 ppm, tiempos reales, tiempos de planos y mezcla a -14 LUFS.
+4. Planos en `xeno3d/xNN.js` (`P(id, inicio, {sitio, luz, gente, act, cam...})`, inicio atado a la palabra con `A(linea,'palabra')`). Personajes, poses y sitios: `motor.js`; utilería: `ayuda.js`.
+5. `node xeno3d/dibuja.cjs xNN hoja foto.jpg todos` (hoja de todos los planos en ~30 s; mirarla SIEMPRE) y `node xeno3d/dibuja.cjs xNN video salida.mp4 4` (~12 min, reanuda por partes).
+**Encuadre:** con dos personas, cámara a ≥8 y x entre ±0,6 y ±1,2; carteles de máx. 3 de ancho; nada importante bajo la letra (75 % de alto). Mirar el cuadro 0: el gancho ya está pasando.
+**No repetir errores:** muchos cortes no es mejor (se quitaron 10 planos para acercarse a la ficha); dejar una toma larga en la escena emotiva; la semilla 2 de VoiceDesign da la voz de niña; Hugging Face puede responder 429: esperar y reintentar una vez.
+
 ## Plan diario YouTube + Facebook (encargo del dueño, 25 dic 2026)
 - YouTube `jxseng`: 3 Shorts al día de Roblox y Minecraft, a las 12:00, 16:00 y 20:00 (hora Colombia). Facebook `Quatoom`: 3 Reels al día, 1 de Roblox y 2 de temas virales investigados, a las 10:00, 14:00 y 18:00.
 - **Primero un video de prueba con visto bueno del dueño; no programar el resto antes.** A las 48 h revisar números y ajustar horarios y fórmula.

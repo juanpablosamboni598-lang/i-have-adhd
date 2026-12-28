@@ -57,6 +57,9 @@ for i, l in enumerate(G):
         k = j
     W[0][0] = 0; W[-1][1] = D; W = [[round(t + max(0, min(D, x)), 3), round(t + max(0, min(D, y)), 3)] for x, y in W]
     for k in range(1, n): W[k][0] = max(W[k][0], W[k - 1][0] + 0.03); W[k][1] = max(W[k][1], W[k][0] + 0.04)
+    for pal_, seg in l.get('huecos', []):  # pausa dentro de la frase, justo antes de una palabra (remates)
+        k = max(i for i, x in enumerate(A) if x == pal_); c = int(max(0, W[k][0] - t - 0.02) * SR); b = np.concatenate([b[:c], np.zeros(int(seg * SR), np.float32), b[c:]]); D += seg
+        for q in range(k, n): W[q] = [round(W[q][0] + seg, 3), round(W[q][1] + seg, 3)]
     L.append(dict(id=l['id'], toma=EL[l['id']], ritmo=round(f, 2), ini=round(t, 3), fin=round(t + D, 3), palabras=W)); s = G[i + 1] if i + 1 < len(G) else None; h = 0.3 if not s else 0.07 + l['pausa'] + (0.05 if s['q'] != l['q'] else 0); tr += [b, np.zeros(int(h * SR), np.float32)]; t += D + int(h * SR) / SR
 v = np.concatenate(tr); sf.write(V + '/voz.wav', v, SR); os.remove(V + '/_t.wav'); json.dump(dict(dur=round(len(v) / SR, 3), lineas=L), open(V + '/palabras.json', 'w'), ensure_ascii=False)
 W = sum(len(l['t'].split()) for l in G); print(f'voz {len(v) / SR:.1f}s · {W} palabras · {W / (len(v) / SR) * 60:.0f} ppm')

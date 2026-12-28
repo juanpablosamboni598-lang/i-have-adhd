@@ -152,7 +152,13 @@
    "t": "Le conté el de la vaca, el del pez y el de la abeja. Nada.",
    "emo": "burla",
    "e": "burla",
-   "pausa": 0
+   "pausa": 0,
+   "huecos": [
+    [
+     "nada",
+     0.38
+    ]
+   ]
   },
   {
    "id": "t144a3e",
@@ -328,7 +334,7 @@
    "t": "¿Qué hace una abeja en el gimnasio?",
    "emo": "emo",
    "e": "emo",
-   "pausa": 0.15
+   "pausa": 0.32
   },
   {
    "id": "tf52c0a",
@@ -336,7 +342,7 @@
    "t": "¡Pues zumba!",
    "emo": "emo",
    "e": "emo",
-   "pausa": 0.9
+   "pausa": 0.65
   },
   {
    "id": "tc16e33",

@@ -42,8 +42,8 @@ L=[ # quién, texto, emoción de la muestra, pausa después (s)
 ('n','Mi hermana no era seria. Tenía miedo.','narr',0.3),
 ('n','Y entonces entendí para qué sirven mis chistes.','intriga',0),
 ('n','Subí al techo, respiré hondo, y grité el peor de mi vida.','narr',0),
-('n','¿Qué hace una abeja en el gimnasio?','emo',0.15),
-('n','¡Pues zumba!','emo',0.9),
+('n','¿Qué hace una abeja en el gimnasio?','emo',0.32),
+('n','¡Pues zumba!','emo',0.65),
 ('n','Primero cayó un zapato.','narr',0.25),
 ('n','Después cayó papá.','narr',0.15),
 ('n','Con el bigote lleno de nubes.','burla',0.2),
@@ -52,5 +52,7 @@ L=[ # quién, texto, emoción de la muestra, pausa después (s)
 ('nina','Por si papá se ríe.','Tierna, bajito, leyendo despacio.',0.0),
 ]
 G=dict(titulo='En mi pueblo, cuando te ríes, flotas',ficha='ref07 (rama shorts-virales)',lineas=[dict(id='t'+hashlib.md5(t.encode()).hexdigest()[:6],q=q,t=t,emo=e,e=e,pausa=p) for i,(q,t,e,p) in enumerate(L)])
+for l in G['lineas']:
+    if l['t'].endswith('abeja. Nada.'):l['huecos']=[['nada',0.38]]
 json.dump(G,open(A+'/guion.json','w'),ensure_ascii=False,indent=1)
 print(len(L),'frases',sum(len(l[1].split()) for l in L),'palabras')
