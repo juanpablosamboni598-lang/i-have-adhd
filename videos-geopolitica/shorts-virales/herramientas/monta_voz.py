@@ -41,7 +41,7 @@ obj = pal / WPM * 60 * 0.955; g = crudo / obj; print(f'narrador {crudo:.1f}s, {p
 for i, l in enumerate(G):
     a, a0, qs = P[l['id']]; n = len(l['t'].split()); d = len(a) / SR; r = n / d * 60
     f = float(np.clip(g * (WPM / g / r) ** 0.45, 0.95, 1.36)) if l['q'] == 'n' else float(np.clip(210 / r, 0.95, 1.12)) if 'triste' not in l['e'].lower() else float(np.clip(170 / r, 0.9, 1.05))
-    tmp = f'{V}/_t.wav'; sf.write(tmp, a, SR); b = lee(tmp, f',atempo={f:.4f}'); e = np.abs(b) > 0.02; b *= 10 ** (-19 / 20) / (np.sqrt(np.mean(b[e] ** 2)) + 1e-9); b = np.tanh(b * 1.15) / 1.15
+    tmp = f'{V}/_t.wav'; sf.write(tmp, a, SR); b = lee(tmp, f',atempo={f:.4f}' + (',equalizer=f=260:t=q:w=1:g=-4,highshelf=f=2600:g=6' if l['q'] == 'papa' else '')); e = np.abs(b) > 0.02; b *= 10 ** (-19 / 20) / (np.sqrt(np.mean(b[e] ** 2)) + 1e-9); b = np.tanh(b * 1.15) / 1.15
     ps = O[f"{l['id']}_{EL[l['id']]}"]['ws']
     def mp(s): x = s * SR; return max(0, (x - a0 - sum(max(0, min(x - a0, q) - k) for k, q in qs))) / SR / f
     A = [''.join(nor(w)) for w in l['t'].split()]; B = [''.join(nor(w[0])) for w in ps]; W = [None] * n
@@ -60,6 +60,6 @@ for i, l in enumerate(G):
     for pal_, seg in l.get('huecos', []):  # pausa dentro de la frase, justo antes de una palabra (remates)
         k = max(i for i, x in enumerate(A) if x == pal_); c = int(max(0, W[k][0] - t - 0.02) * SR); b = np.concatenate([b[:c], np.zeros(int(seg * SR), np.float32), b[c:]]); D += seg
         for q in range(k, n): W[q] = [round(W[q][0] + seg, 3), round(W[q][1] + seg, 3)]
-    L.append(dict(id=l['id'], toma=EL[l['id']], ritmo=round(f, 2), ini=round(t, 3), fin=round(t + D, 3), palabras=W)); s = G[i + 1] if i + 1 < len(G) else None; h = 0.3 if not s else 0.07 + l['pausa'] + (0.05 if s['q'] != l['q'] else 0); tr += [b, np.zeros(int(h * SR), np.float32)]; t += D + int(h * SR) / SR
+    L.append(dict(id=l['id'], toma=EL[l['id']], ritmo=round(f, 2), ini=round(t, 3), fin=round(t + D, 3), palabras=W)); s = G[i + 1] if i + 1 < len(G) else None; h = 0.6 if not s else 0.07 + l['pausa'] + (0.05 if s['q'] != l['q'] else 0); tr += [b, np.zeros(int(h * SR), np.float32)]; t += D + int(h * SR) / SR
 v = np.concatenate(tr); sf.write(V + '/voz.wav', v, SR); os.remove(V + '/_t.wav'); json.dump(dict(dur=round(len(v) / SR, 3), lineas=L), open(V + '/palabras.json', 'w'), ensure_ascii=False)
 W = sum(len(l['t'].split()) for l in G); print(f'voz {len(v) / SR:.1f}s · {W} palabras · {W / (len(v) / SR) * 60:.0f} ppm')

@@ -120,7 +120,7 @@
    "t": "A mí me dio una multa.",
    "emo": "burla",
    "e": "burla",
-   "pausa": 0
+   "pausa": 0.1
   },
   {
    "id": "t3b67fc",
@@ -128,7 +128,7 @@
    "t": "Yo lo intenté todo. Me vestí de pollo.",
    "emo": "burla",
    "e": "burla",
-   "pausa": 0
+   "pausa": 0.1
   },
   {
    "id": "t717118",
@@ -136,7 +136,7 @@
    "t": "Le puse bigote al gato.",
    "emo": "burla",
    "e": "burla",
-   "pausa": 0
+   "pausa": 0.1
   },
   {
    "id": "tbaaa5f",
@@ -342,7 +342,7 @@
    "t": "¡Pues zumba!",
    "emo": "emo",
    "e": "emo",
-   "pausa": 0.65
+   "pausa": 0.45
   },
   {
    "id": "tc16e33",

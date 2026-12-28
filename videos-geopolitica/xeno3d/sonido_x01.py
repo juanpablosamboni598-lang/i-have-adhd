@@ -16,7 +16,7 @@ TIEMPOS, PLANOS, VOZ, SALIDA = sys.argv[1:5]
 SR = 48000; D = json.load(open(TIEMPOS)); DUR = float(D['dur']); N = int(round(DUR * SR))
 PL = {p[0]: (float(p[1]), float(p[2])) for p in json.load(open(PLANOS))}; avisos = []
 db = lambda x: 10 ** (x / 20); hz = lambda m: 440 * 2 ** ((m - 69) / 12); TAU = 2 * np.pi
-LUFS, TECHO = -14.0, -1.9          # objetivo final; el techo deja margen sobre los -1,5 dBTP pedidos
+LUFS, TECHO = -14.0, -2.6          # objetivo final; el techo deja margen sobre los -1,5 dBTP pedidos
 rng = np.random.default_rng(7)
 
 # ---------------------------------------------------------------- tiempos
@@ -134,6 +134,9 @@ def roca(i=0, p=1.0):
 clic_piedra = lambda i=0: modos(.09, [880 * (1 + .06 * (i % 4)), 1530, 2300], [1, .5, .2], [85, 110, 160])
 def ding():
     f = 1318.5; return modos(1.3, [f, f * 1.003, f * 2.01, f * 2.98, f * 5.2], [1, .5, .38, .22, .07], [4.2, 3.6, 7, 11, 26])
+def resorte(f=230, d=.75):           # muelle de dibujo animado: tono que tiembla y se apaga
+    t = T_(d); fi = 2 * np.pi * np.cumsum(f * (1 + .55 * (1 - np.exp(-t * 5))) * (1 + .16 * np.exp(-t * 3) * np.sin(2 * np.pi * (15 - 6 * t) * t))) / SR
+    return borde((np.sin(fi) + .5 * np.sin(2 * fi) + .28 * np.sin(3 * fi) + .12 * np.sin(5 * fi)) * np.exp(-t * 4.6))
 def pasito(i=0, p=1.0):
     t = T_(.12); return borde(p * np.sin(TAU * np.cumsum(92 + 14 * (i % 2) + 100 * np.exp(-t * 55)) / SR) * np.exp(-t * 38) + .35 * filtra(ruido(len(t)), 350, 1900) * np.exp(-t * 55), .002, .03)
 def pasos(d, cada, p=1.0): return suma(d + .12, [(t, pasito(i, p)) for i, t in enumerate(np.arange(.02, max(.03, d), cada))])
@@ -184,8 +187,8 @@ sube('pa1', 0.0, 0.97, 13); ev('pa2', 0.0, 'golpe en el techo', techo(), 9, 0)
 ev('ci1', 0.0, 'palomitas', palomitas(dura('ci1')), 16, -.15)
 baja('ma1', 0.52, 0.98); ev('ma1', 0.98, 'golpe de caída', golpe_blando(), 9, -.2); ev('ma1', 1.05, 'golpe de caída', golpe_blando(.9), 10, .2)
 sube('bo1', 0.05, 0.75, 16); baja('bo2', 0.0, 0.24)
-for s, p in ((.22, -.2), (.27, .2), (.34, 0)): ev('bo2', s, 'golpe de caída (boda)', golpe_blando(1.1), 10, p)
-ev('bo2', 0.60, 'pastel que cae', pastelazo(), 10)
+for s, p in ((.22, -.2), (.27, .2), (.34, 0)): ev('bo2', s, 'golpe de caída (boda)', golpe_blando(1.1), 14, p)
+ev('bo2', 0.60, 'pastel que cae', pastelazo(), 13)
 # colegio, piedras, familia
 ev('es1', 0.15, 'campana lejana', campana_lejos(), 23, .4); ev('es2', 0.10, 'cuerda', cuerda(.5), 20, -.1)
 ev('pi1', 0.0, 'hormigas', hormigas(dura('pi1')), 19, -.1)
@@ -213,7 +216,7 @@ ev('ac1', 0.0, 'viento frío', viento(dura('ac1') + dura('ac2') + .3, 220, 900),
 ev('pd1', .26, 'cae 1 piedra', roca(0), 9)
 for i in range(2): ev('pd2', .26 + .14 * i, 'caen 2 piedras', roca(i + 1), 9.5, (-.2, .2)[i])
 for i in range(7): ev('pd3', .26 + .09 * i, 'caen 7 piedras', roca(i, 1.1), 9.5 + (i % 2), (i - 3) * .11)
-ev('cc2', 0.28, '¡ding! del cactus', ding(), 6.5, 0, True); ev('cc2', 0.28, 'pinchazo', pop(420), 9, 0, True)
+ev('cc2', 0.28, '¡ding! del cactus', ding(), 6.5, 0, True); ev('cc2', 0.28, 'pinchazo', pop(420), 7, 0, True); ev('cc2', 0.34, 'resorte', resorte(), 6, 0, True)
 ev('rr1', 0.42, 'risa aguantada', bufido(), 16); sube('su1', 0.0, 1.1, 12)
 ev('co1', 0.0, 'pasos corriendo', pasos(dura('co1'), np.pi / 17), 13); ev('co2', 0.0, 'salto', pasito(0, 1.4), 13); ev('co3', 0.0, 'agarrón', agarron(), 9)
 ev('ba1', 0.36, 'pies en el suelo', pasito(1), 17, .15)
@@ -225,7 +228,7 @@ ev('pl2', 0.0, 'pasos en el tejado', pasos(min(.75, dura('pl2')), np.pi / 12, .8
 ev('ab2', 0.0, 'viento de altura', viento(dura('ab2') + .1, 260, 950), 22)
 baja('za1', 0.15, 0.57, 14); ev('za1', 0.57, 'zapato', zapatazo(), 6, 0, True)
 for s, g in ((.812, 15), (1.053, 20)): ev('za1', s, 'zapato, rebote', zapatazo(), g) if s < dura('za1') else None
-baja('za2', 0.0, 0.54, 11); ev('za2', 0.54, 'papá en el arbusto', arbusto(), 5.5, 0, True)
+baja('za2', 0.0, 0.54, 11); ev('za2', 0.54, 'papá en el arbusto', arbusto(), 5.5, 0, True); ev('za2', 0.55, 'cuerpo que cae', golpe_blando(.7), 6, 0, True); ev('za2', 0.68, 'resorte', resorte(150, .8), 9, 0, True)
 # epílogo
 sube('ep1', 0.0, 1.15, 14, .1)
 for i in range(7): ev('ep2', .05 + .09 * i, 'piedra cosida', clic_piedra(i), 19, (-.2, .2)[i % 2]) if .05 + .09 * i < dura('ep2') else None
@@ -391,7 +394,7 @@ fuerte = np.zeros(N)
 for e in EV:
     if e['remate']: fuerte[int(e['t'] * SR):int((e['t'] + .4) * SR)] = 1
 FX *= G * db(-2.5 * habla * (1 - uniform_filter1d(fuerte, 960))); FX = limita(FX, 20 * np.log10(VP) - minimum_filter1d(TOPE, 480))
-FONDO = M + FX + AMB; f = int(.06 * SR); FONDO[:, -f:] *= np.linspace(1, 0, f)
+FONDO = M + FX + AMB; f = int(.35 * SR); FONDO[:, -f:] *= np.linspace(1, 0, f)
 Y = V + FONDO
 if hay:
     for _ in range(4): Y *= db(LUFS - lufs(Y)); Y = limita(Y, TECHO)
