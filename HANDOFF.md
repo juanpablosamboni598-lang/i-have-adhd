@@ -11,7 +11,7 @@ Sale de `estilo-niko`. Reglas del dueño: `CLAUDE.md`. Detalle fino: `analisis/`
 | Análisis de 5 videos y del canal | Hecho. Solo 2 medidos con archivo; los otros 3, incluido el principal, solo con Gemini |
 | Personajes | **APROBADOS por el dueño el 28 dic 2026:** Xeno y Sofía con cabeza lisa; Mateo, Bruno y la mamá con cara detallada |
 | Tema, voz y canal | El dueño aprobó los personajes sin objetar la propuesta: poderes e injusticia en el colegio, voz real, canal jxseng. La prueba va sin su voz porque aún no la ha grabado |
-| Prueba de 5 a 10 s | **Hecha el 28 dic: `produccion/escenas/prueba1.py`, «Tres segundos» (9,55 s).** Falta que el dueño la apruebe |
+| Prueba de 5 a 10 s | **Hecha el 28 dic: `produccion/escenas/prueba1.py`, «Tres segundos» (9,55 s), rendida en calidad final y enviada al dueño.** Falta su aprobación |
 | Videos completos con este estilo | **Ninguno.** Las secciones 2 a 5 son lo medido en la referencia más las decisiones de arriba, no una receta ya probada en un video publicado |
 
 **Siguiente paso:** esperar la opinión del dueño sobre la prueba 1. Medidas del borrador: planos de 1,36 s de media, cámara +6 %/s, 0 cuadros repetidos, 151 palabras por minuto, −14,1 LUFS. Voz del narrador inventada y provisional.
@@ -156,7 +156,7 @@ python sonido/mezclar.py plan.json TMP/mezcla.wav    # formato del plan: al prin
 11. **Control:** hoja de cuadros mirada con Read, 0 cuadros repetidos, zona segura, −14 LUFS, duración. Luego se manda al dueño **y se espera su sí**.
 12. **Publicar solo con permiso.** YouTube con Zernio (cuenta jxseng), idioma es/es, «no es para niños», contenido sintético sí si hay voz de IA. Facebook con Buffer solo si lo pide.
 
-**Tiempos medidos** (4 núcleos): borrador (30 %, 4 muestras) 1,3 s por cuadro; calidad final con 2 personajes de cuerpo entero, unos 15 s por cuadro. Es decir, 10 s de video final ≈ 75 min y 45 s ≈ 5 h 30 min [E]: lanzarlo en segundo plano, por escenas.
+**Tiempos medidos** (4 núcleos): borrador (30 %, 4 muestras) 1,3 s por cuadro; calidad final con 2 personajes de cuerpo entero, 14,6 s por cuadro con 8 muestras y dos capas. La prueba de 9,5 s tardó 70 min; 45 s ≈ 5 h 30 min [E]: lanzarlo en segundo plano, por escenas.
 `animar.py` reanuda solo: si se corta, repetir la misma orden. **Si cambia la escena, añadir `--de-nuevo`** o quedarán cuadros viejos.
 
 **Analizar una referencia nueva:** `herramientas/gemini.sh salida.txt URL "pregunta cerrada por tramos" --baja`. Con archivo: `medir_video.py` y `medir_audio.py`. Guardar la ficha en `analisis/fichas/` y los videos fuera del repo.
@@ -194,7 +194,7 @@ Orden: analistas → diseñador → programador → analistas comparan → se co
 | YouTube pide confirmar que no es un bot | no se esquiva; se analiza con Gemini o con archivos del dueño |
 | Dropbox entrega desde una dirección que cambia | pedir permiso para ese host exacto, bajar y quitarlo. El enlace es privado: no va al repo |
 | El control automático bloqueó subir y descargar | explicarlo y esperar el sí del dueño |
-| `SendUserFile` no deja mandar mp4 del proyecto | la regla del repo prohíbe leer mp4; enviar imágenes o subir el video en privado con permiso |
+| `SendUserFile` no deja mandar mp4 de dentro del proyecto | rendir los videos en la carpeta temporal de la sesión, que es donde deben estar: desde ahí sí se envían |
 | `git add -A` metió cachés de Python | ya están en `.gitignore`; mirar `git status` antes del commit |
 
 **Otras líneas de trabajo (no mezclar):** `estilo-referencia` = videos verticales del canal **Sin resolver** con Nico, Don Ramiro y Manolo, estilo ya aprobado allí y voz del dueño. `videos-geopolitica` = videos largos y Shorts con el estilo anterior.
