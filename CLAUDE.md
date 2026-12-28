@@ -32,5 +32,15 @@ trend-researcher → storytelling-director → scriptwriter → voice-producer �
 ## Estado
 - 27 dic: rama, agentes y 8 fichas hechos. El dueño aprobó el estilo 3D ("ese estilo está bien") y pidió copiar mejor a los personajes de las referencias.
 - 27 dic: Xeno v2 con medidas de las referencias: cabeza cilíndrica, torso de 1,85 cabezas de ancho, brazos y manos de bloque, juntas negras, tela pintada y sol duro. Vecinos propios: Tila (abuela), Toño (panadero) y Nina (niña). Código en `motor/`; prueba con `personaje/reparto.py`; imagen `personaje/xeno_v2.jpg`. Falta el visto bueno.
-- Falta una grabación limpia de Marco (10 a 20 s) y el Short de prueba.
-- Render: 60 s por imagen de 1080x1920 con 20-24 muestras. Son demasiadas horas para un Short entero: hay que bajar tamaño y muestras y ampliar después.
+- 28 dic: el dueño envió dos audios de Marco (uno es el permiso grabado para jxseng y Quatoom). Short de prueba `videos/001` "La lluvia de los mentirosos" en render. Falta su aprobación: no se sube ni se programa antes.
+- Otra sesión del dueño ("Viral Shorts y Reels strategy") hace otra prueba, x01, en `videos-geopolitica`. El dueño elige.
+
+## Cómo se hace un Short (motor propio)
+1. `videos/<id>/historia.md` y `guion.json`.
+2. Voz: `motor/voz_marco.py` (Qwen3-TTS Base con muestra de 13 s de un cuento leído) y `motor/voz_inventada.py` con `voces.json`. Unos 17 s por frase. Las muestras no van al repo.
+3. Tiempos: `motor/tiempos.py` con `ajustes.json` (velocidad 1,16 para el narrador). Avisa si se oye otra cosa.
+4. Planos: `videos/<id>/planos.py` sobre `motor/rodaje.py` (actores, poses, cámara, luces), `motor/lugares.py` (calle, plaza, cuarto, nubes, utilería) y `motor/muneco.py`. Siempre mirar primero una hoja: modo `hoja:60`, ancho 270.
+5. Render: modo `tramo:i/n`, ancho 576, 5 muestras, tres procesos a la vez; cerca de 2,3 s por imagen y unos 80 minutos por video. Solo unos planos: `tramo:0/3:6,9`.
+6. Sonido: `videos/<id>/sonidos.py` (música y nube propias, efectos CC0, licencias en `licencias.csv`).
+7. `motor/subtitulos.py` y `motor/montar.py` → 1080x1920, -14 LUFS.
+8. Lanzar `quality-controller` antes de mostrarlo: en el 001 encontró un parecido y un error de historia que no se veían.

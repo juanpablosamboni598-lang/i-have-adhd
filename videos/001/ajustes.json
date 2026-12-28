@@ -142,7 +142,7 @@
 "f4": {
 "wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/f4_1.wav",
 "vel": 1.16,
-"antes": 0.08
+"antes": 0.15
 },
 "f5": {
 "wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/f5_1.wav",
@@ -179,5 +179,10 @@
 "vel": 1.05,
 "antes": 0.12
 },
-"cola": 2.1
+"cola": 2.1,
+"f3b": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/f3b_1.wav",
+"vel": 1.05,
+"antes": 0.2
+}
 }

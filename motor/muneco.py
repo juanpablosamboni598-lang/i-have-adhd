@@ -102,6 +102,7 @@ def arma(s):
         o = [x for x in o if x is not s.car]
         if o: cuelga([hornea(o, s.n + '_' + k)], s.J[k])
     cuelga([s.car], s.J['cabeza'])
+    if hasattr(s, 'vis'): v = hornea([s.vis, s.vis2], s.n + '_visera'); v.visible_shadow = False; cuelga([v], s.J['cabeza'])  # la visera no le apaga los ojos
     for h, p in [('cadera', 'raiz'), ('torso', 'cadera'), ('cabeza', 'torso'), ('hombroI', 'torso'), ('hombroD', 'torso'), ('codoI', 'hombroI'), ('codoD', 'hombroD'), ('piernaI', 'cadera'), ('piernaD', 'cadera'), ('rodillaI', 'piernaI'), ('rodillaD', 'piernaD')]: cuelga([s.J[h]], s.J[p])
     return s
 def frente_torso(s, ruta): s.P['torso'].append(pega('ropa', ruta, s.torso, (0, 0, 1.70), AN*.985, .80, N=60))
@@ -142,8 +143,8 @@ def xeno():
     for i in range(NR):
         for j in range(NA): k = i*W + j; f += [(k, k+W, k+W+1, k+1), (T+k, T+k+1, T+k+W+1, T+k+W)]
     for j in range(NA): k = NR*W + j; f += [(k, T+k, T+k+1, k+1), (j, j+1, T+j+1, T+j)]
-    vis = _malla('visera', v, f, mat(ama, .7, .08)); b = vis.modifiers.new('b', 'BEVEL'); b.width = .012; b.segments = 3; b.limit_method = 'ANGLE'; b.angle_limit = .9; H.append(vis)
-    H.append(tubo('puntada', [(v[k][0], v[k][1], v[k][2] + .002) for k in range(int(NR*.8)*W + 4, int(NR*.8)*W + W - 4)], .0045, mat('#7A4E04', .8)))
+    vis = _malla('visera', v, f, mat(ama, .7, .08)); b = vis.modifiers.new('b', 'BEVEL'); b.width = .012; b.segments = 3; b.limit_method = 'ANGLE'; b.angle_limit = .9; s.vis = vis
+    s.vis2 = (tubo('puntada', [(v[k][0], v[k][1], v[k][2] + .002) for k in range(int(NR*.8)*W + 4, int(NR*.8)*W + W - 4)], .0045, mat('#7A4E04', .8)))
     return arma(s)
 
 def vecino(n, piel, torso, pierna, zapato, pelo, tipo, ca, cb='#FFFFFF', cara={}, peinado='corto', manga=None, alto=1.):
@@ -154,6 +155,15 @@ def vecino(n, piel, torso, pierna, zapato, pelo, tipo, ca, cb='#FFFFFF', cara={}
     if peinado == 'lados':
         for q in (-1, 1): H.append(superelipse('lado', (q*.37, .06, Z - .02), (.16, .46, .36), m, .7, .7))
         H.append(superelipse('atras', (0, .33, Z - .02), (.70, .18, .36), m, .7, .7))
+    if peinado == 'melena': # corta y redonda, con flequillo recto y un broche
+        for q in (-1, 1):
+            for y, l, g in ((-.20, .50, .13), (0, .56, .15), (.20, .56, .15)): mechon(s, (q*.37, y, Z + .22), l, m, (0, q*3, 0), g, q, 5, -.10)
+        for x in (-.24, 0, .24): mechon(s, (x, .35, Z + .16), .55, m, (4, 0, 0), .16, 1, 5, .02)
+        for x in (-.26, -.13, 0, .13, .26): mechon(s, (x, -.335 + abs(x)*.14, Z + .36), .27, m, (-5, 0, x*50), .09, 1, 5, .02)
+        H.append(superelipse('broche', (.30, -.335, Z + .20), (.17, .07, .09), mat('#3AA3D9', .4), .6, .7))
+    if peinado == 'afro':
+        for k in range(11): a = 2*pi*k/11; H.append(superelipse('rizo', (.36*cos(a), .10 + .30*sin(a), Z + .26 + .05*(k % 2)), (.46, .46, .46), m, .95, 1))
+        for x, y, z, r in ((0, .08, .52, .72), (-.22, .02, .44, .5), (.22, .02, .44, .5), (0, .3, .1, .66), (-.38, .15, .02, .34), (.38, .15, .02, .34)): H.append(superelipse('rizo', (x, y, Z + z), (r, r, r*.9), m, .95, 1))
     if peinado == 'mono':
         H += [superelipse('mono', (0, .06, Z + .50), (.40, .40, .34), m, .8, .9)]
         for q in (-1, 1): mechon(s, (q*.10, -.30, Z + .33), .34, m, (-4, -q*52, 0), .15, q, 3, .1)

@@ -24,7 +24,7 @@ for k, l in T['lineas'].items():
         if re.search(r'[.,?!]$', p[2]) and not (len(g) == 1 and len(p[2]) < 4 and p[2].endswith(',')): B += [(k, x) for x in parte(g)]; g = []
     if g: B += [(k, x) for x in parte(g)]
 for i, (k, g) in enumerate(B): # el bloque dura hasta el siguiente si no hay pausa
-    a = g[0][0]; b = min(B[i+1][1][0][0], g[-1][1] + .35) if i+1 < len(B) else g[-1][1] + .25; I = Image.new('RGBA', (1080, 160), (0, 0, 0, 0)); d = ImageDraw.Draw(I); W = [re.sub(r'(?<=.)\.$', '', x[2]) for x in g]; t = 74
+    a = 0 if i == 0 else g[0][0]; b = min(B[i+1][1][0][0], g[-1][1] + .35) if i+1 < len(B) else g[-1][1] + .25; I = Image.new('RGBA', (1080, 160), (0, 0, 0, 0)); d = ImageDraw.Draw(I); W = [re.sub(r'(?<=.)\.$', '', x[2]) for x in g]; t = 74
     while d.textlength(' '.join(W), font=letra(t, 800)) > 690: t -= 2
     f = letra(t, 800); x = 540 - d.textlength(' '.join(W), font=f)/2; col = None
     if i % 2 == 0: j = max(range(len(W)), key=lambda q: (re.sub(r'\W', '', W[q].lower()) not in MENOS, len(W[q]), q)); col = RU[c % 7]; c += 1

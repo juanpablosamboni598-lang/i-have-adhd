@@ -9,6 +9,7 @@ PO = dict(
  alto=dict(hombroI=(-166, 10, 0), hombroD=(-166, -10, 0), codoI=(-8, 0, 0), codoD=(-8, 0, 0)),
  senala=dict(hombroD=(-86, -4, 0), codoD=(-4, 0, 0), hombroI=(0, 34, 0), codoI=(0, -80, 0)),
  saluda=dict(hombroD=(0, -120, 0), codoD=(0, -46, 0), hombroI=(0, 6, 0)),
+ saludaI=dict(hombroI=(0, 120, 0), codoI=(0, 46, 0), hombroD=(0, -6, 0)),
  pecho=dict(hombroD=(-46, 10, 0), codoD=(-100, 0, 42), hombroI=(0, 8, 0)),
  encoge=dict(hombroI=(-16, 26, 0), codoI=(-84, 0, -38), hombroD=(-16, -26, 0), codoD=(-84, 0, 38), cabeza=(0, 9, 0)),
  atras=dict(hombroI=(30, -3, 0), codoI=(-22, 0, 0), hombroD=(30, 3, 0), codoD=(-22, 0, 0)),
@@ -35,7 +36,7 @@ class Voz:
 class Rodaje:
     def __init__(s, voz, w, h, mu):
         s.s = escena(w, h, mu, '#7DBBF0', .62); s.V = voz; c = s.s.cycles; s.s.render.use_persistent_data = True; c.use_fast_gi = True; c.fast_gi_method = 'REPLACE'; c.ao_bounces_render = 1; c.max_bounces = 3; c.diffuse_bounces = 1; c.glossy_bounces = 1; c.denoising_prefilter = 'FAST'; s.s.render.image_settings.file_format = 'JPEG'; s.s.render.image_settings.quality = 95
-        s.sol = luz('sol', 'SUN', (-5, -8.5, 7.5), (0, 0, 1), 3.7, '#FFE2B8', .045); s.fr = luz('fr', 'AREA', (1.5, -9, 1.6), (0, 0, 2.2), 260, '#DCE6FF', 5); s.bo = luz('bo', 'AREA', (4, 3.5, 5), (0, 0, 2), 260, '#FFF0D8', 2); s.cam = camara((0, -9, 2), (0, 0, 1.6), 50); s.lu = {}; s.A = {}; s.usa = set(); s.lug = {}; s.ox = 0; s.uti = {}
+        s.sol = luz('sol', 'SUN', (-5, -8.5, 7.5), (0, 0, 1), 3.7, '#FFE2B8', .045); s.fr = luz('fr', 'AREA', (1.5, -9, 1.6), (0, 0, 2.2), 260, '#DCE6FF', 5); s.bo = luz('bo', 'AREA', (4, 3.5, 5), (0, 0, 2), 260, '#FFF0D8', 2); s.cam = camara((0, -9, 2), (0, 0, 1.6), 50); s.lu = {}; s.A = {}; s.usa = set(); s.lug = {}; s.ox = 0; s.uti = {}; s.foco = 1.1
     def lugar(s, n):
         for k, l in s.lug.items(): l.m.hide_render = k != n
         s.ox = s.lug[n].ox; s.rota.hide_render = not (n == 'plaza' and s.hay_rota)
@@ -44,6 +45,7 @@ class Rodaje:
         N = [n for n in s.s.world.node_tree.nodes if n.type == 'BACKGROUND']; N[0].inputs[0].default_value = rgb(camb or cielo); N[0].inputs[1].default_value = amb; N[1].inputs[0].default_value = rgb(cielo)
     def camara(s, k, p0, m0, p1=None, m1=None, mm=50, rol=0):
         p1, m1 = p1 or p0, m1 or m0; p, m = mez(p0, p1, k), mez(m0, m1, k); s.cam.data.lens = mm; apunta(s.cam, (p[0]+s.ox, p[1], p[2]), (m[0]+s.ox, m[1], m[2]))
+        q = s.cam.data.dof; q.use_dof = s.foco > 0; q.focus_distance = max(.5, (Vector(m) - Vector(p)).length); q.aperture_fstop = s.foco or 1
         if rol: s.cam.rotation_euler.rotate_axis('Z', math.radians(rol))
     def actua(s, n, t, p, g=0, pose='quieto', a=None, k=0, anda=0, torso=(0, 0, 0), cab=(0, 0, 0), acostado=0, sube=0, vivo=1, T=0, habla=None, esc=1, **cara):
         """pose → a según k (0-1). anda = pasos por segundo. habla = id de la línea que dice."""
@@ -57,6 +59,7 @@ class Rodaje:
         ad('torso', tuple(torso)); ad('torso', (0, 1.1*sin(t*2.3+f)*vivo, 1.3*sin(t*1.7+f)*vivo)); ad('cabeza', tuple(cab)); ad('cabeza', (1.6*sin(t*2.9+f)*vivo, 1.8*sin(t*2.1+f*2)*vivo, 2.2*sin(t*1.3+f)*vivo))
         for l in 'ID': ad('hombro'+l, (1.8*sin(t*2.5+f+ord(l))*vivo, 0, 0))
         b = s.V.boca(habla, T) if habla else None
+        if b and cara.get('boca') == 'triste' and b in 'ae': b = 'o'
         if b: cara['boca'] = b; ad('cabeza', (3.2*sin(T*11), 0, 2*sin(T*6)))
         if (t + f*.37) % 2.7 < .1 and cara.get('ojos', 'x') in ('x', 'normal', 'punto') and vivo: cara['ojos'] = 'cerrado'
         J['raiz'] = (-90 if acostado else 0, 0, g); o.pose(pos=(p[0]+s.ox, p[1], p[2]), sube=su + sube + .012*sin(t*3+f)*vivo, **J); e = getattr(o, 'alto', 1)*esc; o.J['raiz'].scale = (e,)*3; o.cara(**cara); return o

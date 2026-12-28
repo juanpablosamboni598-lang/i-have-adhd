@@ -23,12 +23,21 @@ def casa(L, x, y, c, c2, techo, w=5, h=5.2):
 def arbol(L, x, y, k=1., c=('#4FB65A', '#6CCB62', '#3B9C52')):
     L.b((x, y, .9*k), (.36*k, .36*k, 1.8*k), '#8A5A34', .06)
     for i, (a, b, z, r) in enumerate([(0, 0, 2.6, 1.9), (-.6, .1, 2.2, 1.3), (.65, -.1, 2.3, 1.35), (.1, -.3, 3.3, 1.3)]): L.e((x+a*k, y+b*k, z*k), (r*k, r*k, r*.92*k), c[i % 3], .95, .95)
+def farol(L, x, y):
+    L.b((x, y, .15), (.5, .5, .3), '#3B4A63', .05); L.b((x, y, 1.7), (.14, .14, 3.0), '#3B4A63', .03); L.b((x, y, 3.25), (.5, .5, .1), '#3B4A63', .03); L.e((x, y, 3.55), (.42, .42, .52), '#FFF0B8', .5, 1, emite=.5, tela=0); L.b((x, y, 3.88), (.56, .56, .12), '#3B4A63', .04, con=(1, 1))
+def mata(L, x, y, c, k=1.):
+    L.b((x, y, .24*k), (.72*k, .72*k, .48*k), '#C7693C', .05, con=(.8, .8)); L.e((x, y, .62*k), (.86*k, .86*k, .6*k), '#3F9E50', .95, 1)
+    for i in range(7): a = i*.9; L.e((x + .30*k*cos(a)*(i > 0), y - .1 + .30*k*sin(a)*(i > 0), (.86 + .05*(i % 2))*k), (.24*k, .24*k, .18*k), c[i % len(c)], .9, 1)
+def banca(L, x, y):
+    for z, yy in ((.55, 0), (.55, -.26), (.95, .28), (1.2, .3)): L.b((x, y + yy, z), (1.9, .2 if z < .6 else .08, .08 if z < .6 else .2), '#A9683A', .02)
+    for q in (-1, 1): L.b((x + q*.75, y - .05, .28), (.1, .6, .55), '#3B4A63', .02); L.b((x + q*.75, y + .33, .85), (.1, .08, .9), '#3B4A63', .02)
 def nubes(L, P):
     for x, y, z, k in P:
         for a, b, r in [(0, 0, 2.4), (-1.6, -.3, 1.7), (1.7, -.25, 1.8), (.6, .6, 1.7), (-.7, .5, 1.5)]: L.e((x+a*k*.8, y, z+b*k*.8), (r*k, r*k*.7, r*k*.62), '#FFFFFF', .9, .95, emite=.3, tela=0)
 def calle(ox):
     L = Lugar('calle', ox); losas(L, -11, 11, -14, 14); casa(L, -4.3, 8.5, '#F2A7B0', '#B8475A', '#8E3B46'); casa(L, 4.6, 9.5, '#8FD3C1', '#1F7F78', '#2C5F8A', 5.4, 6.2); casa(L, 11, 9, '#F5D68A', '#C98A2B', '#A5552D'); casa(L, -10.6, 9.5, '#B7A6E8', '#6B52B5', '#4B3A8A', 5.4, 6)
     arbol(L, -1.0, 6.6, .95); arbol(L, 7.4, 5.8, 1.1); arbol(L, -6.6, 5.2, 1.1, ('#F2A24B', '#F6B95E', '#E48A3C')); nubes(L, [(-5, 30, 13.5, 2.2), (6, 34, 16.5, 2.8), (-1, 40, 20, 2.6)])
+    farol(L, 2.6, 4.6); farol(L, -7.4, 2.4); mata(L, 1.5, 6.6, ['#FF7D8A', '#FFFFFF', '#FFD34E']); mata(L, 5.9, 6.3, ['#C78BF0', '#FFFFFF']); mata(L, -.6, 4.9, ['#FFD34E', '#FF9A5A'], .8); banca(L, 4.6, 5.6)
     # panadería: mostrador con toldo
     L.b((-3.2, 2.2, .55), (3.2, 1.0, 1.1), '#C98A5E', .05); L.b((-3.2, 2.15, 1.13), (3.4, 1.15, .1), '#FBF4E6', .04)
     for i in range(7): L.b((-4.64 + i*.48, 2.1, 3.85), (.48, 1.9, .12), '#E5484D' if i % 2 else '#FBF4E6', .03, rot=(16, 0, 0))
@@ -43,6 +52,7 @@ def plaza(ox):
     for x in (-3.9, -1.35, 1.35, 3.9): L.b((x, 6.7, 3.3), (.55, .55, 5.6), W, .1); L.b((x, 6.7, 6.2), (.8, .8, .3), W, .05); L.b((x, 6.7, .7), (.8, .8, .3), W, .05)
     L.b((0, 6.95, 1.75), (1.7, .2, 3.1), '#8A4B2A', .05); L.e((.5, 6.8, 1.6), (.16, .16, .16), '#F2C230', rug=.3); c = L.b((0, 6.2, 5.35), (4.3, .14, .95), '#27406E', .03); L.pega(D.cartel(TMP + '/alc.png', 'ALCALDÍA', 1000, 200, '#27406E', '#FFE08A', 140), c, (0, 6.1, 5.35), 4.0, .8)
     for x in (-2.62, 2.62): ventana(L, x, 6.98, 2.6, 1.5, 1.9)
+    farol(L, -4.9, 4.4); farol(L, 4.9, 4.4); mata(L, -1.15, 6.1, ['#FF7D8A', '#FFFFFF'], .9); mata(L, 1.15, 6.1, ['#FF7D8A', '#FFFFFF'], .9); mata(L, -4.0, 5.9, ['#FFD34E', '#FFFFFF']); mata(L, 4.0, 5.9, ['#FFD34E', '#FFFFFF']); banca(L, 6.0, 3.4); banca(L, -6.0, 3.4)
     arbol(L, -6.8, 5.6, 1.15); arbol(L, 6.8, 5.6, 1.15); casa(L, -12, 10, '#8FD3C1', '#1F7F78', '#2C5F8A', 5, 5.6); casa(L, 12, 10, '#F2A7B0', '#B8475A', '#8E3B46', 5, 5.6); nubes(L, [(-7, 32, 15, 2.4), (6, 36, 19, 2.6)])
     for i in range(15): L.b((-6.6 + i*.94, 5.3, 7.0 - .5*sin(pi*i/14)), (.42, .03, .46), ['#E5484D', '#F7C93C', '#3AA3D9', '#4FB65A'][i % 4], .01, con=(.15, 1))
     return L.fin()
@@ -62,8 +72,8 @@ def cuarto(ox):
     """Casa de Xeno y Nina: mesa a la izquierda (x=-3), camas a la derecha (x=3)."""
     L = Lugar('cuarto', ox)
     for i in range(16): L.b((-7.5 + i, 0, -.05), (.97, 13, .1), ['#C98F5A', '#D29A64', '#BF8450'][i % 3], .015, .6, .16)
-    L.b((0, 4.6, 3), (17, .3, 6.2), '#F6D9B8', .02, .9, .05); L.b((-8.2, 0, 3), (.3, 10, 6.2), '#F1CFA9', .02); L.b((8.2, 0, 3), (.3, 10, 6.2), '#F1CFA9', .02); L.b((0, 4.4, .3), (16.4, .14, .6), '#FFF7EA', .03); L.b((0, 4.4, 1.7), (16.4, .1, .1), '#E9B98C', .02)
-    for i in range(27): L.b((-7.8 + i*.6, 4.43, 3.7), (.06, .03, 3.9), '#EFC79D', .005)
+    L.b((0, 4.6, 4.5), (17, .3, 9.2), '#F6D9B8', .02, .9, .05); L.b((-8.2, 0, 3), (.3, 10, 6.2), '#F1CFA9', .02); L.b((8.2, 0, 3), (.3, 10, 6.2), '#F1CFA9', .02); L.b((0, 4.4, .3), (16.4, .14, .6), '#FFF7EA', .03); L.b((0, 4.4, 1.7), (16.4, .1, .1), '#E9B98C', .02)
+    for i in range(27): L.b((-7.8 + i*.6, 4.43, 5.2), (.06, .03, 6.9), '#EFC79D', .005)
     for x in (-3.0, 3.0): ventana(L, x, 4.4, 3.5, 1.8, 1.7, '#8ECBF5'); [L.b((x + q*1.25, 4.2, 3.5), (.55, .12, 2.5), '#E5686D', .05) for q in (-1, 1)]; L.b((x, 4.15, 4.85), (3.2, .1, .1), '#8A5A34', .03)
     L.b((0, 4.38, 1.6), (1.5, .16, 3.2), '#8A5A34', .05); L.e((.5, 4.2, 1.6), (.15, .15, .15), '#F2C230', rug=.3)
     # mesa
@@ -88,7 +98,7 @@ def manta(col='#F2917F'): return grupo([bloque('m', (0, 0, 0), (1.95, 2.15, .52)
 def caja(): return grupo([bloque('c', (0, 0, .3), (1.7, 1.5, .6), mat('#C98F5A', .8, .15), .04)] + [bloque('t', (0, -.76, .12 + i*.36), (1.74, .05, .16), mat('#A9683A', .8, .1), .02) for i in range(2)])
 def calendario():
     b = grupo([bloque('c', (0, 0, 0), (1.5, .1, 1.7), mat('#FFFFFF', .8), .03)] + [bloque('a', (q*.45, -.03, .88), (.08, .12, .16), mat('#777E8A', .4), .02) for q in (-1, 1)]); ca = {}
-    for d, x in (('MARTES', 200), ('MIÉRCOLES', 158), ('JUEVES', 215), ('VIERNES', 200)):
+    for d, x in (('LUNES', 225), ('MARTES', 200), ('MIÉRCOLES', 136), ('JUEVES', 215), ('VIERNES', 200)):
         t = _malla('hoja', [(-.72, -.056, -.8), (.72, -.056, -.8), (.72, -.056, .8), (-.72, -.056, .8)], [(0, 1, 2, 3)], mat_dibujo(D.cartel(f'{TMP}/dia_{d[:3]}.png', d, 1000, 1110, '#FFFFFF', '#27324E', x, '#E5484D')), False); u = t.data.uv_layers.new()
         for i, q in enumerate([(0, 0), (1, 0), (1, 1), (0, 1)]): u.data[i].uv = q
         cuelga([t], b); ca[d[:3]] = t
@@ -104,7 +114,7 @@ class Nube:
     def pon(s, x, y, z, k, t, ll=1., piso=.02, charco=0., sobre=None):
         s.v.location = (x, y, z + .05*sin(t*3)); s.v.scale = (max(k, .001)*1.0,)*3; co = []; h = z - .25*k - piso
         for i in range(s.NG):
-            u = (t*2.6 + rn(i)) % 1; n = int(t*2.6 + rn(i)); a = rn(i + n*7)*2*pi; r = .78*k*rn(i*3 + n)**.5; X, Y, Z = x + r*cos(a), y + r*.8*sin(a), z - .25*k - h*u; on = rn(i + 90) < ll and k > .3; w, L = (.0115, .30) if on else (0, 0)
+            u = (t*2.6 + rn(i)) % 1; n = int(t*2.6 + rn(i)); a = rn(i*5.3 + n*7.1 + 31)*2*pi; r = .78*k*rn(i*3.7 + n*2.9 + 11)**.5; X, Y, Z = x + r*cos(a), y + r*.8*sin(a), z - .25*k - h*u; on = rn(i + 90) < ll and k > .3; w, L = (.0115, .30) if on else (0, 0)
             if sobre and r < .5*max(k, .8) and Z < sobre: Z, L = sobre, .07 if Z > sobre - .22 else 0; w = w*1.6 if L else 0
             co += [(X-w, Y-w, Z), (X+w, Y-w, Z), (X, Y+w, Z), (X, Y, Z+L)]
         s.g.data.vertices.foreach_set('co', [q for p in co for q in p]); s.g.data.update(); s.c.location = (x, y, piso + .012); s.c.scale = (max(charco, .001),)*2 + (1,)

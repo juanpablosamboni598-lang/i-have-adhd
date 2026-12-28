@@ -2,7 +2,7 @@
  {
   "id": "a1",
   "quien": "xeno",
-  "texto": "En este pueblo, si mientes, te llueve encima.",
+  "texto": "Donde yo vivo, si mientes, te llueve encima.",
   "emocion": "regla"
  },
  {
@@ -32,13 +32,13 @@
  {
   "id": "b3",
   "quien": "xeno",
-  "texto": "La que vive empapada es mi hermanita Nina.",
+  "texto": "La que vive empapada es mi hermana Nina.",
   "emocion": "giro"
  },
  {
   "id": "b4",
   "quien": "xeno",
-  "texto": "Le llueve en el desayuno, le llueve en la calle, le llueve hasta dormida.",
+  "texto": "Le llueve en el desayuno, le llueve en la calle, le llueve hasta en la cama.",
   "emocion": "risa"
  },
  {
@@ -92,7 +92,7 @@
  {
   "id": "d2",
   "quien": "xeno",
-  "texto": "Tenía tres días para descubrir en qué mentía.",
+  "texto": "Tenía tres días para que dejara de llover.",
   "emocion": "prisa"
  },
  {
@@ -165,6 +165,12 @@
   "id": "f3",
   "quien": "xeno",
   "texto": "Cada vez que yo mentía, la nube venía por mí.",
+  "emocion": "culpa"
+ },
+ {
+  "id": "f3b",
+  "quien": "xeno",
+  "texto": "Siempre estuvo ahí, encima de mí.",
   "emocion": "culpa"
  },
  {
