@@ -6,7 +6,9 @@ from qwen_tts import Qwen3TTSModel
 V, L, O = json.load(open(sys.argv[1])), json.load(open(sys.argv[2]))['lineas'], sys.argv[3]
 N = int(sys.argv[4]) if len(sys.argv) > 4 else 2; ids = set(sys.argv[5].split(',')) if len(sys.argv) > 5 else None
 os.makedirs(O, exist_ok=True); torch.set_num_threads(int(os.environ.get('HILOS', '4')))
-m = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', device_map='cpu', dtype=torch.float32, attn_implementation='eager')
+import glob                                                    # si el modelo ya se bajo, se usa la copia local y no se pide nada a internet
+K = sorted(glob.glob(os.path.expanduser('~/.cache/huggingface/hub/models--Qwen--Qwen3-TTS-12Hz-1.7B-VoiceDesign/snapshots/*/model.safetensors')))
+m = Qwen3TTSModel.from_pretrained(os.path.dirname(K[-1]) if K else 'Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', device_map='cpu', dtype=torch.float32, attn_implementation='eager')
 for s in range(N):
     for l in L:
         if ids and l['id'] not in ids: continue

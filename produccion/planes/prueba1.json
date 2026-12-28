@@ -1,0 +1,10 @@
+{"dur":9.55,
+"voz":[{"f":"voz/n1.wav","t":0.22},{"f":"voz/n2.wav","t":2.72},{"f":"voz/n3.wav","t":4.90},{"f":"voz/n4.wav","t":6.95}],
+"efectos":[{"f":"ef/golpe.wav","t":0.03,"nivel":"medio"},{"f":"ef/pasos.wav","t":0.5,"nivel":"leve"},
+{"f":"ef/whoosh.wav","t":0.60,"nivel":"leve"},{"f":"ef/clic.wav","t":2.12,"nivel":"leve"},
+{"f":"ef/subida.wav","t":2.58,"nivel":"medio"},
+{"f":"ef/nota3.wav","t":2.88,"nivel":"leve"},{"f":"ef/nota2.wav","t":3.58,"nivel":"leve"},{"f":"ef/nota1.wav","t":4.23,"nivel":"leve"},
+{"f":"ef/whoosh2.wav","t":5.42,"nivel":"medio"},{"f":"ef/clic2.wav","t":5.75,"nivel":"medio"},
+{"f":"ef/ting.wav","t":6.50,"nivel":"medio"},{"f":"ef/golpe2.wav","t":7.45,"nivel":"medio"},{"f":"ef/whoosh.wav","t":8.25,"nivel":"leve"},{"f":"ef/golpe3.wav","t":9.20,"nivel":"fuerte"}],
+"musica":[{"f":"ef/dron.wav","t":0.05,"hasta":2.55},{"f":"ef/dron2.wav","t":2.65,"hasta":4.8},{"f":"ef/motivo.wav","t":4.9,"hasta":6.4},{"f":"ef/dron2.wav","t":7.1,"hasta":8.95}],
+"silencios":[[2.50,2.56],[8.95,9.13]]}

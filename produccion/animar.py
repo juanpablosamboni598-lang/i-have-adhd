@@ -12,7 +12,14 @@ if 'parte' in o:                                               # proceso hijo
     for i in range(n0 + int(o['parte']), n1, np_):
         f = f'{D}/{i:05d}.png'
         if os.path.exists(f): continue
-        m.cuadro(E, i / FPS); rinde(f[:-4] + '.tmp.png', pct); os.replace(f[:-4] + '.tmp.png', f)
+        m.cuadro(E, i / FPS); q = f[:-4] + '.tmp.png'
+        if not hasattr(m, 'acabado'): rinde(q, pct); os.replace(q, f); continue
+        from PIL import Image                                  # dos capas: gente con transparencia y fondo con las sombras de la gente
+        from base import Malla; F = set(map(id, E['fondo'])); C = []; R = bpy.context.scene.render
+        for capa in ('gente', 'fondo'):
+            for x in Malla.todas: x.o.visible_camera = (id(x) in F) == (capa == 'fondo')
+            R.film_transparent = capa == 'gente'; g = f'{f[:-4]}.{capa}.tmp.png'; rinde(g, pct); C.append(Image.open(g).copy()); os.remove(g)
+        m.acabado(C[0], C[1], i / FPS).save(q); os.replace(q, f)
     sys.exit()
 if 'de-nuevo' in o: shutil.rmtree(D, ignore_errors=True)
 os.makedirs(D, exist_ok=True); m = modulo(); n0, n1 = round(float(o.get('desde', 0)) * FPS), round(float(o.get('hasta', m.DUR)) * FPS); t = time.time()

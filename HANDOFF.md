@@ -138,7 +138,7 @@ python sonido/mezclar.py plan.json TMP/mezcla.wav    # formato del plan: al prin
 | `ENT` | carpeta de entornos |
 | `HILOS` | núcleos para las voces |
 | `HOJA_TMP` | carpeta temporal de `hoja.py` |
-| `HF_HUB_OFFLINE=1` | usar modelos ya bajados sin pedir nada a internet |
+| `HF_HUB_OFFLINE=1` | usar Whisper ya bajado sin pedir nada a internet |
 | `GROQ_API_KEY` | opcional, `vk transcribir --groq`; no está puesta |
 
 **Pasos** (`TMP` = carpeta temporal fuera del repo):
@@ -189,7 +189,7 @@ Orden: analistas → diseñador → programador → analistas comparan → se co
 | EEVEE sin tarjeta gráfica, lentísimo | Cycles, 12 muestras, sin rebotes |
 | Líneas del pelo dentadas | puntos interpolados en `hebra()`, no el vértice más cercano |
 | Gemini 429 / 502 / 503 | 429 = se acabó el cupo (unas 20 al día por modelo, se renueva hacia las 3:00 am de Colombia); 502 y 503 = saturado, probar otro modelo. Los «lite» se contradicen: no fiarse |
-| Hugging Face 429 al bajar el modelo de voz | esperar unos minutos y repetir; ya bajado, usar `HF_HUB_OFFLINE=1` |
+| Hugging Face 429 al bajar el modelo de voz | esperar unos minutos y repetir. `HF_HUB_OFFLINE=1` sirve para Whisper. `voz_disenada.py` usa la copia local si ya se bajó, sin pedir nada |
 | YouTube pide confirmar que no es un bot | no se esquiva; se analiza con Gemini o con archivos del dueño |
 | Dropbox entrega desde una dirección que cambia | pedir permiso para ese host exacto, bajar y quitarlo. El enlace es privado: no va al repo |
 | El control automático bloqueó subir y descargar | explicarlo y esperar el sí del dueño |

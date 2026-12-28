@@ -144,7 +144,7 @@ class Persona:
         fo = FC[idc]; mt = lambda m: np.where(fo < 0, True, m[np.maximum(fo, 0)]).all(1)
         s.mbajo = s.mpiel; dentro = plano('#46192F'); mlab = toon(s.labio, s.labio_som if hasattr(s, 'labio_som') else s.piel_som, s.centro, s.redondo)
         idm = np.where(mt(in_b), 1, np.where(mt(lab), 2, np.where(mt(cab > .5), 0, 3)))
-        s.cara = s._pieza('cara', V[u], F, W0[u], [s.mcara, dentro, mlab, s.mpiel], idm=idm, sub=1, sombra=False, contorno=np.where((s.wcab[u] > .6) & ~np.isin(u, np.concatenate(LB[:17] + [BDENTRO])), 1., 0.), grueso=np.where((s.wcab[u] < .5) & (np.abs(V[u][:, 0]) < .03), 0., 1.))
+        s.cara = s._pieza('cara', V[u], F, W0[u], [s.mcara, dentro, mlab, s.mpiel], idm=idm, sub=1, sombra=False, contorno=np.where((s.wcab[u] > .6) & ~np.isin(u, np.concatenate(LB[:17] + [BDENTRO])), 1., 0.), grueso=np.where((s.wcab[u] < .5) & ((np.abs(V[u][:, 0]) < .03) | (normales(V, FC)[u][:, 1] < -.15)), 0., 1.))
         F, u2, _ = s._region(CENEFA & (mano > .5)); s.umano = u2; s.manos = s._pieza('manos', V[u2], F, W0[u2], [s.mpiel], sub=1)
         s._unas()
         # proyectores de sombra: craneo y nariz (la piel de la cara no se proyecta a si misma)
