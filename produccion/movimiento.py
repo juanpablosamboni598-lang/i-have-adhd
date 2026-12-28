@@ -36,6 +36,9 @@ def habla(t, tramos, grados=(0, 7, 14, 5, 11), semilla=5):
     for a, b in tramos:
         if a <= t < b: i = int((t - a) * FPS / 2.5); r = random.Random(semilla + i); s = random.Random(semilla + i + 1); k = ((t - a) * FPS / 2.5) % 1; return lerp(r.choice(grados), s.choice(grados), k)
     return 0.
+def arrastre(f, t, retraso=.16, fuerza=.10, tope=.22):
+    """lo que cuelga (pelo, cordones) llega tarde: f(t) = posicion (x, y) de lo que lo lleva; devuelve el empuje de la punta"""
+    a, b, c = f(t), f(t - retraso), f(t - 2 * retraso); q = lambda i: max(-tope, min(tope, -((a[i] - b[i]) * 1.2 + (b[i] - c[i]) * .5) * fuerza / .10)); return q(0), q(1)
 def camina(p, P, t, raiz, paso=.30, cada=.56, sube=.10, fase=0.):
     """piernas y brazos de caminata hacia la camara. cada = segundos por ciclo de 2 pasos. Devuelve cuanto baja la cadera"""
     for l, f in (('L', 0), ('R', math.pi)):

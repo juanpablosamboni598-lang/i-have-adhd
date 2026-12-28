@@ -11,10 +11,10 @@ Sale de `estilo-niko`. Reglas del dueño: `CLAUDE.md`. Detalle fino: `analisis/`
 | Análisis de 5 videos y del canal | Hecho. Solo 2 medidos con archivo; los otros 3, incluido el principal, solo con Gemini |
 | Personajes | **APROBADOS por el dueño el 28 dic 2026:** Xeno y Sofía con cabeza lisa; Mateo, Bruno y la mamá con cara detallada |
 | Tema, voz y canal | El dueño aprobó los personajes sin objetar la propuesta: poderes e injusticia en el colegio, voz real, canal jxseng. La prueba va sin su voz porque aún no la ha grabado |
-| Prueba de 5 a 10 s | **Hecha el 28 dic: `produccion/escenas/prueba1.py`, «Tres segundos» (9,55 s), rendida en calidad final y enviada al dueño.** Falta su aprobación |
-| Videos completos con este estilo | **Ninguno.** Las secciones 2 a 5 son lo medido en la referencia más las decisiones de arriba, no una receta ya probada en un video publicado |
+| Prueba de 5 a 10 s | **ESTILO APROBADO por el dueño el 28 dic 2026** con la prueba 1, «Tres segundos» (`produccion/escenas/prueba1.py`). Todo video nuevo tiene que verse así |
+| Video completo | «Tres segundos»: guion y hojas de voz en `pendientes/tres_segundos/`. **Espera su sí al guion y las grabaciones** |
 
-**Siguiente paso:** esperar la opinión del dueño sobre la prueba 1. Medidas del borrador: planos de 1,36 s de media, cámara +6 %/s, 0 cuadros repetidos, 151 palabras por minuto, −14,1 LUFS. Voz del narrador inventada y provisional.
+**Siguiente paso:** con el guion aprobado y las voces, medir cada voz, animar por escenas (cafetería por construir en `fondos.py`), borrador, comparar, corregir y render. El narrador de la prueba es inventado y provisional.
 
 ## 1. PERSONAJES
 Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `personajes/`; colores exactos, medidas, huesos y claves, en `analisis/diseno.md`. Imágenes: `personajes/hojas/` (`elenco_nuevo.png`, `<nombre>.png`, `<nombre>_caras.png`).
@@ -175,9 +175,9 @@ Orden: analistas → diseñador → programador → analistas comparan → se co
 ## 8. PENDIENTES
 **Falta**
 1. Grabación de la voz real y permiso que nombre el canal.
-2. Opinión del dueño sobre la prueba 1. Para rehacerla: voces con `voces/prueba1.json`, plan de sonido en `produccion/planes/prueba1.json` (tomas elegidas: n1_1 a 1,1; n2_0 a 1,08; n3_2; n4_2).
+2. Aprobación del guion completo. Para rehacer la prueba 1: voces con `voces/prueba1.json`, plan de sonido en `produccion/planes/prueba1.json` (tomas elegidas: n1_1 a 1,1; n2_0 a 1,08; n3_2; n4_2).
 3. Más fondos además del pasillo, ficha de presentación con marco de papel, melodía propia más larga.
-4. Pulir personajes: manchitas de brillo en la ropa, bajos del pantalón algo dentados, puntitos en el cuello de Bruno y Xeno, Bruno se ve algo mayor, pelo largo de Sofía sin movimiento propio (sigue a la cabeza y la espalda).
+4. Pulir personajes: manchitas de brillo en la ropa, bajos del pantalón algo dentados, pliegues de la ropa más simples que en Niko, Bruno se ve algo mayor. Ya arreglado: puntitos del cuello y pelo de Sofía (clave `melena` + `movimiento.arrastre`).
 5. Medir el video principal (`KucxF6NyP8k`): hace falta que el dueño ponga el archivo en su carpeta.
 6. **v55** «Primera cita que se repite 12 veces» (estilo anterior, aprobado): faltan los audios de sus amigos. Guion, tiempos y decorados en la rama `videos-geopolitica`, carpeta `videos-geopolitica/v55/`. Hojas para grabar, copiadas aquí: `pendientes/v55/hojas/`. Después: cortar audios como `v56/recorta_amigos.py`, música, mezcla, composición V55, miniatura y render (~3 h).
 7. **v56** (tu crush recibe lo que borras): terminado y subido **en privado** a YouTube jxseng, https://www.youtube.com/watch?v=QpV8pyWtyR4. Falta que el dueño diga si se hace público (Zernio, post `6b2efe7ee364ed9ccac39cc3`, `posts_update_post_metadata`, `privacy_status: public`). Solo YouTube, no Facebook. Datos en `videos-geopolitica/v56/`.

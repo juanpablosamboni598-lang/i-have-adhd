@@ -18,7 +18,7 @@ if 'parte' in o:                                               # proceso hijo
         from base import Malla; F = set(map(id, E['fondo'])); C = []; R = bpy.context.scene.render
         for capa in ('gente', 'fondo'):
             for x in Malla.todas: x.o.visible_camera = (id(x) in F) == (capa == 'fondo')
-            R.film_transparent = capa == 'gente'; g = f'{f[:-4]}.{capa}.tmp.png'; rinde(g, pct); C.append(Image.open(g).copy()); os.remove(g)
+            R.film_transparent = capa == 'gente'; bpy.context.scene.cycles.samples = ms if capa == 'gente' else max(3, ms // 2); g = f'{f[:-4]}.{capa}.tmp.png'; rinde(g, pct); C.append(Image.open(g).copy()); os.remove(g)
         m.acabado(C[0], C[1], i / FPS).save(q); os.replace(q, f)
     sys.exit()
 if 'de-nuevo' in o: shutil.rmtree(D, ignore_errors=True)

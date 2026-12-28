@@ -8,7 +8,7 @@ Al dueño se le responde en español, corto y directo: resultado y un siguiente 
 2. **Guion y fondos propios.** Sin clips, audio ni voces de otros. No clonar voces de terceros. ElevenLabs prohibido.
 3. **Encuadre:** todo lo importante centrado (x 130–950, y 260–1460 en 1080x1920). Nada en los bordes.
 4. **Efectos de sonido bajos.** La voz manda.
-5. **Animación 2D fluida con sensación 3D. Nada mediocre:** comparar con la referencia y corregir antes de mostrar.
+5. **Estilo aprobado el 28 dic 2026: el de `produccion/escenas/prueba1.py`.** Animación 2D fluida con sensación 3D, nada mediocre: comparar con la referencia y corregir antes de mostrar.
 6. **Aprobaciones:** mostrar y esperar su sí en cada paso (personajes → prueba de 5 a 10 s → video). **No publicar en redes sin permiso.**
 7. **Gratis primero.** Si algo cobra (fal, vidIQ, NexLev), decir el precio y esperar el sí. NexLev solo de respaldo.
 8. **Repo público:** nada de claves, videos o fotogramas ajenos, grabaciones de voz, enlaces privados ni datos personales.

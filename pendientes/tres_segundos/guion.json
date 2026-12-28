@@ -1,0 +1,134 @@
+{
+ "titulo": "Tres segundos",
+ "dur_estimada": 45.7,
+ "lineas": [
+  {
+   "id": "narrador1",
+   "q": "narrador",
+   "t": "En tres segundos, Bruno te va a tirar.",
+   "e": "rápido y tenso",
+   "seg": 0.2,
+   "imagen": "Pasillo. Xeno camina tranquilo; Bruno atraviesa el pie. Se ve un cordón suelto en su bota"
+  },
+  {
+   "id": "narrador2",
+   "q": "narrador",
+   "t": "Solo tú puedes ver el futuro.",
+   "e": "como un secreto",
+   "seg": 3.4,
+   "imagen": "Todo se congela en gris. Sobre Xeno: 3… 2… 1"
+  },
+  {
+   "id": "narrador3",
+   "q": "narrador",
+   "t": "Así que lo esquivas.",
+   "e": "confiado, casi sonriendo",
+   "seg": 5.8,
+   "imagen": "El tenis pasa por encima de la bota. A Bruno se le borra la sonrisa"
+  },
+  {
+   "id": "narrador4",
+   "q": "narrador",
+   "t": "Pero detrás de ti viene Sofía.",
+   "e": "lento y grave",
+   "seg": 8.1,
+   "imagen": "Sofía tropieza; Xeno se gira tarde. Se congela: 0"
+  },
+  {
+   "id": "narrador5",
+   "q": "narrador",
+   "t": "El golpe nunca desaparece. Solo busca a otro.",
+   "e": "frío, dando una regla",
+   "seg": 11.0,
+   "imagen": "Ficha de tiza: Xeno, Sofía y una flecha que salta de uno al otro"
+  },
+  {
+   "id": "narrador6",
+   "q": "narrador",
+   "t": "En la cafetería, vuela un jugo. Te agachas.",
+   "e": "rápido",
+   "seg": 14.2,
+   "imagen": "Bruno lanza un jugo. 3, 2, 1. Xeno se agacha"
+  },
+  {
+   "id": "mateo1",
+   "q": "mateo",
+   "t": "¡Hermano! ¡Mi pizza!",
+   "e": "exagerado, casi llorando",
+   "seg": 17.4,
+   "imagen": "El jugo cae sobre Mateo y su pizza. 0"
+  },
+  {
+   "id": "sofia1",
+   "q": "sofia",
+   "t": "¿Por qué siempre te apartas?",
+   "e": "dolida, bajito",
+   "seg": 19.2,
+   "imagen": "Sofía, con una curita en la rodilla, lo mira de frente"
+  },
+  {
+   "id": "narrador7",
+   "q": "narrador",
+   "t": "No puedes decirle la verdad.",
+   "e": "triste, lento",
+   "seg": 21.6,
+   "imagen": "Primer plano de Xeno; baja la mirada"
+  },
+  {
+   "id": "narrador8",
+   "q": "narrador",
+   "t": "A la salida, el mismo pasillo. El mismo pie.",
+   "e": "con tensión que sube",
+   "seg": 24.2,
+   "imagen": "El plano del inicio, ahora con luz de tarde. La bota y el cordón suelto"
+  },
+  {
+   "id": "narrador9",
+   "q": "narrador",
+   "t": "Y Sofía viene detrás. Otra vez.",
+   "e": "más bajo",
+   "seg": 27.6,
+   "imagen": "Sofía camina distraída con sus libros"
+  },
+  {
+   "id": "narrador10",
+   "q": "narrador",
+   "t": "Pero esta vez no te apartas.",
+   "e": "firme",
+   "seg": 30.4,
+   "imagen": "3… 2… Xeno se queda quieto delante del pie"
+  },
+  {
+   "id": "narrador11",
+   "q": "narrador",
+   "t": "El golpe busca a alguien. Y ve un cordón suelto.",
+   "e": "lento, con picardía",
+   "seg": 33.4,
+   "imagen": "Silencio total. La flecha de tiza gira hacia Bruno. Detalle del cordón"
+  },
+  {
+   "id": "narrador12",
+   "q": "narrador",
+   "t": "En tres segundos, Bruno se va a caer.",
+   "e": "igual que la primera frase, pero sonriendo",
+   "seg": 37.2,
+   "imagen": "Bruno retira el pie, pisa su propio cordón y agita los brazos"
+  },
+  {
+   "id": "bruno1",
+   "q": "bruno",
+   "t": "¿Qué? ¡No, no, no, no!",
+   "e": "de presumido a pánico",
+   "seg": 40.1,
+   "imagen": "Cae en cámara lenta sobre el cesto. 0"
+  },
+  {
+   "id": "sofia2",
+   "q": "sofia",
+   "t": "Qué raro. Yo también lo vi.",
+   "e": "tranquila, misteriosa, con media sonrisa",
+   "seg": 42.7,
+   "imagen": "Sofía al oído de Xeno. Sobre ella aparece un 3. Corta en seco y vuelve al inicio"
+  }
+ ]
+}

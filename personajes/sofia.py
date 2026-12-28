@@ -48,6 +48,12 @@ class Sofia(Xeno):
             if (normales(V, F)[:, :2] * (V[:, :2] - ce)).sum() < 0: F = F[:, ::-1]
             W = pesos_de(c, V); V, F, W, idm = espesa(V, F, W, .003, 0); s._pieza('cuello', V, F, W, mats, idm=idm, sub=1)
     RAYA = -14
+    def posar(s, pose=None, expr=None, raiz=(0, 0, 0)):
+        """expr['melena'] = (x, y): empuja las puntas del pelo, en metros (x a su izquierda, y hacia atras). Para que llegue tarde: movimiento.arrastre"""
+        super().posar(pose, expr, raiz); mx, my = (expr or {}).get('melena', (0, 0))
+        if mx or my:
+            p = s.melena; z = p.V[:, 2]; k = np.clip((s.crc[2] - z) / .55, 0, 1.2) ** 1.4; V = p.V + np.stack([mx * k, my * k, .45 * (abs(mx) + abs(my)) * k ** 2], 1); p.actualiza(s.M, V); bpy.context.view_layer.update()
+        return s
     def borde(s, az):
         """linea del pelo: pico en la raya y dos caidas limpias que enmarcan la cara"""
         return float(np.interp(az, [-180, -112, -84, -66, -44, -24, -14, -4, 14, 36, 56, 72, 88, 112, 180], [-34, -30, -20, -2, 17, 30, 40, 33, 24, 13, 1, -10, -22, -30, -34]))
@@ -64,7 +70,7 @@ class Sofia(Xeno):
         for sg in (1, -1):
             for az, w, y1, x1, l in ((94, .086, .000, 1.0, .300), (82, .074, -.034, .98, .275), (72, .050, -.060, .95, .215)):
                 q = s.crn(sg * az, -4, .016); s.mecha([(sg * az * .92, 26, .000), (sg * az, 10, .012), (sg * az, -4, .016)], [(q[0] * 1.02, q[1] * .8 + y1 * .3, zc + .05), (q[0] * x1, y1 - .050, zc - .06), (q[0] * x1 * .95, y1 - .062, zc - l * .75), (q[0] * x1 * .88, y1 - .060, zc - l)], w, .34, pf, liso=8, gira=-sg * (100 - az) * .8)
-        s.cierra_pelo(mats[:1], largo=(zc + .02, zc - .14), contorno=1.6, grueso=s.K)
+        s.melena = s.cierra_pelo(mats[:1], largo=(zc + .02, zc - .14), contorno=1.6, grueso=s.K)
         q = s.crn(40, 34, .036); s.estrella(q, unit(q - s.crc), .046)
     def estrella(s, q, n, r):
         e1 = unit(np.cross((0, 0, 1), n)); e2 = np.cross(n, e1); V = [q + n * .007]; 
