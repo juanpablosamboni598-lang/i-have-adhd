@@ -32,7 +32,10 @@ trend-researcher → storytelling-director → scriptwriter → voice-producer �
 ## Estado
 - 27 dic: rama, agentes y 8 fichas hechos. El dueño aprobó el estilo 3D ("ese estilo está bien") y pidió copiar mejor a los personajes de las referencias.
 - 27 dic: Xeno v2 con medidas de las referencias: cabeza cilíndrica, torso de 1,85 cabezas de ancho, brazos y manos de bloque, juntas negras, tela pintada y sol duro. Vecinos propios: Tila (abuela), Toño (panadero) y Nina (niña). Código en `motor/`; prueba con `personaje/reparto.py`; imagen `personaje/xeno_v2.jpg`. Falta el visto bueno.
-- 28 dic: el dueño envió dos audios de Marco (uno es el permiso grabado para jxseng y Quatoom). Short de prueba `videos/001` "La lluvia de los mentirosos" en render. Falta su aprobación: no se sube ni se programa antes.
+- 28 dic: el dueño envió dos audios de Marco (uno es el permiso grabado para jxseng y Quatoom) y APROBÓ el Short 001 "La lluvia de los mentirosos". Programado: YouTube 28 dic 8:00 pm, Facebook 29 dic 10:00 am.
+- Tarea diaria activa a las 7:43 pm (Bogotá): hace 1 Short, lo muestra y espera el sí del dueño. Publicar sin preguntar: todavía NO autorizado.
+- Horarios por defecto: YouTube 8:00 pm, Facebook 10:00 am. Se ajustan con los números de las 48 horas.
+- Los .mp4 dentro del proyecto no se pueden adjuntar ni copiar (regla de permisos). Los videos para el dueño se montan en la carpeta temporal, con su permiso del 28 dic.
 - Otra sesión del dueño ("Viral Shorts y Reels strategy") hace otra prueba, x01, en `videos-geopolitica`. El dueño elige.
 
 ## Cómo se hace un Short (motor propio)
