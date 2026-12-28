@@ -3,7 +3,7 @@
 Rama `videos-niko`: videos largos (16:9) con la técnica del canal Niko y los personajes de jxseng (Xeno, Sofía, Mateo, Bruno y la mamá).
 Al dueño se le responde en español, corto y directo: resultado y un siguiente paso.
 
-> **CAMBIO DEL DUEÑO (28 dic 2026): «no hagas Shorts, haz los videos largos de jxseng».** Los Shorts quedan parados: no rendir, programar ni publicar ninguno, y el plan de 3 diarios queda anulado. Los tiempos por fase de los videos largos están en `analisis/plantilla_niko.md` (tabla «Cuánto dura cada fase»).
+> **CAMBIO DEL DUEÑO (28 dic 2026): «no hagas Shorts, haz los videos largos de jxseng».** Los Shorts quedan parados: no rendir, programar ni publicar ninguno, y el plan de 3 diarios queda anulado. Cada video largo vive en `largos/<nombre>/` (`guion.json`, `GUION.md`). Los tiempos por fase de los videos largos están en `analisis/plantilla_niko.md` (tabla «Cuánto dura cada fase»).
 
 ## Reglas del dueño
 1. **Personajes:** solo esos cinco, los de `personajes/`. **Aprobados el 28 dic 2026:** Xeno y Sofía lisos; Mateo, Bruno y la mamá con cara detallada. No crear otros ni rediseñarlos sin que lo pida. No son copias de los de Niko.

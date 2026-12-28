@@ -1,0 +1,1014 @@
+{
+ "titulo": "Tres segundos (largo)",
+ "dur_estimada": 288,
+ "lineas": [
+  {
+   "id": "narrador1",
+   "q": "narrador",
+   "t": "En tres segundos, Bruno te va a tirar.",
+   "e": "rápido y tenso",
+   "seg": 0.8,
+   "escena": "1 · Gancho",
+   "imagen": "Pasillo. Bruno atraviesa el pie; se ve su cordón suelto"
+  },
+  {
+   "id": "narrador2",
+   "q": "narrador",
+   "t": "Solo tú puedes verlo.",
+   "e": "como un secreto",
+   "seg": 3.9,
+   "escena": "1 · Gancho",
+   "imagen": "Todo gris y quieto. Sobre Xeno: 3"
+  },
+  {
+   "id": "narrador3",
+   "q": "narrador",
+   "t": "Tres.",
+   "e": "seco",
+   "seg": 5.8,
+   "escena": "1 · Gancho",
+   "imagen": "La bota de Bruno"
+  },
+  {
+   "id": "narrador4",
+   "q": "narrador",
+   "t": "Dos.",
+   "e": "seco",
+   "seg": 6.9,
+   "escena": "1 · Gancho",
+   "imagen": "El tenis de Xeno, a un paso"
+  },
+  {
+   "id": "narrador5",
+   "q": "narrador",
+   "t": "Uno.",
+   "e": "seco",
+   "seg": 8.1,
+   "escena": "1 · Gancho",
+   "imagen": "Los ojos de Xeno"
+  },
+  {
+   "id": "narrador6",
+   "q": "narrador",
+   "t": "Saltas.",
+   "e": "aliviado",
+   "seg": 9.2,
+   "escena": "1 · Gancho",
+   "imagen": "Xeno pasa por encima. A Bruno se le borra la sonrisa"
+  },
+  {
+   "id": "narrador7",
+   "q": "narrador",
+   "t": "Es la primera vez en tu vida que Bruno falla.",
+   "e": "orgulloso",
+   "seg": 10.4,
+   "escena": "1 · Gancho",
+   "imagen": "Xeno sonríe, despeinado"
+  },
+  {
+   "id": "narrador8",
+   "q": "narrador",
+   "t": "Pero detrás de ti viene Sofía.",
+   "e": "lento y grave",
+   "seg": 14.1,
+   "escena": "1 · Gancho",
+   "imagen": "Sofía tropieza con el mismo pie. Sale un 0"
+  },
+  {
+   "id": "sofia1",
+   "q": "sofia",
+   "t": "¡Ay!",
+   "e": "sorpresa, corto",
+   "seg": 16.6,
+   "escena": "1 · Gancho",
+   "imagen": "Los libros vuelan. Se raspa la rodilla"
+  },
+  {
+   "id": "narrador9",
+   "q": "narrador",
+   "t": "El golpe era tuyo. Se lo llevó ella.",
+   "e": "frío",
+   "seg": 17.8,
+   "escena": "1 · Gancho",
+   "imagen": "Ficha de tiza: la flecha salta de Xeno a Sofía"
+  },
+  {
+   "id": "narrador10",
+   "q": "narrador",
+   "t": "Esto empezó hoy. No sabes por qué.",
+   "e": "bajo, intrigado",
+   "seg": 21.7,
+   "escena": "2 · La regla",
+   "imagen": "Xeno se mira las manos"
+  },
+  {
+   "id": "narrador11",
+   "q": "narrador",
+   "t": "Ves cada golpe tres segundos antes.",
+   "e": "explicando",
+   "seg": 24.5,
+   "escena": "2 · La regla",
+   "imagen": "Tiza: reloj con un 3"
+  },
+  {
+   "id": "narrador12",
+   "q": "narrador",
+   "t": "Si te quedas, te cae a ti.",
+   "e": "seco",
+   "seg": 27.0,
+   "escena": "2 · La regla",
+   "imagen": "Tiza: muñeco golpeado"
+  },
+  {
+   "id": "narrador13",
+   "q": "narrador",
+   "t": "Si te apartas, cae en lo más cercano.",
+   "e": "seco, marcando la última palabra",
+   "seg": 29.8,
+   "escena": "2 · La regla",
+   "imagen": "Tiza: la flecha busca alrededor"
+  },
+  {
+   "id": "narrador14",
+   "q": "narrador",
+   "t": "Y cada vez cae más fuerte.",
+   "e": "amenaza",
+   "seg": 32.9,
+   "escena": "2 · La regla",
+   "imagen": "Tiza: la flecha crece"
+  },
+  {
+   "id": "narrador15",
+   "q": "narrador",
+   "t": "Todavía no lo sabes. Lo vas a aprender con Mateo.",
+   "e": "con ironía",
+   "seg": 35.4,
+   "escena": "2 · La regla",
+   "imagen": "Mateo saluda feliz con su pizza"
+  },
+  {
+   "id": "narrador16",
+   "q": "narrador",
+   "t": "Cafetería. Doce y diez.",
+   "e": "rápido",
+   "seg": 39.2,
+   "escena": "2 · La regla",
+   "imagen": "Mateo besa su porción de pizza"
+  },
+  {
+   "id": "mateo1",
+   "q": "mateo",
+   "t": "Hermano, llevo toda la semana esperando esta pizza.",
+   "e": "enamorado de la pizza",
+   "seg": 41.0,
+   "escena": "2 · La regla",
+   "imagen": "Primer plano de la pizza, brillando"
+  },
+  {
+   "id": "narrador17",
+   "q": "narrador",
+   "t": "Tres segundos. Un jugo, directo a tu cara.",
+   "e": "rápido",
+   "seg": 44.2,
+   "escena": "2 · La regla",
+   "imagen": "Bruno lanza el jugo. 3"
+  },
+  {
+   "id": "narrador18",
+   "q": "narrador",
+   "t": "Te agachas.",
+   "e": "corto",
+   "seg": 47.3,
+   "escena": "2 · La regla",
+   "imagen": "El jugo pasa por encima"
+  },
+  {
+   "id": "narrador19",
+   "q": "narrador",
+   "t": "El jugo cae en la pizza.",
+   "e": "lento, fúnebre",
+   "seg": 48.7,
+   "escena": "2 · La regla",
+   "imagen": "Cámara lenta: la pizza se ahoga. 0"
+  },
+  {
+   "id": "mateo2",
+   "q": "mateo",
+   "t": "¡Mi pizza! ¡No! ¡Era de doble queso!",
+   "e": "drama total",
+   "seg": 51.1,
+   "escena": "2 · La regla",
+   "imagen": "Mateo de rodillas, con la pizza en brazos"
+  },
+  {
+   "id": "narrador20",
+   "q": "narrador",
+   "t": "Van dos.",
+   "e": "frío",
+   "seg": 53.9,
+   "escena": "2 · La regla",
+   "imagen": "Contador de tiza: 2"
+  },
+  {
+   "id": "narrador21",
+   "q": "narrador",
+   "t": "Sofía te mira desde la otra mesa. Tiene una curita en la rodilla.",
+   "e": "más lento",
+   "seg": 55.3,
+   "escena": "2 · La regla",
+   "imagen": "Sofía seria. Detalle de la curita"
+  },
+  {
+   "id": "sofia2",
+   "q": "sofia",
+   "t": "¿Por qué siempre te apartas?",
+   "e": "dolida, bajito",
+   "seg": 60.0,
+   "escena": "2 · La regla",
+   "imagen": "Primer plano de Sofía"
+  },
+  {
+   "id": "narrador22",
+   "q": "narrador",
+   "t": "Siempre. Ha dicho siempre.",
+   "e": "intrigado",
+   "seg": 62.2,
+   "escena": "2 · La regla",
+   "imagen": "Xeno se queda quieto"
+  },
+  {
+   "id": "narrador23",
+   "q": "narrador",
+   "t": "Pero esto empezó hace cuatro horas.",
+   "e": "susurro",
+   "seg": 64.0,
+   "escena": "2 · La regla",
+   "imagen": "Sofía ya no está en la mesa"
+  },
+  {
+   "id": "narrador24",
+   "q": "narrador",
+   "t": "Patio. Última hora.",
+   "e": "rápido",
+   "seg": 67.3,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Cancha con sol fuerte. Decorado nuevo"
+  },
+  {
+   "id": "narrador25",
+   "q": "narrador",
+   "t": "Ahora esto te gusta.",
+   "e": "con picardía",
+   "seg": 69.0,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Xeno camina con los ojos cerrados"
+  },
+  {
+   "id": "narrador26",
+   "q": "narrador",
+   "t": "Caminas sin mirar. ¿Para qué?",
+   "e": "relajado",
+   "seg": 70.8,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Xeno cruza la cancha con las manos en la nuca"
+  },
+  {
+   "id": "narrador27",
+   "q": "narrador",
+   "t": "Nadie te puede tocar.",
+   "e": "presumido",
+   "seg": 73.0,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Xeno con pose de héroe"
+  },
+  {
+   "id": "bruno1",
+   "q": "bruno",
+   "t": "¡Oye, Xeno! ¡Atrapa!",
+   "e": "burlón, gritando",
+   "seg": 74.8,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Bruno patea un balón con toda la fuerza"
+  },
+  {
+   "id": "narrador28",
+   "q": "narrador",
+   "t": "Tres. Dos. Uno.",
+   "e": "cada vez más lento",
+   "seg": 76.5,
+   "escena": "3 · El tercer golpe",
+   "imagen": "El balón crece hacia la cámara"
+  },
+  {
+   "id": "narrador29",
+   "q": "narrador",
+   "t": "Te apartas. Ni siquiera miras atrás.",
+   "e": "presumido",
+   "seg": 78.2,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Xeno sonríe a la cámara"
+  },
+  {
+   "id": "narrador30",
+   "q": "narrador",
+   "t": "Deberías haber mirado.",
+   "e": "seco",
+   "seg": 80.7,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Silencio. La sonrisa se le va"
+  },
+  {
+   "id": "narrador31",
+   "q": "narrador",
+   "t": "Mateo estaba justo detrás. Te traía la mitad de su merienda.",
+   "e": "lento, con culpa",
+   "seg": 82.3,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Mateo sentado en el piso, la merienda regada. 0"
+  },
+  {
+   "id": "mateo3",
+   "q": "mateo",
+   "t": "Me dio en toda la cara, hermano.",
+   "e": "bajito, sin drama por primera vez",
+   "seg": 86.4,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Mateo con una curita en la nariz"
+  },
+  {
+   "id": "narrador32",
+   "q": "narrador",
+   "t": "Mateo siempre exagera. Hoy no.",
+   "e": "triste",
+   "seg": 89.2,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Primer plano de Mateo"
+  },
+  {
+   "id": "mateo4",
+   "q": "mateo",
+   "t": "Cuando estoy contigo, siempre me pasa algo.",
+   "e": "serio",
+   "seg": 91.4,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Mateo recoge su mochila"
+  },
+  {
+   "id": "narrador33",
+   "q": "narrador",
+   "t": "Y se va.",
+   "e": "corto",
+   "seg": 94.2,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Mateo se aleja; Xeno solo en la cancha vacía"
+  },
+  {
+   "id": "narrador34",
+   "q": "narrador",
+   "t": "Van tres.",
+   "e": "frío",
+   "seg": 95.9,
+   "escena": "3 · El tercer golpe",
+   "imagen": "Contador: 3"
+  },
+  {
+   "id": "narrador35",
+   "q": "narrador",
+   "t": "Esa noche haces una cuenta.",
+   "e": "bajo",
+   "seg": 98.0,
+   "escena": "4 · Solo",
+   "imagen": "Cuarto con luz de luna. Decorado nuevo"
+  },
+  {
+   "id": "narrador36",
+   "q": "narrador",
+   "t": "Sofía, la rodilla. Mateo, la nariz. Tú, ni un rasguño.",
+   "e": "lento",
+   "seg": 100.2,
+   "escena": "4 · Solo",
+   "imagen": "Tres dibujos de tiza"
+  },
+  {
+   "id": "narrador37",
+   "q": "narrador",
+   "t": "Entonces decides algo. No te vas a acercar a nadie.",
+   "e": "firme",
+   "seg": 104.0,
+   "escena": "4 · Solo",
+   "imagen": "Xeno cierra la puerta"
+  },
+  {
+   "id": "mama1",
+   "q": "mama",
+   "t": "¡Xeno! ¡Hay una mosca en la sala!",
+   "e": "gritando, normal",
+   "seg": 107.7,
+   "escena": "4 · Solo",
+   "imagen": "La mamá con la chancla en alto"
+  },
+  {
+   "id": "narrador38",
+   "q": "narrador",
+   "t": "Tres segundos. Chancla.",
+   "e": "cómico, seco",
+   "seg": 110.5,
+   "escena": "4 · Solo",
+   "imagen": "La chancla gira en el aire. 3"
+  },
+  {
+   "id": "narrador39",
+   "q": "narrador",
+   "t": "Nadie en la historia ha esquivado esa chancla.",
+   "e": "solemne",
+   "seg": 112.2,
+   "escena": "4 · Solo",
+   "imagen": "La chancla en cámara lenta, con brillo"
+  },
+  {
+   "id": "narrador40",
+   "q": "narrador",
+   "t": "Tú sí.",
+   "e": "orgulloso",
+   "seg": 115.3,
+   "escena": "4 · Solo",
+   "imagen": "Xeno se dobla hacia atrás"
+  },
+  {
+   "id": "narrador41",
+   "q": "narrador",
+   "t": "No hay nadie cerca. Así que se rompe el florero.",
+   "e": "curioso",
+   "seg": 116.7,
+   "escena": "4 · Solo",
+   "imagen": "La chancla cambia de rumbo y rompe el florero. 0"
+  },
+  {
+   "id": "mama2",
+   "q": "mama",
+   "t": "Ese florero era de tu abuela.",
+   "e": "calma peligrosa",
+   "seg": 120.5,
+   "escena": "4 · Solo",
+   "imagen": "La mamá, muy quieta"
+  },
+  {
+   "id": "narrador42",
+   "q": "narrador",
+   "t": "Van cuatro. Y acabas de ver la respuesta.",
+   "e": "misterioso",
+   "seg": 122.9,
+   "escena": "4 · Solo",
+   "imagen": "Contador: 4. Un pedazo del florero en el piso"
+  },
+  {
+   "id": "narrador43",
+   "q": "narrador",
+   "t": "Pero no te diste cuenta.",
+   "e": "más bajo",
+   "seg": 126.1,
+   "escena": "4 · Solo",
+   "imagen": "Xeno barre los pedazos"
+  },
+  {
+   "id": "narrador44",
+   "q": "narrador",
+   "t": "Porque estás pensando en otra cosa.",
+   "e": "oscuro",
+   "seg": 128.2,
+   "escena": "4 · Solo",
+   "imagen": "Media cara en sombra"
+  },
+  {
+   "id": "narrador45",
+   "q": "narrador",
+   "t": "El golpe cae en lo más cercano. ¿Y si lo más cercano es Bruno?",
+   "e": "susurro peligroso",
+   "seg": 130.7,
+   "escena": "4 · Solo",
+   "imagen": "La flecha de tiza apunta a un dibujo de Bruno"
+  },
+  {
+   "id": "narrador46",
+   "q": "narrador",
+   "t": "Día dos. El mismo pasillo. El mismo pie.",
+   "e": "tensión que sube",
+   "seg": 136.6,
+   "escena": "5 · La venganza",
+   "imagen": "El plano del inicio, con luz de tarde"
+  },
+  {
+   "id": "narrador47",
+   "q": "narrador",
+   "t": "Esta vez no huyes. Te acercas a Bruno.",
+   "e": "firme",
+   "seg": 139.7,
+   "escena": "5 · La venganza",
+   "imagen": "Xeno se le pega. Bruno se extraña"
+  },
+  {
+   "id": "bruno2",
+   "q": "bruno",
+   "t": "¿Y a ti qué te pasa?",
+   "e": "confundido, burlón",
+   "seg": 142.8,
+   "escena": "5 · La venganza",
+   "imagen": "Cara a cara"
+  },
+  {
+   "id": "narrador48",
+   "q": "narrador",
+   "t": "Y esperas.",
+   "e": "casi sin voz",
+   "seg": 145.3,
+   "escena": "5 · La venganza",
+   "imagen": "Silencio. Detalle del cordón suelto de Bruno"
+  },
+  {
+   "id": "narrador49",
+   "q": "narrador",
+   "t": "Tres. Dos. Uno.",
+   "e": "lento",
+   "seg": 146.7,
+   "escena": "5 · La venganza",
+   "imagen": "Sonido de reloj"
+  },
+  {
+   "id": "narrador50",
+   "q": "narrador",
+   "t": "Te apartas.",
+   "e": "corto",
+   "seg": 148.3,
+   "escena": "5 · La venganza",
+   "imagen": "Xeno da un solo paso atrás"
+  },
+  {
+   "id": "narrador51",
+   "q": "narrador",
+   "t": "En tres segundos, Bruno se va a caer.",
+   "e": "como la primera frase, sonriendo",
+   "seg": 149.7,
+   "escena": "5 · La venganza",
+   "imagen": "Bruno pisa su propio cordón"
+  },
+  {
+   "id": "bruno3",
+   "q": "bruno",
+   "t": "¿Qué? ¡No, no, no, no!",
+   "e": "de presumido a pánico",
+   "seg": 152.8,
+   "escena": "5 · La venganza",
+   "imagen": "Bracea y cae en el cesto. 0"
+  },
+  {
+   "id": "narrador52",
+   "q": "narrador",
+   "t": "Todo el pasillo se ríe. Tú también.",
+   "e": "alegre",
+   "seg": 155.0,
+   "escena": "5 · La venganza",
+   "imagen": "Manos y risas en sombra. Xeno riéndose"
+  },
+  {
+   "id": "narrador53",
+   "q": "narrador",
+   "t": "Ganaste.",
+   "e": "lento, se apaga",
+   "seg": 157.8,
+   "escena": "5 · La venganza",
+   "imagen": "La risa de Xeno se congela"
+  },
+  {
+   "id": "narrador54",
+   "q": "narrador",
+   "t": "Bruno no se levanta. Se tapa la cara.",
+   "e": "triste",
+   "seg": 158.9,
+   "escena": "5 · La venganza",
+   "imagen": "Bruno en el piso, cresta torcida"
+  },
+  {
+   "id": "narrador55",
+   "q": "narrador",
+   "t": "Conoces ese gesto. Es el que hacías tú.",
+   "e": "muy bajo",
+   "seg": 162.1,
+   "escena": "5 · La venganza",
+   "imagen": "Mismo encuadre con Xeno, en tiza"
+  },
+  {
+   "id": "sofia3",
+   "q": "sofia",
+   "t": "Ahora el que tira a la gente eres tú.",
+   "e": "tranquila, decepcionada",
+   "seg": 165.2,
+   "escena": "5 · La venganza",
+   "imagen": "Sofía al fondo del pasillo"
+  },
+  {
+   "id": "narrador56",
+   "q": "narrador",
+   "t": "Van cinco.",
+   "e": "sin ganas",
+   "seg": 168.7,
+   "escena": "5 · La venganza",
+   "imagen": "Contador: 5"
+  },
+  {
+   "id": "narrador57",
+   "q": "narrador",
+   "t": "Viernes. Final del campeonato. Todo el colegio en el gimnasio.",
+   "e": "amplio, tenso",
+   "seg": 170.8,
+   "escena": "6 · El golpe grande",
+   "imagen": "Gimnasio lleno de siluetas. Decorado nuevo"
+  },
+  {
+   "id": "narrador58",
+   "q": "narrador",
+   "t": "Te sientas lejos de todos.",
+   "e": "solo",
+   "seg": 174.6,
+   "escena": "6 · El golpe grande",
+   "imagen": "Xeno en la última grada"
+  },
+  {
+   "id": "narrador59",
+   "q": "narrador",
+   "t": "Hace tres días que no pasa nada. Eso es lo que te asusta.",
+   "e": "bajo",
+   "seg": 176.7,
+   "escena": "6 · El golpe grande",
+   "imagen": "Xeno mira hacia arriba"
+  },
+  {
+   "id": "narrador60",
+   "q": "narrador",
+   "t": "Cinco golpes. Cada uno más fuerte. ¿Cómo es el sexto?",
+   "e": "creciendo",
+   "seg": 181.5,
+   "escena": "6 · El golpe grande",
+   "imagen": "El tablero gigante cuelga de un cable"
+  },
+  {
+   "id": "narrador61",
+   "q": "narrador",
+   "t": "Bruno cruza la cancha. Solo. Con el cordón suelto.",
+   "e": "lento",
+   "seg": 185.3,
+   "escena": "6 · El golpe grande",
+   "imagen": "Detalle: el cordón se arrastra"
+  },
+  {
+   "id": "narrador62",
+   "q": "narrador",
+   "t": "El cordón se engancha en el cable del tablero.",
+   "e": "grave",
+   "seg": 188.7,
+   "escena": "6 · El golpe grande",
+   "imagen": "El cable se tensa, y cruje"
+  },
+  {
+   "id": "narrador63",
+   "q": "narrador",
+   "t": "Y entonces lo ves.",
+   "e": "susurro",
+   "seg": 192.2,
+   "escena": "6 · El golpe grande",
+   "imagen": "Todo gris"
+  },
+  {
+   "id": "narrador64",
+   "q": "narrador",
+   "t": "Tres.",
+   "e": "susurro",
+   "seg": 194.0,
+   "escena": "6 · El golpe grande",
+   "imagen": "Media tonelada de tablero encima de Xeno"
+  },
+  {
+   "id": "narrador65",
+   "q": "narrador",
+   "t": "Si te quedas, te aplasta. Si te apartas, cae en lo más cercano.",
+   "e": "rápido",
+   "seg": 195.2,
+   "escena": "6 · El golpe grande",
+   "imagen": "La flecha de tiza gira, enorme"
+  },
+  {
+   "id": "narrador66",
+   "q": "narrador",
+   "t": "Miras a tu lado.",
+   "e": "corte",
+   "seg": 199.9,
+   "escena": "6 · El golpe grande",
+   "imagen": "Xeno gira la cabeza"
+  },
+  {
+   "id": "narrador67",
+   "q": "narrador",
+   "t": "Sofía se acaba de sentar.",
+   "e": "helado",
+   "seg": 201.7,
+   "escena": "6 · El golpe grande",
+   "imagen": "Sofía, tranquila, con su curita"
+  },
+  {
+   "id": "xeno1",
+   "q": "xeno",
+   "t": "¡Vete! ¡Por favor!",
+   "e": "desesperado",
+   "seg": 203.9,
+   "escena": "6 · El golpe grande",
+   "imagen": "Primera vez que oímos a Xeno"
+  },
+  {
+   "id": "sofia4",
+   "q": "sofia",
+   "t": "No. Si yo me aparto, te cae a ti.",
+   "e": "calma, tierna",
+   "seg": 205.6,
+   "escena": "6 · El golpe grande",
+   "imagen": "Primerísimo plano de Sofía"
+  },
+  {
+   "id": "narrador68",
+   "q": "narrador",
+   "t": "Silencio.",
+   "e": "casi nada",
+   "seg": 209.0,
+   "escena": "6 · El golpe grande",
+   "imagen": "Un segundo entero sin sonido"
+  },
+  {
+   "id": "narrador69",
+   "q": "narrador",
+   "t": "Ella también lo ve.",
+   "e": "asombro",
+   "seg": 210.2,
+   "escena": "6 · El golpe grande",
+   "imagen": "Un 3 aparece sobre la cabeza de Sofía"
+  },
+  {
+   "id": "narrador70",
+   "q": "narrador",
+   "t": "Lo vio el primer día. Vio el pie, y no se apartó.",
+   "e": "emocionado, lento",
+   "seg": 212.0,
+   "escena": "6 · El golpe grande",
+   "imagen": "Repetición de la caída: ahora se nota que Sofía mira el pie"
+  },
+  {
+   "id": "narrador71",
+   "q": "narrador",
+   "t": "Por eso preguntaba por qué tú sí.",
+   "e": "quebrado",
+   "seg": 216.4,
+   "escena": "6 · El golpe grande",
+   "imagen": "La cara de Sofía en la cafetería"
+  },
+  {
+   "id": "narrador72",
+   "q": "narrador",
+   "t": "Dos.",
+   "e": "golpe seco",
+   "seg": 219.2,
+   "escena": "6 · El golpe grande",
+   "imagen": "El cable se rompe"
+  },
+  {
+   "id": "narrador73",
+   "q": "narrador",
+   "t": "Si te apartas tú, cae en ella. Si se aparta ella, cae en ti.",
+   "e": "rápido",
+   "seg": 220.4,
+   "escena": "6 · El golpe grande",
+   "imagen": "Flecha de tiza de uno a otro"
+  },
+  {
+   "id": "narrador74",
+   "q": "narrador",
+   "t": "Tiene que haber algo más cerca.",
+   "e": "pensando rápido",
+   "seg": 225.5,
+   "escena": "6 · El golpe grande",
+   "imagen": "Ojos de Xeno buscando"
+  },
+  {
+   "id": "narrador75",
+   "q": "narrador",
+   "t": "La pizza. El florero.",
+   "e": "revelación",
+   "seg": 227.9,
+   "escena": "6 · El golpe grande",
+   "imagen": "Dos destellos: pizza ahogada, florero roto"
+  },
+  {
+   "id": "narrador76",
+   "q": "narrador",
+   "t": "El golpe nunca pidió una persona. Pidió lo más cercano.",
+   "e": "claro, fuerte",
+   "seg": 229.8,
+   "escena": "6 · El golpe grande",
+   "imagen": "La flecha de tiza se borra y se dibuja de nuevo"
+  },
+  {
+   "id": "xeno2",
+   "q": "xeno",
+   "t": "¡Mateo! ¡Tu pizza!",
+   "e": "gritando",
+   "seg": 233.6,
+   "escena": "6 · El golpe grande",
+   "imagen": "Mateo, dos gradas abajo, con pizza nueva"
+  },
+  {
+   "id": "mateo5",
+   "q": "mateo",
+   "t": "¿Otra vez?",
+   "e": "con dolor de verdad",
+   "seg": 235.2,
+   "escena": "6 · El golpe grande",
+   "imagen": "Mateo abraza la pizza"
+  },
+  {
+   "id": "narrador77",
+   "q": "narrador",
+   "t": "Uno.",
+   "e": "seco",
+   "seg": 236.6,
+   "escena": "6 · El golpe grande",
+   "imagen": "El tablero cae"
+  },
+  {
+   "id": "narrador78",
+   "q": "narrador",
+   "t": "Mateo la lanza.",
+   "e": "rápido",
+   "seg": 237.7,
+   "escena": "6 · El golpe grande",
+   "imagen": "La pizza gira en cámara lenta"
+  },
+  {
+   "id": "narrador79",
+   "q": "narrador",
+   "t": "Tomas la mano de Sofía. Y por primera vez, se apartan los dos.",
+   "e": "emocionado",
+   "seg": 239.4,
+   "escena": "6 · El golpe grande",
+   "imagen": "Saltan juntos"
+  },
+  {
+   "id": "narrador80",
+   "q": "narrador",
+   "t": "Cero.",
+   "e": "susurro",
+   "seg": 244.1,
+   "escena": "6 · El golpe grande",
+   "imagen": "Impacto. Polvo. Silencio"
+  },
+  {
+   "id": "narrador81",
+   "q": "narrador",
+   "t": "Debajo del tablero no hay nadie. Solo queso.",
+   "e": "alivio, humor",
+   "seg": 246.1,
+   "escena": "7 · Final",
+   "imagen": "El tablero aplastando una pizza"
+  },
+  {
+   "id": "mateo6",
+   "q": "mateo",
+   "t": "Era de doble queso.",
+   "e": "llorando bajito",
+   "seg": 249.2,
+   "escena": "7 · Final",
+   "imagen": "Mateo con una mano en el pecho"
+  },
+  {
+   "id": "narrador82",
+   "q": "narrador",
+   "t": "Bruno está en el piso, blanco del susto. Mira su cordón. Mira el tablero.",
+   "e": "lento",
+   "seg": 251.1,
+   "escena": "7 · Final",
+   "imagen": "Bruno temblando"
+  },
+  {
+   "id": "narrador83",
+   "q": "narrador",
+   "t": "Todos esperan que te rías.",
+   "e": "bajo",
+   "seg": 256.1,
+   "escena": "7 · Final",
+   "imagen": "Siluetas en silencio"
+  },
+  {
+   "id": "narrador84",
+   "q": "narrador",
+   "t": "Te agachas. Y le atas el cordón.",
+   "e": "cálido",
+   "seg": 258.3,
+   "escena": "7 · Final",
+   "imagen": "Las manos de Xeno hacen el nudo"
+  },
+  {
+   "id": "bruno4",
+   "q": "bruno",
+   "t": "¿Por qué?",
+   "e": "voz pequeña",
+   "seg": 261.1,
+   "escena": "7 · Final",
+   "imagen": "Bruno, sin su cara de presumido"
+  },
+  {
+   "id": "xeno3",
+   "q": "xeno",
+   "t": "Porque alguien tiene que parar el golpe.",
+   "e": "sencillo",
+   "seg": 262.4,
+   "escena": "7 · Final",
+   "imagen": "Xeno levanta la mirada"
+  },
+  {
+   "id": "narrador85",
+   "q": "narrador",
+   "t": "En tres segundos, Bruno te va a dar la mano.",
+   "e": "como la primera frase, cálido",
+   "seg": 265.2,
+   "escena": "7 · Final",
+   "imagen": "3, 2, 1. Bruno le tiende la mano"
+  },
+  {
+   "id": "narrador86",
+   "q": "narrador",
+   "t": "Esa no la esquivas.",
+   "e": "sonriendo",
+   "seg": 269.0,
+   "escena": "7 · Final",
+   "imagen": "Se dan la mano"
+  },
+  {
+   "id": "narrador87",
+   "q": "narrador",
+   "t": "A la salida, Sofía camina a tu lado. No dice nada.",
+   "e": "suave",
+   "seg": 271.7,
+   "escena": "8 · Última intriga",
+   "imagen": "Pasillo dorado, los dos caminando"
+  },
+  {
+   "id": "xeno4",
+   "q": "xeno",
+   "t": "¿Desde cuándo lo ves?",
+   "e": "curioso, tímido",
+   "seg": 275.8,
+   "escena": "8 · Última intriga",
+   "imagen": "Xeno la mira"
+  },
+  {
+   "id": "sofia5",
+   "q": "sofia",
+   "t": "Desde antes que tú.",
+   "e": "con media sonrisa",
+   "seg": 277.6,
+   "escena": "8 · Última intriga",
+   "imagen": "Sofía mira al frente"
+  },
+  {
+   "id": "narrador88",
+   "q": "narrador",
+   "t": "Y se detiene.",
+   "e": "corte de tono",
+   "seg": 279.4,
+   "escena": "8 · Última intriga",
+   "imagen": "El color se apaga"
+  },
+  {
+   "id": "sofia6",
+   "q": "sofia",
+   "t": "Xeno. Este no viene en tres segundos.",
+   "e": "seria",
+   "seg": 281.1,
+   "escena": "8 · Última intriga",
+   "imagen": "Sobre ella aparece un 3"
+  },
+  {
+   "id": "sofia7",
+   "q": "sofia",
+   "t": "Viene en tres días.",
+   "e": "susurro",
+   "seg": 283.9,
+   "escena": "8 · Última intriga",
+   "imagen": "El 3 no baja"
+  },
+  {
+   "id": "narrador89",
+   "q": "narrador",
+   "t": "¿Tú te apartarías, o te quedarías?",
+   "e": "directo a quien mira",
+   "seg": 285.8,
+   "escena": "8 · Última intriga",
+   "imagen": "El 3 de tiza parpadea. Corte seco"
+  }
+ ]
+}

@@ -18,7 +18,7 @@ Sale de `produccion-videos` (que salió de `estilo-niko`); esas ramas no se toca
 | Short «Tres segundos» | **Parado por el dueño.** Guion, voces, sonido y escena hechos; render sin terminar. Sirve de base para un video largo |
 | 3 Shorts diarios | **Anulado.** Nunca se programó |
 
-**Siguiente paso:** acordar con el dueño el primer video largo y escribir su guion.
+**Siguiente paso:** el dueño eligió «Tres segundos» como primer video largo (~6 min, 16:9). Guion en `largos/tres_segundos/GUION.md`, **esperando su sí**. Después: voces, tres decorados nuevos (patio, casa, gimnasio), borrador y render.
 
 ## 1. PERSONAJES
 Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `personajes/`; colores exactos, medidas, huesos y claves, en `analisis/diseno.md`. Imágenes: `personajes/hojas/` (`elenco_nuevo.png`, `<nombre>.png`, `<nombre>_caras.png`).
