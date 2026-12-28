@@ -12,3 +12,5 @@ referencias_privadas/
 comparaciones/
 out/
 __pycache__/
+# Efectos libres (CC0), con su licencia en MANIFEST.csv
+!assets/sfx/**/*.mp3

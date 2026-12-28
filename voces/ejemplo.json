@@ -1,0 +1,8 @@
+{"lineas": [
+ {"id": "n1", "q": "narrador", "t": "Tienes un segundo para no atraparla.", "e": "Con tensión."},
+ {"id": "x1", "q": "xeno", "t": "Yo no hice nada, de verdad.", "e": "Nervioso."},
+ {"id": "s1", "q": "sofia", "t": "Sé perfectamente lo que hiciste.", "e": "Con una sonrisa."},
+ {"id": "m1", "q": "mateo", "t": "¡Hermano, eso fue increíble!", "e": "Muy emocionado."},
+ {"id": "b1", "q": "bruno", "t": "Qué casualidad verte por aquí.", "e": "Burlón."},
+ {"id": "a1", "q": "mama", "t": "¿Quién quiere más arepas con queso?", "e": "Contenta."}
+]}

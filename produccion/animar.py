@@ -1,0 +1,24 @@
+"""Rinde una escena cuadro a cuadro, en varios procesos, y arma el mp4. Si se corta, la misma orden sigue donde iba.
+Uso: python produccion/animar.py ESCENA.py SALIDA.mp4 [--pct=100] [--muestras=12] [--procesos=4] [--desde=s] [--hasta=s] [--audio=mezcla.wav] [--de-nuevo]
+Borrador rapido: --pct=30 --muestras=4.  Los cuadros quedan en SALIDA_cuadros/ (borralos al cambiar la escena, o usa --de-nuevo)."""
+import sys, os, subprocess, importlib.util, shutil, time
+AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [AQUI, os.path.join(AQUI, '..', 'personajes')]
+a = [x for x in sys.argv[1:] if not x.startswith('--')]; o = dict((x[2:].split('=') + [''])[:2] for x in sys.argv[1:] if x.startswith('--'))
+esc, sal = os.path.abspath(a[0]), os.path.abspath(a[1]); pct, ms, np_ = int(o.get('pct', 100)), int(o.get('muestras', 12)), int(o.get('procesos', os.cpu_count() or 4)); FPS = 30; D = sal[:-4] + '_cuadros'
+def modulo(): s = importlib.util.spec_from_file_location('escena_', esc); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
+if 'parte' in o:                                               # proceso hijo
+    import bpy; from base import rinde
+    m = modulo(); E = m.prepara(ms); bpy.context.scene.render.threads = max(1, (os.cpu_count() or 4) // np_); n0, n1 = int(o['n0']), int(o['n1'])
+    for i in range(n0 + int(o['parte']), n1, np_):
+        f = f'{D}/{i:05d}.png'
+        if os.path.exists(f): continue
+        m.cuadro(E, i / FPS); rinde(f[:-4] + '.tmp.png', pct); os.replace(f[:-4] + '.tmp.png', f)
+    sys.exit()
+if 'de-nuevo' in o: shutil.rmtree(D, ignore_errors=True)
+os.makedirs(D, exist_ok=True); m = modulo(); n0, n1 = round(float(o.get('desde', 0)) * FPS), round(float(o.get('hasta', m.DUR)) * FPS); t = time.time()
+H = [subprocess.Popen([sys.executable, __file__, esc, sal, f'--pct={pct}', f'--muestras={ms}', f'--procesos={np_}', f'--parte={k}', f'--n0={n0}', f'--n1={n1}'], stdout=subprocess.DEVNULL) for k in range(np_)]
+if any([h.wait() for h in H]): sys.exit('Fallo un proceso: mira el error de arriba')
+falta = [i for i in range(n0, n1) if not os.path.exists(f'{D}/{i:05d}.png')]; assert not falta, falta
+au = ['-i', o['audio'], '-c:a', 'aac', '-b:a', '192k', '-shortest'] if o.get('audio') else []
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-start_number', str(n0), '-i', f'{D}/%05d.png', *au[:2], '-frames:v', str(n1 - n0), '-vf', 'scale=trunc(iw/2)*2:trunc(ih/2)*2:out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', *au[2:], sal], check=True)
+print(f'{sal}: {n1 - n0} cuadros en {time.time() - t:.0f} s')

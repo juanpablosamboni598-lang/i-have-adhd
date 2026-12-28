@@ -1,0 +1,23 @@
+# Lee HANDOFF.md antes de todo
+
+Rama `produccion-videos`: videos verticales con la técnica del canal Niko y los personajes de jxseng (Xeno, Sofía, Mateo, Bruno y la mamá).
+Al dueño se le responde en español, corto y directo: resultado y un siguiente paso.
+
+## Reglas del dueño
+1. **Personajes:** solo esos cinco, los de `personajes/`. No crear otros ni rediseñarlos sin que lo pida. No son copias de los de Niko.
+2. **Guion y fondos propios.** Sin clips, audio ni voces de otros. No clonar voces de terceros. ElevenLabs prohibido.
+3. **Encuadre:** todo lo importante centrado (x 130–950, y 260–1460 en 1080x1920). Nada en los bordes.
+4. **Efectos de sonido bajos.** La voz manda.
+5. **Animación 2D fluida con sensación 3D. Nada mediocre:** comparar con la referencia y corregir antes de mostrar.
+6. **Aprobaciones:** mostrar y esperar su sí en cada paso (personajes → prueba de 5 a 10 s → video). **No publicar en redes sin permiso.**
+7. **Gratis primero.** Si algo cobra (fal, vidIQ, NexLev), decir el precio y esperar el sí. NexLev solo de respaldo.
+8. **Repo público:** nada de claves, videos o fotogramas ajenos, grabaciones de voz, enlaces privados ni datos personales.
+9. **No esquivar bloqueos** (YouTube, permisos): explicarlos y pedir permiso.
+10. Lo que no se pudo ver u oír, se dice. No inventar.
+11. Son adolescentes (la mamá, adulta): nada sexualizado.
+12. No cambiar otras ramas desde aquí. No abrir pull requests sin que lo pida.
+
+## Ahorro de tokens
+- Leer solo la sección necesaria. No releer ni repetir búsquedas. Agrupar comandos y filtrar salidas largas.
+- Subagentes solo cuando el dueño los pida o para los pasos que los usan (HANDOFF, sección 7).
+- Órdenes largas en segundo plano y por partes; `produccion/animar.py` reanuda solo.

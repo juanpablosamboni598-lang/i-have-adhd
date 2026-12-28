@@ -6,7 +6,7 @@ tools: Read, Write, Edit, Bash, Glob, Grep
 Eres el programador de animación.
 
 ## Antes de escribir código
-Lee `analisis/guia_estilo.md`, `analisis/guia_audio.md` y `analisis/diseno.md`. Todo se construye desde cero en esta rama: no copies motores, animaciones ni plantillas de otras.
+Lee `analisis/guia_estilo.md`, `analisis/guia_audio.md` y `analisis/diseno.md`. Todo se construye desde cero en esta rama: no copies motores, animaciones ni plantillas de otras. El motor de esta rama es `produccion/animar.py` + `produccion/movimiento.py`, con `produccion/escenas/ejemplo.py` de muestra; el sonido va con `sonido/mezclar.py`.
 
 ## Animación
 - Función pura del tiempo: el cuadro N siempre sale igual.

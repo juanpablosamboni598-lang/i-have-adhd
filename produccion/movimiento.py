@@ -1,0 +1,36 @@
+"""Curvas y gestos con las medidas de analisis/guia_estilo.md (30 fps). Todo es funcion pura del tiempo t en segundos."""
+import math, random
+FPS = 30
+def lerp(a, b, k): return tuple(x + (y - x) * k for x, y in zip(a, b)) if hasattr(a, '__len__') else a + (b - a) * k
+def suave(t, a, b):
+    """0 antes de a, 1 despues de b, entrada y salida suaves"""
+    k = min(1, max(0, (t - a) / max(1e-6, b - a))); return k * k * (3 - 2 * k)
+def gesto(t, t0, dur=15 / FPS, carga=3 / FPS, rebasa=.03, asienta=8 / FPS):
+    """0 -> 1 con anticipacion (va un poco hacia atras), rebase pequeno y asiento. Golpe: dur=3-6 cuadros. Gesto: 12-18."""
+    if t < t0: return 0.
+    if t < t0 + carga: return -.06 * math.sin(math.pi / 2 * (t - t0) / carga)
+    u = (t - t0 - carga) / dur
+    if u < 1: k = 1 - (1 - u) ** 3; return -.06 + (1.06 + rebasa) * k
+    v = min(1, (t - t0 - carga - dur) / asienta); return 1 + rebasa * (1 - v) ** 2
+def respira(t, fase=0., cada=3.2): return math.sin(2 * math.pi * t / cada + fase)
+def parpadeo(t, semilla=1, cada=(2.2, 4.5)):
+    """factor de apertura 1..0 (multiplica `ab`). Parpadeo de 5 cuadros: medio, cerrado, cerrado, cerrado, medio"""
+    r = random.Random(semilla); q = r.uniform(.4, cada[1])
+    while q < t + 1:
+        c = int(round((t - q) * FPS))
+        if 0 <= c < 5: return (.5, 0, 0, 0, .5)[c]
+        q += r.uniform(*cada)
+    return 1.
+def boca(t, tramos, callada='raya', abierta='abierta', semilla=3):
+    """tramos = [(t0, t1)] donde el personaje habla (del analisis de su voz). Alterna abierta/cerrada cada 2-4 cuadros"""
+    for a, b in tramos:
+        if a <= t < b:
+            r = random.Random(semilla + int(a * 1000)); q = a; ab = True
+            while True:
+                q += r.choice((2, 3, 3, 4)) / FPS
+                if t < q: return abierta if ab else callada
+                ab = not ab
+    return callada
+def empuje(t, t0, t1, por_seg=.05):
+    """factor de distancia de camara: se acerca por_seg (3-7 %/s) con arranque y frenada suaves"""
+    return 1 / (1 + por_seg * (t1 - t0) * suave(t, t0, t1))
