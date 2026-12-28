@@ -1,0 +1,390 @@
+{
+ "titulo": "En mi pueblo, cuando te ríes, flotas",
+ "ficha": "ref07 (rama shorts-virales)",
+ "lineas": [
+  {
+   "id": "tb8cb01",
+   "q": "n",
+   "t": "En mi pueblo, cuando te ríes, flotas.",
+   "emo": "intriga",
+   "e": "intriga",
+   "pausa": 0
+  },
+  {
+   "id": "tb46f52",
+   "q": "n",
+   "t": "Una risita y llegas al balcón.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t98fe57",
+   "q": "n",
+   "t": "Una carcajada, y el panadero termina pegado al techo.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "tf05db6",
+   "q": "n",
+   "t": "Por eso, en el cine, las sillas están arriba.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "tfffd9e",
+   "q": "n",
+   "t": "Pero si el chiste es malo, bajas de golpe.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t95d023",
+   "q": "n",
+   "t": "Yo soy Xeno, y cuento los peores chistes del pueblo.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "te401cf",
+   "q": "n",
+   "t": "Una vez hice bajar una boda completa.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t4c4b88",
+   "q": "n",
+   "t": "En el colegio, el recreo es con cuerda: una por niño, como los globos.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t413c49",
+   "q": "n",
+   "t": "Por eso todos cargan una piedra en el bolsillo: para no salir volando.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "te01f79",
+   "q": "n",
+   "t": "Con una basta. La de mi abuela se llama Ramona.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "t819d6f",
+   "q": "n",
+   "t": "Pero mi hermana Nina carga siete. En la mochila. Hasta para dormir.",
+   "emo": "intriga",
+   "e": "intriga",
+   "pausa": 0
+  },
+  {
+   "id": "te997b8",
+   "q": "n",
+   "t": "Y nunca, nunca se ríe.",
+   "emo": "intriga",
+   "e": "intriga",
+   "pausa": 0
+  },
+  {
+   "id": "t8f1ab7",
+   "q": "n",
+   "t": "El alcalde le dio una medalla por ser la niña más seria del pueblo.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t447430",
+   "q": "alcalde",
+   "t": "¡Eso sí es disciplina!",
+   "emo": "Orgulloso y solemne.",
+   "e": "Orgulloso y solemne.",
+   "pausa": 0
+  },
+  {
+   "id": "t425be6",
+   "q": "n",
+   "t": "A mí me dio una multa.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t3b67fc",
+   "q": "n",
+   "t": "Yo lo intenté todo. Me vestí de pollo.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t717118",
+   "q": "n",
+   "t": "Le puse bigote al gato.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "tbaaa5f",
+   "q": "n",
+   "t": "Me caí en un pastel. Dos veces.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t4d6315",
+   "q": "n",
+   "t": "Le conté el de la vaca, el del pez y el de la abeja. Nada.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t144a3e",
+   "q": "nina",
+   "t": "No me hagas reír, Xeno.",
+   "emo": "Muy seria y bajita.",
+   "e": "Muy seria y bajita.",
+   "pausa": 0
+  },
+  {
+   "id": "te0104b",
+   "q": "n",
+   "t": "Y hacía cosas raras. Dormía con la ventana abierta.",
+   "emo": "intriga",
+   "e": "intriga",
+   "pausa": 0
+  },
+  {
+   "id": "t738bff",
+   "q": "n",
+   "t": "Amarraba un hilo a la chimenea.",
+   "emo": "intriga",
+   "e": "intriga",
+   "pausa": 0
+  },
+  {
+   "id": "tf8fe20",
+   "q": "n",
+   "t": "Y todas las tardes miraba el cielo, como quien espera el bus.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "tc0ed7b",
+   "q": "n",
+   "t": "En la cena siempre ponía un plato de más.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "tbdc5f6",
+   "q": "n",
+   "t": "Decía que era para papá, que andaba de viaje. Y mi abuela cambiaba de tema.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "t9a6b5a",
+   "q": "abuela",
+   "t": "¿Quién quiere más sopita?",
+   "emo": "Nerviosa, disimulando.",
+   "e": "Nerviosa, disimulando.",
+   "pausa": 0
+  },
+  {
+   "id": "te7c16a",
+   "q": "n",
+   "t": "Hasta que una tarde se le rompió la mochila.",
+   "emo": "susp",
+   "e": "susp",
+   "pausa": 0
+  },
+  {
+   "id": "tc48878",
+   "q": "n",
+   "t": "Cayó una piedra. Cayeron dos. Cayeron las siete.",
+   "emo": "susp",
+   "e": "susp",
+   "pausa": 0.1
+  },
+  {
+   "id": "t699e17",
+   "q": "n",
+   "t": "Y justo en ese momento, yo me senté en un cactus.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0
+  },
+  {
+   "id": "t03f8e6",
+   "q": "n",
+   "t": "Nina hizo un ruido raro. Era risa.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "t30eda6",
+   "q": "n",
+   "t": "Y empezó a subir.",
+   "emo": "susp",
+   "e": "susp",
+   "pausa": 0
+  },
+  {
+   "id": "te056d7",
+   "q": "n",
+   "t": "Corrí, salté, ¡y la agarré del zapato!",
+   "emo": "emo",
+   "e": "emo",
+   "pausa": 0
+  },
+  {
+   "id": "t6f3b29",
+   "q": "n",
+   "t": "La bajé. Pero ella no me miraba a mí. Miraba para arriba.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0.15
+  },
+  {
+   "id": "t012564",
+   "q": "nina",
+   "t": "Si me río, me voy. Como papá.",
+   "emo": "Triste, a punto de llorar, despacio.",
+   "e": "Triste, a punto de llorar, despacio.",
+   "pausa": 0.45
+  },
+  {
+   "id": "tc2c0a8",
+   "q": "n",
+   "t": "¿Te acuerdas del señor del principio? Era mi papá.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "t81a2ac",
+   "q": "n",
+   "t": "Nina le contó su primer chiste, y él se rió tanto que ni su piedra lo aguantó.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0.2
+  },
+  {
+   "id": "tb8e367",
+   "q": "n",
+   "t": "Por eso las piedras. Por eso la ventana, por si volvía de noche. El hilo, para que encontrara la casa. Y el plato, por si llegaba con hambre.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "t5571fe",
+   "q": "n",
+   "t": "Mi hermana no era seria. Tenía miedo.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0.3
+  },
+  {
+   "id": "td26f54",
+   "q": "n",
+   "t": "Y entonces entendí para qué sirven mis chistes.",
+   "emo": "intriga",
+   "e": "intriga",
+   "pausa": 0
+  },
+  {
+   "id": "tc4a795",
+   "q": "n",
+   "t": "Subí al techo, respiré hondo, y grité el peor de mi vida.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0
+  },
+  {
+   "id": "tf02be7",
+   "q": "n",
+   "t": "¿Qué hace una abeja en el gimnasio?",
+   "emo": "emo",
+   "e": "emo",
+   "pausa": 0.15
+  },
+  {
+   "id": "tf52c0a",
+   "q": "n",
+   "t": "¡Pues zumba!",
+   "emo": "emo",
+   "e": "emo",
+   "pausa": 0.9
+  },
+  {
+   "id": "tc16e33",
+   "q": "n",
+   "t": "Primero cayó un zapato.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0.25
+  },
+  {
+   "id": "t2beb43",
+   "q": "n",
+   "t": "Después cayó papá.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0.15
+  },
+  {
+   "id": "t13d614",
+   "q": "n",
+   "t": "Con el bigote lleno de nubes.",
+   "emo": "burla",
+   "e": "burla",
+   "pausa": 0.2
+  },
+  {
+   "id": "tbef0e2",
+   "q": "papa",
+   "t": "Qué chiste tan malo, hijo.",
+   "emo": "Feliz y emocionado, con cariño, casi riendo.",
+   "e": "Feliz y emocionado, con cariño, casi riendo.",
+   "pausa": 0.1
+  },
+  {
+   "id": "t709b07",
+   "q": "n",
+   "t": "Ahora Nina se ríe todos los días. Y las siete piedras se las cosió a papá en el abrigo.",
+   "emo": "narr",
+   "e": "narr",
+   "pausa": 0.2
+  },
+  {
+   "id": "t0844fc",
+   "q": "nina",
+   "t": "Por si papá se ríe.",
+   "emo": "Tierna, bajito, leyendo despacio.",
+   "e": "Tierna, bajito, leyendo despacio.",
+   "pausa": 0.0
+  }
+ ]
+}
