@@ -106,6 +106,7 @@ $ENT/medir/bin/python analisis/medidores/medir_audio.py TMP/voz/n1.wav es       
 - Frases de 4 palabras o más: los gritos muy cortos salen mal. El modelo corta a unos 7 s por frase (`max_new_tokens=90`).
 - La semilla es fija (100 + número de toma): la misma frase vuelve a dar la misma toma. Entre frases la voz puede cambiar un poco: elegir tomas parecidas.
 - **Permisos ya dados** por los 5 amigos (y el narrador) para v55 y v56: solo canal **jxseng**; solo el narrador nombra también Quatoom; **ninguno permite copias con IA**. Si alguno es menor, falta el permiso del acudiente.
+- **Narrador de «Tres segundos»: el dueño mandó el 28 dic la muestra larga de Marco** (6:39, texto de entrenamiento; no va al repo). Se copia con `voces/voz_copiada.py`. Su permiso de copia vale solo para jxseng y Quatoom: **no publicar este video en otro canal** y marcar contenido sintético.
 - Voz de Marco: solo jxseng y Quatoom. ElevenLabs, prohibido.
 
 ## 5. SONIDO
