@@ -1,0 +1,1215 @@
+{
+"dur": 278.96,
+"voz": [
+{
+"f": "voz/narrador1.wav",
+"t": 0.15
+},
+{
+"f": "voz/narrador2.wav",
+"t": 2.63
+},
+{
+"f": "voz/narrador3.wav",
+"t": 4.53
+},
+{
+"f": "voz/narrador4.wav",
+"t": 5.5
+},
+{
+"f": "voz/narrador5.wav",
+"t": 6.54
+},
+{
+"f": "voz/narrador6.wav",
+"t": 7.53
+},
+{
+"f": "voz/narrador7.wav",
+"t": 8.68
+},
+{
+"f": "voz/narrador8.wav",
+"t": 11.37
+},
+{
+"f": "voz/sofia1.wav",
+"t": 13.93
+},
+{
+"f": "voz/narrador9.wav",
+"t": 15.47
+},
+{
+"f": "voz/narrador10.wav",
+"t": 18.77
+},
+{
+"f": "voz/narrador11.wav",
+"t": 21.07
+},
+{
+"f": "voz/narrador12.wav",
+"t": 23.6
+},
+{
+"f": "voz/narrador13.wav",
+"t": 25.52
+},
+{
+"f": "voz/narrador14.wav",
+"t": 27.96
+},
+{
+"f": "voz/narrador15.wav",
+"t": 29.83
+},
+{
+"f": "voz/narrador16.wav",
+"t": 33.01
+},
+{
+"f": "voz/mateo1.wav",
+"t": 35.12
+},
+{
+"f": "voz/narrador17.wav",
+"t": 38.82
+},
+{
+"f": "voz/narrador18.wav",
+"t": 41.94
+},
+{
+"f": "voz/narrador19.wav",
+"t": 43.56
+},
+{
+"f": "voz/mateo2.wav",
+"t": 45.71
+},
+{
+"f": "voz/narrador20.wav",
+"t": 48.97
+},
+{
+"f": "voz/narrador21.wav",
+"t": 50.11
+},
+{
+"f": "voz/sofia2.wav",
+"t": 54.75
+},
+{
+"f": "voz/narrador22.wav",
+"t": 57.05
+},
+{
+"f": "voz/narrador23.wav",
+"t": 58.99
+},
+{
+"f": "voz/narrador24.wav",
+"t": 62.17
+},
+{
+"f": "voz/narrador25.wav",
+"t": 63.83
+},
+{
+"f": "voz/narrador26.wav",
+"t": 65.38
+},
+{
+"f": "voz/narrador27.wav",
+"t": 67.29
+},
+{
+"f": "voz/bruno1.wav",
+"t": 68.96
+},
+{
+"f": "voz/narrador28.wav",
+"t": 71.09
+},
+{
+"f": "voz/narrador29.wav",
+"t": 72.94
+},
+{
+"f": "voz/narrador30.wav",
+"t": 75.75
+},
+{
+"f": "voz/narrador31.wav",
+"t": 78.02
+},
+{
+"f": "voz/mateo3.wav",
+"t": 82.37
+},
+{
+"f": "voz/narrador32.wav",
+"t": 85.61
+},
+{
+"f": "voz/mateo4.wav",
+"t": 87.98
+},
+{
+"f": "voz/narrador33.wav",
+"t": 91.33
+},
+{
+"f": "voz/narrador34.wav",
+"t": 93.0
+},
+{
+"f": "voz/narrador35.wav",
+"t": 95.05
+},
+{
+"f": "voz/narrador36.wav",
+"t": 97.09
+},
+{
+"f": "voz/narrador37.wav",
+"t": 101.13
+},
+{
+"f": "voz/mama1.wav",
+"t": 104.37
+},
+{
+"f": "voz/narrador38.wav",
+"t": 106.66
+},
+{
+"f": "voz/narrador39.wav",
+"t": 108.78
+},
+{
+"f": "voz/narrador40.wav",
+"t": 112.18
+},
+{
+"f": "voz/narrador41.wav",
+"t": 113.49
+},
+{
+"f": "voz/mama2.wav",
+"t": 117.36
+},
+{
+"f": "voz/narrador42.wav",
+"t": 119.52
+},
+{
+"f": "voz/narrador43.wav",
+"t": 122.21
+},
+{
+"f": "voz/narrador44.wav",
+"t": 123.82
+},
+{
+"f": "voz/narrador45.wav",
+"t": 125.98
+},
+{
+"f": "voz/narrador46.wav",
+"t": 130.43
+},
+{
+"f": "voz/narrador47.wav",
+"t": 133.41
+},
+{
+"f": "voz/bruno2.wav",
+"t": 135.93
+},
+{
+"f": "voz/narrador48.wav",
+"t": 137.94
+},
+{
+"f": "voz/narrador49.wav",
+"t": 139.77
+},
+{
+"f": "voz/narrador50.wav",
+"t": 141.62
+},
+{
+"f": "voz/narrador51.wav",
+"t": 143.07
+},
+{
+"f": "voz/bruno3.wav",
+"t": 145.67
+},
+{
+"f": "voz/narrador52.wav",
+"t": 148.31
+},
+{
+"f": "voz/narrador53.wav",
+"t": 151.07
+},
+{
+"f": "voz/narrador54.wav",
+"t": 152.57
+},
+{
+"f": "voz/narrador55.wav",
+"t": 155.28
+},
+{
+"f": "voz/sofia3.wav",
+"t": 158.55
+},
+{
+"f": "voz/narrador56.wav",
+"t": 160.98
+},
+{
+"f": "voz/narrador57.wav",
+"t": 162.99
+},
+{
+"f": "voz/narrador58.wav",
+"t": 166.8
+},
+{
+"f": "voz/narrador59.wav",
+"t": 168.76
+},
+{
+"f": "voz/narrador60.wav",
+"t": 172.24
+},
+{
+"f": "voz/narrador61.wav",
+"t": 175.69
+},
+{
+"f": "voz/narrador62.wav",
+"t": 179.07
+},
+{
+"f": "voz/narrador63.wav",
+"t": 182.53
+},
+{
+"f": "voz/narrador64.wav",
+"t": 185.06
+},
+{
+"f": "voz/narrador65.wav",
+"t": 185.96
+},
+{
+"f": "voz/narrador66.wav",
+"t": 190.33
+},
+{
+"f": "voz/narrador67.wav",
+"t": 192.17
+},
+{
+"f": "voz/xeno1.wav",
+"t": 194.09
+},
+{
+"f": "voz/sofia4.wav",
+"t": 196.04
+},
+{
+"f": "voz/narrador68.wav",
+"t": 199.21
+},
+{
+"f": "voz/narrador69.wav",
+"t": 201.31
+},
+{
+"f": "voz/narrador70.wav",
+"t": 202.61
+},
+{
+"f": "voz/narrador71.wav",
+"t": 205.56
+},
+{
+"f": "voz/narrador72.wav",
+"t": 208.55
+},
+{
+"f": "voz/narrador73.wav",
+"t": 209.52
+},
+{
+"f": "voz/narrador74.wav",
+"t": 213.43
+},
+{
+"f": "voz/narrador75.wav",
+"t": 215.32
+},
+{
+"f": "voz/narrador76.wav",
+"t": 217.5
+},
+{
+"f": "voz/xeno2.wav",
+"t": 220.98
+},
+{
+"f": "voz/mateo5.wav",
+"t": 222.93
+},
+{
+"f": "voz/narrador77.wav",
+"t": 224.72
+},
+{
+"f": "voz/narrador78.wav",
+"t": 225.49
+},
+{
+"f": "voz/narrador79.wav",
+"t": 227.11
+},
+{
+"f": "voz/narrador80.wav",
+"t": 231.85
+},
+{
+"f": "voz/narrador81.wav",
+"t": 234.11
+},
+{
+"f": "voz/mateo6.wav",
+"t": 237.35
+},
+{
+"f": "voz/narrador82.wav",
+"t": 239.2
+},
+{
+"f": "voz/narrador83.wav",
+"t": 244.46
+},
+{
+"f": "voz/narrador84.wav",
+"t": 246.97
+},
+{
+"f": "voz/bruno4.wav",
+"t": 250.43
+},
+{
+"f": "voz/xeno3.wav",
+"t": 251.72
+},
+{
+"f": "voz/narrador85.wav",
+"t": 254.61
+},
+{
+"f": "voz/narrador86.wav",
+"t": 258.42
+},
+{
+"f": "voz/narrador87.wav",
+"t": 260.94
+},
+{
+"f": "voz/xeno4.wav",
+"t": 264.65
+},
+{
+"f": "voz/sofia5.wav",
+"t": 266.54
+},
+{
+"f": "voz/narrador88.wav",
+"t": 268.49
+},
+{
+"f": "voz/sofia6.wav",
+"t": 270.31
+},
+{
+"f": "voz/sofia7.wav",
+"t": 273.37
+},
+{
+"f": "voz/narrador89.wav",
+"t": 275.57
+}
+],
+"efectos": [
+{
+"f": "ef/whoosh.wav",
+"t": 0.57,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 2.59,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 3.08,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 4.51,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 4.55,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 5.48,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 5.52,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 6.52,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 6.56,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 7.83,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 8.8,
+"nivel": "leve"
+},
+{
+"f": "ef/ting.wav",
+"t": 14.93,
+"nivel": "medio"
+},
+{
+"f": "ef/clic2.wav",
+"t": 15.5,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 17.18,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 21.05,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 22.36,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 23.58,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 24.56,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 25.5,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 26.76,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 27.94,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 28.86,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 40.13,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 40.17,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 40.75,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 41.33,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 42.41,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 44.11,
+"nivel": "leve"
+},
+{
+"f": "ef/ting.wav",
+"t": 45.69,
+"nivel": "medio"
+},
+{
+"f": "ef/clic2.wav",
+"t": 49.0,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 49.51,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 71.03,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 71.07,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 71.68,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 72.28,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 73.41,
+"nivel": "leve"
+},
+{
+"f": "ef/ting.wav",
+"t": 78.22,
+"nivel": "medio"
+},
+{
+"f": "ef/clic2.wav",
+"t": 93.03,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 94.02,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 97.07,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 99.2,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 106.56,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 107.57,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 107.61,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 110.39,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 110.43,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 111.28,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 112.45,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 115.29,
+"nivel": "leve"
+},
+{
+"f": "ef/ting.wav",
+"t": 117.21,
+"nivel": "medio"
+},
+{
+"f": "ef/clic2.wav",
+"t": 119.55,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 120.02,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 125.96,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 127.45,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 139.73,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 139.77,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 140.37,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 140.97,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 146.72,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 155.24,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 155.91,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 161.01,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 161.98,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 182.47,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 185.02,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 185.06,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 185.94,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 186.52,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 187.14,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 188.79,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 190.27,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 192.11,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 192.15,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 199.12,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 201.22,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 201.56,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 208.55,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 209.5,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 211.56,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 213.37,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 217.48,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 219.3,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 224.72,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 254.59,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 255.84,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 257.1,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 270.71,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 273.29,
+"nivel": "leve"
+},
+{
+"f": "ef/nota3.wav",
+"t": 275.52,
+"nivel": "leve"
+},
+{
+"f": "ef/golpe.wav",
+"t": 0.7,
+"nivel": "medio"
+},
+{
+"f": "ef/clic2.wav",
+"t": 8.08,
+"nivel": "medio"
+},
+{
+"f": "ef/golpe2.wav",
+"t": 12.37,
+"nivel": "medio"
+},
+{
+"f": "sfx/impactos/body-fall-01.mp3",
+"t": 13.67,
+"nivel": "medio"
+},
+{
+"f": "sfx/cartoon-comedia/cartoon-splat-01.mp3",
+"t": 42.49,
+"nivel": "medio"
+},
+{
+"f": "sfx/agua/water-plop-01.mp3",
+"t": 44.51,
+"nivel": "medio"
+},
+{
+"f": "ef/golpe2.wav",
+"t": 70.21,
+"nivel": "medio"
+},
+{
+"f": "ef/golpe3.wav",
+"t": 73.46,
+"nivel": "medio"
+},
+{
+"f": "sfx/impactos/body-fall-01.mp3",
+"t": 78.12,
+"nivel": "medio"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 106.71,
+"nivel": "medio"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 112.48,
+"nivel": "medio"
+},
+{
+"f": "sfx/vidrio/ceramic-plate-breaking-01.mp3",
+"t": 115.64,
+"nivel": "medio"
+},
+{
+"f": "sfx/mecanicos/metronome-ticking-01.mp3",
+"t": 138.24,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 144.17,
+"nivel": "medio"
+},
+{
+"f": "sfx/impactos/body-fall-01.mp3",
+"t": 146.92,
+"nivel": "fuerte"
+},
+{
+"f": "sfx/multitud/crowd-laughter-22.mp3",
+"t": 149.11,
+"nivel": "leve"
+},
+{
+"f": "sfx/multitud/crowd-cheer-43.mp3",
+"t": 163.99,
+"nivel": "leve"
+},
+{
+"f": "sfx/suspenso/horror-creak-17.mp3",
+"t": 173.84,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 179.82,
+"nivel": "medio"
+},
+{
+"f": "sfx/suspenso/horror-creak-17.mp3",
+"t": 180.67,
+"nivel": "medio"
+},
+{
+"f": "ef/subida.wav",
+"t": 182.63,
+"nivel": "medio"
+},
+{
+"f": "ef/golpe2.wav",
+"t": 203.41,
+"nivel": "leve"
+},
+{
+"f": "sfx/mecanicos/rope-release-01.mp3",
+"t": 208.6,
+"nivel": "medio"
+},
+{
+"f": "sfx/agua/water-plop-01.mp3",
+"t": 215.62,
+"nivel": "medio"
+},
+{
+"f": "sfx/vidrio/ceramic-plate-breaking-01.mp3",
+"t": 216.17,
+"nivel": "medio"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 225.79,
+"nivel": "medio"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 229.71,
+"nivel": "medio"
+},
+{
+"f": "sfx/impactos/impact-crate-break-08.mp3",
+"t": 232.32,
+"nivel": "fuerte"
+},
+{
+"f": "ef/golpe3.wav",
+"t": 232.3,
+"nivel": "fuerte"
+},
+{
+"f": "sfx/multitud/daily-20260923-hushed-crowd-walla-short.mp3",
+"t": 244.66,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 249.17,
+"nivel": "medio"
+},
+{
+"f": "sfx/multitud/crowd-applause-01.mp3",
+"t": 258.72,
+"nivel": "leve"
+},
+{
+"f": "ef/dron2.wav",
+"t": 268.69,
+"nivel": "leve"
+}
+],
+"musica": [
+{
+"f": "ef/dron.wav",
+"t": 0.05,
+"hasta": 7.53
+},
+{
+"f": "ef/motivo.wav",
+"t": 7.53,
+"hasta": 11.37
+},
+{
+"f": "ef/dron2.wav",
+"t": 11.37,
+"hasta": 18.77
+},
+{
+"f": "ef/dron.wav",
+"t": 18.77,
+"hasta": 29.83
+},
+{
+"f": "ef/motivo.wav",
+"t": 29.83,
+"hasta": 38.82
+},
+{
+"f": "ef/dron2.wav",
+"t": 38.82,
+"hasta": 45.71
+},
+{
+"f": "ef/motivo.wav",
+"t": 48.97,
+"hasta": 54.75
+},
+{
+"f": "ef/dron.wav",
+"t": 57.05,
+"hasta": 62.17
+},
+{
+"f": "ef/motivo.wav",
+"t": 62.17,
+"hasta": 68.96
+},
+{
+"f": "ef/dron2.wav",
+"t": 68.96,
+"hasta": 75.75
+},
+{
+"f": "ef/dron.wav",
+"t": 82.37,
+"hasta": 95.05
+},
+{
+"f": "ef/dron.wav",
+"t": 95.05,
+"hasta": 104.37
+},
+{
+"f": "ef/motivo.wav",
+"t": 104.37,
+"hasta": 106.66
+},
+{
+"f": "ef/dron2.wav",
+"t": 106.66,
+"hasta": 113.49
+},
+{
+"f": "ef/motivo.wav",
+"t": 119.04,
+"hasta": 122.21
+},
+{
+"f": "ef/dron.wav",
+"t": 122.21,
+"hasta": 137.94
+},
+{
+"f": "ef/motivo.wav",
+"t": 143.07,
+"hasta": 151.07
+},
+{
+"f": "ef/dron.wav",
+"t": 152.57,
+"hasta": 162.99
+},
+{
+"f": "ef/dron.wav",
+"t": 166.8,
+"hasta": 179.07
+},
+{
+"f": "ef/dron2.wav",
+"t": 179.07,
+"hasta": 194.09
+},
+{
+"f": "ef/motivo.wav",
+"t": 196.04,
+"hasta": 199.21
+},
+{
+"f": "ef/motivo.wav",
+"t": 201.31,
+"hasta": 208.55
+},
+{
+"f": "ef/dron2.wav",
+"t": 208.55,
+"hasta": 227.11
+},
+{
+"f": "ef/motivo.wav",
+"t": 227.11,
+"hasta": 231.5
+},
+{
+"f": "ef/motivo.wav",
+"t": 239.2,
+"hasta": 268.49
+},
+{
+"f": "ef/dron.wav",
+"t": 268.49,
+"hasta": 278.86
+}
+],
+"silencios": [
+[
+231.55,
+231.83
+],
+[
+75.75,
+76.65
+],
+[
+199.11,
+200.21
+],
+[
+151.07,
+151.87
+]
+]
+}

@@ -96,7 +96,7 @@ def huyen(E, u, t, d):
     k = m.suave(u, d * .45, d * .85); z = .30 * math.sin(math.pi * k); b = m.suave(u, .1, .4)
     for n, x, s, l in (('X', -.32, -1, 'L'), ('S', .32, 1, 'R')): actua(E, n, x + .0 * s, 5.0 - 2.6 * k, 'firme' if n == 'X' else 'dulce', t=t, u=u, d=d, z=z, esp=(16 * k, 0, 0), cab=(-10 * k, 0, 10 * -s * (1 - k)), br={l: (m.lerp((.10, .10, -.96), (.12, .20, -.90), b), (.4, -.9, 0), None, None, 'agarra')}, pier=dict(L=((0, .30 * k, .18 * math.sin(math.pi * k)), 8), R=((0, -.35 * k, .22 * math.sin(math.pi * k)), 8)))
     tab(TZ - .75 - 2.2 * m.suave(u, d * .4, d) ** 2, 6)(E, u, t, d)
-def impacto(E, u, t, d): s = .16; k = clip(u / s); o_(E, 'tablero').pon((TX, TY, 1.4 * (1 - k ** 2) + .02 + (.05 * math.exp(-9 * (u - s)) * abs(math.sin(30 * (u - s))) if u > s else 0)), U.rot(0, 5 * (1 - k), 0)); o_(E, 'polvo').pon((TX, TY - .3, .4), u - s, 2.); o_(E, 'queso').pon((TX, TY - .4, .15), u - s, 2.)
+def impacto(E, u, t, d): s = .50; k = clip(u / s); o_(E, 'tablero').pon((TX, TY, 3.2 * (1 - k ** 2) + .02 + (.05 * math.exp(-9 * (u - s)) * abs(math.sin(30 * (u - s))) if u > s else 0)), U.rot(0, 5 * (1 - k), 0)); o_(E, 'polvo').pon((TX, TY - .3, .4), u - s, 2.); o_(E, 'queso').pon((TX, TY - .4, .15), u - s, 2.)
 def queso(E, u, t, d): o_(E, 'tablero').pon((TX, TY, .02)); o_(E, 'pizza').pon((-.35, TY - .42, .03), U.rot(88, 0, 20), 2.); o_(E, 'queso').pon((TX, TY - .4, .15), 3., 1.4)
 def nudo(E, u, t, d): E['cordon'].pon(t) if u < d * .6 else E['cordon'].fuera()
 def juntos(E, *a): pass
@@ -246,7 +246,7 @@ P_(N(77), -.10, GI, [('X', -.35, 5.85, 'susto', dict(**GRADA, cab=(-24, 0, 0))),
 P_(N(78), -.12, GI, lluvia, ((-.6, 4.8, 2.45), 3.9, 0, -4, 60), quien='', foco=0, va=.05)
 P_(N(79), -.12, GI, [('X', -.29, 5.85, 'firme', dict(**GRADA, cab=(0, 0, 20), br=dict(L=((.30, .35, -.72), (.4, -.9, 0), None, None, 'agarra')))), ('S', .29, 5.85, 'dulce', dict(**GRADA, cab=(0, 0, -16), br=dict(R=((.30, .35, -.72), (.4, -.9, 0), None, None, 'agarra'))))], ((0, 5.6, .95), 2.2, 0, 1, 60), foco=5)
 P_(N(79), 1.5, GI, huyen, ((0, 4.2, 1.35), 4.4, 0, -4, 55), quien='XS', foco=1, va=.0)
-P_(N(80), -.05, GI, impacto, ((0, TY, .9), 4.6, 0, 2, 55), quien='', foco=0, golpe=.16, va=-.02, destello=0)
+P_(N(80), -.05, GI, impacto, ((0, TY, .9), 4.6, 0, 2, 55), quien='', foco=0, golpe=.50, va=-.02, destello=0)
 # 7 final
 P_(N(81), -.15, GI, [], ((0, TY - .2, .75), 3.9, 6, 6, 55), luego=queso, foco=0, va=.04)
 P_(N(81), 1.5, GI, [], ((-.35, TY - .42, .10), 1.0, -8, 18, 60), luego=queso, foco=0, va=.05)
@@ -271,4 +271,4 @@ P_(N(88), -.12, PA, [('X', -.45, .9, 'duda', dict(cab=(0, 0, 20), mira=(.7, 0)))
 P_('sofia6', -.15, PA, [('S', 0, .8, 'serio', dict(cab=(-4, 0, -4), mira=(0, .3)))], ('S', 'PP', 4, -2, 0, .10), gris=.05, foco=11, n=3, na=.5, nxy=(960, 170), nalto=220, va=.03, tarde=1)
 P_('sofia7', -.15, PA, [('S', 0, .8, 'nervioso', dict(cab=(4, 0, -4)))], ('S', 'PPP', 0, -1, 0), gris=.02, foco=12, n=3, na=.02, nxy=(1560, 300), nalto=330, va=.05, tarde=1)
 P_(N(89), -.15, PA, [('X', -.35, .6, 'susto', dict(cab=(0, 0, 6))), ('S', .35, .6, 'serio', dict(cab=(0, 0, -4)))], ((0, .6, 1.5), 1.9, 0, -1, 60), gris=.02, foco=6, va=.05, n=3, nxy=(960, 180), nalto=220, tarde=1)
-DUR = G.cierra()
+DUR = G.cierra(); ANCHO, ALTO = G.W, G.H; plano_dibujo = lambda t: bool(G.donde(t)[1].get('dibujo'))

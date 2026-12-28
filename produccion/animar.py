@@ -14,6 +14,8 @@ if 'parte' in o:                                               # proceso hijo
     for i in range(n0 + int(o['parte']) * SA, n1, np_ * SA):
         f = f'{D}/{i:05d}.png'
         if os.path.exists(f): continue
+        if hasattr(m, 'plano_dibujo') and m.plano_dibujo(i / FPS):  # plano de tiza: no hay nada que rendir en 3D
+            from PIL import Image; q = f[:-4] + '.tmp.png'; m.acabado(Image.new('RGBA', (m.ANCHO * pct // 100, m.ALTO * pct // 100)), None, i / FPS).save(q); os.replace(q, f); continue
         m.cuadro(E, i / FPS); q = f[:-4] + '.tmp.png'
         if not hasattr(m, 'acabado'): rinde(q, pct); os.replace(q, f); continue
         from PIL import Image                                  # dos capas: gente con transparencia y fondo con las sombras de la gente
