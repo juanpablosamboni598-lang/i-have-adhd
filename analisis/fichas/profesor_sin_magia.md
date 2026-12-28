@@ -112,3 +112,26 @@ Puede fallar en segundos y detalles. Si contradice lo de arriba, manda lo de arr
 * **5:01** — Letra: Sans-serif, blanca y azul | Posición: Esquina inferior izquierda (Texto: *STRAKE 11 SEC*).
 * **7:15** — Letra: Serif elegante, mayúsculas, blanca | Posición: Derecha superior (Texto: *THE HEADMISTRESS ONE OF THE NINE*).
 * **15:26** — Letra: Tiza blanca manuscrita | Posición: Centro inferior (Texto: *THE NINE 10 SECONDS* / NO SEGURO por variación exacta de segundos).
+
+## Narración, giros y bucle
+Marcas como arriba; números y tiempos [M] (transcripción con tiempos); el corte en fases y la elección de giros son míos [E]. La traducción a Shorts está en `analisis/plantilla_niko.md`.
+
+| Fase | Tiempo | % | Qué se cuenta | Palabras/s con pausas · sin pausas |
+|---|---|---|---|---|
+| Gancho | 0:00–0:14 | 1 | la bola de fuego falla; él no tiene magia | 2,0 · 3,0 (0–6 s) |
+| Inicio | 0:14–1:10 | 4 | 30 días, un minuto, récord de 11 s; acepta quedarse | 2,6–2,7 · 2,8–3,8 |
+| Desarrollo | 1:10–16:28 | 67 | clases, jaula, secreto, lobos, Winter, entrenamiento | 2,3 · 3,2 (medido 10:30–12:30) |
+| Clímax | 16:28–22:12 | 25 | la clase contra los diez y contra Winter | 2,2; al cerrar 1,3–1,9 · 2,6–3,2 |
+| Final | 22:12–22:54 | 3 | nieva dentro; los nueve se inclinan ante él | ~1,9 |
+| Bucle | 22:54–23:00 | 0,4 | misma pregunta de la primera clase | — |
+
+**Giros principales** (unos 20, uno por minuto): 0:59 una pregunta tonta los deja callados · 1:34 la magia no crea, mueve · 2:37 el hechizo son tres órdenes · 4:25 la alumna que «falla» congela el vaso · 5:07 el examen es esta noche y solo para él · 5:58 la jaula lo protege · 7:33 él escribió los hechizos · 7:58 la alumna lo oyó · 9:18 química en vez de magia · 10:06 los lobos no cazaban, huían · 10:18 la estrella era un hombre · 11:23 ella tropieza a propósito · 12:26 la tiza brilla sin magia · 15:22 los nueve duran 10 s · 16:05 él se delata · 16:41 el círculo ya estaba dibujado · 18:02 el rival reconoce su letra · 20:06 el escudo se vuelve nevera · 21:16 ella no mete calor, lo saca · 21:26 a ella le basta la primera letra.
+
+**Intriga:** aguantarán un minuto 0:20→22:12 · por qué hace frío 2:21→8:20 · quién es el autor 3:26→7:33 · qué dirá la alumna si la dejan terminar 3:52→21:28 · por qué no lanzar fuego desde dentro 3:37→20:06 · por qué calienta agua cada noche 6:42→21:11. Los defectos y rutinas de los primeros minutos (tartamudeo, té, letra fea) son las armas del final.
+
+**Quién habla:** narrador en «tú» y presente; diálogo ≈47 % del primer minuto. El narrador entra a rematar, no a explicar lo dicho.
+**Frases:** 499; media 6,2 palabras y mediana 5; 43 % de 4 o menos y 5 % de más de 14. Con «you / your», 22 %; con número, 24 %; con negación, 19 %. Empiezan con «but» menos de 1 %, con «and» 6 %, con «so / then» 3 %.
+**Pausas:** 18–22 por minuto, mediana 0,55–0,61 s entre palabras; 6–8 de más de 1 s cada 2 minutos. Las mayores, en el clímax: 5,8 s (22:17), 6,1 s (21:31) y 8,2 s (21:59).
+**Énfasis:** los segundos aguantados son la nota de cada escena (11, 23, 41, 55); réplicas de una palabra; el mismo reproche cambia de dueño.
+**Preguntas:** 35 (7 %, una cada 39 s), 5 en el primer minuto. Son de clase: el personaje pregunta, el espectador intenta responder y la respuesta llega después.
+**Final y bucle:** la última frase repite casi igual la primera línea del profesor (0:07 → 22:54). Al principio nadie sabía contestar; ahora el espectador también sabe. Es el bucle más limpio de los cinco y el que conviene copiar.

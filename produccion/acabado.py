@@ -39,3 +39,17 @@ def lineas(im, centro, n=34, r0=.42, color='#1C142E', semilla=1, alfa=.8):
     w, h = im.size; R = random.Random(semilla); o = Image.new('RGBA', im.size); d = ImageDraw.Draw(o); cx, cy = centro[0] * w, centro[1] * h; D = math.hypot(w, h) * .7
     for i in range(n): a = 2 * math.pi * (i + R.uniform(-.4, .4)) / n; q = r0 * h * R.uniform(.85, 1.25); e = R.uniform(.004, .013); d.polygon([(cx + math.cos(a) * q, cy + math.sin(a) * q), (cx + math.cos(a - e) * D, cy + math.sin(a - e) * D), (cx + math.cos(a + e) * D, cy + math.sin(a + e) * D)], fill=color)
     o.putalpha(o.getchannel('A').point(lambda v: int(v * alfa))); im = im.convert('RGBA'); im.alpha_composite(o); return im.convert('RGB')
+def cuadricula(im, paso=90, color=(120, 146, 205), alfa=26):
+    w, h = im.size; k = w / 1080; o = Image.new('RGBA', im.size); d = ImageDraw.Draw(o)
+    for x in np.arange(0, w, paso * k): d.line([(x, 0), (x, h)], fill=(*color, alfa), width=max(1, int(2 * k)))
+    for y in np.arange(0, h, paso * k): d.line([(0, y), (w, y)], fill=(*color, alfa), width=max(1, int(2 * k)))
+    im = im.convert('RGBA'); im.alpha_composite(o); return im.convert('RGB')
+def _trazo(d, P, w, color, borde, k): d.line(P, fill=borde, width=int((w + 14) * k), joint='curve'); d.line(P, fill=color, width=max(1, int(w * k)), joint='curve')
+def flecha(im, a, b, punta, semilla=1, color='#F7F1E5', borde='#1C142E', w=20):
+    """flecha de tiza de a hacia punta, con temblor de dibujo a mano"""
+    k = im.width / 1080; R = random.Random(semilla); q = lambda p: ((p[0] + R.uniform(-4, 4)) * k, (p[1] + R.uniform(-4, 4)) * k); d = ImageDraw.Draw(im); x, y = punta; m_ = ((a[0] + x) / 2, min(a[1], y) - abs(x - a[0]) * .25 + (y - a[1]) * .3); P = [q(((1 - t) ** 2 * a[0] + 2 * t * (1 - t) * m_[0] + t * t * x, (1 - t) ** 2 * a[1] + 2 * t * (1 - t) * m_[1] + t * t * y)) for t in np.linspace(0, 1, 9)]; _trazo(d, P, w, color, borde, k)
+    for s in (-1, 1): _trazo(d, [q((x + s * 48, y - 52)), (x * k, y * k)], w, color, borde, k)
+    return im
+def aro(im, c, r, alfa=1., semilla=1, color='#F7F1E5', borde='#1C142E'):
+    """circulo de tiza alrededor de un detalle"""
+    k = im.width / 1080; R = random.Random(semilla); o = Image.new('RGBA', im.size); d = ImageDraw.Draw(o); P = [((c[0] + math.cos(t) * (r + R.uniform(-5, 5)) * 1.15) * k, (c[1] + math.sin(t) * (r + R.uniform(-5, 5)) * .8) * k) for t in np.linspace(-1.2, 5.4, 34)]; _trazo(d, P, 14, color, borde, k); o.putalpha(o.getchannel('A').point(lambda v: int(v * alfa))); im = im.convert('RGBA'); im.alpha_composite(o); return im.convert('RGB')

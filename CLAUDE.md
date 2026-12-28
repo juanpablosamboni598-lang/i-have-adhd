@@ -1,6 +1,6 @@
 # Lee HANDOFF.md antes de todo
 
-Rama `produccion-videos`: videos verticales con la técnica del canal Niko y los personajes de jxseng (Xeno, Sofía, Mateo, Bruno y la mamá).
+Rama `videos-niko`: Shorts con la técnica del canal Niko y los personajes de jxseng (Xeno, Sofía, Mateo, Bruno y la mamá).
 Al dueño se le responde en español, corto y directo: resultado y un siguiente paso.
 
 ## Reglas del dueño
@@ -16,6 +16,14 @@ Al dueño se le responde en español, corto y directo: resultado y un siguiente 
 10. Lo que no se pudo ver u oír, se dice. No inventar.
 11. Son adolescentes (la mamá, adulta): nada sexualizado.
 12. No cambiar otras ramas desde aquí. No abrir pull requests sin que lo pida.
+
+## Cómo se hace un Short
+1. Leer `analisis/plantilla_niko.md` (estructura, tiempos, moldes y 15 comprobaciones). Se copia la estructura, el ritmo y la forma de narrar; **historias, frases y personajes son propios**. Nunca clips, audio ni voz de Niko, ni imitar su voz.
+2. Cada Short vive en `shorts/<nombre>/`: `guion.json`, `GUION.md`, `tiempos.json`, `plan.json`, `publicacion.json`. La animación, en `produccion/escenas/<nombre>.py`.
+3. La regla de la historia no se contradice y es la que hace caer al villano. La última frase, seguida de la primera, tiene que tener sentido.
+4. Equipo y orden de los agentes: HANDOFF, sección 7.
+5. Canal: YouTube jxseng. Tema: poderes e injusticia en el colegio. Narrador: voz de Marco (con su permiso, solo jxseng y Quatoom).
+6. **Horario, solo cuando el dueño apruebe el Short de prueba:** 3 diarios a las 7:00 a. m., 12:30 p. m. y 7:00 p. m. (Colombia).
 
 ## Ahorro de tokens
 - Leer solo la sección necesaria. No releer ni repetir búsquedas. Agrupar comandos y filtrar salidas largas.

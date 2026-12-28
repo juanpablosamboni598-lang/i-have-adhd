@@ -1,0 +1,351 @@
+{
+"dur": 40.19,
+"voz": [
+{
+"f": "voz/narrador1.wav",
+"t": 0.15
+},
+{
+"f": "voz/narrador2.wav",
+"t": 2.61
+},
+{
+"f": "voz/narrador3.wav",
+"t": 4.57
+},
+{
+"f": "voz/narrador4.wav",
+"t": 6.55
+},
+{
+"f": "voz/narrador5.wav",
+"t": 9.1
+},
+{
+"f": "voz/narrador6.wav",
+"t": 12.15
+},
+{
+"f": "voz/mateo1.wav",
+"t": 15.35
+},
+{
+"f": "voz/sofia1.wav",
+"t": 18.23
+},
+{
+"f": "voz/narrador7.wav",
+"t": 20.13
+},
+{
+"f": "voz/narrador8.wav",
+"t": 22.1
+},
+{
+"f": "voz/narrador9.wav",
+"t": 25.06
+},
+{
+"f": "voz/narrador10.wav",
+"t": 27.4
+},
+{
+"f": "voz/narrador11.wav",
+"t": 30.93
+},
+{
+"f": "voz/narrador12.wav",
+"t": 33.28
+},
+{
+"f": "voz/bruno1.wav",
+"t": 35.64
+},
+{
+"f": "voz/sofia2.wav",
+"t": 37.66
+}
+],
+"efectos": [
+{
+"f": "ef/golpe.wav",
+"t": 0.03,
+"nivel": "medio"
+},
+{
+"f": "ef/pasos.wav",
+"t": 0.5,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 0.6,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 1.53,
+"nivel": "leve"
+},
+{
+"f": "ef/subida.wav",
+"t": 2.47,
+"nivel": "medio"
+},
+{
+"f": "ef/nota3.wav",
+"t": 2.76,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 3.35,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 3.95,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 4.95,
+"nivel": "medio"
+},
+{
+"f": "ef/ting.wav",
+"t": 6.09,
+"nivel": "medio"
+},
+{
+"f": "ef/golpe2.wav",
+"t": 6.85,
+"nivel": "medio"
+},
+{
+"f": "ef/golpe3.wav",
+"t": 8.55,
+"nivel": "medio"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 10.6,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 8.99,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 12.62,
+"nivel": "medio"
+},
+{
+"f": "ef/nota3.wav",
+"t": 13.84,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 13.97,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 14.1,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 14.3,
+"nivel": "leve"
+},
+{
+"f": "sfx/cartoon-comedia/cartoon-splat-01.mp3",
+"t": 14.62,
+"nivel": "medio"
+},
+{
+"f": "sfx/agua/water-plop-01.mp3",
+"t": 15.13,
+"nivel": "leve"
+},
+{
+"f": "ef/pasos.wav",
+"t": 22.3,
+"nivel": "leve"
+},
+{
+"f": "ef/golpe.wav",
+"t": 22.72,
+"nivel": "medio"
+},
+{
+"f": "ef/ting.wav",
+"t": 23.8,
+"nivel": "leve"
+},
+{
+"f": "ef/pasos.wav",
+"t": 25.5,
+"nivel": "leve"
+},
+{
+"f": "ef/clic.wav",
+"t": 28.0,
+"nivel": "leve"
+},
+{
+"f": "ef/subida.wav",
+"t": 29.5,
+"nivel": "medio"
+},
+{
+"f": "ef/nota3.wav",
+"t": 29.8,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 30.34,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 31.55,
+"nivel": "leve"
+},
+{
+"f": "ef/ting.wav",
+"t": 32.38,
+"nivel": "medio"
+},
+{
+"f": "ef/nota3.wav",
+"t": 33.33,
+"nivel": "leve"
+},
+{
+"f": "ef/nota2.wav",
+"t": 34.05,
+"nivel": "leve"
+},
+{
+"f": "ef/nota1.wav",
+"t": 34.77,
+"nivel": "leve"
+},
+{
+"f": "ef/whoosh.wav",
+"t": 33.55,
+"nivel": "leve"
+},
+{
+"f": "ef/clic2.wav",
+"t": 34.15,
+"nivel": "medio"
+},
+{
+"f": "ef/whoosh2.wav",
+"t": 35.55,
+"nivel": "medio"
+},
+{
+"f": "sfx/impactos/body-fall-01.mp3",
+"t": 36.82,
+"nivel": "fuerte"
+},
+{
+"f": "ef/golpe3.wav",
+"t": 36.82,
+"nivel": "medio"
+},
+{
+"f": "ef/ting.wav",
+"t": 39.14,
+"nivel": "medio"
+}
+],
+"musica": [
+{
+"f": "ef/dron.wav",
+"t": 0.05,
+"hasta": 2.42
+},
+{
+"f": "ef/dron2.wav",
+"t": 2.6,
+"hasta": 4.45
+},
+{
+"f": "ef/motivo.wav",
+"t": 4.5,
+"hasta": 6.1
+},
+{
+"f": "ef/dron2.wav",
+"t": 6.5,
+"hasta": 8.4
+},
+{
+"f": "ef/dron.wav",
+"t": 9.0,
+"hasta": 12.0
+},
+{
+"f": "ef/motivo.wav",
+"t": 12.05,
+"hasta": 13.5
+},
+{
+"f": "ef/dron2.wav",
+"t": 14.7,
+"hasta": 17.9
+},
+{
+"f": "ef/motivo.wav",
+"t": 18.0,
+"hasta": 21.7
+},
+{
+"f": "ef/dron.wav",
+"t": 21.9,
+"hasta": 25.0
+},
+{
+"f": "ef/dron2.wav",
+"t": 25.0,
+"hasta": 29.45
+},
+{
+"f": "ef/motivo.wav",
+"t": 33.2,
+"hasta": 35.4
+},
+{
+"f": "ef/motivo.wav",
+"t": 37.3,
+"hasta": 40.1
+}
+],
+"silencios": [
+[
+2.42,
+2.47
+],
+[
+8.42,
+8.5
+],
+[
+29.95,
+30.75
+],
+[
+36.62,
+36.75
+]
+]
+}

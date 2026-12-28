@@ -1,7 +1,7 @@
-# HANDOFF: rama `produccion-videos` (28 dic 2026)
+# HANDOFF: rama `videos-niko` (28 dic 2026)
 
 Todo lo necesario para hacer los videos verticales con los personajes de jxseng y la técnica del canal Niko (@NikoIf), en una sesión nueva y sin memoria previa.
-Sale de `estilo-niko`. Reglas del dueño: `CLAUDE.md`. Detalle fino: `analisis/`.
+Sale de `produccion-videos` (que salió de `estilo-niko`); esas ramas no se tocan. Reglas del dueño: `CLAUDE.md`. Detalle fino: `analisis/`.
 
 **Marcas:** [M] medido · [G] solo lo dice Gemini · [E] estimado · [P] propuesta mía que el dueño todavía no aprobó.
 
@@ -12,9 +12,11 @@ Sale de `estilo-niko`. Reglas del dueño: `CLAUDE.md`. Detalle fino: `analisis/`
 | Personajes | **APROBADOS por el dueño el 28 dic 2026:** Xeno y Sofía con cabeza lisa; Mateo, Bruno y la mamá con cara detallada |
 | Tema, voz y canal | El dueño aprobó los personajes sin objetar la propuesta: poderes e injusticia en el colegio, voz real, canal jxseng. La prueba va sin su voz porque aún no la ha grabado |
 | Prueba de 5 a 10 s | **ESTILO APROBADO por el dueño el 28 dic 2026** con la prueba 1, «Tres segundos» (`produccion/escenas/prueba1.py`). Todo video nuevo tiene que verse así |
-| Video completo | «Tres segundos»: guion y hojas de voz en `pendientes/tres_segundos/`. **Espera su sí al guion y las grabaciones** |
+| Plantilla de narración | `analisis/plantilla_niko.md`: estructura, tiempos, moldes de frase, hoja en blanco y 15 comprobaciones. **Leerla antes de escribir un guion** |
+| Short de prueba completo | «Tres segundos», `shorts/tres_segundos/` (guion, tiempos, plan de sonido) y `produccion/escenas/tres_segundos.py`. **Espera la aprobación del dueño** |
+| 3 Shorts diarios | **Sin programar.** Solo cuando el dueño apruebe el Short de prueba (sección 9) |
 
-**Siguiente paso:** con el guion aprobado y las voces, medir cada voz, animar por escenas (la cafetería ya está en `fondos.py`), borrador, comparar, corregir y render. El narrador de la prueba es inventado y provisional.
+**Siguiente paso:** el dueño ve el Short de prueba. Si dice que sí: programar los 3 diarios. Si pide cambios: corregir y volver a mostrar.
 
 ## 1. PERSONAJES
 Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `personajes/`; colores exactos, medidas, huesos y claves, en `analisis/diseno.md`. Imágenes: `personajes/hojas/` (`elenco_nuevo.png`, `<nombre>.png`, `<nombre>_caras.png`).
@@ -76,7 +78,10 @@ Tema: en Niko, poder o injusticia tiene mediana de 529 mil vistas y romance 208 
 Guion: 75–85 palabras para 30 s, 145–160 para 60 s; frases de 2 a 9 palabras; 10–30 % de diálogo.
 
 ## 4. VOCES
-**Ninguna voz está aprobada para este estilo.** Hay dos caminos, los dos gratis:
+**Narrador: la voz de Marco.** El dueño mandó su audio como narrador el 28 dic 2026; el permiso cubre solo jxseng y Quatoom. Copia local con `voces/voz_copiada.py` (la muestra no va al repo: en una sesión nueva hay que pedir otra vez el audio). Marcar siempre «contenido sintético».
+**Personajes:** voces inventadas. Para que un personaje suene igual en todos los Shorts, se inventa una toma y las demás frases se copian de ella (`SOLO_TIMBRE=1 voz_copiada.py toma.wav ...`).
+
+Los dos caminos, gratis:
 
 **A. Voz real (recomendada).** El dueño o un amigo, con permiso grabado que nombre el canal. Hojas para grabar: `python herramientas/hojas_frases.py guion.json CARPETA "Título"`. Los audios **nunca** van al repo.
 
@@ -163,20 +168,29 @@ python sonido/mezclar.py plan.json TMP/mezcla.wav    # formato del plan: al prin
 **Analizar una referencia nueva:** `herramientas/gemini.sh salida.txt URL "pregunta cerrada por tramos" --baja`. Con archivo: `medir_video.py` y `medir_audio.py`. Guardar la ficha en `analisis/fichas/` y los videos fuera del repo.
 
 ## 7. AGENTES (`.claude/agents/`)
-| Agente | Qué hace | Cuándo |
+Los coordina la sesión principal, en este orden. Ninguno publica por su cuenta.
+| Paso | Agente | Entrega |
 |---|---|---|
-| `analista-virales` | mide imagen, ritmo y estructura; escribe `guia_estilo.md`; compara la prueba | al principio y al final |
-| `analista-audio` | mide voz, música y efectos; escribe `guia_audio.md`; compara la mezcla | al principio y al final |
-| `disenador` | personajes, fondos, colores, letra y textos | después de los analistas |
-| `programador` | animación, cámara, mezcla y render | después del diseñador |
-| `critico-viral` | busca dónde se iría la gente y reescribe | antes de grabar y antes del render final |
+| 1 | `observador-videos` | ficha de la referencia con segundos; nada inventado |
+| 2 | `analista-narrativa` | plantilla y revisión del guion con las 15 comprobaciones |
+| 3 | `guionista` | `shorts/<nombre>/guion.json` y `GUION.md` |
+| 4 | `critico-viral` | frases que hacen irse a la gente, reescritas |
+| 5 | `voces` | tomas limpias y `tiempos.json` |
+| 6 | `director-escenas` | lista de planos con segundos |
+| 7 | `disenador` | fondos, objetos y textos (personajes: solo los aprobados) |
+| 8 | `animador`, `programador` | `produccion/escenas/<nombre>.py` |
+| 9 | `sonido` | `plan.json` y mezcla a −14 LUFS |
+| 10 | `editor` | render y exportación 1080x1920 |
+| 11 | `analista-virales`, `analista-audio`, `control-calidad` | comparación con la referencia y PASA / NO PASA |
+| 12 | `publicador` | solo con `"aprobado_por_dueno": true` |
+| 13 | `analista-resultados` | qué funcionó y qué cambiar en la plantilla |
 
-Orden: analistas → diseñador → programador → analistas comparan → se corrige. Si la sesión no los reconoce por nombre, lanzar un agente general que lea primero el `.md`. **Trabajan en la misma carpeta:** no lanzar dos que editen los mismos archivos.
+Si la sesión no los reconoce por nombre, lanzar un agente general que lea primero su `.md`. **Trabajan en la misma carpeta:** no lanzar dos que editen los mismos archivos.
 
 ## 8. PENDIENTES
 **Falta**
-1. Grabación de la voz real y permiso que nombre el canal.
-2. Aprobación del guion completo. Para rehacer la prueba 1: voces con `voces/prueba1.json`, plan de sonido en `produccion/planes/prueba1.json` (tomas elegidas: n1_1 a 1,1; n2_0 a 1,08; n3_2; n4_2).
+1. Sí del dueño al Short de prueba «Tres segundos».
+2. Para rehacer la prueba 1: voces con `voces/prueba1.json`, plan de sonido en `produccion/planes/prueba1.json` (tomas elegidas: n1_1 a 1,1; n2_0 a 1,08; n3_2; n4_2).
 3. Más fondos además del pasillo, ficha de presentación con marco de papel, melodía propia más larga.
 4. Pulir personajes: manchitas de brillo en la ropa, bajos del pantalón algo dentados, pliegues de la ropa más simples que en Niko, Bruno se ve algo mayor. Ya arreglado: puntitos del cuello y pelo de Sofía (clave `melena` + `movimiento.arrastre`).
 5. Medir el video principal (`KucxF6NyP8k`): hace falta que el dueño ponga el archivo en su carpeta.
@@ -201,7 +215,7 @@ Orden: analistas → diseñador → programador → analistas comparan → se co
 **Otras líneas de trabajo (no mezclar):** `estilo-referencia` = videos verticales del canal **Sin resolver** con Nico, Don Ramiro y Manolo, estilo ya aprobado allí y voz del dueño. `videos-geopolitica` = videos largos y Shorts con el estilo anterior.
 
 ## 9. HORARIO
-**No hay ninguna hora fijada para crear estos videos, ni tarea programada para ellos.** Se hacen cuando el dueño los pide. Lo que existe hoy en la cuenta (hora de Colombia):
+**Orden del dueño (28 dic 2026): cuando apruebe el Short de prueba, 3 Shorts diarios en YouTube jxseng a las 7:00 a. m., 12:30 p. m. y 7:00 p. m. (Colombia).** Hoy no hay nada programado de este estilo. Lo que existe hoy en la cuenta (hora de Colombia):
 
 | Tarea | Hora | Estado |
 |---|---|---|
@@ -209,7 +223,8 @@ Orden: analistas → diseñador → programador → analistas comparan → se co
 | Shorts y Reels diarios (jxseng y Quatoom) | 7:43 pm | **pausada** |
 | Video diario de Sin resolver | 3:37 am | activa, en otra sesión |
 
-Horas de **publicación** que el dueño aprobó para los Shorts del plan anterior: YouTube jxseng 12:00 m, 4:00 pm y 8:00 pm; Facebook Quatoom 10:00 am, 2:00 pm y 6:00 pm. Para este estilo no ha dicho hora: **preguntarle** antes de programar. [P] Crear de madrugada (después de las 3:00 am se renueva el cupo de Gemini) y publicar a las 12:00 m.
+Las horas del plan anterior (12:00 m, 4:00 pm y 8:00 pm) eran de otro estilo; no usarlas aquí. El cupo gratis de Gemini se renueva hacia las 3:00 am.
+**Cómputo:** ver «Tiempos medidos» en la sección 6.
 
 ## 10. No se pudo pasar al repo
 | Qué | Por qué | Cómo recuperarlo |
