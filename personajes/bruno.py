@@ -1,34 +1,24 @@
 """BRUNO: rival presumido, en el fondo inseguro. Cresta rojo vino, lados rapados, curita, arete, chaqueta de cuero, camiseta con rayo, pantalon gris, botas."""
+from xeno import Xeno
 from ropa import *
 from mateo import redondel
 
-class Bruno(Vestido):
-    nombre = 'bruno'; encuadre = .50
-    genero, nino, viejo, raza, peso = 'male', .36, 0, dict(caucasian=.75, african=.1, asian=.15), -.05
-    detalles = {'head/head-rectangular': .05, 'head/head-oval': .3, 'head/head-scale-vert-decr': .3, 'chin/chin-width-incr': .1, 'chin/chin-prominent-incr': .15, 'chin/chin-bones-incr': .25, 'mouth/mouth-trans-up': .45, 'chin/chin-height-decr': .45, 'nose/nose-scale-vert-decr': .15, 'nose/nose-scale-horiz-decr': .35, 'nose/nose-hump-incr': .25, 'mouth/mouth-upperlip-volume-decr': .8, 'mouth/mouth-lowerlip-volume-decr': .5, 'mouth/mouth-scale-horiz-decr': .15, 'cheek/*-cheek-bones-incr': .2, 'cheek/*-cheek-volume-incr': .2, 'head/head-fat-decr': .4, 'forehead/forehead-scale-vert-decr': .5, 'neck/neck-scale-horiz-incr': .1, 'neck/measure-neck-height-decr': .8}
-    piel_luz, piel_som, labio, labio_som = '#F0C4A2', '#B07F92', '#DC9C8A', '#A06A7A'
-    iris, iris_som, ceja = '#7F9DB8', '#4A6484', '#5A1428'
-    ojo = dict(esc=1.50, kx=1.04, kz=1.50, hondo=.004, iris=.74, sube=-.001); pestana = (.0021, 0); ceja_g = .0042; ceja_alto = 1.55; ceja_forma = [(-.72, -.30), (-.2, .10), (.40, .46), (.98, .20)]
-    cabeza = 1.27; bota = (.062, .070, .092)
-    base_x = {**Persona.base_x, 'ab': (.72, .72), 'abajo': (.85, .85), 'ceja_giro': (.25, -.10), 'ceja_y': (.55, 0), 'u': {'mouth-corner-puller': .15}, 'media': .8}
+class Bruno(Xeno):
+    nombre = 'bruno'; encuadre = .66
+    genero, nino, viejo, raza, peso = 'male', .42, 0, dict(caucasian=.75, african=.1, asian=.15), -.05
+    detalles = {'neck/neck-scale-horiz-incr': .1}
+    piel_luz, piel_som = '#F4D0B4', '#B78A9E'
+    R = .198; TR = .0054; K = 1.8; bota = (.062, .070, .092)
+    CEJA = '#6A1630'; gc = 1.8; IRIS = ('#6FA3CF', '#DDF0FF'); eo = (.054, .080)
+    base_x = {**Xeno.base_x, 'ab': (.62, .62), 'ceja': (.35, -.15), 'ceja_giro': (.1, .5), 'boca': 'picara'}
     CRESTA = ('#9A1B40', '#521033', '#C43B62')
-    def expresion(s, x):
-        """media sonrisa de un solo lado (media > 0 = su izquierda)"""
-        V = super().expresion(x); k = x.get('media', 0)
-        if k:
-            i, d = morph('expression/units/caucasian/mouth-corner-puller'); l = s.c.V[i, 0] > 0; w = np.where(l, 1, -.1) * suave(np.abs(s.c.V[i, 0]), 0, .012); np.add.at(V, i, d * (w * k * s.cabeza)[:, None])
-        return V
-    def lineas_cara(s, t):
-        super().lineas_cara(t); V = s.c.V; L = lambda P, r, pf='fino': t.puntos(s.cara, *s.cara.proyecta([(x, -.4, z) for x, z in remuestrea(np.array(P), 9)], (0, 1, 0), 0.), r, pf, 20)
-        for sg, l in ((1, 'l'), (-1, 'r')): e = s.E[l][0]; L([(sg * .010, e[2] - .004), (sg * .0085, e[2] - .020)], .0005) if sg > 0 else None; None
-        # curita
-        z = s.E['l'][0][2] - .050; x = .050; g = .42; R = lambda a, b: (x + a * math.cos(g) - b * math.sin(g), z + a * math.sin(g) + b * math.cos(g)); w, h = .0185, .0070
-        P = [R(-w + h * (1 - math.cos(a)) * 0 - h * .75 * math.sin(a) if False else -w - h * .7 * math.sin(a), h * math.cos(a)) for a in np.linspace(math.pi, 0, 6)] + [R(w + h * .7 * math.sin(a), h * math.cos(a)) for a in np.linspace(0, math.pi, 6)]
-        s.cur = [P, [R(-.0062, -h), R(.0062, -h), R(.0062, h), R(-.0062, h)]]
-        s.calco(s.cara, P, '#E9B27C', alto=.0008, linea=1, r=.0008, trazos=t, paso=.004); s.calco(s.cara, s.cur[1], '#F6D9B0', alto=.0013, linea=1, r=.0005, trazos=t, paso=.003)
-        for a, b in ((-.0025, .003), (.0025, .003), (-.0025, -.003), (.0025, -.003)): s.calco(s.cara, redondel(*R(a, b), .0007, 6), '#A9744A', alto=.0017, paso=.002)
+    def curita(s):
+        x, z, g, w, h = .262, -.165, .42, .060, .024; Ro = lambda a, b: (x + a * math.cos(g) - b * math.sin(g), z + a * math.sin(g) + b * math.cos(g))
+        P = [Ro(-w - h * .7 * math.sin(a), h * math.cos(a)) for a in np.linspace(math.pi, 0, 7)] + [Ro(w + h * .7 * math.sin(a), h * math.cos(a)) for a in np.linspace(0, math.pi, 7)]
+        s.en_cara(P, '#E9B27C', .0014, r=.0018); s.en_cara([Ro(-.020, -h), Ro(.020, -h), Ro(.020, h), Ro(-.020, h)], '#F6D9B0', .0022, r=.0010)
+        for a, b in ((-.008, .009), (.008, .009), (-.008, -.009), (.008, -.009)): s.en_cara(redondel(*Ro(a, b), .0032, 7), '#A9744A', .0030, linea=0, paso=.003)
     def vestir(s):
-        super().vestir(); c = s.c; H = lambda b: c.H[HUESO[b]]; zc = H('neck01')[2]; zh = H('upperleg01.L')[2]
+        Vestido.vestir(s); c = s.c; H = lambda b: c.H[HUESO[b]]; zc = H('neck01')[2]; zh = H('upperleg01.L')[2]
         cu = [toon('#3A3646', '#17131F', tercero='#77728C', corte3=.90), plano('#6E1F34')]; bl = [toon('#F7F3F2', '#ACA2C4'), plano('#8E82AE')]; gr = [toon('#747C8C', '#434763', tercero='#8D96A6', corte3=.97), plano('#2B2E48')]
         zt = H('foot.L')[2] + .035; s.pant = s.pantalon(gr, zh + .085, zt, holgura=.006, pliegues=.008); s.arrugas_piernas(s.pant, zt, 1.2); s.costuras_jean(s.pant, zh + .085)
         s.cam = cam = s.torso('camiseta', bl, zh + .010, holgura=.006, holg_manga=.004, manga=0, pliegues=.005, rcuello=.080, zcuello=zc - .035, escote=.035, cae=.0)
@@ -49,7 +39,7 @@ class Bruno(Vestido):
         s.zapatos((toon('#35303E', '#17121E', tercero='#6A6478', corte3=.90), toon('#241F2C', '#120E18')), ancho=1.12, alto=.120, suela=.032, cordones=1, tacon=.35)
         ra = Trazos('rotos', '#C9CEDA'); s.trazos.append(ra); x = H('lowerleg01.R')[0]
         for dx, z in ((0, .115), (.006, .100), (-.004, .085)): s.linea(s.pant, [(x - .030 + dx, H('lowerleg01.R')[2] + z + .004), (x + dx, H('lowerleg01.R')[2] + z), (x + .024 + dx, H('lowerleg01.R')[2] + z + .005)], .0017, 'fino', t=ra)
-        s.cinturon(zh + .075)
+        s.cinturon(zh + .075); s.engrosa()
     def cinturon(s, z):
         p = s.pant; an = max((r for r in bordes(p.ext[1])), key=lambda r: p.ext[0][r][:, 2].mean()); V = p.ext[0][an]; ci = s.banda('cinturon', V + [0, 0, .004], p.ext[2][an], (0, 0, -1), .034, 1.0, .006, [toon('#5B3428', '#2E1822'), plano('#2E1822')], costillas=0)
         s.calco(ci, [(-.021, z - .008), (.021, z - .008), (.021, z + .020), (-.021, z + .020)], '#C9CBD8', alto=.003, linea=1, r=.0011, trazos=s.tr); s.calco(ci, [(-.012, z - .001), (.012, z - .001), (.012, z + .013), (-.012, z + .013)], '#5B3428', alto=.0045, linea=1, r=.0007, trazos=s.tr)
@@ -68,20 +58,14 @@ class Bruno(Vestido):
             for u in np.linspace(0, 1, 5): rr = .072 + .010 * u + .018 * t * u; V.append((d[0] * rr, y + d[1] * rr * 1.05, zc - .015 - .034 * t + (.058 - .012 * t) * u))
         V = np.array(V); F = np.array([[i * 5 + j, i * 5 + j + 1, i * 5 + j + 6, i * 5 + j + 5] for i in range(13) for j in range(4)]); F = F if (normales(V, F)[:, :2] * (V[:, :2] - [0, y])).sum() > 0 else F[:, ::-1]; W = solo(len(V), spine01=.9, neck01=.1); V, F, W, idm = espesa(V, F, W, .005, 0); s._pieza('cuello', V, F, W, mats[:1], idm=idm, sub=1)
     def pelo(s):
-        s.gorra_pelo(lambda a: float(np.interp(abs(a), [0, 28, 50, 70, 84, 100, 130, 180], [44, 34, 16, -2, -16, -14, -28, -38])), .0048, [toon('#A07684', '#6E4A66')], contorno=0, grueso=0)
-        P = s.CRESTA; mats = [toon(P[0], P[1], tercero=P[2], corte3=.965)]; rg = np.random.default_rng(2); ce = s.crc
-        pf = lambda t: np.interp(t, [0, .15, .45, .8, 1], [.35, .85, 1, .55, .03])
-        for fila, (dx, w, h0) in enumerate(((0, .056, 1.0), (.020, .046, .86), (-.020, .046, .88))):
-            for i, u in enumerate(np.linspace(0, 1, 9 if fila == 0 else 8)):
-                el = 50 + u * 160 + (0 if fila == 0 else 8); d = np.array([0, -math.cos(math.radians(el)), math.sin(math.radians(el))]); h = np.interp(u, [0, .15, .35, .6, 1], [.105, .155, .165, .125, .055]) * h0 * (1 + rg.uniform(-.08, .08)); b = s.crn(0 if d[1] < 0 else 180, math.degrees(math.asin(np.clip(d[2], -1, 1))), -.006); b = b + [dx, 0, -abs(dx) * .15]
-                lean = unit(np.array([dx * 8, d[1] * (.45 if d[1] > 0 else -.05), max(.25, d[2] + .35)])); fin = b + lean * h + np.array([rg.uniform(-.008, .008), .022 * (1 - u) + .010, 0]); mid = b + unit(lean + [dx * 9, -.28 * (1 - u) + .06, 0]) * h * .52
-                s.mecha([], [b, mid, fin], w, .62, pf, liso=2)
-        for x0, x1, z1, w in ((-.012, -.034, -.012, .030), (.012, .020, -.004, .026)):     # puntas sobre la frente
-            b = s.crn(0, 46, .004) + [x0, 0, 0]; f = s.crn(math.degrees(x1 * 9), 24, .008); s.mecha([], [b, (b + f) / 2 + [0, -.014, .006], f + [x1 * .3, 0, z1]], w, .4, pf, liso=2)
-        s.cierra_pelo(mats)
-        # arete
-        i, _ = morph('ears/l-ear-lobe-incr'); q = s.c.V[i]; q = q[q[:, 2].argmin()] ; a = np.linspace(0, 2 * math.pi, 22, endpoint=False); C = np.stack([np.full(22, q[0] + .001), q[1] + .0075 * np.cos(a), q[2] - .004 + .0085 * np.sin(a)], 1); s.aro(C, .0016, ('#E8E9F2', '#8E8DAE'))
-    def aro(s, C, r, col, n=8):
-        N = len(C); ce = C.mean(0); T = np.roll(C, -1, 0) - np.roll(C, 1, 0); T /= np.linalg.norm(T, axis=1, keepdims=True); O = C - ce; O /= np.linalg.norm(O, axis=1, keepdims=True); B = np.cross(T, O); a = np.linspace(0, 2 * math.pi, n, endpoint=False)
-        V = (C[:, None] + r * (np.cos(a)[None, :, None] * O[:, None] + np.sin(a)[None, :, None] * B[:, None])).reshape(-1, 3); i, j = np.meshgrid(np.arange(N), np.arange(n), indexing='ij'); F = np.stack([i * n + j, i * n + (j + 1) % n, ((i + 1) % N) * n + (j + 1) % n, ((i + 1) % N) * n + j], -1).reshape(-1, 4)
-        F = F if (normales(V, F) * (V - np.repeat(C, n, 0))).sum() > 0 else F[:, ::-1]; W = np.zeros((len(V), NB), np.float32); W[:, s.HE] = 1; s._pieza('arete', V, F, W, [toon(*col)], contorno=.8, grueso=.35)
+        s.curita(); s.casco_liso('rapado', lambda a: float(np.interp(abs(a), [0, 26, 46, 66, 82, 100, 130, 180], [40, 34, 22, 8, -6, -8, -22, -30])), [toon('#A9808C', '#74506C')], .0022, 0, 0, contorno=0, grueso=0, sombra=False)
+        P = s.CRESTA; mats = [toon(P[0], P[1], tercero=P[2], corte3=.955)]; rg = np.random.default_rng(2)
+        pf = lambda t: np.interp(t, [0, .15, .45, .8, 1], [.55, .95, 1, .55, .03])
+        for fila, (dx, w, h0) in enumerate(((0, .112, 1.0), (.042, .092, .84), (-.042, .092, .86))):
+            for i, u in enumerate(np.linspace(0, 1, 9)):
+                el = 52 + u * 140 + (0 if fila == 0 else 7); d = np.array([0, -math.cos(math.radians(el)), math.sin(math.radians(el))]); h = np.interp(u, [0, .15, .35, .6, .85, 1], [.17, .235, .25, .19, .11, .07]) * h0 * (1 + rg.uniform(-.08, .08)); b = s.crn(0 if d[1] < 0 else 180, math.degrees(math.asin(np.clip(d[2], -1, 1))), -.012) + [dx, 0, -abs(dx) * .22]
+                lean = unit(np.array([dx * 7, d[1] * (.75 if d[1] > 0 else -.05), max(.12, d[2] + .20)])); fin = b + lean * h + np.array([rg.uniform(-.012, .012), .030 * (1 - u) + .010, 0]); mid = b + unit(lean + [dx * 5, -.26 * (1 - u) + .06, 0]) * h * .52
+                s.mecha([], [b, mid, fin], w * (1 - .35 * u), .62, pf, liso=2)
+        for a0, a1, e1, w in ((-7, -13, 25, .060), (7, 9, 28, .054), (0, -1, 22, .050)): s.mecha([(a0, 54, .004), ((a0 + a1) / 2, 42, .020), (a1, e1, .010)], [], w, .4, pf, liso=2)     # puntas sobre la frente
+        s.cierra_pelo(mats, contorno=1.6, grueso=s.K)
+        q = s.punto(94, -14) + [.020, -.004, -.040]; a = np.linspace(0, 2 * math.pi, 26, endpoint=False); s.aro(np.stack([np.full(26, q[0]), q[1] + .013 * np.cos(a), q[2] - .008 + .015 * np.sin(a)], 1), .0032, ('#E8E9F2', '#8E8DAE'))

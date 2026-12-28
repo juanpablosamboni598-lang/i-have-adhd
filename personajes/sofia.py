@@ -36,8 +36,7 @@ class Sofia(Xeno):
             s.linea(sa, [(sg * (.075), zc - .13), (sg * .088, zc - .20), (sg * .086, zc - .27)], .0007)
             s.linea(sa, [(sg * .125, zc - .30), (sg * .108, zc - .345), (sg * .080, zc - .36)], .0007)
         s.zapatos((toon('#4B3E63', '#2A2140', tercero='#6A5A88', corte3=.965), toon('#EFE8EE', '#A79BC2')), ancho=.92, alto=.072, suela=.018, cordones=None)
-        for p in s.piezas:
-            if p.m.cascos and p.m.cascos[-1][0] == 1.0 and p is not s.cara: p.m.cascos = [(1.4, 'FINO'), (s.K, 'GRUESO')]
+        s.engrosa()
     def cuello_camisa(s, cam, mats, zc):
         c = s.c; cu = c.H[HUESO['neck01']]; ce = np.array([0, cu[1] - .002]); rx, ry = .052, .056
         for sg in (1, -1):
@@ -55,14 +54,9 @@ class Sofia(Xeno):
     def pelo(s):
         P = s.PELO; mats = [toon(P[0], P[1], tercero=P[2], corte3=.955), plano(P[1])]; zc = s.c.H[HUESO['neck01']][2]; r = np.random.default_rng(3); ra = lambda a: float(r.uniform(-a, a))
         # casco de pelo liso, de una pieza
-        n, m = 120, 26; A = np.linspace(-180, 180, n, endpoint=False); V = np.array([s.crn(a, 90 - (90 - s.borde(a)) * t, .010 + .020 * math.sin(math.pi * min(1, .25 + .75 * (1 - t)) / 2)) for t in np.linspace(0, 1, m) for a in A]); F = tubo_caras(m, n)
-        if (normales(V, F) * (V - s.crc)).sum() < 0: F = F[:, ::-1]
-        V, F, W, idm = espesa(V, F, solo(len(V), head=1.), .010); g = s._pieza('casco pelo', V, F, W, mats, idm=idm, contorno=1.6, grueso=s.K)
+        g = s.casco_liso('casco pelo', s.borde, mats)
         t = Trazos('hebras', P[1]); s.trazos.append(t)
-        def hebra(tz, a0, t0, a1, t1, g_):
-            u = np.linspace(0, 1, 14); f = t0 + (t1 - t0) * u; c = (a0 + (a1 - a0) * u ** .8 + 180) / 3; i0, j0 = np.floor(f).astype(int), np.floor(c).astype(int); a, b = f - i0, c - j0; ix = lambda i, j: np.minimum(i, m - 1) * n + j % n
-            tz.puntos(g, np.stack([ix(i0, j0), ix(i0 + 1, j0), ix(i0, j0 + 1), ix(i0 + 1, j0 + 1)], 1), np.stack([(1 - a) * (1 - b), a * (1 - b), (1 - a) * b, a * b], 1), g_, 'fino', 40, .0006)
-        for a0, t0, a1, t1, g_ in ((-14, 5, -14, 23, .0017), (0, 7, 30, 23, .0014), (8, 5, 52, 22, .0014), (22, 4, 74, 21, .0013), (-30, 6, -46, 23, .0014), (-40, 4, -70, 21, .0013), (110, 5, 118, 22, .0013), (150, 5, 152, 22, .0013), (-165, 5, -166, 22, .0013), (-125, 5, -124, 22, .0013)): hebra(t, a0, t0, a1, t1, g_)
+        for a0, t0, a1, t1, g_ in ((-14, 5, -14, 23, .0017), (0, 7, 30, 23, .0014), (8, 5, 52, 22, .0014), (22, 4, 74, 21, .0013), (-30, 6, -46, 23, .0014), (-40, 4, -70, 21, .0013), (110, 5, 118, 22, .0013), (150, 5, 152, 22, .0013), (-165, 5, -166, 22, .0013), (-125, 5, -124, 22, .0013)): s.hebra(g, t, a0, t0, a1, t1, g_)
         # melena: cortina recta por detras y dos caidas por delante del hombro
         pf = lambda t: np.interp(t, [0, .1, .5, .88, 1], [.6, .9, 1, .86, .10])
         for az in np.linspace(96, 264, 11):

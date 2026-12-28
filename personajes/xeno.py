@@ -75,6 +75,12 @@ class Xeno(Vestido):
         elif b == 'triste': s._trazo('raya', q([(-.052, -.016), (0, .008), (.052, -.016)]), r * .95, M)
         elif b == 'nervioso': s._trazo('onda', q([(-.088, .008), (-.060, -.012), (-.030, .010), (0, -.013), (.030, .010), (.060, -.012), (.088, .004)]), r * .72, M, k=50)
         elif b == 'picara': s._trazo('curva p', q([(-.062, -.004), (-.030, -.016), (.012, -.012), (.052, .012), (.074, .036)]), r * .95, M); s._trazo('com p', q([(.062, .044), (.078, .038), (.088, .026)]), r * .7, M)
+        elif b == 'dientitos':
+            for sg in (1, -1): D_ = q([(sg * .0015, -.020), (sg * .021, -.018), (sg * .020, -.046), (sg * .003, -.047)]); s._mancha(f'diente {sg}', remuestrea(np.vstack([D_, D_[:1]]), 41)[:-1], '#FFFDF9', M); s._trazo(f'borde diente {sg}', D_ + D_[:1], r * .45, M, k=40, m=.0016)
+            s._trazo('curva', q([(-.080, .020), (-.045, -.012), (0, -.022), (.045, -.012), (.080, .020)]), r * .95, M, m=.002)
+        elif b == 'grunido':
+            P = q([(.080 * np.sign(math.cos(t)) * abs(math.cos(t)) ** .45, -.012 + .034 * np.sign(math.sin(t)) * abs(math.sin(t)) ** .45) for t in np.linspace(0, 2 * math.pi, 40, endpoint=False)]); s._mancha('gru', P, '#FFFDF9', M); s._trazo('gru borde', P + P[:1], r * .85, M, k=60, m=.002); s._trazo('gru medio', q([(-.074, -.012), (0, -.010), (.074, -.012)]), r * .5, M, m=.002)
+            for i, u in enumerate((-.044, -.015, .015, .044)): s._trazo(f'gru {i}', q([(u, .018), (u, -.042)]), r * .45, M, k=8, m=.002)
         elif b == 'sonrisa': s._trazo('curva', q([(-.080, .020), (-.045, -.012), (0, -.022), (.045, -.012), (.080, .020)]), r * .95, M); s._trazo('com', q([(.070, .028), (.084, .020), (.092, .008)]), r * .7, M)
         else:
             if b == 'abierta': P = q([(-.060, .030), (0, .042), (.060, .030), (.062, -.010), (.036, -.052), (0, -.062), (-.036, -.052), (-.062, -.010)])
@@ -95,6 +101,29 @@ class Xeno(Vestido):
         for p in s.piezas: p.actualiza(M)
         for t in s.trazos: t.actualiza()
         s.expresion(x); bpy.context.view_layer.update(); return s
+
+    # ---- piezas comunes a las cabezas lisas
+    def engrosa(s, fino=1.4):
+        for p in s.piezas:
+            if p.m.cascos and p.m.cascos[-1][0] == 1.0 and p is not s.cara: p.m.cascos = [(fino, 'FINO'), (s.K, 'GRUESO')]
+    def casco_liso(s, nombre, borde, mats, m0=.010, bombo=.020, g=.010, az=(-180, 180), t0=0., n=120, m=26, **k):
+        """pelo de una pieza sobre la bola hasta la linea borde(az). az distinto de la vuelta entera = franja"""
+        ci = az[1] - az[0] >= 360; A = np.linspace(*az, n, endpoint=not ci); V = np.array([s.crn(a, 90 - (90 - borde(a)) * t, m0 + bombo * math.sin(math.pi * min(1, .25 + .75 * (1 - t)) / 2)) for t in np.linspace(t0, 1, m) for a in A]); q = (np.arange(m - 1)[:, None] * n + np.arange(n - 1)).ravel(); F = tubo_caras(m, n) if ci else np.stack([q, q + 1, q + n + 1, q + n], 1)
+        if (normales(V, F) * (V - s.crc)).sum() < 0: F = F[:, ::-1]
+        if g: V, F, W, idm = espesa(V, F, solo(len(V), head=1.), g); k['idm'] = idm
+        else: W = solo(len(V), head=1.)
+        return s._pieza(nombre, V, F, W, mats, **{**dict(contorno=1.6, grueso=s.K), **k})
+    def hebra(s, g, tz, a0, t0, a1, t1, r, n=120, m=26):
+        """linea de pelo sobre casco_liso, de (az, fila) a (az, fila)"""
+        u = np.linspace(0, 1, 14); f = t0 + (t1 - t0) * u; c = (a0 + (a1 - a0) * u ** .8 + 180) * n / 360; i0, j0 = np.floor(f).astype(int), np.floor(c).astype(int); a, b = f - i0, c - j0; ix = lambda i, j: np.minimum(i, m - 1) * n + j % n
+        tz.puntos(g, np.stack([ix(i0, j0), ix(i0 + 1, j0), ix(i0, j0 + 1), ix(i0 + 1, j0 + 1)], 1), np.stack([(1 - a) * (1 - b), a * (1 - b), (1 - a) * b, a * b], 1), r, 'fino', 40, .0006)
+    def en_cara(s, poly, color, alto=.0012, linea=1, r=.0016, paso=.006, trazos=None):
+        """dibujo fijo en la cara; poly en las mismas unidades (x, z) que los ojos"""
+        c = np.mean(poly, 0); d = s.uv([c], 0)[1][0]; s.calco(s.cara, poly, color, alto=alto, linea=linea, r=r, trazos=trazos or s.tr, paso=paso, dire=tuple(-d), plano_mundo=lambda x, z: s.uv([(x, z)], .02)[0][0])
+    def aro(s, C, r, col, n=8, hueso='head'):
+        N = len(C); ce = C.mean(0); T = np.roll(C, -1, 0) - np.roll(C, 1, 0); T /= np.linalg.norm(T, axis=1, keepdims=True); O = C - ce; O /= np.linalg.norm(O, axis=1, keepdims=True); B = np.cross(T, O); a = np.linspace(0, 2 * math.pi, n, endpoint=False)
+        V = (C[:, None] + r * (np.cos(a)[None, :, None] * O[:, None] + np.sin(a)[None, :, None] * B[:, None])).reshape(-1, 3); i, j = np.meshgrid(np.arange(N), np.arange(n), indexing='ij'); F = np.stack([i * n + j, i * n + (j + 1) % n, ((i + 1) % N) * n + (j + 1) % n, ((i + 1) % N) * n + j], -1).reshape(-1, 4)
+        F = F if (normales(V, F) * (V - np.repeat(C, n, 0))).sum() > 0 else F[:, ::-1]; s._pieza('arete', V, F, solo(len(V), **{hueso: 1.}), [toon(*col)], contorno=1.2, grueso=1.1)
 
     # ---- gorra y pelo
     def pelo(s):
