@@ -20,6 +20,8 @@ Sale de `produccion-videos` (que salió de `estilo-niko`); esas ramas no se toca
 
 **Siguiente paso (en marcha):** motor `produccion/largo.py`, escena `produccion/escenas/tres_segundos_largo.py` (156 planos) y sonido `largos/tres_segundos/sonido.py` hechos; faltan voces finales, borrador y render. El dueño eligió «Tres segundos» como primer video largo (~6 min, 16:9). Guion en `largos/tres_segundos/GUION.md`, **APROBADO por el dueño**. Sigue: voces, tres decorados nuevos (patio, casa, gimnasio), borrador y render.
 
+**Al terminar «Tres segundos» (video largo):** crear una sesión nueva para los siguientes videos largos (el dueño lo pidió el 28 dic 2026). Trabaja en la rama `videos-niko` y empieza leyendo este archivo. Necesita que el dueño mande otra vez el audio de Marco.
+
 ## 1. PERSONAJES
 Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `personajes/`; colores exactos, medidas, huesos y claves, en `analisis/diseno.md`. Imágenes: `personajes/hojas/` (`elenco_nuevo.png`, `<nombre>.png`, `<nombre>_caras.png`).
 
