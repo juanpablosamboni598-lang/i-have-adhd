@@ -11,7 +11,7 @@ Regenerar: `python personajes/hoja.py [nombre] [--prueba] [--solo=cuerpo|caras|e
 | `ropa.py` | buzo, chaqueta, pantalón, puños, capucha, zapatos, parches, pliegues y pelo por mechones |
 | `xeno.py` | héroe: cabeza propia de bola y cara dibujada encima |
 | `sofia.py`, `mateo.py`, `bruno.py`, `mama.py` | medidas, colores, ropa y pelo de cada uno |
-| **Sofía (cambio del dueño, 27 dic)** | cabeza lisa como Xeno: `class Sofia(Xeno)`, misma cara de trazo, con pestañas, iris verde y pelo de una pieza. Sus expresiones usan las claves de Xeno (`ojo`, `boca`, `ceja`), no las de `humano.py`. Lo que este documento diga de ella como secundaria realista ya no vale |
+| **Cabezas lisas (cambio del dueño, 27 dic)** | los 5 heredan de `Xeno` (`class Sofia(Xeno)`, etc.): bola lisa, cara de trazo, contorno grueso. Pelo de una pieza con `casco_liso`, dibujos en la cara con `en_cara`. Todas las expresiones usan las claves de Xeno (`ojo`, `ab`, `boca`, `ceja`, `ceja_giro`, `mira`, `rubor`, `gota`), no las de `humano.py`. Bocas: raya, triste, nervioso, sonrisa, picara, dientitos, grunido, abierta, o, risa. Lo que este documento diga de secundarios con cara realista ya no vale |
 | `hoja.py` | poses, expresiones y render de las hojas |
 
 ## Medidas (metros; X = su izquierda, −Y = hacia la cámara, Z = arriba)
