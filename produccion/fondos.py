@@ -81,12 +81,12 @@ def _suelo(pi, W, y0, y1, d, a, b, ju=None):
 def _fondo(c, x0, x1, y, z0, z1, m): c.cara([(x0, y, z0), (x1, y, z0), (x1, y, z1), (x0, y, z1)], m)
 def patio():
     """patio del colegio: cancha con lineas, edificio con ventanas, reja, arboles, banca y arco"""
-    n0 = len(Malla.todas); pi = Cajas(); _suelo(pi, 14, -9, 13, 2., toon('#D98C5F', '#9A5A66'), toon('#D58659', '#955662')); li = toon('#F7E9D2', '#B79AA6')
+    n0 = len(Malla.todas); pi = Cajas(); _suelo(pi, 26, -9, 13, 2., toon('#D98C5F', '#9A5A66'), toon('#D58659', '#955662')); li = toon('#F7E9D2', '#B79AA6')
     for y in (-2.2, 5.5): pi.caja(-14, 14, y, y + .09, 0, .004, li)
     for x in (-5.2, 5.2): pi.caja(x, x + .09, -9, 13, 0, .004, li)
     P = [(1.6 * math.cos(q), 3 + 1.6 * math.sin(q)) for q in np.linspace(0, 2 * math.pi, 41)]
     for (x0, y0), (x1, y1) in zip(P, P[1:]): k = .95; pi.cara([(x0 * k, 3 + (y0 - 3) * k, .005), (x0, y0, .005), (x1, y1, .005), (x1 * k, 3 + (y1 - 3) * k, .005)], li)
-    pi.caja(-16, 16, 9.4, 14, 0, .06, toon('#8FB56A', '#557A62')); pi.cierra('piso')
+    pi.caja(-60, 60, 9.4, 33, 0, .06, toon('#8FB56A', '#557A62')); pi.cierra('piso')
     ci = Cajas(); _fondo(ci, -40, 40, 34, -2, 26, plano('#9FD3EE')); _fondo(ci, -40, 40, 33.8, -2, 7, plano('#CDE9F0'))
     for x, z, w in ((-12, 11, 5), (3, 13.5, 6.5), (14, 10, 4)):
         for dx, dz, r in ((0, 0, 1.), (.3, .10, .6), (-.32, .06, .5)): ci.caja(x + (dx - r / 2) * w, x + (dx + r / 2) * w, 33.4, 33.5, z + dz * w - r * .5, z + dz * w + r * .7, plano('#F6FBFA'))

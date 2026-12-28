@@ -46,3 +46,50 @@ class Cordon:
             w = .012 * math.sin(t * 6 + sg); h = max(.02, A[2] - piso); e = lambda x, y, z: [*(A + l * sg * x + d * y)[:2], z]; P = [A, A + l * sg * .025 + [0, 0, .016], A + l * sg * .052 + d * .008 + [0, 0, -.004], e(.066, .018, piso + h * .55), e(.074, .030, piso + h * .22), e(.090, .044, piso + .016 + alza), e(.10 + L * .30, .052 + w, piso + .008 + alza), e(.10 + L * .62, .020 + w, piso + .008), e(.10 + L, .075 - w, piso + .008)]
             P = remuestrea(np.array(P), 26); V = tubo(P, np.r_[np.full(23, s.r), s.r * 1.25, s.r * 1.25, s.r * .9], 8); m.pon(V)
     def fuera(s): [m.pon(m.V * 0 + [0, -60, 0]) for m in s.m]
+def _cosa(c, nombre, **k): return Objeto(c.V, c.F, c.mats, np.array(c.M), nombre=nombre, **k)
+def tablero():
+    """marcador gigante del gimnasio, 3,2 x 1,5 m; el origen es el centro de abajo"""
+    c = Cajas(); a, b, l, r = toon('#3A3F6E', '#24274C'), toon('#C9554E', '#84384F'), plano('#FFD873'), plano('#FF6B5A'); c.caja(-1.6, 1.6, -.22, .22, 0, 1.5, a); c.caja(-1.66, 1.66, -.26, .26, 1.42, 1.56, b); c.caja(-1.66, 1.66, -.26, .26, -.04, .08, b); c.caja(-.06, .06, -.05, .05, 1.5, 1.75, a)
+    S = ('abcdef', 'bc', 'abged', 'abgcd')
+    def dig(x, n):
+        w, h, e = .22, .27, .05; Q = dict(a=(0, w, 2 * h - e, 2 * h), g=(0, w, h - e / 2, h + e / 2), d=(0, w, 0, e), f=(0, e, h, 2 * h), b=(w - e, w, h, 2 * h), e=(0, e, 0, h), c=(w - e, w, 0, h))
+        for q in S[n]: x0, x1, z0, z1 = Q[q]; c.caja(x + x0, x + x1, -.24, -.22, .45 + z0, .45 + z1, l)
+    dig(-1.25, 0); dig(-.88, 3); dig(.62, 0); dig(1.0, 3); [c.caja(-.05, .05, -.24, -.22, z, z + .1, r) for z in (.55, .82)]
+    for x in (-1.25, .62): c.caja(x, x + .6, -.24, -.22, 1.14, 1.2, r)
+    return _cosa(c, 'tablero', contorno=2.4, grueso=2.)
+def _losa(P, y0, y1): n = len(P); V = [(x, y0, z) for x, z in P] + [(x, y1, z) for x, z in P] + [(0, y0, 0), (0, y1, 0)]; return V, [(2 * n, (i + 1) % n, i, -1) for i in range(n)] + [(2 * n + 1, n + i, n + (i + 1) % n, -1) for i in range(n)] + [(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)]
+def chancla():
+    """sandalia: suela en forma de pie y dos tiras en V"""
+    q = np.linspace(0, 2 * math.pi, 26, endpoint=False); P = [((.047 + .012 * math.sin(a) - .010 * math.exp(-((math.sin(a) + .25) / .3) ** 2)) * math.cos(a), .135 * math.sin(a)) for a in q]; V, F = _losa(P, -.010, .014); o = Objeto(V, F, [toon('#E0527A', '#8E3462')], nombre='chancla')
+    V2, F2 = _losa([(x * .86, z * .92) for x, z in P], -.0135, -.009); o2 = Objeto(V2, F2, [toon('#F7A9BE', '#A8627E')], contorno=.8, grueso=0, nombre='plantilla'); t = [Objeto(tubo(remuestrea(np.array([(0, -.012, .075), (s * .022, -.040, .045), (s * .046, -.034, .0), (s * .050, -.006, -.035)]), 12), np.full(12, .0085), 6), tubo_caras(12, 6), [toon('#F7C948', '#B97A3A')], contorno=1., grueso=.8, nombre='tira') for s in (-1, 1)]; f = o.pon
+    def pon(p, R=None, k=1.): f(p, R, k); [x.pon(p, R, k) for x in (o2, *t)]; return o
+    o.pon = pon; return o
+class Curita:
+    """curita en la rodilla izquierda de Sofia, por encima del pantalon"""
+    def __init__(s, p):
+        c = Cajas(); c.caja(-.050, .050, -.004, .004, -.017, .017, toon('#F2B98A', '#B07A72')); c.caja(-.017, .017, -.006, .004, -.015, .015, toon('#FBE3CC', '#C49E98')); s.o = _cosa(c, 'curita', contorno=1.1); s.p = p; s.h = p.c.H[HUESO['lowerleg01.L']] + np.array([.0, -.078, -.02])
+    def __call__(s, E, no): M = s.p.M[HUESO['lowerleg01.L']]; s.o.fuera() if no else s.o.pon(M[:, :3] @ s.h + M[:, 3], M[:, :3] @ rot(0, 28, 0), 1.25)
+def florero():
+    A_ = np.linspace(0, 2 * math.pi, 12, endpoint=False); R = [(.045, 0), (.075, .05), (.085, .11), (.06, .18), (.038, .22), (.055, .25)]; V = [(r * math.cos(a), r * math.sin(a), z) for r, z in R for a in A_]; F = np.array([(i * 12 + j, i * 12 + (j + 1) % 12, (i + 1) * 12 + (j + 1) % 12, (i + 1) * 12 + j) for i in range(5) for j in range(12)])
+    o = Objeto(V, F, [toon('#5E8FD0', '#3C5796'), toon('#F7F1E5', '#B9AEC6')], idm=np.array([1 if i == 2 else 0 for i in range(5) for _ in range(12)]), nombre='florero', liso=True); c = Cajas()
+    for x, y, h, k in ((-.05, 0, .42, '#E0527A'), (.05, .02, .46, '#F7C948'), (0, -.03, .52, '#FFFFFF')): c.caja(x * .4 - .004, x * .4 + .004, y - .004, y + .004, .2, h, toon('#5E9A56', '#3C6A5C')); c.caja(x - .035, x + .035, y - .02, y + .02, h - .03, h + .035, toon(k, '#A05A7E')); c.caja(x - .014, x + .014, y - .026, y - .02, h - .01, h + .014, toon('#F2933B', '#B0564A'))
+    q = _cosa(c, 'flores'); f = o.pon
+    def pon(p, R=None, k=1.): f(p, R, k); q.pon(p, R, k); return o
+    o.pon = pon; return o
+class Trozos:
+    """pedazos que saltan desde un punto (florero, astillas)"""
+    def __init__(s, n=16, colores=(('#5E8FD0', '#3C5796'), ('#F7F1E5', '#B9AEC6')), k=.05, semilla=4):
+        r = s.r = random.Random(semilla); s.g = []
+        for i in range(n): a = [r.uniform(.5, 1.) * k for _ in range(3)]; V = [(-a[0], 0, -a[2]), (a[0], .006, -a[2] * .6), (a[1] * .3, 0, a[2]), (-a[0], .012, -a[2]), (a[0], .018, -a[2] * .6), (a[1] * .3, .012, a[2])]; s.g.append((Objeto(V, [(0, 1, 2, -1), (5, 4, 3, -1), (0, 3, 4, 1), (1, 4, 5, 2), (2, 5, 3, 0)], [toon(*colores[i % len(colores)])], contorno=1.2, grueso=.8, nombre='trozo'), np.array([r.uniform(-1, 1), r.uniform(-1, .5), r.uniform(.3, 1.6)]), r.uniform(200, 700)))
+    def pon(s, p, t, fuerza=1.2, piso=0.):
+        for o, v, g in s.g:
+            if t <= 0: o.fuera(); continue
+            tc = (v[2] * fuerza + math.sqrt((v[2] * fuerza) ** 2 + 19.6 * max(0, p[2] - piso))) / 9.8; q = min(t, tc); x = np.asarray(p, float) + v * fuerza * q + [0, 0, -4.9 * q * q]; x[2] = max(x[2], piso + .012); o.pon(x, rot(90 if t >= tc else g * q, g * .7 * q, g * .3 * tc))
+    def fuera(s): [o.fuera() for o, *_ in s.g]
+def balon():
+    V, F = bola(16, 12); n = np.arange(len(F)); return Objeto(V * .11, F, [toon('#F7F1E5', '#A99CBC'), toon('#C9554E', '#84384F')], idm=((n // 16 // 3 + (n % 16) // 4) % 2).astype(int), liso=True, nombre='balon')
+def cable():
+    """cable recto entre dos puntos: pon2(a, b)"""
+    m_ = Malla('cable', tubo(np.linspace((0, -60, 0), (0, -60, 1), 8), np.full(8, .012), 6), tubo_caras(8, 6), [toon('#2F3358', '#1E2142')], contorno=1., grueso=.8)
+    class C: pon2 = staticmethod(lambda a, b: m_.pon(tubo(remuestrea(np.array([a, b], float), 8), np.full(8, .012), 6))); fuera = staticmethod(lambda: C.pon2((0, -60, 0), (0, -60, 1)))
+    return C
