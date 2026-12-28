@@ -11,10 +11,10 @@ Sale de `estilo-niko`. Reglas del dueño: `CLAUDE.md`. Detalle fino: `analisis/`
 | Análisis de 5 videos y del canal | Hecho. Solo 2 medidos con archivo; los otros 3, incluido el principal, solo con Gemini |
 | Personajes | **APROBADOS por el dueño el 28 dic 2026:** Xeno y Sofía con cabeza lisa; Mateo, Bruno y la mamá con cara detallada |
 | Tema, voz y canal | El dueño aprobó los personajes sin objetar la propuesta: poderes e injusticia en el colegio, voz real, canal jxseng. La prueba va sin su voz porque aún no la ha grabado |
-| Prueba de 5 a 10 s | **No empezada.** `produccion/escenas/ejemplo.py` solo comprueba que el motor funciona |
+| Prueba de 5 a 10 s | **Hecha el 28 dic: `produccion/escenas/prueba1.py`, «Tres segundos» (9,55 s).** Falta que el dueño la apruebe |
 | Videos completos con este estilo | **Ninguno.** Las secciones 2 a 5 son lo medido en la referencia más las decisiones de arriba, no una receta ya probada en un video publicado |
 
-**Siguiente paso:** con el sí del dueño, escribir y animar la prueba, compararla con la referencia, corregirla, mostrarla y esperar su aprobación.
+**Siguiente paso:** esperar la opinión del dueño sobre la prueba 1. Medidas del borrador: planos de 1,36 s de media, cámara +6 %/s, 0 cuadros repetidos, 151 palabras por minuto, −14,1 LUFS. Voz del narrador inventada y provisional.
 
 ## 1. PERSONAJES
 Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `personajes/`; colores exactos, medidas, huesos y claves, en `analisis/diseno.md`. Imágenes: `personajes/hojas/` (`elenco_nuevo.png`, `<nombre>.png`, `<nombre>_caras.png`).
@@ -49,8 +49,9 @@ La cara cambia **de golpe, en 1 cuadro**; el cuerpo tarda. Los ojos y cejas se m
 Guía completa con números: `analisis/guia_estilo.md`. Quince reglas para revisar: su sección 12.
 
 - **Dibujo:** 3D con sombreado de cómic: 2 tonos por material, sombra de borde duro y sombra proyectada. Contorno `#1C142E`, nunca negro puro. Cabeza: trazo de 0,028 de su diámetro. Las sombras van a morado o azul, nunca gris.
-- **Fondos** [falta construirlos; hoy solo existe `cuarto()` en `hoja.py`, muy simple]: propios, altos, con fuga detrás de la cabeza; líneas moradas o marrones de 3–6 px; una familia de color en ~80 % y un acento de hasta 10 %. En primer plano, desenfoque sigma 6–12 px; en general, nítidos. Mínimo 4 capas de profundidad.
-- **Letra** [P: sin elegir todavía]: tiza blanca a mano en mayúsculas para fichas y datos; palo seco alto y estrecho para contadores (300 px de alto). Tiene que ser libre (OFL) y guardarse en la rama con su licencia.
+- **Fondos:** `produccion/fondos.py` (`pasillo()` de colegio; `Cajas` para construir otros). Reglas: propios, altos, con fuga detrás de la cabeza; líneas moradas o marrones de 3–6 px; una familia de color en ~80 % y un acento de hasta 10 %. En primer plano, desenfoque sigma 6–12 px; en general, nítidos. Mínimo 4 capas de profundidad.
+- **Letra** [P]: Cabin Sketch Bold (OFL, en `assets/letras/`) para contadores y tiza, con borde `#1C142E`. Se usa con `acabado.tiza`.
+- **Acabado** (`produccion/acabado.py`): si la escena define `acabado(gente, fondo, t)`, `animar.py` rinde dos capas y ahí se añaden desenfoque del fondo, mundo congelado sin color, pincel, luz cálida, haz, motas, tiza, líneas de velocidad, destello y viñeta.
 - **Subtítulos:** la referencia **no usa** [M]. Si el dueño los pide: una línea de 2–4 palabras en y 1300–1420.
 - **Textos en pantalla:** ficha congelada con marco de papel `#F7F1E5` y tiza (4 cuadros por letra, unos 3 s), contadores, etiquetas de fecha. Son objetos del mundo, no carteles pegados.
 - **Cámara:** se acerca en 8 de cada 10 planos, +3 a +7 % por segundo, y se queda quieta antes del corte. Inclinada 5–12° solo en peligro. En vertical, usar movimientos de cara a manos y de suelo a cara.
@@ -174,8 +175,8 @@ Orden: analistas → diseñador → programador → analistas comparan → se co
 ## 8. PENDIENTES
 **Falta**
 1. Grabación de la voz real y permiso que nombre el canal.
-2. La prueba de 5 a 10 s.
-3. Fondos propios detallados, letra, fichas de tiza y contadores, desenfoque de fondo, melodía propia.
+2. Opinión del dueño sobre la prueba 1. Para rehacerla: voces con `voces/prueba1.json`, plan de sonido en `produccion/planes/prueba1.json` (tomas elegidas: n1_1 a 1,1; n2_0 a 1,08; n3_2; n4_2).
+3. Más fondos además del pasillo, ficha de presentación con marco de papel, melodía propia más larga.
 4. Pulir personajes: manchitas de brillo en la ropa, bajos del pantalón algo dentados, puntitos en el cuello de Bruno y Xeno, Bruno se ve algo mayor, pelo largo de Sofía sin movimiento propio (sigue a la cabeza y la espalda).
 5. Medir el video principal (`KucxF6NyP8k`): hace falta que el dueño ponga el archivo en su carpeta.
 6. **v55** «Primera cita que se repite 12 veces» (estilo anterior, aprobado): faltan los audios de sus amigos. Guion, tiempos y decorados en la rama `videos-geopolitica`, carpeta `videos-geopolitica/v55/`. Hojas para grabar, copiadas aquí: `pendientes/v55/hojas/`. Después: cortar audios como `v56/recorta_amigos.py`, música, mezcla, composición V55, miniatura y render (~3 h).
