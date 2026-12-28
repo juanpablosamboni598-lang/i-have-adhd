@@ -55,6 +55,11 @@ const closedEyes = (up) => {
 const gotas = (x, y) => `<path d="M-${x} ${y} q-6 22 4 34 q10 -12 -4 -34Z" fill="#8FD8FF" stroke="#1A1424" stroke-width="3"/><path d="M${x} ${y} q6 22 -4 34 q-10 -12 4 -34Z" fill="#8FD8FF" stroke="#1A1424" stroke-width="3"/>`;
 const sudor = (x, y) => `<path d="M${x} ${y} q-10 18 0 26 q10 -8 0 -26Z" fill="#8FD8FF" stroke="#1A1424" stroke-width="3"/>`;
 
+// vuelta −1…1 = la cabeza gira a un lado: el mismo dibujo, con cada capa desplazada según su profundidad (0 = de frente, idéntico)
+const gira = (v, k, s) => (v ? `<g transform="translate(${(v * k).toFixed(1)} 0)">${s}</g>` : s);
+const cejasDe = (b, cejas) => (cejas ? [BROW[cejas[0]][0], BROW[cejas[1]][1]] : BROW[b]);
+const bocaDe = (m) => MOUTH[m] || m;   // nombre de MOUTH o un trozo de SVG hecho con las mismas piezas
+
 // ---------- NICO ----------
 const nHairBack = (K) => {
   const c = [[-92, -10, 44], [-70, -58, 50], [-30, -86, 52], [18, -90, 54], [62, -66, 50], [94, -20, 44], [-104, 30, 30], [106, 30, 30]];
@@ -67,7 +72,8 @@ const rizoPregunta = () => {
 };
 const nHairFront = () => rizos([[-66, -34, 30], [-30, -48, 32], [8, -52, 32], [46, -44, 30], [78, -22, 26]]) + rizoPregunta();
 const nOrejas = (K) => `<ellipse cx="-100" cy="34" rx="18" ry="24" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="5"/><ellipse cx="100" cy="34" rx="18" ry="24" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="5"/>`;
-const nFace = (K) => nOrejas(K) + `<path d="M-96 0 Q-100 96 -40 122 Q0 136 40 122 Q100 96 96 0 Q96 -66 0 -70 Q-96 -66 -96 0Z" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="6"/>` + [[-60, 64], [-48, 72], [-70, 74], [60, 64], [48, 72], [70, 74]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.2" fill="#B5683E" opacity="0.75"/>`).join('') + `<path d="M-4 56 q6 8 12 0" stroke="#B9774C" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+const nOvalo = (K) => `<path d="M-96 0 Q-100 96 -40 122 Q0 136 40 122 Q100 96 96 0 Q96 -66 0 -70 Q-96 -66 -96 0Z" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="6"/>`;
+const nRasgos = ([nx, ny] = [0, 0]) => [[-60, 64], [-48, 72], [-70, 74], [60, 64], [48, 72], [70, 74]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.2" fill="#B5683E" opacity="0.75"/>`).join('') + `<path d="M${-4 + nx} ${56 + ny} q6 8 12 0" stroke="#B9774C" stroke-width="4" fill="none" stroke-linecap="round"/>`;
 const EXN = { // cejas, ojos (o cerrados), boca, extra
   normal: ['normal', [0, 0], {}, 'normal', ''], sonrisa: ['normal', [0, 1], {}, 'sonrisa', blush(0.35)],
   sorprendido: ['alto', [0, 0], { rx: 24, ry: 31, iris: 12 }, 'abierta', ''], sonrojado: ['triste', [6, 4], {}, 'ondulada', blush(0.85)],
@@ -77,11 +83,14 @@ const EXN = { // cejas, ojos (o cerrados), boca, extra
   decidido: ['enojado', [0, 0], { ry: 24 }, 'chueca', ''], triste: ['triste', [0, 6], {}, 'triste', ''],
   picaro: ['picaro', [-6, 2], { ry: 22 }, 'chueca', blush(0.3)],
 };
-const ojos = (K, c, look, kw, p) => (look === 'arriba' ? closedEyes(true) : look === 'abajo' || p >= 0.97 ? closedEyes(false) : eye(K, c, -38, 'l', look, kw, p) + eye(K, c, 38, 'r', look, kw, p));
-export const nicoCabeza = (K, exp = 'normal', { mirada, parpadeo = 0, boca } = {}) => {
+// p y look admiten un valor por ojo, [izquierdo, derecho] en pantalla: guiños y bizco
+const ojoCerrado = (up, i) => closedEyes(up).split('/>')[i] + '/>';
+const ojos2 = (K, c, look, kw, p) => { const L = Array.isArray(look[0]) ? look : [look, look], Q = Array.isArray(p) ? p : [p, p]; return [-38, 38].map((cx, i) => (Q[i] >= 0.97 ? ojoCerrado(false, i) : eye(K, c, cx, i ? 'r' : 'l', L[i], kw, Q[i]))).join(''); };
+const ojos = (K, c, look, kw, p) => (Array.isArray(p) || Array.isArray(look[0]) ? ojos2(K, c, look, kw, p) : look === 'arriba' ? closedEyes(true) : look === 'abajo' || p >= 0.97 ? closedEyes(false) : eye(K, c, -38, 'l', look, kw, p) + eye(K, c, 38, 'r', look, kw, p));
+export const nicoCabeza = (K, exp = 'normal', { mirada, parpadeo = 0, boca, cejas: cc, vuelta: v = 0, nariz, extra = '' } = {}) => {
   const [b, l, kw, m, x] = EXN[exp];
-  const cejas = BROW[b].map((d) => `<path d="${d}" stroke="${NICO.HAIR2}" stroke-width="9" fill="none" stroke-linecap="round"/>`).join('');
-  return defs(K, NICO) + nHairBack(K) + nFace(K) + cejas + ojos(K, NICO, mirada || l, kw, parpadeo) + MOUTH[boca || m] + x + nHairFront();
+  const cejas = cejasDe(b, cc).map((d) => `<path d="${d}" stroke="${NICO.HAIR2}" stroke-width="9" fill="none" stroke-linecap="round"/>`).join('');
+  return defs(K, NICO) + gira(v, -8, nHairBack(K)) + gira(v, -12, nOrejas(K)) + nOvalo(K) + gira(v, 18, nRasgos(nariz) + cejas + ojos(K, NICO, mirada || l, kw, parpadeo) + bocaDe(boca || m) + x + extra) + gira(v, 9, nHairFront());
 };
 const nLeg = (K, x1, x2) => `<path d="M${x1} 440 L${x2} 790" stroke="${OUT}" stroke-width="50" stroke-linecap="round"/><path d="M${x1} 440 L${x2} 790" stroke="url(#skA_${K})" stroke-width="38" stroke-linecap="round"/><path d="M${x2 - 1} 690 L${x2} 785" stroke="${OUT}" stroke-width="52"/><path d="M${x2 - 1} 694 L${x2} 785" stroke="#F4F4FA" stroke-width="40"/><path d="M${x2 - 21} 712 H${x2 + 19} M${x2 - 21} 726 H${x2 + 19}" stroke="#E8344A" stroke-width="6"/>`;
 const nShoe = (x, d) => `<path d="M${x - 30 * d} 790 Q${x - 32 * d} 768 ${x} 766 Q${x + 52 * d} 768 ${x + 62 * d} 806 L${x + 62 * d} 830 L${x - 32 * d} 830Z" fill="#E8344A" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/><path d="M${x - 32 * d} 816 H${x + 62 * d}" stroke="#FFFFFF" stroke-width="10"/><path d="M${x - 6 * d} 778 l${12 * d} 6 m0 -12 l${12 * d} 6" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>`;
@@ -133,10 +142,11 @@ const EXG = {
   enojado: ['enojado', [0, 2], { ry: 15 }, 'enojado', ''], pensando: ['pensando', [8, -6], {}, 'chueca', ''], preocupado: ['triste', [0, 4], {}, 'ondulada', sudor(86, 10)],
   asustado: ['alto', [0, 0], { rx: 21, ry: 25, iris: 10 }, 'abierta', sudor(86, 10)], decidido: ['enojado', [0, 2], { ry: 15 }, 'chueca', ''], triste: ['triste', [0, 4], {}, 'triste', ''], picaro: ['picaro', [-5, 2], { ry: 15 }, 'chueca', ''],
 };
-export const ramiroCabeza = (K, exp = 'normal', { mirada, parpadeo = 0, boca } = {}) => {
+export const ramiroCabeza = (K, exp = 'normal', { mirada, parpadeo = 0, boca, cejas: cc, vuelta: v = 0 } = {}) => {
   const [b, l, kw, m, x] = EXG[exp];
-  const cejas = BROW[b].map((d) => `<path d="${d}" stroke="${OUT}" stroke-width="17" fill="none" stroke-linecap="round"/><path d="${d}" stroke="${RAMIRO.HAIR}" stroke-width="11" fill="none" stroke-linecap="round"/>`).join('');
-  return gDefs(K) + gFace(K) + ojos(K, RAMIRO, mirada || l, { rx: 18, ry: 20, iris: 13, ...kw }, parpadeo) + (exp === 'llorando' ? gotas(42, 56) : '') + MOUTH[boca || m] + gBigote + cejas + gGorra + x;
+  const cejas = cejasDe(b, cc).map((d) => `<path d="${d}" stroke="${OUT}" stroke-width="17" fill="none" stroke-linecap="round"/><path d="${d}" stroke="${RAMIRO.HAIR}" stroke-width="11" fill="none" stroke-linecap="round"/>`).join('');
+  const F = gFace(K), i = F.indexOf('<path d="M-62 56');   // los rasgos se desplazan; el óvalo y las orejas, no
+  return gDefs(K) + F.slice(0, i) + gira(v, 16, F.slice(i) + ojos(K, RAMIRO, mirada || l, { rx: 18, ry: 20, iris: 13, ...kw }, parpadeo) + (exp === 'llorando' ? gotas(42, 56) : '') + bocaDe(boca || m) + gBigote + cejas) + gira(v, 6, gGorra) + x;
 };
 const gLeg = (x1, x2) => `<path d="M${x1} 450 L${x2} 790" stroke="${OUT}" stroke-width="62" stroke-linecap="round"/><path d="M${x1} 450 L${x2} 790" stroke="#1C2236" stroke-width="50" stroke-linecap="round"/><path d="M${x1 + 8} 470 L${x2 + 8} 780" stroke="#2E3654" stroke-width="8" opacity="0.7"/>`;
 const gShoe = (x, d) => `<path d="M${x - 34 * d} 792 Q${x - 34 * d} 772 ${x} 772 Q${x + 56 * d} 774 ${x + 66 * d} 810 L${x + 66 * d} 830 L${x - 34 * d} 830Z" fill="#141018" stroke="${OUT}" stroke-width="5"/><path d="M${x - 14 * d} 782 q20 -6 40 2" stroke="#4A4458" stroke-width="4" fill="none"/>`;
@@ -167,11 +177,14 @@ export const ramiroCuerpo = (K, pose = 'normal', linterna) => {
 // ---------- MANOLO ----------
 const BE = '#EADBC4', BE2 = '#C9B494', BEH = '#FFF6E8';
 const mDefs = (K) => `<defs><radialGradient id="skA_${K}" cx="0.38" cy="0.3" r="0.85"><stop offset="0" stop-color="${BEH}"/><stop offset="0.65" stop-color="${BE}"/><stop offset="1" stop-color="${BE2}"/></radialGradient><linearGradient id="vs_${K}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3A3048"/><stop offset="0.5" stop-color="#5A4A70"/><stop offset="1" stop-color="#2E2638"/></linearGradient><linearGradient id="wg_${K}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F6FF"/><stop offset="1" stop-color="#A8AEC4"/></linearGradient></defs>`;
-export const manoloCabeza = (K) => mDefs(K) + `<path d="M-86 10 Q-90 -96 0 -100 Q90 -96 86 10 Q84 110 0 132 Q-84 110 -86 10Z" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="6"/><ellipse cx="-34" cy="-50" rx="26" ry="12" fill="#FFFFFF" opacity="0.6" transform="rotate(-20 -34 -50)"/><ellipse cx="-34" cy="34" rx="9" ry="12" fill="#3A3048"/><ellipse cx="34" cy="34" rx="9" ry="12" fill="#3A3048"/><circle cx="-37" cy="30" r="3" fill="#FFFFFF"/><circle cx="31" cy="30" r="3" fill="#FFFFFF"/><path d="M-54 10 q16 -8 34 -2 M20 8 q18 -6 34 2" stroke="${BE2}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-4 56 q4 10 10 4" stroke="${BE2}" stroke-width="4" fill="none"/><path d="M-16 92 H16" stroke="#A88A6A" stroke-width="5" stroke-linecap="round"/><g transform="rotate(-12 0 -60)"><path d="M-100 -20 Q-112 -120 -10 -126 Q96 -132 104 -30 Q90 -44 76 -34 Q66 -60 40 -50 Q20 -74 -6 -56 Q-30 -78 -52 -52 Q-76 -66 -84 -36 Q-94 -40 -100 -20Z" fill="url(#wg_${K})" stroke="${OUT}" stroke-width="5"/><path d="M-70 -96 q20 -14 40 -4 M-10 -110 q24 -12 46 2 M40 -100 q20 -6 34 10" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-104 -24 q-14 30 4 46 M104 -32 q14 26 -2 44" stroke="url(#wg_${K})" stroke-width="14" fill="none" stroke-linecap="round"/></g>`;
+const mCabeza = (K) => `<path d="M-86 10 Q-90 -96 0 -100 Q90 -96 86 10 Q84 110 0 132 Q-84 110 -86 10Z" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="6"/><ellipse cx="-34" cy="-50" rx="26" ry="12" fill="#FFFFFF" opacity="0.6" transform="rotate(-20 -34 -50)"/><ellipse cx="-34" cy="34" rx="9" ry="12" fill="#3A3048"/><ellipse cx="34" cy="34" rx="9" ry="12" fill="#3A3048"/><circle cx="-37" cy="30" r="3" fill="#FFFFFF"/><circle cx="31" cy="30" r="3" fill="#FFFFFF"/><path d="M-54 10 q16 -8 34 -2 M20 8 q18 -6 34 2" stroke="${BE2}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-4 56 q4 10 10 4" stroke="${BE2}" stroke-width="4" fill="none"/><path d="M-16 92 H16" stroke="#A88A6A" stroke-width="5" stroke-linecap="round"/><g transform="rotate(-12 0 -60)"><path d="M-100 -20 Q-112 -120 -10 -126 Q96 -132 104 -30 Q90 -44 76 -34 Q66 -60 40 -50 Q20 -74 -6 -56 Q-30 -78 -52 -52 Q-76 -66 -84 -36 Q-94 -40 -100 -20Z" fill="url(#wg_${K})" stroke="${OUT}" stroke-width="5"/><path d="M-70 -96 q20 -14 40 -4 M-10 -110 q24 -12 46 2 M40 -100 q20 -6 34 10" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-104 -24 q-14 30 4 46 M104 -32 q14 26 -2 44" stroke="url(#wg_${K})" stroke-width="14" fill="none" stroke-linecap="round"/></g>`;
+export const manoloCabeza = (K, { vuelta: v = 0 } = {}) => { const S = mCabeza(K), a = S.indexOf('<ellipse cx="-34" cy="34"'), b = S.indexOf('<g transform="rotate(-12'); return mDefs(K) + S.slice(0, a) + gira(v, 18, S.slice(a, b)) + gira(v, 6, S.slice(b)); };
 const joint = (K, [x, y], r = 16) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="4"/>`;
 const limb = (K, path, w = 40) => `<path d="${path}" stroke="${OUT}" stroke-width="${w + 12}" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="${path}" stroke="url(#skA_${K})" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
 const mTorso = (K) => `<rect x="-22" y="80" width="44" height="44" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="5"/><path d="M-86 128 Q-100 300 -70 450 L70 450 Q100 300 86 128 Q44 112 0 114 Q-44 112 -86 128Z" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="6"/><path d="M-62 150 Q-74 300 -52 440 L52 440 Q74 300 62 150 L24 150 L0 230 L-24 150Z" fill="url(#vs_${K})" stroke="${OUT}" stroke-width="5"/>${[270, 320, 370].map((y) => `<circle cx="0" cy="${y}" r="5" fill="#FFD23F" stroke="${OUT}" stroke-width="2"/>`).join('')}<path d="M-30 128 L-2 142 L-30 156Z M30 128 L2 142 L30 156Z" fill="#E8344A" stroke="${OUT}" stroke-width="4"/><circle cx="0" cy="142" r="7" fill="#B8203A" stroke="${OUT}" stroke-width="3"/><path d="M-70 450 L70 450 L62 480 L-62 480Z" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="5"/>`;
-const mLegs = (K) => limb(K, 'M-34 470 L-40 640', 40) + limb(K, 'M-40 640 L-44 800', 38) + limb(K, 'M34 470 L40 640', 40) + limb(K, 'M40 640 L44 800', 38) + joint(K, [-40, 640]) + joint(K, [40, 640]) + `<rect x="-120" y="806" width="240" height="24" rx="10" fill="#7A7A88" stroke="${OUT}" stroke-width="5"/><path d="M0 806 V780" stroke="#7A7A88" stroke-width="12"/>`;
+// piernas = [[rodilla, pie], [rodilla, pie]]: un paso con las mismas piezas
+const PIES_M = [[[-40, 640], [-44, 800]], [[40, 640], [44, 800]]];
+const mLegs = (K, [[a, b], [c, d]] = PIES_M) => limb(K, `M-34 470 L${a.join(' ')}`, 40) + limb(K, `M${a.join(' ')} L${b.join(' ')}`, 38) + limb(K, `M34 470 L${c.join(' ')}`, 40) + limb(K, `M${c.join(' ')} L${d.join(' ')}`, 38) + joint(K, a) + joint(K, c) + `<rect x="-120" y="806" width="240" height="24" rx="10" fill="#7A7A88" stroke="${OUT}" stroke-width="5"/><path d="M0 806 V780" stroke="#7A7A88" stroke-width="12"/>`;
 const mArm = (K, [a, b, h]) => limb(K, `M${a[0]} ${a[1]} L${b[0]} ${b[1]}`, 34) + limb(K, `M${b[0]} ${b[1]} L${h[0]} ${h[1]}`, 30) + joint(K, a, 18) + joint(K, b, 14) + `<ellipse cx="${h[0]}" cy="${h[1]}" rx="18" ry="22" fill="url(#skA_${K})" stroke="${OUT}" stroke-width="4"/>`;
 const ML = [[-86, 150], [-104, 280], [-100, 400]];
 export const BRAZOS_MANOLO = {
@@ -181,9 +194,9 @@ export const BRAZOS_MANOLO = {
   acecha: [[[-86, 150], [-190, 190], [-172, 300]], [[86, 150], [190, 190], [172, 300]]],
   garra: [[[-86, 150], [-176, 90], [-150, -20]], [[86, 150], [176, 90], [150, -20]]],
 };
-export const manoloCuerpo = (K, pose = 'normal') => {
+export const manoloCuerpo = (K, pose = 'normal', piernas) => {
   const P = Array.isArray(pose) ? pose : BRAZOS_MANOLO[pose]; const L = mArm(K, P[0]), R = mArm(K, P[1]);
-  return mDefs(K) + mLegs(K) + (pose === 'cruzado' ? mTorso(K) + R + L : L + mTorso(K) + R);
+  return mDefs(K) + mLegs(K, piernas) + (pose === 'cruzado' ? mTorso(K) + R + L : L + mTorso(K) + R);
 };
 
 // ---------- componentes ----------
@@ -199,11 +212,11 @@ const Figura = ({ id, quien, x, y, escala, giro = 0, giroCabeza = 0, cuerpo, cab
     </g>
   </g>;
 };
-export const Nico = ({ id, exp, pose, parpadeo, mirada, boca, deEspaldas, ...r }) => (
-  <Figura id={id} quien="nico" pose={pose} {...r} cuerpo={deEspaldas ? nicoCuerpoEspalda(id, pose) : nicoCuerpo(id, pose)} cabeza={deEspaldas ? nicoCabezaEspalda(`${id}h`) : nicoCabeza(`${id}h`, exp, { parpadeo, mirada, boca })} />
+export const Nico = ({ id, exp, pose, parpadeo, mirada, boca, cejas, vuelta, nariz, extra, deEspaldas, ...r }) => (
+  <Figura id={id} quien="nico" pose={pose} {...r} cuerpo={deEspaldas ? nicoCuerpoEspalda(id, pose) : nicoCuerpo(id, pose)} cabeza={deEspaldas ? nicoCabezaEspalda(`${id}h`) : nicoCabeza(`${id}h`, exp, { parpadeo, mirada, boca, cejas, vuelta, nariz, extra })} />
 );
-export const DonRamiro = ({ id, exp, pose, parpadeo, mirada, boca, linterna, ...r }) => (
-  <Figura id={id} quien="ramiro" pose={pose} {...r} cuerpo={ramiroCuerpo(id, pose, linterna)} cabeza={ramiroCabeza(`${id}h`, exp, { parpadeo, mirada, boca })} />
+export const DonRamiro = ({ id, exp, pose, parpadeo, mirada, boca, cejas, vuelta, linterna, ...r }) => (
+  <Figura id={id} quien="ramiro" pose={pose} {...r} cuerpo={ramiroCuerpo(id, pose, linterna)} cabeza={ramiroCabeza(`${id}h`, exp, { parpadeo, mirada, boca, cejas, vuelta })} />
 );
 // Manolo no parpadea ni cambia de cara.
-export const Manolo = ({ id, pose, ...r }) => <Figura id={id} quien="manolo" pose={pose} {...r} cuerpo={manoloCuerpo(id, pose)} cabeza={manoloCabeza(`${id}h`)} />;
+export const Manolo = ({ id, pose, piernas, vuelta, ...r }) => <Figura id={id} quien="manolo" pose={pose} {...r} cuerpo={manoloCuerpo(id, pose, piernas)} cabeza={manoloCabeza(`${id}h`, { vuelta })} />;

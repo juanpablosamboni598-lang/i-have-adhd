@@ -13,7 +13,7 @@ export const AGUADA = aguada, PROF = { fondo: 1, medio: 1.15, personaje: 1.3, ce
 if (typeof document !== 'undefined') { const h = delayRender('textura'), i = new Image(); i.onload = () => i.decode().finally(() => continueRender(h)); i.src = aguada; }
 // Las mismas cámaras de pintar.py: sirven para poner personajes en metros
 export const CAM = { g1: camara({ x: -1.2, h: 1.5, z: -0.6, f: 1120, vy: 800, yaw: 25 }), g4: camara({ x: 1.15, h: 1.5, z: -0.35, f: 1120, vy: 770, yaw: -19 }), g2: camara({ x: 1.1, h: 1.95, z: -2.75, f: 1480, vy: 740, yaw: -9 }), g3: camara({ x: -0.9, h: 1.5, z: 0, f: 1480, vy: 830, yaw: 10 }) };
-const G = { g1: { f: g1f, m: g1m, luces: { noche: [l1, h1] } }, g4: { f: g4f, m: g4m, c: g4c, luces: { dia: [l4, h4] } }, g2: { f: g2f, luces: { noche: [l2, h2] } }, g3: { luces: { 10: [l310, h310, g3f10], 5: [l35, h35, g3f5] } } };
+export const G = { g1: { f: g1f, m: g1m, luces: { noche: [l1, h1] } }, g4: { f: g4f, m: g4m, c: g4c, luces: { dia: [l4, h4] } }, g2: { f: g2f, luces: { noche: [l2, h2] } }, g3: { luces: { 10: [l310, h310, g3f10], 5: [l35, h35, g3f5] } } };
 const todo = { position: 'absolute', left: 0, top: 0, width: 1080, height: 1920 };
 const mueve = (g, p, { zoom = 1, dx = 0, dy = 0 }) => ({ ...todo, transform: `translate(${dx * p}px,${dy * p}px) scale(${1 + (zoom - 1) * p})`, transformOrigin: `540px ${CAM[g].vy}px` });
 const Haz = ({ src, op, color, est }) => <div style={{ ...est, isolation: 'isolate', background: color, mixBlendMode: 'screen', opacity: op }}><Img src={src} style={{ ...todo, mixBlendMode: 'multiply' }} /></div>;
