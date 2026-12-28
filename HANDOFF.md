@@ -6,7 +6,7 @@ Sale de `produccion-videos`. Reglas y decisiones del dueño: `CLAUDE.md`.
 | Paso | Estado |
 |---|---|
 | Análisis de las 5 referencias | Hecho en otras ramas y traído aquí (`analisis/`). Solo dos videos medidos con archivo; el principal, `KucxF6NyP8k`, solo con Gemini: no está en la carpeta del dueño |
-| Plantilla de narración | `analisis/plantilla_niko.md`: detallada para Shorts. **Falta la versión para largos de 10 a 15 min** |
+| Plantilla de narración | `analisis/plantilla_niko.md`: hecha para largos (L1–L8, medida en dos videos enteros) y para Shorts (S1–S3). Los ejemplos de Shorts aún nombran a los personajes de jxseng |
 | Personajes | En diseño: `elenco/`. Esperan la aprobación del dueño |
 | Guion, largo y Short de prueba | Sin empezar |
 
