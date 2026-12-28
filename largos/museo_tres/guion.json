@@ -1,0 +1,2775 @@
+{
+ "titulo": "El museo cuenta tres",
+ "lineas": [
+  {
+   "id": "01_001",
+   "escena": 1,
+   "q": "narrador",
+   "t": "A medianoche, uno de ustedes será un cuadro.",
+   "e": "bajo, frío",
+   "seg": 2.5,
+   "pausa_despues": 0.3,
+   "imagen": "Desde 0,0: un buril sin mano talla una placa de latón bajo un marco dorado vacío; saltan chispas"
+  },
+  {
+   "id": "01_002",
+   "escena": 1,
+   "q": "narrador",
+   "t": "Son tres.",
+   "e": "seco",
+   "seg": 0.7,
+   "pausa_despues": 0.25,
+   "imagen": "Contrapicado: Nico, Don Ramiro y Manolo delante del marco. Boleto amarillo en la mano de Nico"
+  },
+  {
+   "id": "01_003",
+   "escena": 1,
+   "q": "narrador",
+   "t": "El museo solo cuenta dos.",
+   "e": "seco",
+   "seg": 1.6,
+   "pausa_despues": 0.3,
+   "imagen": "Inserto: contador de latón, un 2"
+  },
+  {
+   "id": "01_004",
+   "escena": 1,
+   "q": "narrador",
+   "t": "Si no cuenta tres, la puerta no abre.",
+   "e": "seco",
+   "seg": 2.5,
+   "pausa_despues": 0.3,
+   "imagen": "Inserto: puerta enorme cerrada; encima, un 3 encendido. Reloj: 11:10"
+  },
+  {
+   "id": "01_005",
+   "escena": 1,
+   "q": "narrador",
+   "t": "Al que falta ya le escriben la etiqueta.",
+   "e": "más bajo",
+   "seg": 2.5,
+   "pausa_despues": 2.2,
+   "imagen": "Detalle: el buril termina una letra // SIN VOZ: El buril se detiene. En la placa: «M». El polvo cae solo"
+  },
+  {
+   "id": "01_006",
+   "escena": 1,
+   "q": "nico",
+   "t": "¿Con eme de quién?",
+   "e": "susurro",
+   "seg": 1.3,
+   "pausa_despues": 1.0,
+   "imagen": "Plano medio de los tres. Nico y Don Ramiro giran despacio la cabeza hacia Manolo"
+  },
+  {
+   "id": "02_007",
+   "escena": 2,
+   "q": "narrador",
+   "t": "Veinte minutos antes, llegas tarde.",
+   "e": "ligero",
+   "seg": 1.6,
+   "pausa_despues": 0.25,
+   "imagen": "Vestíbulo con luz cálida. Nico entra corriendo, rizo en forma de «?»"
+  },
+  {
+   "id": "02_008",
+   "escena": 2,
+   "q": "narrador",
+   "t": "Es noche de museos. Cierran a las once.",
+   "e": "seco",
+   "seg": 2.7,
+   "pausa_despues": 0.25,
+   "imagen": "Reloj de pared: 10:50. Pocos visitantes"
+  },
+  {
+   "id": "02_009",
+   "escena": 2,
+   "q": "narrador",
+   "t": "Tu tarea era para hoy.",
+   "e": "seco",
+   "seg": 1.6,
+   "pausa_despues": 0.25,
+   "imagen": "Cuaderno de Nico: «Foto de un dinosaurio». Fecha tachada tres veces"
+  },
+  {
+   "id": "02_010",
+   "escena": 2,
+   "q": "narrador",
+   "t": "Técnicamente, hoy termina a medianoche. Haces fila con tu boleto.",
+   "e": "cómplice",
+   "seg": 3.3,
+   "pausa_despues": 2.3,
+   "imagen": "Nico se forma en la fila con el boleto en la mano // SIN VOZ: SIEMBRA muda: la señora de adelante mete su boleto en la ranura del torniquete. ¡Zas! Cae medio boleto a la urna. El contador sube de 8 a 9"
+  },
+  {
+   "id": "02_011",
+   "escena": 2,
+   "q": "ramiro",
+   "t": "¡Tú! El del pelo raro. ¿Tienes fuerza?",
+   "e": "mandón",
+   "seg": 2.6,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro asoma detrás de un marco enorme sobre un carrito"
+  },
+  {
+   "id": "02_012",
+   "escena": 2,
+   "q": "nico",
+   "t": "Más o menos.",
+   "e": "duda",
+   "seg": 1.0,
+   "pausa_despues": 0.25,
+   "imagen": "Primer plano: Nico mira sus brazos"
+  },
+  {
+   "id": "02_013",
+   "escena": 2,
+   "q": "ramiro",
+   "t": "Con eso alcanza. Empuja.",
+   "e": "práctico",
+   "seg": 1.5,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro señala una reja lateral abierta"
+  },
+  {
+   "id": "02_014",
+   "escena": 2,
+   "q": "narrador",
+   "t": "Te pones el boleto entre los dientes. Empujas.",
+   "e": "seco",
+   "seg": 2.7,
+   "pausa_despues": 2.1,
+   "imagen": "Nico empuja con el boleto amarillo en la boca // SIN VOZ: El carrito cruza la reja lateral. Letrero: «SOLO PIEZAS». Los tenis de Nico patinan hacia atrás"
+  },
+  {
+   "id": "02_015",
+   "escena": 2,
+   "q": "narrador",
+   "t": "Así entras al museo. Por donde te dicen.",
+   "e": "ligero",
+   "seg": 2.7,
+   "pausa_despues": 0.3,
+   "imagen": "Nico, ya adentro, se quita el boleto de la boca y se lo guarda en la mano"
+  },
+  {
+   "id": "02_016",
+   "escena": 2,
+   "q": "narrador",
+   "t": "Es un marco vacío. Pesa como si no.",
+   "e": "neutro",
+   "seg": 2.7,
+   "pausa_despues": 0.3,
+   "imagen": "Nico, chico, detrás del marco dorado"
+  },
+  {
+   "id": "02_017",
+   "escena": 2,
+   "q": "narrador",
+   "t": "Don Ramiro vigila este lugar hace cuarenta años.",
+   "e": "neutro",
+   "seg": 2.5,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro se endereza la gorra. En la cinta, un papelito amarillo"
+  },
+  {
+   "id": "02_018",
+   "escena": 2,
+   "q": "ramiro",
+   "t": "En cuarenta años no se me ha colado nadie.",
+   "e": "orgullo",
+   "seg": 2.8,
+   "pausa_despues": 0.8,
+   "imagen": "Dice esto mientras cierra la reja por la que acaba de pasar Nico"
+  },
+  {
+   "id": "02_019",
+   "escena": 2,
+   "q": "narrador",
+   "t": "Encuentras el dinosaurio. Le tomas la foto. Se te acaba la batería.",
+   "e": "rápido",
+   "seg": 4.0,
+   "pausa_despues": 0.3,
+   "imagen": "Sala del dinosaurio: flash; el celular se apaga con el dinosaurio en pantalla"
+  },
+  {
+   "id": "03_020",
+   "escena": 3,
+   "q": "narrador",
+   "t": "Y dan las once.",
+   "e": "seco",
+   "seg": 1.3,
+   "pausa_despues": 1.0,
+   "imagen": "Los últimos visitantes salen y el contador baja hasta 2. Campanada. La puerta enorme del vestíbulo se cierra de golpe"
+  },
+  {
+   "id": "03_021",
+   "escena": 3,
+   "q": "nico",
+   "t": "¡Se cerró sola!",
+   "e": "asustado",
+   "seg": 1.0,
+   "pausa_despues": 0.25,
+   "imagen": "Nico llega derrapando"
+  },
+  {
+   "id": "03_022",
+   "escena": 3,
+   "q": "ramiro",
+   "t": "Sola no. Con horario.",
+   "e": "trámite",
+   "seg": 1.5,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro mira su reloj, satisfecho"
+  },
+  {
+   "id": "03_023",
+   "escena": 3,
+   "q": "nico",
+   "t": "¿Quiénes quedamos? Uno, dos...",
+   "e": "contando",
+   "seg": 1.5,
+   "pausa_despues": 0.3,
+   "imagen": "Nico señala a Don Ramiro y luego a alguien junto al perchero"
+  },
+  {
+   "id": "03_024",
+   "escena": 3,
+   "q": "ramiro",
+   "t": "Te faltas tú, muchacho.",
+   "e": "paciente",
+   "seg": 1.3,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro le señala el pecho"
+  },
+  {
+   "id": "03_025",
+   "escena": 3,
+   "q": "nico",
+   "t": "Siempre me salto al que cuenta. Tres.",
+   "e": "risa corta",
+   "seg": 2.4,
+   "pausa_despues": 0.45,
+   "imagen": "Nico se toca el rizo"
+  },
+  {
+   "id": "03_026",
+   "escena": 3,
+   "q": "narrador",
+   "t": "El tercero es Manolo.",
+   "e": "seco",
+   "seg": 1.3,
+   "pausa_despues": 0.25,
+   "imagen": "Manolo junto al perchero, traje, pelo plateado, pañuelo amarillo en el bolsillo del pecho"
+  },
+  {
+   "id": "03_027",
+   "escena": 3,
+   "q": "narrador",
+   "t": "Es un maniquí de sastrería. Llegó el mismo año que Don Ramiro.",
+   "e": "seco",
+   "seg": 3.8,
+   "pausa_despues": 0.3,
+   "imagen": "Acercamiento a la mandíbula de madera"
+  },
+  {
+   "id": "03_028",
+   "escena": 3,
+   "q": "ramiro",
+   "t": "Buenas noches se dice, muchacho.",
+   "e": "ofendido",
+   "seg": 1.6,
+   "pausa_despues": 2.1,
+   "imagen": "Don Ramiro se quita la gorra ante Manolo // SIN VOZ: Nico saluda a Manolo con la mano. Espera. Baja la mano"
+  },
+  {
+   "id": "03_029",
+   "escena": 3,
+   "q": "narrador",
+   "t": "Sobre la puerta se enciende un tres.",
+   "e": "bajo",
+   "seg": 2.2,
+   "pausa_despues": 0.3,
+   "imagen": "Letrero luminoso: «SE ABRE CON 3»"
+  },
+  {
+   "id": "03_030",
+   "escena": 3,
+   "q": "narrador",
+   "t": "Junto a ella, el contador marca dos.",
+   "e": "bajo",
+   "seg": 2.2,
+   "pausa_despues": 0.45,
+   "imagen": "Los dos números en el mismo plano. 3 y 2"
+  },
+  {
+   "id": "03_031",
+   "escena": 3,
+   "q": "narrador",
+   "t": "Alguien no cuenta.",
+   "e": "bajo",
+   "seg": 1.0,
+   "pausa_despues": 0.38,
+   "imagen": "Los tres, de espaldas, mirando hacia arriba"
+  },
+  {
+   "id": "03_032",
+   "escena": 3,
+   "q": "ramiro",
+   "t": "Qué raro. Nunca había pedido tres.",
+   "e": "extrañado",
+   "seg": 2.1,
+   "pausa_despues": 0.3,
+   "imagen": "Perfil de Don Ramiro; evita mirar a Nico"
+  },
+  {
+   "id": "03_033",
+   "escena": 3,
+   "q": "narrador",
+   "t": "La regla está en una placa, sobre la puerta.",
+   "e": "explica",
+   "seg": 2.8,
+   "pausa_despues": 0.25,
+   "imagen": "Explicación dibujada en papel: una puerta, tres muñequitos"
+  },
+  {
+   "id": "03_034",
+   "escena": 3,
+   "q": "narrador",
+   "t": "La puerta abre cuando los dos números son iguales.",
+   "e": "explica",
+   "seg": 2.8,
+   "pausa_despues": 0.3,
+   "imagen": "El tercer muñequito del dibujo está en línea punteada"
+  },
+  {
+   "id": "03_035",
+   "escena": 3,
+   "q": "narrador",
+   "t": "A medianoche, el que no cuente pasa a la colección.",
+   "e": "más bajo",
+   "seg": 3.1,
+   "pausa_despues": 0.3,
+   "imagen": "En el dibujo, al muñequito punteado le cae un marco encima"
+  },
+  {
+   "id": "03_036",
+   "escena": 3,
+   "q": "nico",
+   "t": "¿Pasa cómo?",
+   "e": "nervioso",
+   "seg": 0.7,
+   "pausa_despues": 0.25,
+   "imagen": "Primer plano de Nico"
+  },
+  {
+   "id": "03_037",
+   "escena": 3,
+   "q": "ramiro",
+   "t": "Con marco.",
+   "e": "amable",
+   "seg": 0.7,
+   "pausa_despues": 2.1,
+   "imagen": "Primer plano de Don Ramiro, muy tranquilo // SIN VOZ: Nico traga saliva. El reloj hace tic. 11:00"
+  },
+  {
+   "id": "03_038",
+   "escena": 3,
+   "q": "narrador",
+   "t": "Son las once. Tienes una hora.",
+   "e": "seco",
+   "seg": 2.1,
+   "pausa_despues": 0.38,
+   "imagen": "Rótulo grande: 60"
+  },
+  {
+   "id": "04_039",
+   "escena": 4,
+   "q": "ramiro",
+   "t": "Cuarenta y una llaves. Observa y aprende.",
+   "e": "presume",
+   "seg": 2.4,
+   "pausa_despues": 0.3,
+   "imagen": "El aro de llaves llena la pantalla"
+  },
+  {
+   "id": "04_040",
+   "escena": 4,
+   "q": "narrador",
+   "t": "Hay llaves de vitrinas, de baños. De una bicicleta.",
+   "e": "seco",
+   "seg": 3.0,
+   "pausa_despues": 0.25,
+   "imagen": "Las llaves pasan una por una; la última, diminuta"
+  },
+  {
+   "id": "04_041",
+   "escena": 4,
+   "q": "narrador",
+   "t": "Don Ramiro busca la cerradura.",
+   "e": "seco",
+   "seg": 1.6,
+   "pausa_despues": 2.4,
+   "imagen": "Don Ramiro frente a la puerta, llave en alto // SIN VOZ: Palpa la puerta: arriba, abajo, detrás de una planta. No hay cerradura. La llave sigue en alto"
+  },
+  {
+   "id": "04_042",
+   "escena": 4,
+   "q": "ramiro",
+   "t": "Nunca la había necesitado.",
+   "e": "digno",
+   "seg": 1.3,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro finge limpiar la puerta"
+  },
+  {
+   "id": "04_043",
+   "escena": 4,
+   "q": "narrador",
+   "t": "No hay. Mete una llave en la rendija y hace palanca.",
+   "e": "rápido",
+   "seg": 3.6,
+   "pausa_despues": 0.3,
+   "imagen": "La llave se dobla"
+  },
+  {
+   "id": "04_044",
+   "escena": 4,
+   "q": "narrador",
+   "t": "El reloj salta diez minutos.",
+   "e": "seco",
+   "seg": 1.6,
+   "pausa_despues": 0.3,
+   "imagen": "La aguja brinca de 11:00 a 11:10. ¡Clac! Rótulo: 50"
+  },
+  {
+   "id": "04_045",
+   "escena": 4,
+   "q": "narrador",
+   "t": "Así cobra el museo cada trampa.",
+   "e": "explica",
+   "seg": 1.9,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro abre la mano: ya no hay llaves"
+  },
+  {
+   "id": "04_046",
+   "escena": 4,
+   "q": "narrador",
+   "t": "Diez minutos, y se queda con algo de ustedes.",
+   "e": "seco",
+   "seg": 2.8,
+   "pausa_despues": 1.3,
+   "imagen": "La mano vacía de Don Ramiro // SIN VOZ: Don Ramiro sacude la mano. No suena nada. La sacude otra vez"
+  },
+  {
+   "id": "04_047",
+   "escena": 4,
+   "q": "narrador",
+   "t": "Las llaves aparecen en la vitrina del dinosaurio. Con etiqueta.",
+   "e": "seco",
+   "seg": 3.3,
+   "pausa_despues": 0.3,
+   "imagen": "Sala del dinosaurio: vitrina con las llaves sobre terciopelo"
+  },
+  {
+   "id": "04_048",
+   "escena": 4,
+   "q": "nico",
+   "t": "«Llavero. Perteneció a un señor terco».",
+   "e": "lee",
+   "seg": 2.1,
+   "pausa_despues": 0.3,
+   "imagen": "La etiqueta de latón, recién puesta"
+  },
+  {
+   "id": "04_049",
+   "escena": 4,
+   "q": "ramiro",
+   "t": "¿Terco dice?",
+   "e": "herido",
+   "seg": 0.7,
+   "pausa_despues": 0.7,
+   "imagen": "Don Ramiro pega la nariz al vidrio"
+  },
+  {
+   "id": "05_050",
+   "escena": 5,
+   "q": "narrador",
+   "t": "Don Ramiro llama a emergencias desde la oficina.",
+   "e": "rápido",
+   "seg": 2.5,
+   "pausa_despues": 0.25,
+   "imagen": "Oficina: escritorio, monitores, teléfono de disco"
+  },
+  {
+   "id": "05_051",
+   "escena": 5,
+   "q": "narrador",
+   "t": "En el vestíbulo suena un teléfono. Contestas.",
+   "e": "seco",
+   "seg": 2.4,
+   "pausa_despues": 0.3,
+   "imagen": "Pantalla partida: oficina y vestíbulo"
+  },
+  {
+   "id": "05_052",
+   "escena": 5,
+   "q": "nico",
+   "t": "¿Hola?",
+   "e": "normal",
+   "seg": 0.6,
+   "pausa_despues": 0.25,
+   "imagen": "Nico con el auricular"
+  },
+  {
+   "id": "05_053",
+   "escena": 5,
+   "q": "ramiro",
+   "t": "¡Por fin! Estamos encerrados.",
+   "e": "alivio",
+   "seg": 1.5,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro, eufórico"
+  },
+  {
+   "id": "05_054",
+   "escena": 5,
+   "q": "nico",
+   "t": "Ya sé. Soy Nico.",
+   "e": "plano",
+   "seg": 1.5,
+   "pausa_despues": 2.1,
+   "imagen": "Nico no cambia la cara // SIN VOZ: Los dos se quedan con el teléfono en la oreja. Se ven por el monitor. Se saludan"
+  },
+  {
+   "id": "05_055",
+   "escena": 5,
+   "q": "ramiro",
+   "t": "Cuelga tú.",
+   "e": "digno",
+   "seg": 0.7,
+   "pausa_despues": 0.38,
+   "imagen": "Don Ramiro mira el monitor"
+  },
+  {
+   "id": "05_056",
+   "escena": 5,
+   "q": "narrador",
+   "t": "Ese teléfono solo llama adentro. Las ventanas tienen rejas.",
+   "e": "rápido",
+   "seg": 3.0,
+   "pausa_despues": 0.25,
+   "imagen": "Tres planos rápidos: cable en círculo, reja, celular muerto"
+  },
+  {
+   "id": "05_057",
+   "escena": 5,
+   "q": "narrador",
+   "t": "Y tu celular murió por un dinosaurio.",
+   "e": "seco",
+   "seg": 2.2,
+   "pausa_despues": 0.45,
+   "imagen": "El celular negro refleja la cara de Nico"
+  },
+  {
+   "id": "05_058",
+   "escena": 5,
+   "q": "nico",
+   "t": "¿Y usted sí cuenta? Usted trabaja aquí.",
+   "e": "sospecha",
+   "seg": 2.4,
+   "pausa_despues": 0.3,
+   "imagen": "De vuelta en el vestíbulo, bajo el contador"
+  },
+  {
+   "id": "05_059",
+   "escena": 5,
+   "q": "ramiro",
+   "t": "Yo entré con boleto. Este. Hace cuarenta años.",
+   "e": "orgullo",
+   "seg": 2.9,
+   "pausa_despues": 0.3,
+   "imagen": "SIEMBRA: saca de la cinta de la gorra MEDIO boleto amarillo"
+  },
+  {
+   "id": "05_060",
+   "escena": 5,
+   "q": "nico",
+   "t": "Yo también tengo el mío.",
+   "e": "seguro",
+   "seg": 1.6,
+   "pausa_despues": 0.45,
+   "imagen": "SIEMBRA: Nico levanta el suyo al lado. ENTERO. Se ven juntos dos segundos; nadie lo comenta"
+  },
+  {
+   "id": "05_061",
+   "escena": 5,
+   "q": "ramiro",
+   "t": "Entonces tú y yo contamos. Dos.",
+   "e": "sentencia",
+   "seg": 2.1,
+   "pausa_despues": 0.3,
+   "imagen": "Los dos asienten, satisfechos"
+  },
+  {
+   "id": "05_062",
+   "escena": 5,
+   "q": "narrador",
+   "t": "Los dos miran al maniquí.",
+   "e": "seco",
+   "seg": 1.6,
+   "pausa_despues": 1.3,
+   "imagen": "Manolo, al fondo, desenfocado // SIN VOZ: Foco lento a Manolo. Mandíbula cerrada. Pañuelo amarillo"
+  },
+  {
+   "id": "06_063",
+   "escena": 6,
+   "q": "narrador",
+   "t": "La placa tiene una línea más: «No sale quien no ha entrado».",
+   "e": "seco",
+   "seg": 3.6,
+   "pausa_despues": 0.25,
+   "imagen": "Vestíbulo: Nico limpia el polvo de la última línea de la placa con el boleto"
+  },
+  {
+   "id": "06_064",
+   "escena": 6,
+   "q": "nico",
+   "t": "Obvio.",
+   "e": "obvio",
+   "seg": 0.6,
+   "pausa_despues": 0.25,
+   "imagen": "Nico se encoge de hombros"
+  },
+  {
+   "id": "06_065",
+   "escena": 6,
+   "q": "ramiro",
+   "t": "La escribió un abogado.",
+   "e": "seco",
+   "seg": 1.3,
+   "pausa_despues": 0.7,
+   "imagen": "Don Ramiro sigue de largo"
+  },
+  {
+   "id": "06_066",
+   "escena": 6,
+   "q": "narrador",
+   "t": "Buscan otra salida. Encuentran la sala de retratos.",
+   "e": "seco",
+   "seg": 2.7,
+   "pausa_despues": 0.25,
+   "imagen": "La linterna de Don Ramiro barre paredes oscuras"
+  },
+  {
+   "id": "06_067",
+   "escena": 6,
+   "q": "narrador",
+   "t": "Cuentas doce cuadros. Y el marco que empujaste.",
+   "e": "seco",
+   "seg": 2.7,
+   "pausa_despues": 0.3,
+   "imagen": "Travelling por los doce retratos: a varios no se les ven las manos"
+  },
+  {
+   "id": "06_068",
+   "escena": 6,
+   "q": "ramiro",
+   "t": "Yo no lo traje hasta aquí.",
+   "e": "quieto",
+   "seg": 1.9,
+   "pausa_despues": 0.38,
+   "imagen": "El marco vacío, de pie, en su sitio exacto"
+  },
+  {
+   "id": "06_069",
+   "escena": 6,
+   "q": "narrador",
+   "t": "Una mujer de sombrero verde te sigue mirando.",
+   "e": "bajo",
+   "seg": 2.5,
+   "pausa_despues": 0.25,
+   "imagen": "SIEMBRA: retrato de la mujer; en su mano, un boleto amarillo ENTERO"
+  },
+  {
+   "id": "06_070",
+   "escena": 6,
+   "q": "ramiro",
+   "t": "A mí me sigue desde el primer día.",
+   "e": "trámite",
+   "seg": 2.5,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro la saluda con la gorra"
+  },
+  {
+   "id": "06_071",
+   "escena": 6,
+   "q": "narrador",
+   "t": "Y el marco vacío estrena etiqueta.",
+   "e": "más bajo",
+   "seg": 1.9,
+   "pausa_despues": 0.3,
+   "imagen": "Vuelve la imagen del inicio: el buril, las chispas"
+  },
+  {
+   "id": "06_072",
+   "escena": 6,
+   "q": "narrador",
+   "t": "Se está escribiendo sola. Una letra.",
+   "e": "más bajo",
+   "seg": 2.1,
+   "pausa_despues": 2.1,
+   "imagen": "Detalle: la «M» // SIN VOZ: El polvo de latón cae. Nico y Don Ramiro giran hacia Manolo, igual que en el inicio"
+  },
+  {
+   "id": "06_073",
+   "escena": 6,
+   "q": "ramiro",
+   "t": "Eme de Manolo.",
+   "e": "bajito",
+   "seg": 1.0,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro tapa el oído de Manolo"
+  },
+  {
+   "id": "06_074",
+   "escena": 6,
+   "q": "nico",
+   "t": "O de maniquí.",
+   "e": "bajito",
+   "seg": 1.0,
+   "pausa_despues": 0.38,
+   "imagen": "Nico tapa el otro oído"
+  },
+  {
+   "id": "06_075",
+   "escena": 6,
+   "q": "narrador",
+   "t": "Los dos piensan lo mismo. Manolo no cuenta.",
+   "e": "seco",
+   "seg": 2.7,
+   "pausa_despues": 0.25,
+   "imagen": "Dibujo: tres muñequitos; al de madera le ponen un signo de pregunta"
+  },
+  {
+   "id": "06_076",
+   "escena": 6,
+   "q": "narrador",
+   "t": "Tienen cincuenta minutos para convencer a un museo. De que Manolo es una persona.",
+   "e": "irónico",
+   "seg": 4.4,
+   "pausa_despues": 0.8,
+   "imagen": "Manolo, primer plano. Nada"
+  },
+  {
+   "id": "07_077",
+   "escena": 7,
+   "q": "narrador",
+   "t": "Primera prueba. Una persona se ve como persona.",
+   "e": "rápido",
+   "seg": 2.7,
+   "pausa_despues": 0.25,
+   "imagen": "Sala del dinosaurio convertida en vestidor"
+  },
+  {
+   "id": "07_078",
+   "escena": 7,
+   "q": "narrador",
+   "t": "Bufanda. Lentes. El periódico de ayer.",
+   "e": "rápido",
+   "seg": 2.3,
+   "pausa_despues": 0.25,
+   "imagen": "Tres golpes de montaje sobre Manolo"
+  },
+  {
+   "id": "07_079",
+   "escena": 7,
+   "q": "narrador",
+   "t": "Cojea. Le metes tu boleto debajo del zapato.",
+   "e": "seco",
+   "seg": 2.7,
+   "pausa_despues": 0.38,
+   "imagen": "Detalle: el boleto amarillo entero calza el zapato de Manolo"
+  },
+  {
+   "id": "07_080",
+   "escena": 7,
+   "q": "ramiro",
+   "t": "Se parece a mi cuñado.",
+   "e": "examina",
+   "seg": 1.6,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro con la cabeza ladeada"
+  },
+  {
+   "id": "07_081",
+   "escena": 7,
+   "q": "nico",
+   "t": "¿Su cuñado cuenta?",
+   "e": "curioso",
+   "seg": 1.0,
+   "pausa_despues": 0.25,
+   "imagen": "Nico, serio"
+  },
+  {
+   "id": "07_082",
+   "escena": 7,
+   "q": "ramiro",
+   "t": "Cuenta mentiras.",
+   "e": "seco",
+   "seg": 0.7,
+   "pausa_despues": 0.45,
+   "imagen": "Don Ramiro no parpadea"
+  },
+  {
+   "id": "07_083",
+   "escena": 7,
+   "q": "narrador",
+   "t": "Lo pasan por el torniquete. La barra gira.",
+   "e": "seco",
+   "seg": 2.7,
+   "pausa_despues": 2.1,
+   "imagen": "Vestíbulo: cargan a Manolo como un sofá // SIN VOZ: Los tres miran el contador. Dos. Una mosca se para en el 2"
+  },
+  {
+   "id": "07_084",
+   "escena": 7,
+   "q": "narrador",
+   "t": "El museo cobra diez minutos y una linterna.",
+   "e": "seco",
+   "seg": 2.5,
+   "pausa_despues": 0.38,
+   "imagen": "El reloj salta a 11:20. Rótulo: 40. La linterna desaparece de la mano de Don Ramiro"
+  },
+  {
+   "id": "07_085",
+   "escena": 7,
+   "q": "narrador",
+   "t": "Ya está en la vitrina. «Linterna. Casi sin pilas».",
+   "e": "a oscuras",
+   "seg": 3.2,
+   "pausa_despues": 0.8,
+   "imagen": "La linterna, encendida dentro de la vitrina, ilumina su propia etiqueta"
+  },
+  {
+   "id": "07_086",
+   "escena": 7,
+   "q": "narrador",
+   "t": "Vuelve la luz. Recoges tu boleto del suelo.",
+   "e": "bajo",
+   "seg": 2.7,
+   "pausa_despues": 0.25,
+   "imagen": "Nico alisa el boleto contra el pantalón"
+  },
+  {
+   "id": "07_087",
+   "escena": 7,
+   "q": "narrador",
+   "t": "Manolo tiene una mano extendida. La palma hacia arriba.",
+   "e": "bajo",
+   "seg": 3.0,
+   "pausa_despues": 0.3,
+   "imagen": "Manolo, POSE 1: palma abierta, como quien recibe boletos"
+  },
+  {
+   "id": "07_088",
+   "escena": 7,
+   "q": "nico",
+   "t": "¿Así estaba?",
+   "e": "tenso",
+   "seg": 0.7,
+   "pausa_despues": 0.25,
+   "imagen": "Nico no se acerca"
+  },
+  {
+   "id": "07_089",
+   "escena": 7,
+   "q": "ramiro",
+   "t": "Querrá propina.",
+   "e": "trámite",
+   "seg": 0.7,
+   "pausa_despues": 1.5,
+   "imagen": "Don Ramiro lo observa // SIN VOZ: Don Ramiro busca en el bolsillo. Le deja una moneda en la palma"
+  },
+  {
+   "id": "08_090",
+   "escena": 8,
+   "q": "narrador",
+   "t": "Segunda prueba. Una persona camina.",
+   "e": "rápido",
+   "seg": 1.8,
+   "pausa_despues": 0.25,
+   "imagen": "Título de papel: «CAMINA»"
+  },
+  {
+   "id": "08_091",
+   "escena": 8,
+   "q": "narrador",
+   "t": "Te amarras sus pies a los tuyos. Él camina mejor que tú.",
+   "e": "rápido",
+   "seg": 3.8,
+   "pausa_despues": 0.3,
+   "imagen": "Nico y Manolo pegados, paso de pingüino, contra una columna"
+  },
+  {
+   "id": "08_092",
+   "escena": 8,
+   "q": "narrador",
+   "t": "Dos. Quedan treinta.",
+   "e": "seco",
+   "seg": 1.2,
+   "pausa_despues": 0.38,
+   "imagen": "Contador 2. Reloj 11:30. La cuerda aparece en la vitrina"
+  },
+  {
+   "id": "08_093",
+   "escena": 8,
+   "q": "narrador",
+   "t": "Tercera prueba. Una persona habla.",
+   "e": "rápido",
+   "seg": 1.8,
+   "pausa_despues": 0.25,
+   "imagen": "Título: «HABLA»"
+  },
+  {
+   "id": "08_094",
+   "escena": 8,
+   "q": "ramiro",
+   "t": "Buenas noches. Soy Manolo. Me gusta... el jamón.",
+   "e": "voz fingida",
+   "seg": 3.1,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro detrás de Manolo, bigote en movimiento"
+  },
+  {
+   "id": "08_095",
+   "escena": 8,
+   "q": "nico",
+   "t": "Se le mueve el bigote.",
+   "e": "plano",
+   "seg": 1.6,
+   "pausa_despues": 0.25,
+   "imagen": "Nico, brazos cruzados"
+  },
+  {
+   "id": "08_096",
+   "escena": 8,
+   "q": "narrador",
+   "t": "Dos. Quedan veinte.",
+   "e": "seco",
+   "seg": 1.2,
+   "pausa_despues": 0.38,
+   "imagen": "Contador 2. Reloj 11:40. En la vitrina, un frasco: «Voz de ventrílocuo. Mala». Don Ramiro se toca la garganta"
+  },
+  {
+   "id": "08_097",
+   "escena": 8,
+   "q": "narrador",
+   "t": "Última prueba. Una persona se ríe.",
+   "e": "rápido",
+   "seg": 2.1,
+   "pausa_despues": 0.25,
+   "imagen": "Título: «SE RÍE»"
+  },
+  {
+   "id": "08_098",
+   "escena": 8,
+   "q": "nico",
+   "t": "¿Qué le dijo un maniquí a otro?",
+   "e": "cómico",
+   "seg": 2.2,
+   "pausa_despues": 2.4,
+   "imagen": "Nico frente a Manolo, manos abiertas // SIN VOZ: Manolo. Nico. Manolo. El dinosaurio. Manolo"
+  },
+  {
+   "id": "08_099",
+   "escena": 8,
+   "q": "ramiro",
+   "t": "¿Qué le dijo?",
+   "e": "ansioso, ronco",
+   "seg": 1.0,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro se asoma"
+  },
+  {
+   "id": "08_100",
+   "escena": 8,
+   "q": "nico",
+   "t": "Nada.",
+   "e": "plano",
+   "seg": 0.6,
+   "pausa_despues": 1.5,
+   "imagen": "Nico serio // SIN VOZ: Don Ramiro se dobla de risa. Se limpia los ojos con el bigote. Manolo, igual"
+  },
+  {
+   "id": "08_101",
+   "escena": 8,
+   "q": "narrador",
+   "t": "Se rio el que no hacía falta.",
+   "e": "seco",
+   "seg": 2.2,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro se tapa la boca"
+  },
+  {
+   "id": "08_102",
+   "escena": 8,
+   "q": "narrador",
+   "t": "Dos. Quedan diez.",
+   "e": "bajo",
+   "seg": 1.2,
+   "pausa_despues": 1.0,
+   "imagen": "La aguja cae a 11:50. Golpe. Música fuera. Rótulo enorme: 10"
+  },
+  {
+   "id": "09_103",
+   "escena": 9,
+   "q": "narrador",
+   "t": "Tenías una hora. Te gastaste cincuenta minutos.",
+   "e": "bajo",
+   "seg": 2.4,
+   "pausa_despues": 0.25,
+   "imagen": "Plano abierto: tres figuras pequeñas bajo el reloj"
+  },
+  {
+   "id": "09_104",
+   "escena": 9,
+   "q": "narrador",
+   "t": "Don Ramiro no tiene llaves, ni linterna, ni ideas.",
+   "e": "bajo",
+   "seg": 2.8,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro se palpa el cinturón vacío"
+  },
+  {
+   "id": "09_105",
+   "escena": 9,
+   "q": "nico",
+   "t": "No lo va a contar nunca.",
+   "e": "cansado",
+   "seg": 1.9,
+   "pausa_despues": 0.25,
+   "imagen": "Nico sentado en el suelo, boleto en la mano"
+  },
+  {
+   "id": "09_106",
+   "escena": 9,
+   "q": "ramiro",
+   "t": "Más bajo. Está ahí.",
+   "e": "bajo",
+   "seg": 1.5,
+   "pausa_despues": 0.38,
+   "imagen": "Don Ramiro señala a Manolo con las cejas"
+  },
+  {
+   "id": "09_107",
+   "escena": 9,
+   "q": "nico",
+   "t": "Es que no es una persona.",
+   "e": "bajo",
+   "seg": 1.9,
+   "pausa_despues": 1.4,
+   "imagen": "Nico no mira a Manolo // SIN VOZ: Don Ramiro abre la boca. La cierra. Le quita una pelusa del hombro a Manolo"
+  },
+  {
+   "id": "09_108",
+   "escena": 9,
+   "q": "narrador",
+   "t": "Arriba, en la sala de retratos, alguien sigue escribiendo.",
+   "e": "más bajo",
+   "seg": 2.8,
+   "pausa_despues": 2.1,
+   "imagen": "Pasillo oscuro, chispas al fondo // SIN VOZ: La placa: después de la «M» nace otra letra. La sombra del marco la tapa"
+  },
+  {
+   "id": "10_109",
+   "escena": 10,
+   "q": "narrador",
+   "t": "Don Ramiro enfrenta las crisis de una sola manera.",
+   "e": "irónico",
+   "seg": 2.8,
+   "pausa_despues": 0.3,
+   "imagen": "Oficina, lámpara cálida. Una cafetera"
+  },
+  {
+   "id": "10_110",
+   "escena": 10,
+   "q": "nico",
+   "t": "¿Café? ¡Quedan nueve minutos!",
+   "e": "urgente",
+   "seg": 1.5,
+   "pausa_despues": 0.25,
+   "imagen": "Nico señala el reloj. Rótulo: 9"
+  },
+  {
+   "id": "10_111",
+   "escena": 10,
+   "q": "ramiro",
+   "t": "Por eso es café corto.",
+   "e": "calmo",
+   "seg": 1.6,
+   "pausa_despues": 0.38,
+   "imagen": "Sirve dos dedos de café"
+  },
+  {
+   "id": "10_112",
+   "escena": 10,
+   "q": "narrador",
+   "t": "Saca dos tazas, las dos gastadas. Te da la segunda sin mirarte.",
+   "e": "seco",
+   "seg": 3.8,
+   "pausa_despues": 0.25,
+   "imagen": "Detalle: dos tazas, asas despintadas por el uso"
+  },
+  {
+   "id": "10_113",
+   "escena": 10,
+   "q": "narrador",
+   "t": "Usas tu boleto de posavasos.",
+   "e": "seco",
+   "seg": 1.6,
+   "pausa_despues": 0.25,
+   "imagen": "El boleto se mancha con un círculo de café"
+  },
+  {
+   "id": "10_114",
+   "escena": 10,
+   "q": "nico",
+   "t": "¿De quién es esta?",
+   "e": "curioso",
+   "seg": 1.3,
+   "pausa_despues": 0.25,
+   "imagen": "Nico mira la segunda taza"
+  },
+  {
+   "id": "10_115",
+   "escena": 10,
+   "q": "ramiro",
+   "t": "De nadie. Costumbre.",
+   "e": "rápido",
+   "seg": 1.2,
+   "pausa_despues": 2.1,
+   "imagen": "Don Ramiro ordena papeles ya ordenados // SIN VOZ: En la mesa hay dos marcas viejas de taza. Una, frente a la silla donde está Manolo"
+  },
+  {
+   "id": "10_116",
+   "escena": 10,
+   "q": "nico",
+   "t": "¿Y el marco? ¿Qué cuadro llevaba?",
+   "e": "bajo",
+   "seg": 2.1,
+   "pausa_despues": 0.25,
+   "imagen": "Nico calienta las manos en la taza"
+  },
+  {
+   "id": "10_117",
+   "escena": 10,
+   "q": "ramiro",
+   "t": "Ninguno. Aquí siempre hay uno vacío.",
+   "e": "seco",
+   "seg": 2.1,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro lo dice como quien habla del extintor"
+  },
+  {
+   "id": "10_118",
+   "escena": 10,
+   "q": "nico",
+   "t": "¿Y si se llena?",
+   "e": "bajo",
+   "seg": 1.3,
+   "pausa_despues": 0.3,
+   "imagen": "Primer plano de Nico"
+  },
+  {
+   "id": "10_119",
+   "escena": 10,
+   "q": "ramiro",
+   "t": "Se pide otro.",
+   "e": "trámite",
+   "seg": 1.0,
+   "pausa_despues": 1.4,
+   "imagen": "Don Ramiro sopla el café // SIN VOZ: A Nico se le quita la sed. Deja la taza. El boleto queda con su círculo marrón"
+  },
+  {
+   "id": "11_120",
+   "escena": 11,
+   "q": "narrador",
+   "t": "Quedan ocho minutos. Detrás de la oficina hay un depósito.",
+   "e": "bajo",
+   "seg": 3.3,
+   "pausa_despues": 0.25,
+   "imagen": "Una puerta estrecha. Rótulo: 8"
+  },
+  {
+   "id": "11_121",
+   "escena": 11,
+   "q": "narrador",
+   "t": "Aquí guardan lo que nadie vino a buscar.",
+   "e": "bajo",
+   "seg": 2.5,
+   "pausa_despues": 0.25,
+   "imagen": "Depósito azul: estantes hasta el techo"
+  },
+  {
+   "id": "11_122",
+   "escena": 11,
+   "q": "narrador",
+   "t": "Paraguas. Un zapato. Una dentadura que nadie extrañó.",
+   "e": "enumera",
+   "seg": 2.9,
+   "pausa_despues": 0.3,
+   "imagen": "La dentadura sonríe en un frasco"
+  },
+  {
+   "id": "11_123",
+   "escena": 11,
+   "q": "narrador",
+   "t": "Al fondo hay una fila de abrigos. Huelen a lluvia de otro año.",
+   "e": "bajo",
+   "seg": 4.1,
+   "pausa_despues": 0.38,
+   "imagen": "Una fila de abrigos con polvo"
+  },
+  {
+   "id": "11_124",
+   "escena": 11,
+   "q": "narrador",
+   "t": "Metes la mano en un bolsillo. Los caramelos ya son piedras.",
+   "e": "bajo",
+   "seg": 3.6,
+   "pausa_despues": 0.3,
+   "imagen": "Tres caramelos grises en la palma de Nico"
+  },
+  {
+   "id": "11_125",
+   "escena": 11,
+   "q": "nico",
+   "t": "Diez, once... doce.",
+   "e": "contando",
+   "seg": 1.2,
+   "pausa_despues": 0.3,
+   "imagen": "El dedo de Nico pasa de percha en percha"
+  },
+  {
+   "id": "11_126",
+   "escena": 11,
+   "q": "ramiro",
+   "t": "Estaban cuando llegué.",
+   "e": "incómodo",
+   "seg": 1.0,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro no entra; se queda en la puerta"
+  },
+  {
+   "id": "11_127",
+   "escena": 11,
+   "q": "narrador",
+   "t": "Uno es verde y largo. En su percha falta el sombrero.",
+   "e": "bajo",
+   "seg": 3.6,
+   "pausa_despues": 0.3,
+   "imagen": "Percha vacía encima del abrigo verde"
+  },
+  {
+   "id": "11_128",
+   "escena": 11,
+   "q": "narrador",
+   "t": "Ese sombrero ya lo viste.",
+   "e": "más bajo",
+   "seg": 1.6,
+   "pausa_despues": 2.2,
+   "imagen": "Nico inmóvil, abrigo en primer término // SIN VOZ: Un destello de medio segundo: la mujer del retrato. El abrigo se mece sin viento"
+  },
+  {
+   "id": "12_129",
+   "escena": 12,
+   "q": "narrador",
+   "t": "Corres a la sala de retratos, boleto en mano.",
+   "e": "rápido",
+   "seg": 2.8,
+   "pausa_despues": 0.25,
+   "imagen": "Pasillo, tenis, boleto en el puño"
+  },
+  {
+   "id": "12_130",
+   "escena": 12,
+   "q": "narrador",
+   "t": "Sombrero verde. Doce abrigos. Doce cuadros.",
+   "e": "seco",
+   "seg": 2.3,
+   "pausa_despues": 2.4,
+   "imagen": "Tres planos fijos, uno por frase // SIN VOZ: Travelling lento por las doce caras. Todas miran a Nico"
+  },
+  {
+   "id": "12_131",
+   "escena": 12,
+   "q": "nico",
+   "t": "No son retratos.",
+   "e": "susurro",
+   "seg": 1.0,
+   "pausa_despues": 0.45,
+   "imagen": "Primer plano de Nico"
+  },
+  {
+   "id": "12_132",
+   "escena": 12,
+   "q": "ramiro",
+   "t": "Son visitas.",
+   "e": "susurro",
+   "seg": 0.7,
+   "pausa_despues": 1.5,
+   "imagen": "Don Ramiro se quita la gorra // SIN VOZ: Silencio. Un cuadro cruje"
+  },
+  {
+   "id": "12_133",
+   "escena": 12,
+   "q": "narrador",
+   "t": "Nadie las contó a tiempo. Y se quedaron.",
+   "e": "bajo",
+   "seg": 2.7,
+   "pausa_despues": 0.3,
+   "imagen": "Dibujo: doce muñequitos punteados, cada uno en su marco"
+  },
+  {
+   "id": "12_134",
+   "escena": 12,
+   "q": "narrador",
+   "t": "Ninguna etiqueta tiene nombre. Todas son de antes de Don Ramiro.",
+   "e": "bajo",
+   "seg": 3.6,
+   "pausa_despues": 0.25,
+   "imagen": "Fila de placas de latón"
+  },
+  {
+   "id": "12_135",
+   "escena": 12,
+   "q": "narrador",
+   "t": "Una dice: «Señor que solo venía al baño».",
+   "e": "bajo",
+   "seg": 2.5,
+   "pausa_despues": 0.3,
+   "imagen": "Etiqueta bajo un señor de cara apretada"
+  },
+  {
+   "id": "12_136",
+   "escena": 12,
+   "q": "ramiro",
+   "t": "Pobre.",
+   "e": "triste",
+   "seg": 0.6,
+   "pausa_despues": 0.45,
+   "imagen": "Don Ramiro asiente"
+  },
+  {
+   "id": "12_137",
+   "escena": 12,
+   "q": "narrador",
+   "t": "La mujer del sombrero no te mira la cara.",
+   "e": "más bajo",
+   "seg": 2.8,
+   "pausa_despues": 0.3,
+   "imagen": "SIEMBRA: los ojos pintados, más abajo que antes; su mano, más adelantada"
+  },
+  {
+   "id": "12_138",
+   "escena": 12,
+   "q": "narrador",
+   "t": "Te mira la mano.",
+   "e": "más bajo",
+   "seg": 1.3,
+   "pausa_despues": 1.5,
+   "imagen": "La mano de Nico con el boleto // SIN VOZ: Nico se guarda la mano en el bolsillo, con todo y boleto"
+  },
+  {
+   "id": "13_139",
+   "escena": 13,
+   "q": "narrador",
+   "t": "Quedan siete minutos, y el dinosaurio no parece preocupado. Se llama Gladys.",
+   "e": "seco",
+   "seg": 3.8,
+   "pausa_despues": 0.3,
+   "imagen": "Contraplano del dinosaurio, sonrisa de hueso. Rótulo: 7"
+  },
+  {
+   "id": "13_140",
+   "escena": 13,
+   "q": "nico",
+   "t": "¿Y a ella por qué no la pide?",
+   "e": "pensando",
+   "seg": 2.5,
+   "pausa_despues": 0.3,
+   "imagen": "Nico bajo las costillas"
+  },
+  {
+   "id": "13_141",
+   "escena": 13,
+   "q": "ramiro",
+   "t": "Es pieza. Tiene número.",
+   "e": "obvio",
+   "seg": 1.5,
+   "pausa_despues": 0.25,
+   "imagen": "Detalle: un número pintado en la pata"
+  },
+  {
+   "id": "13_142",
+   "escena": 13,
+   "q": "narrador",
+   "t": "El museo hace dos montones con todo.",
+   "e": "explica",
+   "seg": 2.2,
+   "pausa_despues": 0.25,
+   "imagen": "Explicación en papel: dos cajas"
+  },
+  {
+   "id": "13_143",
+   "escena": 13,
+   "q": "narrador",
+   "t": "Los visitantes salen. Las piezas se quedan.",
+   "e": "explica",
+   "seg": 2.4,
+   "pausa_despues": 0.25,
+   "imagen": "Muñequitos a una caja, huesos y jarrones a la otra"
+  },
+  {
+   "id": "13_144",
+   "escena": 13,
+   "q": "narrador",
+   "t": "Y la puerta nunca pide piezas.",
+   "e": "explica",
+   "seg": 1.9,
+   "pausa_despues": 0.3,
+   "imagen": "Tres figuras sueltas; la puerta dibujada dice 3"
+  },
+  {
+   "id": "13_145",
+   "escena": 13,
+   "q": "narrador",
+   "t": "Sacas el boleto y haces una resta por detrás.",
+   "e": "bajo",
+   "seg": 2.8,
+   "pausa_despues": 0.25,
+   "imagen": "Nico escribe: 3 − 1 = 2. Al dar vuelta el papel se ve la línea punteada, sin cortar"
+  },
+  {
+   "id": "13_146",
+   "escena": 13,
+   "q": "nico",
+   "t": "¿Y si Manolo fuera pieza?",
+   "e": "despacio",
+   "seg": 1.6,
+   "pausa_despues": 2.2,
+   "imagen": "Nico deja de escribir // SIN VOZ: El lápiz rueda. Don Ramiro lo ve caer y no lo recoge"
+  },
+  {
+   "id": "14_147",
+   "escena": 14,
+   "q": "ramiro",
+   "t": "No.",
+   "e": "firme",
+   "seg": 0.6,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro se pone delante de Manolo"
+  },
+  {
+   "id": "14_148",
+   "escena": 14,
+   "q": "narrador",
+   "t": "Sin Manolo, la puerta pediría dos. Y el contador ya marca dos.",
+   "e": "explica",
+   "seg": 3.8,
+   "pausa_despues": 0.25,
+   "imagen": "Nico muestra la resta"
+  },
+  {
+   "id": "14_149",
+   "escena": 14,
+   "q": "ramiro",
+   "t": "Manolo no es una pieza.",
+   "e": "firme",
+   "seg": 1.6,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro, más alto que nunca"
+  },
+  {
+   "id": "14_150",
+   "escena": 14,
+   "q": "nico",
+   "t": "Es de madera, Don Ramiro.",
+   "e": "suave",
+   "seg": 1.6,
+   "pausa_despues": 0.3,
+   "imagen": "Nico baja la voz"
+  },
+  {
+   "id": "14_151",
+   "escena": 14,
+   "q": "ramiro",
+   "t": "Y tú de hueso. Y nadie te cuelga con el dinosaurio.",
+   "e": "serio",
+   "seg": 3.6,
+   "pausa_despues": 1.4,
+   "imagen": "Don Ramiro señala el esqueleto sin mirarlo // SIN VOZ: Nico mira al dinosaurio. El dinosaurio, de perfil, tiene su misma postura"
+  },
+  {
+   "id": "14_152",
+   "escena": 14,
+   "q": "narrador",
+   "t": "Seis minutos.",
+   "e": "bajo",
+   "seg": 0.7,
+   "pausa_despues": 0.3,
+   "imagen": "Rótulo: 6"
+  },
+  {
+   "id": "14_153",
+   "escena": 14,
+   "q": "nico",
+   "t": "Es un ratito. Abre, y lo sacamos.",
+   "e": "sincero",
+   "seg": 2.4,
+   "pausa_despues": 0.25,
+   "imagen": "Nico toma la manga vacía de Manolo"
+  },
+  {
+   "id": "14_154",
+   "escena": 14,
+   "q": "ramiro",
+   "t": "¿Me lo prometes?",
+   "e": "bajo",
+   "seg": 1.0,
+   "pausa_despues": 0.38,
+   "imagen": "Primer plano de Don Ramiro"
+  },
+  {
+   "id": "14_155",
+   "escena": 14,
+   "q": "nico",
+   "t": "Se lo prometo.",
+   "e": "rápido",
+   "seg": 1.0,
+   "pausa_despues": 0.3,
+   "imagen": "Nico asiente demasiado rápido"
+  },
+  {
+   "id": "14_156",
+   "escena": 14,
+   "q": "narrador",
+   "t": "Con seis minutos, uno promete cualquier cosa.",
+   "e": "irónico",
+   "seg": 2.2,
+   "pausa_despues": 0.8,
+   "imagen": "El reloj, 11:54"
+  },
+  {
+   "id": "15_157",
+   "escena": 15,
+   "q": "narrador",
+   "t": "Lo cargan entre los dos. En el pasillo nadie hace chistes.",
+   "e": "bajo",
+   "seg": 3.6,
+   "pausa_despues": 0.25,
+   "imagen": "Siluetas contra la luz del pasillo"
+  },
+  {
+   "id": "15_158",
+   "escena": 15,
+   "q": "narrador",
+   "t": "Don Ramiro le arregla el cuello. Le acomoda el pañuelo amarillo.",
+   "e": "bajo",
+   "seg": 3.6,
+   "pausa_despues": 0.3,
+   "imagen": "SIEMBRA: el pañuelo tiene un borde recto, impreso"
+  },
+  {
+   "id": "15_159",
+   "escena": 15,
+   "q": "ramiro",
+   "t": "Un ratito, compañero.",
+   "e": "tierno",
+   "seg": 1.0,
+   "pausa_despues": 1.4,
+   "imagen": "Frente a frente, muy cerca // SIN VOZ: Don Ramiro le quita la moneda de la palma y se la guarda «para luego»"
+  },
+  {
+   "id": "15_160",
+   "escena": 15,
+   "q": "narrador",
+   "t": "Manolo entra en el marco.",
+   "e": "seco",
+   "seg": 1.6,
+   "pausa_despues": 0.25,
+   "imagen": "El marco dorado, Manolo dentro. Su zapato tapa la etiqueta"
+  },
+  {
+   "id": "15_161",
+   "escena": 15,
+   "q": "narrador",
+   "t": "No cabe derecho. Tiene que agachar la cabeza.",
+   "e": "seco",
+   "seg": 2.7,
+   "pausa_despues": 0.3,
+   "imagen": "SIEMBRA: la cabeza de Manolo no cabe derecha"
+  },
+  {
+   "id": "15_162",
+   "escena": 15,
+   "q": "narrador",
+   "t": "El barniz se cierra delante de él.",
+   "e": "bajo",
+   "seg": 2.2,
+   "pausa_despues": 2.3,
+   "imagen": "Un brillo baja como una persiana de vidrio // SIN VOZ: Manolo ya se ve plano, con pinceladas. Don Ramiro toca el barniz con un dedo"
+  },
+  {
+   "id": "16_163",
+   "escena": 16,
+   "q": "narrador",
+   "t": "Abajo, el tres de la puerta parpadea.",
+   "e": "creciendo",
+   "seg": 2.2,
+   "pausa_despues": 0.38,
+   "imagen": "El letrero tiembla"
+  },
+  {
+   "id": "16_164",
+   "escena": 16,
+   "q": "nico",
+   "t": "¡Dos! ¡Pide dos!",
+   "e": "feliz",
+   "seg": 1.2,
+   "pausa_despues": 0.25,
+   "imagen": "«SE ABRE CON 2»"
+  },
+  {
+   "id": "16_165",
+   "escena": 16,
+   "q": "narrador",
+   "t": "El contador marca dos. La puerta pide dos.",
+   "e": "creciendo",
+   "seg": 2.7,
+   "pausa_despues": 0.25,
+   "imagen": "Los dos números, iguales por primera vez"
+  },
+  {
+   "id": "16_166",
+   "escena": 16,
+   "q": "narrador",
+   "t": "Y el reloj no salta. No hiciste ninguna trampa.",
+   "e": "abierto",
+   "seg": 3.0,
+   "pausa_despues": 0.38,
+   "imagen": "El reloj, quieto en 11:54"
+  },
+  {
+   "id": "16_167",
+   "escena": 16,
+   "q": "narrador",
+   "t": "La puerta se abre. Una mano de ancho.",
+   "e": "abierto",
+   "seg": 2.7,
+   "pausa_despues": 2.4,
+   "imagen": "Una línea de luz de la calle les cruza la cara // SIN VOZ: Entra aire. El rizo de Nico se mueve. Don Ramiro baila dos pasos y disimula"
+  },
+  {
+   "id": "16_168",
+   "escena": 16,
+   "q": "ramiro",
+   "t": "Huele a pan.",
+   "e": "feliz",
+   "seg": 1.0,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro, ojos cerrados"
+  },
+  {
+   "id": "16_169",
+   "escena": 16,
+   "q": "nico",
+   "t": "¡Voy por Manolo!",
+   "e": "feliz",
+   "seg": 1.0,
+   "pausa_despues": 0.3,
+   "imagen": "Nico sale corriendo, frena"
+  },
+  {
+   "id": "16_170",
+   "escena": 16,
+   "q": "narrador",
+   "t": "Afuera pasa un perro. Es el mejor perro que has visto.",
+   "e": "abierto",
+   "seg": 3.6,
+   "pausa_despues": 0.38,
+   "imagen": "Por la rendija: un perro común, a contraluz, casi heroico"
+  },
+  {
+   "id": "16_171",
+   "escena": 16,
+   "q": "narrador",
+   "t": "Arriba, el museo termina de anotar a Manolo.",
+   "e": "bajo",
+   "seg": 2.5,
+   "pausa_despues": 0.3,
+   "imagen": "La cabeza agachada de Manolo tras el barniz; un sello invisible golpea la madera del marco"
+  },
+  {
+   "id": "16_172",
+   "escena": 16,
+   "q": "narrador",
+   "t": "Tú miras el contador, solo por costumbre.",
+   "e": "normal",
+   "seg": 2.2,
+   "pausa_despues": 1.0,
+   "imagen": "Nico de espaldas; el contador, pequeño"
+  },
+  {
+   "id": "16_173",
+   "escena": 16,
+   "q": "narrador",
+   "t": "Uno.",
+   "e": "bajo",
+   "seg": 0.6,
+   "pausa_despues": 3.4,
+   "imagen": "El 2 cae y queda un 1. Música fuera // SIN VOZ: Nadie se mueve. La línea de luz en sus caras se hace más delgada"
+  },
+  {
+   "id": "16_174",
+   "escena": 16,
+   "q": "narrador",
+   "t": "La puerta se cierra.",
+   "e": "bajo",
+   "seg": 1.3,
+   "pausa_despues": 1.2,
+   "imagen": "Golpe seco. Oscuridad // SIN VOZ: Respiran. Nada más"
+  },
+  {
+   "id": "16_175",
+   "escena": 16,
+   "q": "nico",
+   "t": "¿Por qué uno?",
+   "e": "perdido",
+   "seg": 1.0,
+   "pausa_despues": 0.38,
+   "imagen": "Nico mira a Don Ramiro, luego el número"
+  },
+  {
+   "id": "16_176",
+   "escena": 16,
+   "q": "narrador",
+   "t": "Solo quitaste a uno de la cuenta. A Manolo.",
+   "e": "muy bajo",
+   "seg": 3.0,
+   "pausa_despues": 0.3,
+   "imagen": "El dibujo de la resta en el boleto"
+  },
+  {
+   "id": "16_177",
+   "escena": 16,
+   "q": "narrador",
+   "t": "Si el número bajó, a él sí lo contaban.",
+   "e": "muy bajo",
+   "seg": 2.8,
+   "pausa_despues": 0.45,
+   "imagen": "El 2 y el 1, sobrepuestos"
+  },
+  {
+   "id": "16_178",
+   "escena": 16,
+   "q": "narrador",
+   "t": "Contaba desde el principio.",
+   "e": "muy bajo",
+   "seg": 1.3,
+   "pausa_despues": 2.6,
+   "imagen": "Manolo en el marco, a lo lejos, cabeza agachada // SIN VOZ: Plano abierto: el vestíbulo enorme y dos figuras chicas"
+  },
+  {
+   "id": "17_179",
+   "escena": 17,
+   "q": "nico",
+   "t": "Entonces, el que no cuenta...",
+   "e": "despacio",
+   "seg": 1.6,
+   "pausa_despues": 1.0,
+   "imagen": "Nico no termina"
+  },
+  {
+   "id": "17_180",
+   "escena": 17,
+   "q": "narrador",
+   "t": "Don Ramiro te mira. Tú miras detrás de ti.",
+   "e": "seco",
+   "seg": 3.0,
+   "pausa_despues": 0.3,
+   "imagen": "Nico voltea: no hay nadie atrás"
+  },
+  {
+   "id": "17_181",
+   "escena": 17,
+   "q": "narrador",
+   "t": "Cinco minutos. Corres al marco.",
+   "e": "rápido",
+   "seg": 1.8,
+   "pausa_despues": 0.25,
+   "imagen": "Rótulo: 5. Pasillo"
+  },
+  {
+   "id": "17_182",
+   "escena": 17,
+   "q": "narrador",
+   "t": "El zapato de Manolo tapa la etiqueta. Lo mueves.",
+   "e": "bajo",
+   "seg": 3.0,
+   "pausa_despues": 0.3,
+   "imagen": "Los dedos de Nico tras el barniz, frío"
+  },
+  {
+   "id": "17_183",
+   "escena": 17,
+   "q": "nico",
+   "t": "Eme. U. Ce. Hache...",
+   "e": "deletrea",
+   "seg": 1.9,
+   "pausa_despues": 0.45,
+   "imagen": "Las letras, una por una"
+  },
+  {
+   "id": "17_184",
+   "escena": 17,
+   "q": "nico",
+   "t": "«Muchacho que llegó tarde».",
+   "e": "lee",
+   "seg": 1.3,
+   "pausa_despues": 2.6,
+   "imagen": "La placa completa // SIN VOZ: Sube la cámara: Manolo, agachado en un marco de un metro sesenta. Al lado, Nico, de su altura exacta"
+  },
+  {
+   "id": "17_185",
+   "escena": 17,
+   "q": "narrador",
+   "t": "Te paras al lado. El marco es de tu altura exacta.",
+   "e": "muy bajo",
+   "seg": 3.6,
+   "pausa_despues": 0.45,
+   "imagen": "Nico y el marco, espalda contra madera, como quien se mide en una pared"
+  },
+  {
+   "id": "17_186",
+   "escena": 17,
+   "q": "narrador",
+   "t": "La eme nunca fue de Manolo.",
+   "e": "muy bajo",
+   "seg": 1.9,
+   "pausa_despues": 0.3,
+   "imagen": "La «M» del inicio, otra vez"
+  },
+  {
+   "id": "17_187",
+   "escena": 17,
+   "q": "nico",
+   "t": "Pero yo respiro.",
+   "e": "pequeño",
+   "seg": 1.0,
+   "pausa_despues": 0.3,
+   "imagen": "Nico empaña el barniz con el aliento"
+  },
+  {
+   "id": "17_188",
+   "escena": 17,
+   "q": "narrador",
+   "t": "El museo no pidió que respiraras. Pidió que contaras.",
+   "e": "muy bajo",
+   "seg": 3.0,
+   "pausa_despues": 0.8,
+   "imagen": "El vaho se borra"
+  },
+  {
+   "id": "18_189",
+   "escena": 18,
+   "q": "ramiro",
+   "t": "Todas las noches marca dos.",
+   "e": "quebrado",
+   "seg": 1.7,
+   "pausa_despues": 0.38,
+   "imagen": "Don Ramiro, gorra en la mano"
+  },
+  {
+   "id": "18_190",
+   "escena": 18,
+   "q": "ramiro",
+   "t": "Cierro yo solo. Y marca dos.",
+   "e": "bajo",
+   "seg": 2.3,
+   "pausa_despues": 0.3,
+   "imagen": "Recuerdo: Don Ramiro joven, bigote negro, bajo el contador: 2"
+  },
+  {
+   "id": "18_191",
+   "escena": 18,
+   "q": "nico",
+   "t": "¿Y nunca avisó?",
+   "e": "suave",
+   "seg": 1.1,
+   "pausa_despues": 0.25,
+   "imagen": "De vuelta: los dos, de perfil"
+  },
+  {
+   "id": "18_192",
+   "escena": 18,
+   "q": "ramiro",
+   "t": "Iban a revisar cuál sobraba.",
+   "e": "bajo",
+   "seg": 1.7,
+   "pausa_despues": 1.4,
+   "imagen": "Don Ramiro mira a Manolo // SIN VOZ: Recuerdo mudo: dos tazas de café. Una silla. Manolo en la silla. Pasan inviernos por la ventana"
+  },
+  {
+   "id": "18_193",
+   "escena": 18,
+   "q": "narrador",
+   "t": "Dos tazas. Dos marcas en la mesa. No era costumbre.",
+   "e": "muy bajo",
+   "seg": 3.7,
+   "pausa_despues": 0.8,
+   "imagen": "La mesa de la oficina, vista desde arriba: las dos marcas de taza"
+  },
+  {
+   "id": "18_194",
+   "escena": 18,
+   "q": "nico",
+   "t": "¿Y hoy por qué no lo dijo?",
+   "e": "dolido",
+   "seg": 2.4,
+   "pausa_despues": 1.0,
+   "imagen": "Nico, sin enojo"
+  },
+  {
+   "id": "18_195",
+   "escena": 18,
+   "q": "ramiro",
+   "t": "Porque entonces faltabas tú.",
+   "e": "muy bajo",
+   "seg": 1.4,
+   "pausa_despues": 2.1,
+   "imagen": "Don Ramiro por fin lo mira a los ojos"
+  },
+  {
+   "id": "18_196",
+   "escena": 18,
+   "q": "ramiro",
+   "t": "Fue mi primer día. Lo traían como un mueble.",
+   "e": "recuerda",
+   "seg": 3.2,
+   "pausa_despues": 0.25,
+   "imagen": "Recuerdo: Manolo acostado en un carrito"
+  },
+  {
+   "id": "18_197",
+   "escena": 18,
+   "q": "ramiro",
+   "t": "Lo bajé. Lo hice pasar por el frente. Como a la gente.",
+   "e": "recuerda",
+   "seg": 4.4,
+   "pausa_despues": 0.3,
+   "imagen": "Recuerdo: Don Ramiro joven lo lleva del brazo hacia el torniquete"
+  },
+  {
+   "id": "18_198",
+   "escena": 18,
+   "q": "nico",
+   "t": "¿Por qué?",
+   "e": "suave",
+   "seg": 0.8,
+   "pausa_despues": 1.0,
+   "imagen": "Nico, bajito"
+  },
+  {
+   "id": "18_199",
+   "escena": 18,
+   "q": "ramiro",
+   "t": "Yo tampoco conocía a nadie.",
+   "e": "muy bajo",
+   "seg": 1.7,
+   "pausa_despues": 4.0,
+   "imagen": "Primer plano. Ojos brillantes // SIN VOZ: Luz cálida nueva. Las dos tazas en la mesa, una frente a la otra. Vapor en las dos"
+  },
+  {
+   "id": "19_200",
+   "escena": 19,
+   "q": "narrador",
+   "t": "Quedan cuatro minutos. Hay un solo marco, y está ocupado.",
+   "e": "bajo",
+   "seg": 3.5,
+   "pausa_despues": 0.38,
+   "imagen": "Rótulo: 4"
+  },
+  {
+   "id": "19_201",
+   "escena": 19,
+   "q": "ramiro",
+   "t": "Si se queda él, quizá no te lleve a ti.",
+   "e": "muy bajo",
+   "seg": 3.3,
+   "pausa_despues": 0.45,
+   "imagen": "Don Ramiro lo dice mirando el suelo"
+  },
+  {
+   "id": "19_202",
+   "escena": 19,
+   "q": "nico",
+   "t": "¿Usted lo dejaría?",
+   "e": "suave",
+   "seg": 1.1,
+   "pausa_despues": 2.6,
+   "imagen": "Nico espera // SIN VOZ: Don Ramiro abre la boca. No puede. Se pone la gorra al revés sin darse cuenta"
+  },
+  {
+   "id": "19_203",
+   "escena": 19,
+   "q": "nico",
+   "t": "Yo dije un ratito.",
+   "e": "decidido",
+   "seg": 1.4,
+   "pausa_despues": 0.38,
+   "imagen": "Nico se arremanga"
+  },
+  {
+   "id": "19_204",
+   "escena": 19,
+   "q": "narrador",
+   "t": "Hasta las doce, nada está seco del todo.",
+   "e": "bajo",
+   "seg": 2.7,
+   "pausa_despues": 0.3,
+   "imagen": "Una gota de barniz resbala por el marco"
+  },
+  {
+   "id": "19_205",
+   "escena": 19,
+   "q": "narrador",
+   "t": "Manolo no tiene los brazos como lo dejaron.",
+   "e": "bajo",
+   "seg": 2.7,
+   "pausa_despues": 0.25,
+   "imagen": "Manolo, POSE 2: un dedo pintado señala"
+  },
+  {
+   "id": "19_206",
+   "escena": 19,
+   "q": "narrador",
+   "t": "Señala tu bolsillo.",
+   "e": "bajo",
+   "seg": 1.1,
+   "pausa_despues": 0.3,
+   "imagen": "El dedo, el bolsillo de Nico"
+  },
+  {
+   "id": "19_207",
+   "escena": 19,
+   "q": "nico",
+   "t": "No traigo nada.",
+   "e": "extrañado",
+   "seg": 1.1,
+   "pausa_despues": 0.38,
+   "imagen": "Nico saca el boleto, lo mira, lo vuelve a guardar"
+  },
+  {
+   "id": "19_208",
+   "escena": 19,
+   "q": "narrador",
+   "t": "Metes los brazos en el barniz y jalas.",
+   "e": "tenso",
+   "seg": 2.7,
+   "pausa_despues": 1.4,
+   "imagen": "Ondas doradas en los codos de Nico // SIN VOZ: Forcejeo. ¡Pop! Manolo cae sobre Don Ramiro, que lo abraza y finge que lo revisa"
+  },
+  {
+   "id": "19_209",
+   "escena": 19,
+   "q": "narrador",
+   "t": "Manolo sale entero. Abajo, el contador vuelve a marcar dos.",
+   "e": "aliviado",
+   "seg": 3.5,
+   "pausa_despues": 0.38,
+   "imagen": "Contador: 1, 2"
+  },
+  {
+   "id": "19_210",
+   "escena": 19,
+   "q": "narrador",
+   "t": "El marco quedó libre. Das un paso atrás.",
+   "e": "seco",
+   "seg": 2.9,
+   "pausa_despues": 0.45,
+   "imagen": "Los tenis de Nico no se despegan"
+  },
+  {
+   "id": "19_211",
+   "escena": 19,
+   "q": "narrador",
+   "t": "Tus pies no.",
+   "e": "muy bajo",
+   "seg": 1.1,
+   "pausa_despues": 2.2,
+   "imagen": "Nico tironea // SIN VOZ: Contrapicado: los tenis ya no tienen cordones. Tienen pinceladas"
+  },
+  {
+   "id": "20_212",
+   "escena": 20,
+   "q": "narrador",
+   "t": "Tres minutos. La pintura te llega a las rodillas.",
+   "e": "bajo",
+   "seg": 3.2,
+   "pausa_despues": 0.3,
+   "imagen": "Nico, dentro del marco. Rótulo: 3"
+  },
+  {
+   "id": "20_213",
+   "escena": 20,
+   "q": "narrador",
+   "t": "Lejos, un golpe de metal. Aire de la calle.",
+   "e": "bajo",
+   "seg": 3.2,
+   "pausa_despues": 1.5,
+   "imagen": "El rizo se mueve, como antes // SIN VOZ: Los tres giran la cabeza hacia el pasillo iluminado"
+  },
+  {
+   "id": "20_214",
+   "escena": 20,
+   "q": "ramiro",
+   "t": "Se abrió.",
+   "e": "sin creerlo",
+   "seg": 0.8,
+   "pausa_despues": 0.38,
+   "imagen": "Don Ramiro en la puerta de la sala"
+  },
+  {
+   "id": "20_215",
+   "escena": 20,
+   "q": "narrador",
+   "t": "Ahora la pieza eres tú. La puerta pide dos. Cuenta dos.",
+   "e": "muy bajo",
+   "seg": 4.1,
+   "pausa_despues": 0.45,
+   "imagen": "Dibujo: Nico cae en la caja de las piezas"
+  },
+  {
+   "id": "20_216",
+   "escena": 20,
+   "q": "nico",
+   "t": "Váyanse. Busquen ayuda.",
+   "e": "valiente",
+   "seg": 1.3,
+   "pausa_despues": 0.3,
+   "imagen": "Nico intenta sonreír"
+  },
+  {
+   "id": "20_217",
+   "escena": 20,
+   "q": "ramiro",
+   "t": "En tres minutos no llega nadie.",
+   "e": "quieto",
+   "seg": 2.1,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro no se mueve"
+  },
+  {
+   "id": "20_218",
+   "escena": 20,
+   "q": "nico",
+   "t": "Está abierto.",
+   "e": "firme",
+   "seg": 0.8,
+   "pausa_despues": 2.2,
+   "imagen": "Nico, la luz de la calle lejos // SIN VOZ: Don Ramiro mira la salida. Mira a Manolo. Se acomoda la gorra, ahora derecha"
+  },
+  {
+   "id": "20_219",
+   "escena": 20,
+   "q": "ramiro",
+   "t": "Falta uno.",
+   "e": "firme",
+   "seg": 0.8,
+   "pausa_despues": 0.8,
+   "imagen": "Primer plano, contrapicado"
+  },
+  {
+   "id": "20_220",
+   "escena": 20,
+   "q": "narrador",
+   "t": "Hay que moverte. El carrito está en el depósito, lejos.",
+   "e": "seco",
+   "seg": 3.5,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro se vuelve hacia el pasillo"
+  },
+  {
+   "id": "20_221",
+   "escena": 20,
+   "q": "narrador",
+   "t": "Estaba.",
+   "e": "seco",
+   "seg": 0.6,
+   "pausa_despues": 1.5,
+   "imagen": "El carrito en la puerta de la sala // SIN VOZ: Manolo, POSE 3: de pie junto al carrito, una mano en la manija"
+  },
+  {
+   "id": "20_222",
+   "escena": 20,
+   "q": "ramiro",
+   "t": "Luego me explicas.",
+   "e": "ronco",
+   "seg": 1.1,
+   "pausa_despues": 0.38,
+   "imagen": "Don Ramiro a Manolo, al pasar"
+  },
+  {
+   "id": "21_223",
+   "escena": 21,
+   "q": "narrador",
+   "t": "Entraste empujando este marco. Ahora vas adentro.",
+   "e": "rápido",
+   "seg": 2.6,
+   "pausa_despues": 0.25,
+   "imagen": "El carrito rueda; Nico pintado hasta la cintura"
+  },
+  {
+   "id": "21_224",
+   "escena": 21,
+   "q": "ramiro",
+   "t": "¡Permiso! ¡Obra delicada!",
+   "e": "gritando",
+   "seg": 1.3,
+   "pausa_despues": 0.3,
+   "imagen": "Pasan bajo el dinosaurio. Manolo va sentado adelante, brazo al frente, de copiloto"
+  },
+  {
+   "id": "21_225",
+   "escena": 21,
+   "q": "narrador",
+   "t": "Quedan dos minutos. La puerta sigue abierta y ves la calle.",
+   "e": "rápido",
+   "seg": 3.9,
+   "pausa_despues": 0.25,
+   "imagen": "Rótulo: 2. Al fondo, la puerta abierta"
+  },
+  {
+   "id": "21_226",
+   "escena": 21,
+   "q": "narrador",
+   "t": "Diez metros. Cinco. Uno.",
+   "e": "rápido",
+   "seg": 1.8,
+   "pausa_despues": 0.3,
+   "imagen": "Tres planos cada vez más cerrados"
+  },
+  {
+   "id": "21_227",
+   "escena": 21,
+   "q": "narrador",
+   "t": "La puerta se te cierra en la nariz.",
+   "e": "seco",
+   "seg": 2.7,
+   "pausa_despues": 1.4,
+   "imagen": "Golpe. Todo tiembla // SIN VOZ: El rizo de Nico quedó prensado. Lo suelta de un tirón"
+  },
+  {
+   "id": "21_228",
+   "escena": 21,
+   "q": "ramiro",
+   "t": "¡Es un niño! ¡No es un cuadro!",
+   "e": "furioso",
+   "seg": 2.6,
+   "pausa_despues": 0.38,
+   "imagen": "Don Ramiro golpea la puerta con la gorra"
+  },
+  {
+   "id": "21_229",
+   "escena": 21,
+   "q": "narrador",
+   "t": "La puerta no discute. Las piezas no salen, ni con ruedas.",
+   "e": "bajo",
+   "seg": 3.9,
+   "pausa_despues": 0.38,
+   "imagen": "«SE ABRE CON 2», quieto"
+  },
+  {
+   "id": "21_230",
+   "escena": 21,
+   "q": "narrador",
+   "t": "Un minuto. La pintura te llega al pecho.",
+   "e": "muy bajo",
+   "seg": 2.9,
+   "pausa_despues": 0.3,
+   "imagen": "Rótulo: 1"
+  },
+  {
+   "id": "21_231",
+   "escena": 21,
+   "q": "narrador",
+   "t": "Ya solo puedes mirar al frente. A la placa.",
+   "e": "muy bajo",
+   "seg": 3.2,
+   "pausa_despues": 0.45,
+   "imagen": "La vista de Nico: polvo limpiado en una sola línea"
+  },
+  {
+   "id": "21_232",
+   "escena": 21,
+   "q": "nico",
+   "t": "«No sale quien no ha entrado».",
+   "e": "lee",
+   "seg": 2.1,
+   "pausa_despues": 2.2,
+   "imagen": "La línea que él limpió con el boleto // SIN VOZ: El tictac se detiene"
+  },
+  {
+   "id": "22_233",
+   "escena": 22,
+   "q": "nico",
+   "t": "Don Ramiro... ¿yo por dónde entré?",
+   "e": "despacio",
+   "seg": 2.3,
+   "pausa_despues": 2.1,
+   "imagen": "Primer plano de Nico // SIN VOZ: Don Ramiro gira. A un lado, el torniquete. Al otro, la reja: «SOLO PIEZAS»"
+  },
+  {
+   "id": "22_234",
+   "escena": 22,
+   "q": "ramiro",
+   "t": "Por la de carga.",
+   "e": "se le va la voz",
+   "seg": 1.4,
+   "pausa_despues": 0.38,
+   "imagen": "La reja, plano fijo"
+  },
+  {
+   "id": "22_235",
+   "escena": 22,
+   "q": "ramiro",
+   "t": "Te llamé yo.",
+   "e": "culpable",
+   "seg": 1.1,
+   "pausa_despues": 0.8,
+   "imagen": "Destello: «¡Tú! El del pelo raro»"
+  },
+  {
+   "id": "22_236",
+   "escena": 22,
+   "q": "narrador",
+   "t": "Hiciste fila. Traías boleto. Nunca cruzaste el torniquete.",
+   "e": "muy bajo",
+   "seg": 3.1,
+   "pausa_despues": 0.8,
+   "imagen": "Destello: la fila, la señora, el ¡zas!, y Nico que se sale de la fila"
+  },
+  {
+   "id": "22_237",
+   "escena": 22,
+   "q": "narrador",
+   "t": "En cuarenta años se le coló uno.",
+   "e": "muy bajo",
+   "seg": 2.4,
+   "pausa_despues": 0.25,
+   "imagen": "Don Ramiro baja la mirada"
+  },
+  {
+   "id": "22_238",
+   "escena": 22,
+   "q": "narrador",
+   "t": "Lo metió él.",
+   "e": "muy bajo",
+   "seg": 1.1,
+   "pausa_despues": 0.8,
+   "imagen": "La gorra apretada en las manos"
+  },
+  {
+   "id": "22_239",
+   "escena": 22,
+   "q": "ramiro",
+   "t": "Pero tienes boleto. Lo vi.",
+   "e": "busca",
+   "seg": 1.9,
+   "pausa_despues": 0.38,
+   "imagen": "Don Ramiro levanta la cabeza"
+  },
+  {
+   "id": "22_240",
+   "escena": 22,
+   "q": "narrador",
+   "t": "La mano derecha todavía es tuya. La abres.",
+   "e": "muy bajo",
+   "seg": 2.9,
+   "pausa_despues": 6.0,
+   "imagen": "La mano de Nico sale del bolsillo // SIN VOZ: SILENCIO TOTAL. El boleto arrugado: polvo de la placa, huella de zapato, círculo de café, la resta. Y la línea punteada, sin cortar"
+  },
+  {
+   "id": "22_241",
+   "escena": 22,
+   "q": "narrador",
+   "t": "Don Ramiro saca el suyo. Medio boleto.",
+   "e": "muy bajo",
+   "seg": 2.6,
+   "pausa_despues": 0.38,
+   "imagen": "El medio boleto de la gorra"
+  },
+  {
+   "id": "22_242",
+   "escena": 22,
+   "q": "narrador",
+   "t": "Mira el pañuelo de Manolo. Medio boleto.",
+   "e": "muy bajo",
+   "seg": 2.6,
+   "pausa_despues": 2.1,
+   "imagen": "Lo saca del bolsillo: no es tela // SIN VOZ: Los tres, uno junto al otro: medio, medio, entero"
+  },
+  {
+   "id": "22_243",
+   "escena": 22,
+   "q": "nico",
+   "t": "El mío está entero.",
+   "e": "entiende",
+   "seg": 1.4,
+   "pausa_despues": 0.38,
+   "imagen": "Nico"
+  },
+  {
+   "id": "22_244",
+   "escena": 22,
+   "q": "narrador",
+   "t": "Tener boleto no es haber entrado.",
+   "e": "muy bajo",
+   "seg": 2.1,
+   "pausa_despues": 0.8,
+   "imagen": "La línea punteada del boleto, detalle"
+  },
+  {
+   "id": "22_245",
+   "escena": 22,
+   "q": "nico",
+   "t": "Conté a todos. Me salté al que cuenta.",
+   "e": "casi ríe",
+   "seg": 2.9,
+   "pausa_despues": 0.8,
+   "imagen": "Destello: «Te faltas tú, muchacho»"
+  },
+  {
+   "id": "23_246",
+   "escena": 23,
+   "q": "narrador",
+   "t": "Treinta segundos. El marco no cabe en el torniquete.",
+   "e": "tenso",
+   "seg": 3.2,
+   "pausa_despues": 0.3,
+   "imagen": "El marco choca contra los postes"
+  },
+  {
+   "id": "23_247",
+   "escena": 23,
+   "q": "narrador",
+   "t": "Tu brazo sí.",
+   "e": "tenso",
+   "seg": 1.1,
+   "pausa_despues": 0.38,
+   "imagen": "Nico estira el brazo con el boleto"
+  },
+  {
+   "id": "23_248",
+   "escena": 23,
+   "q": "narrador",
+   "t": "Te falta un dedo para llegar a la ranura.",
+   "e": "tenso",
+   "seg": 3.0,
+   "pausa_despues": 0.3,
+   "imagen": "Detalle: el boleto y la ranura, un hueco mínimo"
+  },
+  {
+   "id": "23_249",
+   "escena": 23,
+   "q": "ramiro",
+   "t": "Buenas noches, joven. ¿Su boleto?",
+   "e": "formal, temblando",
+   "seg": 1.9,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro se endereza la gorra y se cuadra"
+  },
+  {
+   "id": "23_250",
+   "escena": 23,
+   "q": "nico",
+   "t": "¡Don Ramiro!",
+   "e": "desesperado",
+   "seg": 0.8,
+   "pausa_despues": 0.25,
+   "imagen": "La pintura ya le toca el cuello"
+  },
+  {
+   "id": "23_251",
+   "escena": 23,
+   "q": "ramiro",
+   "t": "Las cosas se hacen bien.",
+   "e": "formal",
+   "seg": 1.7,
+   "pausa_despues": 0.3,
+   "imagen": "Don Ramiro empuja el carrito con el hombro"
+  },
+  {
+   "id": "23_252",
+   "escena": 23,
+   "q": "narrador",
+   "t": "El boleto entra. Falta que gire la barra.",
+   "e": "muy bajo",
+   "seg": 2.9,
+   "pausa_despues": 0.38,
+   "imagen": "El boleto en la ranura"
+  },
+  {
+   "id": "23_253",
+   "escena": 23,
+   "q": "narrador",
+   "t": "Don Ramiro no la alcanza. Tú tampoco.",
+   "e": "muy bajo",
+   "seg": 2.6,
+   "pausa_despues": 0.8,
+   "imagen": "Manos ocupadas; la barra, sola"
+  },
+  {
+   "id": "23_254",
+   "escena": 23,
+   "q": "narrador",
+   "t": "La barra gira.",
+   "e": "muy bajo",
+   "seg": 1.1,
+   "pausa_despues": 5.0,
+   "imagen": "Solo la barra, detalle // SIN VOZ: ¡ZAS! Medio boleto cae a la urna, muy lento. El contador tiembla. 2… 3"
+  },
+  {
+   "id": "23_255",
+   "escena": 23,
+   "q": "narrador",
+   "t": "Tres.",
+   "e": "suelta el aire",
+   "seg": 0.6,
+   "pausa_despues": 2.1,
+   "imagen": "«3» y «3», juntos // SIN VOZ: La pintura de Nico se cuartea y cae como cáscara. Mueve los dedos. Suena la primera campanada"
+  },
+  {
+   "id": "23_256",
+   "escena": 23,
+   "q": "narrador",
+   "t": "La puerta se abre. Entera.",
+   "e": "cálido",
+   "seg": 1.9,
+   "pausa_despues": 2.2,
+   "imagen": "Las dos hojas, luz cálida de la calle // SIN VOZ: Nico abraza a Don Ramiro. Don Ramiro no sabe dónde poner las manos. Las pone"
+  },
+  {
+   "id": "24_257",
+   "escena": 24,
+   "q": "ramiro",
+   "t": "Bienvenido al museo.",
+   "e": "cálido",
+   "seg": 1.1,
+   "pausa_despues": 0.8,
+   "imagen": "Don Ramiro, gorra torcida"
+  },
+  {
+   "id": "24_258",
+   "escena": 24,
+   "q": "nico",
+   "t": "¿Quién empujó la barra?",
+   "e": "mira atrás",
+   "seg": 1.4,
+   "pausa_despues": 1.0,
+   "imagen": "Nico voltea"
+  },
+  {
+   "id": "24_259",
+   "escena": 24,
+   "q": "ramiro",
+   "t": "Se habrá apoyado.",
+   "e": "trámite",
+   "seg": 1.1,
+   "pausa_despues": 1.2,
+   "imagen": "Manolo, POSE 4: una mano sobre la barra // SIN VOZ: Don Ramiro le devuelve la moneda a Manolo"
+  },
+  {
+   "id": "24_260",
+   "escena": 24,
+   "q": "narrador",
+   "t": "El museo pidió tres toda la noche.",
+   "e": "cálido",
+   "seg": 2.4,
+   "pausa_despues": 0.3,
+   "imagen": "El letrero, recuerdo de las once"
+  },
+  {
+   "id": "24_261",
+   "escena": 24,
+   "q": "narrador",
+   "t": "Sabía que eran tres.",
+   "e": "cálido",
+   "seg": 1.4,
+   "pausa_despues": 0.38,
+   "imagen": "Los tres, reflejados en el latón"
+  },
+  {
+   "id": "24_262",
+   "escena": 24,
+   "q": "narrador",
+   "t": "Nunca le importó de qué está hecho Manolo.",
+   "e": "cálido",
+   "seg": 2.7,
+   "pausa_despues": 0.3,
+   "imagen": "La mano de madera sobre la barra"
+  },
+  {
+   "id": "24_263",
+   "escena": 24,
+   "q": "narrador",
+   "t": "Le importó que alguien lo hubiera hecho pasar.",
+   "e": "cálido",
+   "seg": 2.7,
+   "pausa_despues": 1.2,
+   "imagen": "Destello: Don Ramiro joven, Manolo del brazo, el torniquete"
+  },
+  {
+   "id": "24_264",
+   "escena": 24,
+   "q": "narrador",
+   "t": "A ti te faltaba lo mismo.",
+   "e": "cálido",
+   "seg": 2.1,
+   "pausa_despues": 1.0,
+   "imagen": "El medio boleto de Nico, en su mano"
+  },
+  {
+   "id": "25_265",
+   "escena": 25,
+   "q": "nico",
+   "t": "Uno, dos...",
+   "e": "contando",
+   "seg": 0.8,
+   "pausa_despues": 0.8,
+   "imagen": "Mismo encuadre del inicio: los tres de frente. Afuera, de noche"
+  },
+  {
+   "id": "25_266",
+   "escena": 25,
+   "q": "nico",
+   "t": "Y tres.",
+   "e": "sonríe",
+   "seg": 0.8,
+   "pausa_despues": 0.38,
+   "imagen": "Nico se señala a sí mismo"
+  },
+  {
+   "id": "25_267",
+   "escena": 25,
+   "q": "ramiro",
+   "t": "Mira, compañero. La calle.",
+   "e": "a Manolo",
+   "seg": 1.6,
+   "pausa_despues": 2.6,
+   "imagen": "Manolo en el umbral, por primera vez afuera // SIN VOZ: Un farol. Viento en el pelo plateado. Don Ramiro le cierra el saco"
+  },
+  {
+   "id": "25_268",
+   "escena": 25,
+   "q": "narrador",
+   "t": "Atrás, la puerta se cierra. El contador baja a cero.",
+   "e": "cálido",
+   "seg": 3.5,
+   "pausa_despues": 2.1,
+   "imagen": "A través del vidrio: 0 // SIN VOZ: Caminan. Entonces, adentro: ¡ZAS!"
+  },
+  {
+   "id": "25_269",
+   "escena": 25,
+   "q": "narrador",
+   "t": "Uno.",
+   "e": "bajo",
+   "seg": 0.6,
+   "pausa_despues": 1.4,
+   "imagen": "El contador, a través del vidrio: 1"
+  },
+  {
+   "id": "25_270",
+   "escena": 25,
+   "q": "nico",
+   "t": "Estamos los tres aquí.",
+   "e": "susurro",
+   "seg": 1.4,
+   "pausa_despues": 0.38,
+   "imagen": "Los tres, inmóviles"
+  },
+  {
+   "id": "25_271",
+   "escena": 25,
+   "q": "narrador",
+   "t": "Pegas la nariz al vidrio. Al fondo hay un cuadro vacío.",
+   "e": "bajo",
+   "seg": 3.9,
+   "pausa_despues": 0.25,
+   "imagen": "Fondo dorado liso donde estaba la mujer"
+  },
+  {
+   "id": "25_272",
+   "escena": 25,
+   "q": "narrador",
+   "t": "En el suelo, un sombrero verde.",
+   "e": "bajo",
+   "seg": 2.1,
+   "pausa_despues": 0.38,
+   "imagen": "El sombrero junto al torniquete, meciéndose. El carrito no está donde lo dejaron: está pegado a la ranura"
+  },
+  {
+   "id": "25_273",
+   "escena": 25,
+   "q": "narrador",
+   "t": "Ella también guardaba su boleto entero.",
+   "e": "muy bajo",
+   "seg": 2.1,
+   "pausa_despues": 0.3,
+   "imagen": "Destello del retrato: el boleto amarillo en su mano, visto tres veces"
+  },
+  {
+   "id": "25_274",
+   "escena": 25,
+   "q": "narrador",
+   "t": "Solo le faltaba ver cómo se usa.",
+   "e": "muy bajo",
+   "seg": 2.4,
+   "pausa_despues": 0.45,
+   "imagen": "«SE ABRE CON 1». La puerta cruje"
+  },
+  {
+   "id": "25_275",
+   "escena": 25,
+   "q": "narrador",
+   "t": "Después de medianoche, un cuadro será uno de ustedes.",
+   "e": "frío, como el inicio",
+   "seg": 3.0,
+   "pausa_despues": 0.45,
+   "imagen": "Composición exacta del primer plano, vista desde afuera"
+  },
+  {
+   "id": "25_276",
+   "escena": 25,
+   "q": "nico",
+   "t": "Don Ramiro... ¿cuántos cuadros había?",
+   "e": "muy bajo",
+   "seg": 1.9,
+   "pausa_despues": 0.8,
+   "imagen": "Primer plano de Nico"
+  },
+  {
+   "id": "25_277",
+   "escena": 25,
+   "q": "ramiro",
+   "t": "Doce.",
+   "e": "muy bajo",
+   "seg": 0.6,
+   "pausa_despues": 3.2,
+   "imagen": "Primer plano de Don Ramiro // SIN VOZ: ¡ZAS! 2. ¡ZAS! 3. La puerta empieza a abrirse. Corte a negro en seco"
+  }
+ ]
+}
