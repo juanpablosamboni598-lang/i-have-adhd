@@ -47,10 +47,12 @@ def d_cuenta(im, u, d, s): im = mono(im, 480, 720, 'S', 'mal', 1.2, s) if u > .1
 def d_bruno(im, u, d, s): k = m.suave(u, d * .30, d * .55); im = mono(im, 560, 740, 'X', 'feliz', 1.35, s); im = mono(im, 900, 740, 'B', 'mal' if u > d * .75 else 'nada', 1.35, s); fle(im, (560 + 340 * k, 200), (560 + 340 * k, 400), 30, s, '#FF9A3F', 0); return T_(im, '¿?', (1430, 520), 300, u - d * .5, giro=6)
 def d_dos(im, u, d, s): h = d / 2; a = u > h; k = m.suave(u % h, h * .35, h * .6); x0, x1 = (600, 1320) if not a else (1320, 600); im = mono(im, 600, 740, 'X', 'mal' if a and k > .9 else 'nada', 1.35, s, brazos=0 if a else k); im = mono(im, 1320, 740, 'S', 'mal' if not a and k > .9 else 'nada', 1.35, s, brazos=k if a else 0); return fle(im, (x0, 330), (x0 + (x1 - x0) * max(.08, k), 380), 34, s, '#FF5F4A', 160)
 def d_cosa(im, u, d, s):
-    k = u > d * .5; im = mono(im, 520, 740, 'n', 'feliz', 1.2, s)
-    if not k: tr(im, [(400, 440), (640, 860)], 26, '#FF5F4A', s); tr(im, [(640, 440), (400, 860)], 26, '#FF5F4A', s); return im
+    k = u > d * .5
+    if not k:
+        im = mono(im, 960, 640, 'n', 'feliz', 1.7, s); q = m.suave(u, .5, .7); tr(im, [(760, 270), (760 + 400 * q, 270 + 640 * q)], 32, '#FF5F4A', s) if q > .05 else 0; q = m.suave(u, .7, .9); tr(im, [(1160, 270), (1160 - 400 * q, 270 + 640 * q)], 32, '#FF5F4A', s) if q > .05 else 0; return im
+    im = mono(im, 520, 740, 'n', 'feliz', 1.2, s)
     tr(im, [(1250, 560), (1560, 560), (1405, 860), (1250, 560)], 22, '#FFD24A', s); [circ(im, x, y, 22, se=s, color='#FF5F4A') for x, y in ((1350, 620), (1460, 625), (1405, 720))]; fle(im, (1405, 200), (1405, 500), 34, s, '#FF9A3F', 0); return T_(im, 'LO MÁS CERCANO', (800, 180), 110, u - d * .55, giro=-2)
-def d_gesto(im, u, d, s): return mono(im, 960, 800, 'X', 'mal', 1.6, s, brazos=-.2)
+def d_gesto(im, u, d, s): return mono(im, 960, 640, 'X', 'mal', 1.7, s, brazos=-.2)
 def van(n): return lambda im, u, d, s: T_(T_(im, 'GOLPES', (960, 300), 120, u, giro=-2), str(n), (960, 620), 420, u - .12, giro=5, rayas=8 if u < .5 else 0, semilla=n)
 nada = lambda *a: None
 # ---------------------------------------------------------------- acciones propias
@@ -71,7 +73,7 @@ def agacha(E, u, t, d):
     for l in 'LR': X.pierna(P, l, (.05 * k, .04 if l == 'L' else -.10, .42 * k), 10, r); X.brazo(P, l, m.lerp((.10, .10, -.96), (.02, .55, .55), k), (.9, -.2, .2), m.lerp((.05, .2, -1), (-.6, -.2, .8), k), m.lerp((-1, -.1, 0), (0, -1, 0), k), 'relajada', r)
     X.posar(P, dict(ojo='apretado', boca='raya') if u > .10 else dict(boca='raya'), r); actua(E, 'M', .75, .75, 'amor', t=t, u=u, d=d, br=dict(R='agarra')); p = mano(E, 'M', 'R', (.02, -.06, .055)); E['pizza'].pon(p, U.rot(-22, 0, 12), 1.1); q = clip((u - .1) / .5); E['jugo'].pon(m.lerp((-1.5, -.6, 1.75), tuple(p + [0, 0, .2]), q), U.rot(420 * u, 0, 40)) if q < 1 else E['jugo'].fuera(); E['gotas'].pon(p, u - .6)
 def ahoga(E, u, t, d):                                      # detalle: el jugo cae sobre la pizza
-    actua(E, 'M', 0, .75, 'pasmo', t=t, u=u, d=d, br=dict(R=((.02, .62, -.36), (.9, -.2, -.6), (-.35, .6, .5), (-.2, -.9, .4), 'agarra')), quieto=True, cab=(12, 0, -6)); p = mano(E, 'M', 'R', (.02, -.06, .055)); E['pizza'].pon(p, U.rot(-22, 0, 12), 1.25); s = d * .42; k = clip(u / s); E['jugo'].pon(p + [.02 + .25 * max(0, u - s), -.02 - .1 * max(0, u - s), .10 + .5 * (1 - k) ** 1.2 - .9 * max(0, u - s) ** 2], U.rot(150 + 40 * u, 0, 30), 1.2); E['gotas'].pon(p + [0, -.03, .05], (u - s) * .6, 1.1)
+    actua(E, 'M', 0, .75, 'pasmo', t=t, u=u, d=d, br=dict(R=((.02, .62, -.36), (.9, -.2, -.6), (-.35, .6, .5), (-.2, -.9, .4), 'agarra')), quieto=True, cab=(12, 0, -6)); p = mano(E, 'M', 'R', (.02, -.06, .055)); E['pizza'].pon(p, U.rot(-22, 0, 12), 1.25); s = d * .42; k = clip(u / s); E['jugo'].pon(p + [.02 + .45 * (1 - k) + .25 * max(0, u - s), -.02 - .1 * max(0, u - s), .10 + .5 * (1 - k) ** 1.2 - .9 * max(0, u - s) ** 2], U.rot(150 + 40 * u, 0, 30), 1.2); E['gotas'].pon(p + [0, -.03, .05], (u - s) * .6, 1.1)
 def con_pizza(k=1.1, l='R', d=(.02, -.06, .055)): return lambda E, u, t, dd: E['pizza'].pon(mano(E, 'M', l, d), U.rot(-22, 0, 12), k)
 def balon_viene(E, u, t, d): actua(E, 'B', .35, 5.4, 'malo', t=t, u=u, d=d, br=dict(L='arriba'), pier=dict(R=((0, .45, .35), 8))); k = (u / d) ** 1.8; o_(E, 'balon').pon(m.lerp((.15, 5.0, .3), (.12, -2.7, 1.45), k), U.rot(500 * u, 60, 0))
 def patea(E, u, t, d): k = clip(m.gesto(u, max(.1, d - .55), 4 / 30, carga=6 / 30)); actua(E, 'B', .3, 3.2, 'malo', t=t, u=u, d=d, br=dict(L='arriba'), esp=(-6 * k, 0, 0), pier=dict(R=((0, -.25 + .75 * k, .10 + .35 * abs(k)), 8))); q = max(0, u - max(.1, d - .55) - .3); o_(E, 'balon').pon((.12 - 1.5 * q, 2.85 - 11 * q, .13 + 3 * q), U.rot(600 * q, 0, 0))
@@ -93,9 +95,9 @@ def cuelga(E, u, t, d): g = 1.2 * math.sin(t * 1.7); o_(E, 'tablero').pon((TX, T
 def engancha(E, u, t, d): actua(E, 'B', .35 + .30 * m.suave(u, 0, .7), 4.2, 'triste', t=t, u=u, d=d, vuelta=70); E['cordon'].pon(t); q = mano(E, 'B', 'R'); a = aplica(E['B'].M, 'foot.R', E['cordon'].a); o_(E, 'cable').pon2((a[0] - .10, a[1] - .10, .02), (-3.2, 4.4, 1.3 + .25 * m.suave(u, .6, .8)))
 def lluvia(E, u, t, d): k = clip(u / d); o_(E, 'pizza').pon((m.lerp(-1.9, 0, k), m.lerp(4.6, TY, k), 1.3 + 1.5 * math.sin(math.pi * .62 * k)), U.rot(300 * u, 0, 500 * u), 2.2); tab(TZ - .75 - .9 * k ** 2, 5)(E, u, t, d)
 def huyen(E, u, t, d):
-    k = m.suave(u, d * .45, d * .85); z = .30 * math.sin(math.pi * k); b = m.suave(u, .1, .4)
+    k = m.suave(u, d * .18, d * .55); z = .30 * math.sin(math.pi * k); b = m.suave(u, .1, .4)
     for n, x, s, l in (('X', -.32, -1, 'L'), ('S', .32, 1, 'R')): actua(E, n, x + .0 * s, 5.0 - 2.6 * k, 'firme' if n == 'X' else 'dulce', t=t, u=u, d=d, z=z, esp=(16 * k, 0, 0), cab=(-10 * k, 0, 10 * -s * (1 - k)), br={l: (m.lerp((.10, .10, -.96), (.12, .20, -.90), b), (.4, -.9, 0), None, None, 'agarra')}, pier=dict(L=((0, .30 * k, .18 * math.sin(math.pi * k)), 8), R=((0, -.35 * k, .22 * math.sin(math.pi * k)), 8)))
-    tab(TZ - .75 - 2.2 * m.suave(u, d * .4, d) ** 2, 6)(E, u, t, d)
+    tab(TZ - .75 - 2.2 * m.suave(u, d * .15, d) ** 2, 6)(E, u, t, d)
 def impacto(E, u, t, d): s = .50; k = clip(u / s); o_(E, 'tablero').pon((TX, TY, 3.2 * (1 - k ** 2) + .02 + (.05 * math.exp(-9 * (u - s)) * abs(math.sin(30 * (u - s))) if u > s else 0)), U.rot(0, 5 * (1 - k), 0)); o_(E, 'polvo').pon((TX, TY - .3, .4), u - s, 2.); o_(E, 'queso').pon((TX, TY - .4, .15), u - s, 2.)
 def queso(E, u, t, d): o_(E, 'tablero').pon((TX, TY, .02)); o_(E, 'pizza').pon((-.35, TY - .42, .03), U.rot(88, 0, 20), 2.); o_(E, 'queso').pon((TX, TY - .4, .15), 3., 1.4)
 def nudo(E, u, t, d): E['cordon'].pon(t) if u < d * .6 else E['cordon'].fuera()
@@ -126,7 +128,7 @@ P_(N(14), -.10, None, [], CAMG, dibujo=d_crece)
 P_(N(15), -.15, CA, [('X', -.55, .5, 'feliz', {}), ('M', .55, .7, 'feliz', dict(br=dict(R='agarra', L='saluda'), vuelta=-14))], ((0, .5, 1.25), 3.6, 4, -2, 60), luego=con_pizza(), foco=3)
 P_(N(15), 1.35, CA, [('M', .1, .7, 'feliz', dict(br=dict(R='agarra', L='saluda'), cab=lambda u, d: (0, 6 * math.sin(u * 7), -6)))], ('M', 'PM', -8, -2, .1), luego=con_pizza(), foco=8)
 P_(N(16), -.12, CA, [('M', .3, 1.1, 'amor', dict(br=dict(R='agarra'), cab=(10, 0, -8))), ('X', -.9, 1.3, 'feliz', dict(vuelta=20)), ('S', 1.9, 3.2, 'serio', dict(vuelta=-10))], ((0, .8, 1.3), 5.4, -6, -2, 55), luego=con_pizza(), foco=2)
-P_('mateo1', -.10, CA, [('M', 0, .6, 'amor', dict(br=dict(R=((-.02, .55, -.10), (.9, -.2, -.6), (-.35, .5, .75), (-.2, -.9, .4), 'agarra')), cab=(8, 0, -8), mira=(-.2, -.6)))], ('M', 'PP', -10, -1, .06), luego=con_pizza(1.2), foco=10)
+P_('mateo1', -.10, CA, [('M', 0, .6, 'amor', dict(br=dict(R=((.02, .58, -.30), (.9, -.2, -.6), (-.35, .5, .75), (-.2, -.9, .4), 'agarra')), cab=(8, 0, -8), mira=(-.2, -.6)))], ('M', 'PP', -10, -1, .06), luego=con_pizza(1.2), foco=10)
 P_('mateo1', 1.45, CA, [('M', 0, .6, 'amor', dict(br=dict(R=((.02, .62, -.30), (.9, -.2, -.6), (-.35, .6, .5), (-.2, -.9, .4), 'agarra')), cab=(12, 0, -8)))], ((-.06, .25, 1.36), 1.45, -10, 2, 60), luego=con_pizza(1.3), foco=9)
 P_(N(17), -.12, CA, lanza_jugo, ((.1, .8, 1.22), 4.2, 4, -1, 60), quien='BX', foco=2, va=.08)
 P_(N(17), 1.25, CA, jugo_aire, ((-.02, .35, 1.60), 1.9, -6, -3, 80), quien='X', gris=1, foco=9, n=(3, 2, 1), nxy=(960, 200), nalto=220)
@@ -144,7 +146,7 @@ P_(N(23), 1.35, CA, [('X', -.9, .3, 'duda', dict(vuelta=150))], ((.1, 1.6, 1.3),
 # 3 patio
 P_(N(24), -.15, PT, [('X', -.9, 1.6, 'feliz', dict(camina=(.12, -.55), vuelta=10))], ((0, 1.6, 1.5), 6.6, 4, -2, 50), foco=1)
 P_(N(25), -.10, PT, [('X', 0, 1.0, 'presumido', dict(camina=(0, -.6), cab=(-6, 4, 6)))], ('X', 'PM', -8, -3, .15), foco=8, sigue=1)
-P_(N(26), -.10, PT, [('X', .2, 1.4, 'cerrado', dict(camina=(0, -.6), br=dict(L='nuca', R='nuca'), cab=(-8, 0, 0)))], ('X', 'PA', 6, -3, -.2), foco=4)
+P_(N(26), -.10, PT, [('X', .2, 1.4, 'cerrado', dict(camina=(0, -.6), br=dict(L='nuca', R='nuca'), cab=(-8, 0, 0)))], ('X', 'PA', 6, -3, -.2), foco=4, sigue=1)
 P_(N(27), -.10, PT, [('X', 0, .5, 'presumido', dict(br=dict(L='cadera', R='cadera'), cab=(-8, 4, 8), esp=(-4, 0, 0)))], ('X', 'PM', -10, -8, 0), foco=6, haz=.3)
 P_('bruno1', -.15, PT, patea, ((0, 3.0, 1.1), 3.4, -8, 0, 60), quien='B', foco=3)
 P_(N(28), -.12, PT, balon_viene, ((.2, 3., 1.25), 6.4, 0, -1, 60), quien='B', gris=1, foco=2, n=(3, 2, 1), nxy=(420, 260), va=.02)
@@ -178,7 +180,7 @@ P_(N(41), 1.1, HO, rompe, ((1.2, 3.9, 1.05), 2.0, -8, 1, 60), quien='', foco=0, 
 P_('mama2', -.25, HO, [('A', 0, .9, 'serio', dict(cab=(4, 0, 0), extra=dict(ab=(.6, .6))))], ('A', 'PP', 0, -1, .1), foco=11, va=.07, n=0, nxy=(1540, 260))
 P_('mama2', 1.1, HO, [('X', 0, .5, 'nervioso', dict(cab=(4, 0, 10), extra=dict(gota=1)))], ('X', 'PP', -6, -2, .1), foco=11)
 P_(N(42), -.05, None, [], CAMG, dibujo=van(4))
-P_(N(42), .95, HO, [], ((1.5, 3.3, .22), 1.4, -10, 16, 60), luego=trozos_piso, foco=0, noche=.4, encima=lambda im, u, d, s: A.aro(im, (960, 560), 330, alfa=clip((u - .3) / .2), semilla=s))
+P_(N(42), .95, HO, [], ((1.5, 3.3, .22), 1.4, -10, 16, 60), luego=trozos_piso, foco=0, noche=.4, encima=lambda im, u, d, s: A.aro(im, (1000, 690), 330, alfa=clip((u - .3) / .2), semilla=s))
 P_(N(43), -.10, HO, [('X', .6, 2.6, 'culpa', dict(z=-.30, esp=(30, 0, 0), pier=dict(L=((.04, .16, .30), 10), R=((.04, -.20, .30), 10)), br=dict(L='senala_abajo', R='senala_abajo'), cab=(10, 0, 0)))], ((.7, 2.6, .85), 3.0, -14, 4, 60), luego=trozos_piso, noche=.6, foco=2)
 P_(N(44), -.10, HO, [('X', 0, .8, 'firme', dict(cab=(8, 0, -14), mira=(.4, -.2)))], ('X', 'PPP', 14, 2, .05), noche=1, foco=12, sol=(-.95, .1, -.2), va=.08)
 P_(N(45), -.10, None, [], CAMG, dibujo=d_bruno)

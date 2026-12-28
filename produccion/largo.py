@@ -70,11 +70,11 @@ def actua(E, n, x, y, ex='serio', t=0, u=0, d=1, z=0, cab=(0, 0, 0), esp=(2, 0, 
     p.posar(P, e, r2, vuelta); return p
 def mano(E, n, l='R', d=(0, 0, 0)): return aplica(E[n].M, f'finger3-1.{l}', E[n].c.H[HUESO[f'finger3-1.{l}']]) + d
 def cabeza(E, n): return aplica(E[n].M, 'head', E[n].crc)
-def cam(E, c, u, d, por_seg):
+def cam(E, c, u, d, por_seg, sigue=0):
     k = m.empuje(u, 0, d, por_seg)
     if isinstance(c[0], str):
         n, pl, az, el, dx, *dz = (*c, *(0, 0, 0)[len(c) - 2:]) if len(c) < 5 else c; h = ALTO[pl]; q = cabeza(E, n) if len(n) == 1 else np.mean([cabeza(E, i) for i in n], 0); le = 85 if pl in ('PPP', 'PP', 'PM') else 60; baja = dict(PPP=.0, PP=.07, PM=.24, PA=.50, PG=.72)[pl]
-        q0 = E.setdefault('camq', {}); key = E['ultimo']; q = q0.setdefault(key, q) if c[0] and not E.get('sigue') else q
+        q0 = E.setdefault('camq', {}); key = E['ultimo']; q = q0.setdefault(key, q) if not sigue else q
         camara((q[0] + dx, q[1], q[2] - baja + (dz[0] if dz else 0)), h * le / 36 * k, az, el, le, W, H)
     else: mi, di, az, el, le = c; camara(mi, di * k, az, el, le, W, H)
 PL = []
@@ -106,7 +106,7 @@ def cuadro(E, t):
     if p.get('luego'): p['luego'](E, u, tq, d)
     if E.get('manchas'): E['manchas'].pon(bool(p.get('manchas')), .5)
     if E.get('curita'): E['curita'](E, p.get('sin_curita') or 'S' not in Qs)
-    cam(E, _v(p['cam'], u, d), u0, d, p.get('va', .045))
+    cam(E, _v(p['cam'], u, d), u0, d, p.get('va', .045), p.get('sigue'))
 def numero(im, u, n, xy=(960, 210), alto=250): return A.tiza(im, str(n), xy, alto, giro=-7 + 5 * (n % 2), escala=1.35 - .35 * m.suave(u, 0, .12), rayas=7 if u < .30 else 0, alfa=max(.35, clip(u / .1)), semilla=n)
 def acabado(gente, fondo, t):
     from PIL import Image
