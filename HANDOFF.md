@@ -219,3 +219,10 @@ Horas de **publicación** que el dueño aprobó para los Shorts del plan anterio
 | Claves | secreto de red del entorno «Everithing» | crear la sesión nueva **en ese mismo entorno** |
 | Conexiones de Zernio, Buffer, NexLev y otras | son de la cuenta, no del repo | activarlas en la sesión nueva |
 | Modelos de IA (~4,5 GB) y entornos | pesan demasiado | `bash instalar.sh`; se bajan solos |
+
+## 11. Prueba «Si firma, es suyo» (27 dic 2026, hora de Colombia)
+Animática 2D de 33 s hecha con las hojas de caras (`pendientes/short_firma/`: `guion.json`, `hacer.py`). Sin Blender ni voces porque el entorno de ese chat no los tenía: **no reemplaza** la prueba 3D. Pendiente: que el dueño la apruebe o pida cambios, y elegir voces.
+```bash
+# sin soundfile instalado, anteponer PYTHONPATH=pendientes/short_firma/suplente
+python pendientes/short_firma/hacer.py TMP/short
+```

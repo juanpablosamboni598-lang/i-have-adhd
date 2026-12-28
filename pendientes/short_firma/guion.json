@@ -1,0 +1,109 @@
+{
+ "titulo": "Si firma, es suyo",
+ "lineas": [
+  {
+   "id": "1",
+   "q": "bruno",
+   "cara": 1,
+   "d": 2.2,
+   "t": "Si firmo tu gorra, es mía."
+  },
+  {
+   "id": "2",
+   "q": "xeno",
+   "cara": 1,
+   "d": 1.8,
+   "t": "Está mirando mi gorra."
+  },
+  {
+   "id": "3",
+   "q": "sofia",
+   "cara": 3,
+   "d": 2.4,
+   "t": "Lo que firma, se lo queda."
+  },
+  {
+   "id": "4",
+   "q": "mateo",
+   "cara": 1,
+   "d": 1.8,
+   "t": "¡Hasta mi almuerzo!"
+  },
+  {
+   "id": "5",
+   "q": "xeno",
+   "cara": 0,
+   "d": 2.2,
+   "t": "Escondo mi gorra."
+  },
+  {
+   "id": "6",
+   "q": "bruno",
+   "cara": 0,
+   "d": 2.0,
+   "t": "Te vi. Voy por ella."
+  },
+  {
+   "id": "7",
+   "q": "mama",
+   "cara": 0,
+   "d": 2.6,
+   "t": "Tranquilo, tiene tu nombre."
+  },
+  {
+   "id": "8",
+   "q": "bruno",
+   "cara": 1,
+   "d": 2.2,
+   "t": "Lo tacho y pongo el mío."
+  },
+  {
+   "id": "9",
+   "q": "xeno",
+   "cara": 3,
+   "d": 2.4,
+   "t": "Toma, Bruno. Firma más."
+  },
+  {
+   "id": "10",
+   "q": "sofia",
+   "cara": 1,
+   "d": 2.2,
+   "t": "¿Firmas aquí, campeón?"
+  },
+  {
+   "id": "11",
+   "q": "papel",
+   "d": 2.8,
+   "t": "LIMPIAR TODO EL COLEGIO"
+  },
+  {
+   "id": "12",
+   "q": "bruno",
+   "cara": 3,
+   "d": 2.0,
+   "t": "¡Yo no limpio eso!"
+  },
+  {
+   "id": "13",
+   "q": "mateo",
+   "cara": 2,
+   "d": 2.2,
+   "t": "Si firmas, es tuyo."
+  },
+  {
+   "id": "14",
+   "q": "xeno",
+   "cara": 2,
+   "d": 2.0,
+   "t": "Recuperamos todo."
+  },
+  {
+   "id": "15",
+   "q": "bruno",
+   "cara": 0,
+   "d": 2.4,
+   "t": "¿Esa gorra tiene nombre?"
+  }
+ ]
+}
