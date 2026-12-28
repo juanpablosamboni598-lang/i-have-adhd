@@ -1,0 +1,218 @@
+[
+ {
+  "id": "a1",
+  "quien": "xeno",
+  "texto": "En este pueblo, si mientes, te llueve encima.",
+  "emocion": "regla"
+ },
+ {
+  "id": "a2",
+  "quien": "xeno",
+  "texto": "Toño juró que su pan era de hoy, y se le mojó todo el pan.",
+  "emocion": "ejemplo"
+ },
+ {
+  "id": "a3",
+  "quien": "xeno",
+  "texto": "El alcalde dijo que él no roba. Lleva tres años con paraguas.",
+  "emocion": "ejemplo"
+ },
+ {
+  "id": "b1",
+  "quien": "xeno",
+  "texto": "Pero a mí nunca me ha llovido. Ni una gota.",
+  "emocion": "orgullo"
+ },
+ {
+  "id": "b2",
+  "quien": "xeno",
+  "texto": "Porque yo soy el más honesto de este pueblo.",
+  "emocion": "orgullo"
+ },
+ {
+  "id": "b3",
+  "quien": "xeno",
+  "texto": "La que vive empapada es mi hermanita Nina.",
+  "emocion": "giro"
+ },
+ {
+  "id": "b4",
+  "quien": "xeno",
+  "texto": "Le llueve en el desayuno, le llueve en la calle, le llueve hasta dormida.",
+  "emocion": "risa"
+ },
+ {
+  "id": "b5",
+  "quien": "xeno",
+  "texto": "Todos le dicen la mentirosa.",
+  "emocion": "pena"
+ },
+ {
+  "id": "c1",
+  "quien": "xeno",
+  "texto": "Un lunes, la ventana del alcalde amaneció rota.",
+  "emocion": "misterio"
+ },
+ {
+  "id": "c2",
+  "quien": "alcalde",
+  "texto": "¿Quién rompió mi ventana?",
+  "emocion": "grito"
+ },
+ {
+  "id": "c3",
+  "quien": "xeno",
+  "texto": "Yo no fui, dije. Y seguí sequito.",
+  "emocion": "orgullo"
+ },
+ {
+  "id": "c4",
+  "quien": "nina",
+  "texto": "Fui yo, señor alcalde.",
+  "emocion": "triste"
+ },
+ {
+  "id": "c5",
+  "quien": "xeno",
+  "texto": "Y se le vino encima un aguacero.",
+  "emocion": "golpe"
+ },
+ {
+  "id": "c6",
+  "quien": "xeno",
+  "texto": "Todos vieron la lluvia, pero nadie pensó qué significaba.",
+  "emocion": "pista"
+ },
+ {
+  "id": "d1",
+  "quien": "alcalde",
+  "texto": "Si el viernes sigue lloviendo, la niña se va del pueblo.",
+  "emocion": "amenaza"
+ },
+ {
+  "id": "d2",
+  "quien": "xeno",
+  "texto": "Tenía tres días para descubrir en qué mentía.",
+  "emocion": "prisa"
+ },
+ {
+  "id": "e1",
+  "quien": "xeno",
+  "texto": "El martes me dio su almuerzo.",
+  "emocion": "ternura"
+ },
+ {
+  "id": "e2",
+  "quien": "nina",
+  "texto": "Es que ya comí.",
+  "emocion": "mentira"
+ },
+ {
+  "id": "e3",
+  "quien": "xeno",
+  "texto": "Y le llovió.",
+  "emocion": "seco"
+ },
+ {
+  "id": "e4",
+  "quien": "xeno",
+  "texto": "El miércoles me dio su cobija.",
+  "emocion": "ternura"
+ },
+ {
+  "id": "e5",
+  "quien": "nina",
+  "texto": "Yo no tengo frío.",
+  "emocion": "mentira"
+ },
+ {
+  "id": "e6",
+  "quien": "xeno",
+  "texto": "Y le llovió.",
+  "emocion": "seco"
+ },
+ {
+  "id": "e7",
+  "quien": "xeno",
+  "texto": "El jueves le pregunté si estaba bien.",
+  "emocion": "ternura"
+ },
+ {
+  "id": "e8",
+  "quien": "nina",
+  "texto": "Sí, estoy bien.",
+  "emocion": "mentira"
+ },
+ {
+  "id": "e9",
+  "quien": "xeno",
+  "texto": "Casi se nos inunda la casa.",
+  "emocion": "risa"
+ },
+ {
+  "id": "f1",
+  "quien": "xeno",
+  "texto": "Y ahí lo entendí todo.",
+  "emocion": "giro"
+ },
+ {
+  "id": "f2",
+  "quien": "xeno",
+  "texto": "La ventana la rompí yo.",
+  "emocion": "culpa"
+ },
+ {
+  "id": "f3",
+  "quien": "xeno",
+  "texto": "Cada vez que yo mentía, la nube venía por mí.",
+  "emocion": "culpa"
+ },
+ {
+  "id": "f4",
+  "quien": "xeno",
+  "texto": "Pero Nina gritaba primero.",
+  "emocion": "culpa"
+ },
+ {
+  "id": "f5",
+  "quien": "nina",
+  "texto": "¡Fui yo, fui yo!",
+  "emocion": "grito"
+ },
+ {
+  "id": "f6",
+  "quien": "xeno",
+  "texto": "Nunca fui honesto. Solo tenía una hermana.",
+  "emocion": "emocion"
+ },
+ {
+  "id": "g1",
+  "quien": "xeno",
+  "texto": "El viernes, con su maleta lista, me paré frente a todos.",
+  "emocion": "valor"
+ },
+ {
+  "id": "g2",
+  "quien": "xeno",
+  "texto": "Fui yo. Yo rompí la ventana, y yo mentí.",
+  "emocion": "valor"
+ },
+ {
+  "id": "g3",
+  "quien": "xeno",
+  "texto": "Y por primera vez, a Nina le salió el sol.",
+  "emocion": "alivio"
+ },
+ {
+  "id": "h1",
+  "quien": "nina",
+  "texto": "¿Te dio miedo?",
+  "emocion": "dulce"
+ },
+ {
+  "id": "h2",
+  "quien": "xeno",
+  "texto": "No, para nada.",
+  "emocion": "chulo"
+ }
+]

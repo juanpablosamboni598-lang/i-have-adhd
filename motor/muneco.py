@@ -69,10 +69,19 @@ class Muneco:
             if n == 'pos': s.J['raiz'].location = r
             elif n == 'sube': s.J['cadera'].location.z = s.z0 + r
             else: s.J[n].rotation_euler = [math.radians(q) for q in r]
+    dib, base = staticmethod(lambda *a, **k: D.cara_xeno(*a, **k)), {}
     def cara(s, **k):
-        ruta = f"{TMP}/{s.n}_" + '_'.join(f'{a}-{b}' for a, b in sorted(k.items())).replace(' ', '').replace('(', '').replace(')', '').replace(',', '.') + '.png'
-        if not os.path.exists(ruta): D.cara_xeno(ruta, **k)
+        k = {**s.base, **k}; ruta = f"{TMP}/{s.n}_" + '_'.join(f'{a}-{b}' for a, b in sorted(k.items())).replace(' ', '').replace('(', '').replace(')', '').replace(',', '.').replace('#', '') + '.png'
+        if not os.path.exists(ruta): q = ruta[:-4] + f'.{os.getpid()}.png'; s.dib(q, **k); os.replace(q, ruta)
         s.car.active_material.node_tree.nodes[s.car.active_material['img']].image = bpy.data.images.load(ruta, check_existing=True)
+def hornea(objs, nombre):
+    """Aplica modificadores y une piezas en una sola malla: el render por cuadro baja mucho."""
+    bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); L = []
+    for o in objs: e = o.evaluated_get(dg); me = bpy.data.meshes.new_from_object(e, preserve_all_data_layers=True, depsgraph=dg); _ = me.uv_layers.new(name='UVMap') if not me.uv_layers else None; n = bpy.data.objects.new(nombre, me); n.matrix_world = o.matrix_world.copy(); bpy.context.collection.objects.link(n); L.append(n)
+    for o in objs: bpy.data.objects.remove(o)
+    if len(L) > 1:
+        with bpy.context.temp_override(active_object=L[0], object=L[0], selected_objects=L, selected_editable_objects=L): bpy.ops.object.join()
+    L[0].data.uv_layers[0].active_render = True; return L[0]
 
 ZC, ZT, AN = 1.10, 2.10, 1.28   # cadera, hombros y ancho del torso: 1,85 cabezas, medido en las referencias
 def cuerpo(n, piel, torso, pierna, zapato, suela, puno=None, manga=None, alto=1., linea='#0B0A10'):
@@ -89,7 +98,10 @@ def cuerpo(n, piel, torso, pierna, zapato, suela, puno=None, manga=None, alto=1.
     # cabeza: cilindro de cantos redondos, no una bola
     s.cab = superelipse('cabeza', (0, 0, ZT + .345), (.74, .72, .71), s.piel, .36, .86, K=44); P['cabeza'] += [s.cab, bloque('cuello', (0, 0, ZT + .01), (.40, .38, .10), s.piel, .04)]; return s
 def arma(s):
-    for k, o in s.P.items(): cuelga(o, s.J[k])
+    for k, o in s.P.items():
+        o = [x for x in o if x is not s.car]
+        if o: cuelga([hornea(o, s.n + '_' + k)], s.J[k])
+    cuelga([s.car], s.J['cabeza'])
     for h, p in [('cadera', 'raiz'), ('torso', 'cadera'), ('cabeza', 'torso'), ('hombroI', 'torso'), ('hombroD', 'torso'), ('codoI', 'hombroI'), ('codoD', 'hombroD'), ('piernaI', 'cadera'), ('piernaD', 'cadera'), ('rodillaI', 'piernaI'), ('rodillaD', 'piernaD')]: cuelga([s.J[h]], s.J[p])
     return s
 def frente_torso(s, ruta): s.P['torso'].append(pega('ropa', ruta, s.torso, (0, 0, 1.70), AN*.985, .80, N=60))
@@ -137,8 +149,11 @@ def xeno():
 def vecino(n, piel, torso, pierna, zapato, pelo, tipo, ca, cb='#FFFFFF', cara={}, peinado='corto', manga=None, alto=1.):
     """Secundarios propios, sencillos: ojos de punto y una silueta distinta cada uno."""
     s = cuerpo(n, piel, torso, pierna, zapato, '#1A1620', manga=manga); H = s.P['cabeza']; Z = ZT + .345; m = mat(pelo, .6, .12)
-    frente_torso(s, D.pecho(f'{TMP}/{n}_p.png', tipo, ca, cb)); ponle_cara(s, D.cara_vecino(f'{TMP}/{n}_c.png', **cara))
-    if peinado != 'calvo': H += [superelipse('pelo', (0, .055, Z + .06), (.83, .76, .72), m, .46, .82, -.55 if peinado in ('mono', 'corto', 'gorro') else -.8)]
+    frente_torso(s, D.pecho(f'{TMP}/{n}_p.png', tipo, ca, cb)); s.dib = lambda *a, **k: D.cara_vecino(*a, **k); s.base = dict(cara); ponle_cara(s, D.cara_vecino(f'{TMP}/{n}_c.png', **cara))
+    if peinado not in ('calvo', 'lados'): H += [superelipse('pelo', (0, .055, Z + .06), (.83, .76, .72), m, .46, .82, -.55 if peinado in ('mono', 'corto', 'gorro') else -.8)]
+    if peinado == 'lados':
+        for q in (-1, 1): H.append(superelipse('lado', (q*.37, .06, Z - .02), (.16, .46, .36), m, .7, .7))
+        H.append(superelipse('atras', (0, .33, Z - .02), (.70, .18, .36), m, .7, .7))
     if peinado == 'mono':
         H += [superelipse('mono', (0, .06, Z + .50), (.40, .40, .34), m, .8, .9)]
         for q in (-1, 1): mechon(s, (q*.10, -.30, Z + .33), .34, m, (-4, -q*52, 0), .15, q, 3, .1)

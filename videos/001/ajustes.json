@@ -1,0 +1,183 @@
+{
+"a1": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/a1_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"a2": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/a2_1.wav",
+"vel": 1.16,
+"antes": 0.1
+},
+"a3": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/a3_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"b1": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/b1_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"b2": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/b2_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"b3": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/b3_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"b4": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/b4_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"b5": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/b5_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"c1": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/c1_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"c2": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/c2_1.wav",
+"vel": 1.05,
+"antes": 0.12
+},
+"c3": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/c3_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"c4": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/c4_1.wav",
+"vel": 1.05,
+"antes": 0.08
+},
+"c5": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/c5_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"c6": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/c6_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"d1": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/d1_1.wav",
+"vel": 1.05,
+"antes": 0.08
+},
+"d2": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/d2_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"e1": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/e1_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"e2": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/e2_1.wav",
+"vel": 1.05,
+"antes": 0.12
+},
+"e3": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/e3_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"e4": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/e4_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"e5": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/e5_1.wav",
+"vel": 1.05,
+"antes": 0.12
+},
+"e6": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/e6_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"e7": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/e7_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"e8": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/e8_1.wav",
+"vel": 1.05,
+"antes": 0.15
+},
+"e9": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/e9_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"f1": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/f1_1.wav",
+"vel": 1.0,
+"antes": 0.62
+},
+"f2": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/f2_1.wav",
+"vel": 1.16,
+"antes": 0.3
+},
+"f3": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/f3_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"f4": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/f4_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"f5": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/f5_1.wav",
+"vel": 1.05,
+"antes": 0.08
+},
+"f6": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/f6_1.wav",
+"vel": 1.05,
+"antes": 0.3
+},
+"g1": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/g1_1.wav",
+"vel": 1.16,
+"antes": 0.08
+},
+"g2": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/g2_1.wav",
+"vel": 1.05,
+"antes": 0.08
+},
+"g3": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/g3_1.wav",
+"vel": 1.16,
+"antes": 0.25
+},
+"h1": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/h1_1.wav",
+"vel": 1.05,
+"antes": 0.85
+},
+"h2": {
+"wav": "/tmp/claude-0/s/224819240735/scratchpad/marco/n/h2_1.wav",
+"vel": 1.05,
+"antes": 0.12
+},
+"cola": 2.1
+}
