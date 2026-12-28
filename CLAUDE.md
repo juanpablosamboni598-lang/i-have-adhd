@@ -8,7 +8,7 @@ Rama hecha desde cero el 27 dic 2026 por encargo del dueño. No reutiliza estilo
 - **Diarios anteriores:** detenidos (Roblox, Minecraft y Reels). Lo que ya estaba programado para el 27 y 28 sale igual.
 - **Voz:** la de Marco, con su permiso para jxseng y Quatoom. Sus grabaciones nunca van al repo.
 - **Hora de creación:** 7:43 pm, hora Colombia. La tarea diaria nueva se crea solo cuando el dueño apruebe el Short de prueba.
-- **Nada se sube ni se programa sin su aprobación.**
+- **Publicación:** los Shorts diarios de Xeno se programan sin preguntar (28 dic), solo si pasan el control de calidad. Cualquier otra cosa necesita su aprobación.
 
 ## Xeno: rasgos fijos
 Gorra negra con visera y botón amarillos y un "?" amarillo; pelo negro que sale por los lados; piel blanca; ojos ámbar; mejillas rosadas; una rayita blanca en la ceja; buzo verde con cuello alto, cordones blancos, "?" verde oscuro y bolsillo con costura; jean azul oscuro; tenis blancos con suela verde.
@@ -33,7 +33,7 @@ trend-researcher → storytelling-director → scriptwriter → voice-producer �
 - 27 dic: rama, agentes y 8 fichas hechos. El dueño aprobó el estilo 3D ("ese estilo está bien") y pidió copiar mejor a los personajes de las referencias.
 - 27 dic: Xeno v2 con medidas de las referencias: cabeza cilíndrica, torso de 1,85 cabezas de ancho, brazos y manos de bloque, juntas negras, tela pintada y sol duro. Vecinos propios: Tila (abuela), Toño (panadero) y Nina (niña). Código en `motor/`; prueba con `personaje/reparto.py`; imagen `personaje/xeno_v2.jpg`. Falta el visto bueno.
 - 28 dic: el dueño envió dos audios de Marco (uno es el permiso grabado para jxseng y Quatoom) y APROBÓ el Short 001 "La lluvia de los mentirosos". Programado: YouTube 28 dic 8:00 pm, Facebook 29 dic 10:00 am.
-- Tarea diaria activa a las 7:43 pm (Bogotá): hace 1 Short, lo muestra y espera el sí del dueño. Publicar sin preguntar: todavía NO autorizado.
+- Tarea diaria activa a las 7:43 pm (Bogotá): hace 1 Short de Xeno y lo programa sin preguntar (autorizado por el dueño el 28 dic: "Publica sin preguntar"). Condición: `quality-controller` da APROBADO a la versión final. Después se le envía el video con título y horas. Vale solo para los Shorts diarios de Xeno en jxseng y Quatoom.
 - Horarios por defecto: YouTube 8:00 pm, Facebook 10:00 am. Se ajustan con los números de las 48 horas.
 - Los .mp4 dentro del proyecto no se pueden adjuntar ni copiar (regla de permisos). Los videos para el dueño se montan en la carpeta temporal, con su permiso del 28 dic.
 - Otra sesión del dueño ("Viral Shorts y Reels strategy") hace otra prueba, x01, en `videos-geopolitica`. El dueño elige.
