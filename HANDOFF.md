@@ -5,6 +5,8 @@ Sale de `produccion-videos` (que salió de `estilo-niko`); esas ramas no se toca
 
 **Marcas:** [M] medido · [G] solo lo dice Gemini · [E] estimado · [P] propuesta mía que el dueño todavía no aprobó.
 
+> **CAMBIO DEL DUEÑO (28 dic 2026): «no hagas Shorts, haz los videos largos de jxseng».** Los Shorts quedan parados: no rendir, programar ni publicar ninguno, y el plan de 3 diarios queda anulado. Los tiempos por fase de los videos largos están en `analisis/plantilla_niko.md` (tabla «Cuánto dura cada fase»).
+
 ## 0. Dónde vamos
 | Paso | Estado |
 |---|---|
@@ -13,10 +15,10 @@ Sale de `produccion-videos` (que salió de `estilo-niko`); esas ramas no se toca
 | Tema, voz y canal | El dueño aprobó los personajes sin objetar la propuesta: poderes e injusticia en el colegio, voz real, canal jxseng. La prueba va sin su voz porque aún no la ha grabado |
 | Prueba de 5 a 10 s | **ESTILO APROBADO por el dueño el 28 dic 2026** con la prueba 1, «Tres segundos» (`produccion/escenas/prueba1.py`). Todo video nuevo tiene que verse así |
 | Plantilla de narración | `analisis/plantilla_niko.md`: estructura, tiempos, moldes de frase, hoja en blanco y 15 comprobaciones. **Leerla antes de escribir un guion** |
-| Short de prueba completo | «Tres segundos», `shorts/tres_segundos/` (guion, tiempos, plan de sonido) y `produccion/escenas/tres_segundos.py`. **Espera la aprobación del dueño** |
-| 3 Shorts diarios | **Sin programar.** Solo cuando el dueño apruebe el Short de prueba (sección 9) |
+| Short «Tres segundos» | **Parado por el dueño.** Guion, voces, sonido y escena hechos; render sin terminar. Sirve de base para un video largo |
+| 3 Shorts diarios | **Anulado.** Nunca se programó |
 
-**Siguiente paso:** el dueño ve el Short de prueba. Si dice que sí: programar los 3 diarios. Si pide cambios: corregir y volver a mostrar.
+**Siguiente paso:** acordar con el dueño el primer video largo y escribir su guion.
 
 ## 1. PERSONAJES
 Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `personajes/`; colores exactos, medidas, huesos y claves, en `analisis/diseno.md`. Imágenes: `personajes/hojas/` (`elenco_nuevo.png`, `<nombre>.png`, `<nombre>_caras.png`).
@@ -189,7 +191,7 @@ Si la sesión no los reconoce por nombre, lanzar un agente general que lea prime
 
 ## 8. PENDIENTES
 **Falta**
-1. Sí del dueño al Short de prueba «Tres segundos».
+1. Primer video largo: tema y duración con el dueño. Medido: 5–6 s por cuadro al 67 %; 6 min a 30 dibujos por segundo son unas 16 h de cómputo.
 2. Para rehacer la prueba 1: voces con `voces/prueba1.json`, plan de sonido en `produccion/planes/prueba1.json` (tomas elegidas: n1_1 a 1,1; n2_0 a 1,08; n3_2; n4_2).
 3. Más fondos además del pasillo, ficha de presentación con marco de papel, melodía propia más larga.
 4. Pulir personajes: manchitas de brillo en la ropa, bajos del pantalón algo dentados, pliegues de la ropa más simples que en Niko, Bruno se ve algo mayor. Ya arreglado: puntitos del cuello y pelo de Sofía (clave `melena` + `movimiento.arrastre`).
@@ -215,7 +217,7 @@ Si la sesión no los reconoce por nombre, lanzar un agente general que lea prime
 **Otras líneas de trabajo (no mezclar):** `estilo-referencia` = videos verticales del canal **Sin resolver** con Nico, Don Ramiro y Manolo, estilo ya aprobado allí y voz del dueño. `videos-geopolitica` = videos largos y Shorts con el estilo anterior.
 
 ## 9. HORARIO
-**Orden del dueño (28 dic 2026): cuando apruebe el Short de prueba, 3 Shorts diarios en YouTube jxseng a las 7:00 a. m., 12:30 p. m. y 7:00 p. m. (Colombia).** Hoy no hay nada programado de este estilo. Lo que existe hoy en la cuenta (hora de Colombia):
+El plan de 3 Shorts diarios quedó **anulado** por el dueño. Para los largos de este estilo no hay hora fijada ni nada programado. Lo que existe hoy en la cuenta (hora de Colombia):
 
 | Tarea | Hora | Estado |
 |---|---|---|

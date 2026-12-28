@@ -1,7 +1,9 @@
 # Lee HANDOFF.md antes de todo
 
-Rama `videos-niko`: Shorts con la técnica del canal Niko y los personajes de jxseng (Xeno, Sofía, Mateo, Bruno y la mamá).
+Rama `videos-niko`: videos largos (16:9) con la técnica del canal Niko y los personajes de jxseng (Xeno, Sofía, Mateo, Bruno y la mamá).
 Al dueño se le responde en español, corto y directo: resultado y un siguiente paso.
+
+> **CAMBIO DEL DUEÑO (28 dic 2026): «no hagas Shorts, haz los videos largos de jxseng».** Los Shorts quedan parados: no rendir, programar ni publicar ninguno, y el plan de 3 diarios queda anulado. Los tiempos por fase de los videos largos están en `analisis/plantilla_niko.md` (tabla «Cuánto dura cada fase»).
 
 ## Reglas del dueño
 1. **Personajes:** solo esos cinco, los de `personajes/`. **Aprobados el 28 dic 2026:** Xeno y Sofía lisos; Mateo, Bruno y la mamá con cara detallada. No crear otros ni rediseñarlos sin que lo pida. No son copias de los de Niko.
@@ -17,13 +19,12 @@ Al dueño se le responde en español, corto y directo: resultado y un siguiente 
 11. Son adolescentes (la mamá, adulta): nada sexualizado.
 12. No cambiar otras ramas desde aquí. No abrir pull requests sin que lo pida.
 
-## Cómo se hace un Short
+## Cómo se hace un Short (PARADO)
 1. Leer `analisis/plantilla_niko.md` (estructura, tiempos, moldes y 15 comprobaciones). Se copia la estructura, el ritmo y la forma de narrar; **historias, frases y personajes son propios**. Nunca clips, audio ni voz de Niko, ni imitar su voz.
 2. Cada Short vive en `shorts/<nombre>/`: `guion.json`, `GUION.md`, `tiempos.json`, `plan.json`, `publicacion.json`. La animación, en `produccion/escenas/<nombre>.py`.
 3. La regla de la historia no se contradice y es la que hace caer al villano. La última frase, seguida de la primera, tiene que tener sentido.
 4. Equipo y orden de los agentes: HANDOFF, sección 7.
 5. Canal: YouTube jxseng. Tema: poderes e injusticia en el colegio. Narrador: voz de Marco (con su permiso, solo jxseng y Quatoom).
-6. **Horario, solo cuando el dueño apruebe el Short de prueba:** 3 diarios a las 7:00 a. m., 12:30 p. m. y 7:00 p. m. (Colombia).
 
 ## Ahorro de tokens
 - Leer solo la sección necesaria. No releer ni repetir búsquedas. Agrupar comandos y filtrar salidas largas.
