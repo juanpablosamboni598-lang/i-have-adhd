@@ -145,6 +145,7 @@ TT = [(V.fin('h2') + .3 if w == 99 else V.ini(l, w) + des) for l, w, des, f in P
 if os.environ.get('LISTA'): print(len(P), 'planos', FIN, [(P[i][0], P[i][1], round((B[i+1]-B[i])/FPS, 2)) for i in range(len(P))])
 def cuadro(i, n):
     t = (n - B[i])/FPS; d = (B[i+1] - B[i])/FPS; R.empieza(); R.hay_rota = P[i][0] >= 'c1' and P[i][0] != 'f2'; P[i][3](t, d, n/FPS); R.cierra()
+R.aligera()
 if MODO.startswith('hoja'):
     _, pc, *cu = MODO.split(':'); cu = [int(x) for x in cu[0].split(',')] if cu else range(len(P))
     for i in cu: n = B[i] + int((B[i+1]-B[i])*int(pc)/100); cuadro(i, n); foto(f'{OUT}/p{i:02d}_{pc}.jpg'); print('.', end='', flush=True)

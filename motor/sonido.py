@@ -31,7 +31,7 @@ def musica(dur, tramos):
     b = b[:int(dur*SR)]; return b/(np.abs(b).max()+1e-9)*.5
 def firma(sube=False): # sonido propio de la nube: dos notas y un trueno chiquito
     b = np.zeros(int(1.3*SR)); n = (76, 69) if not sube else (69, 76); pon(b, nota(hz(n[0]), .5, 'caja'), 0, -8); pon(b, nota(hz(n[1]), .7, 'caja'), .11, -7)
-    if not sube: pon(b, trueno(.9), .1, -5)
+    if not sube: pon(b, trueno(.9), .1, -11)
     return b
 def trueno(d=1.6): n = int(d*SR); t = np.arange(n)/SR; x = filtro(rng.standard_normal(n), 'low', 170)*np.exp(-t*3.6/d)*(1 + .7*np.sin(2*np.pi*7*t + 2*np.sin(9*t))); x[:300] *= np.linspace(0, 1, 300); return x/np.abs(x).max()*.8
 def lluvia(d, fuerza=1.): n = int(d*SR); x = filtro(filtro(rng.standard_normal(n), 'high', 900), 'low', 7500)*.12; g = np.zeros(n); k = rng.integers(0, n, int(d*170*fuerza)); g[k] = rng.uniform(.2, 1, len(k)); x += filtro(np.convolve(g, np.exp(-np.arange(400)/60)*np.sin(np.arange(400)*.32), 'same'), 'high', 1200)*.18; f = min(int(.09*SR), n//3); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); return x
@@ -41,4 +41,4 @@ def mezcla(voz, mus, efe, salida, mus_db=-19, efe_db=-3, bajones=()):
     n = len(voz); e = np.convolve(np.abs(voz), np.ones(4800)/4800, 'same'); duck = 1 - .45*np.clip(e/.05, 0, 1); d2 = 1 - .38*np.clip(e/.05, 0, 1); g = np.ones(n)
     for a, b in bajones: i, j = int(a*SR), int(b*SR); g[i:j] *= .06; k = int(.1*SR); g[max(0, i-k):i] = np.minimum(g[max(0, i-k):i], np.linspace(1, .06, min(k, i))) if i else 1
     x = voz + mus[:n]*10**(mus_db/20)*2*duck*g + efe[:n]*10**(efe_db/20)*d2; sf.write(salida+'.t.wav', x/max(1, np.abs(x).max()), SR); q = subprocess.run(['ffmpeg', '-hide_banner', '-i', salida+'.t.wav', '-af', 'loudnorm=I=-14:TP=-2:LRA=9:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; import json; j = json.loads(q[q.rindex('{'):q.rindex('}')+1])
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', salida+'.t.wav', '-af', f"loudnorm=I=-14:TP=-2:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,alimiter=limit=0.8:level=false", '-ar', '48000', salida], check=True); os.remove(salida+'.t.wav')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', salida+'.t.wav', '-af', f"loudnorm=I=-14:TP=-2:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,volume=1.5dB,alimiter=limit=0.8:level=false", '-ar', '48000', salida], check=True); os.remove(salida+'.t.wav')

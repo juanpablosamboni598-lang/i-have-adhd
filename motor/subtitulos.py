@@ -5,11 +5,24 @@ from PIL import Image, ImageDraw, ImageFont
 from dibujos import letra
 T = json.load(open(sys.argv[1])); O = sys.argv[2]; os.makedirs(O, exist_ok=True); AL = json.load(open(sys.argv[3])) if len(sys.argv) > 3 else {}
 RU = ['#FDCE32', '#FF8F2A', '#56C658', '#62C4FC', '#C484FD', '#FF453F', '#FF77B0']; MENOS = set('en este si te y se le que su era de el la los las no él por a mí me soy es mi con un una ni le lo al del más yo fui dijo dije ha va para qué'.split()); B, c = [], 0
+def parte(P):
+    """Corta una frase en bloques parejos: ni palabras sueltas ni un "de" colgando al final."""
+    n = len(P); mejor = [(0, 0)] + [(1e9, 0)]*n; W = [p[2] for p in P]
+    for j in range(1, n+1):
+        for i in range(max(0, j-4), j):
+            tx = ' '.join(W[i:j]); c = 3 + max(0, len(tx)-13)**2/3 + max(0, 8-len(tx))**1.5/3 + (200 if len(tx) > 20 else 0); fin = re.sub(r'\W', '', W[j-1].lower())
+            if j < n and fin in MENOS: c += 9
+            if j - i == 1 and n > 1 and len(tx) < 8: c += 7
+            if mejor[i][0] + c < mejor[j][0]: mejor[j] = (mejor[i][0] + c, i)
+    R = []; j = n
+    while j: i = mejor[j][1]; R.insert(0, P[i:j]); j = i
+    return R
 for k, l in T['lineas'].items():
-    P = l['palabras']; g = []; 
-    for i, p in enumerate(P):
-        g.append(p); tx = ' '.join(x[2] for x in g); sig = P[i+1][2] if i+1 < len(P) else ''
-        if re.search(r'[.,?!]$', p[2]) or len(g) == 4 or len(tx) + len(sig) > 17 or not sig: B.append((k, g)); g = []
+    g = []
+    for p in l['palabras']:
+        g.append(p)
+        if re.search(r'[.,?!]$', p[2]) and not (len(g) == 1 and len(p[2]) < 4 and p[2].endswith(',')): B += [(k, x) for x in parte(g)]; g = []
+    if g: B += [(k, x) for x in parte(g)]
 for i, (k, g) in enumerate(B): # el bloque dura hasta el siguiente si no hay pausa
     a = g[0][0]; b = min(B[i+1][1][0][0], g[-1][1] + .35) if i+1 < len(B) else g[-1][1] + .25; I = Image.new('RGBA', (1080, 160), (0, 0, 0, 0)); d = ImageDraw.Draw(I); W = [re.sub(r'(?<=.)\.$', '', x[2]) for x in g]; t = 74
     while d.textlength(' '.join(W), font=letra(t, 800)) > 690: t -= 2
