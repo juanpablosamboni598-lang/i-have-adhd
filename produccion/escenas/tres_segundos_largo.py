@@ -111,7 +111,7 @@ P_(N(1), 1.25, PA, lambda E, u, t, d: (C.bruno(E, t, .60, .40, cabeza=-26, expr=
 P_(N(2), -.10, PA, [('X', -.12, .35, 'nervioso', dict(cab=lambda u, d: (0, 0, 10 - 14 * m.suave(u, .2, .8)), mira=(.6, -.1)))], ('X', 'PP', -10, -3, .08), gris=1, foco=11, n=3, na=.5, nxy=(1500, 330), nalto=340, va=.09)
 P_(N(3), -.08, PA, cordon, ((.06, .0, .16), 1.25, 16, 8, 60), quien='B', gris=1, foco=6, n=3, nxy=(420, 300))
 P_(N(4), -.08, PA, lambda E, u, t, d: C.p_pies(E, .10, t, d), ((.05, .05, .24), 1.3, -14, 5, 60), quien='XB', gris=1, foco=6, n=2, nxy=(420, 300))
-P_(N(5), -.08, PA, [('X', -.1, .35, 'firme', dict(mira=(.5, -.5)))], ('X', 'PPP', 0, -2, 0), gris=1, foco=11, n=1, nxy=(1560, 300))
+P_(N(5), -.08, PA, [('X', -.1, .35, 'firme', dict(mira=(.5, -.5)))], ('X', 'PPP', 0, -2, 0), gris=1, foco=11, n=1, nxy=(1720, 300))
 P_(N(6), -.10, PA, salta, ((.06, .05, .30), 1.55, 14, 6, 60), quien='XB', foco=6, golpe=.45)
 P_(N(7), -.15, PA, lambda E, u, t, d: C.p_pasmo(E, u, t, d), ('B', 'PP', -12, -2, .1), quien='B', foco=9, golpe=.32)
 P_(N(7), 1.15, PA, [('X', -.15, .3, 'feliz', dict(cab=(0, 5, 8), cambia=(.5, 'presumido'), mira=(.6, 0)))], ('X', 'PM', -8, -2, .12), foco=8)
