@@ -99,7 +99,7 @@ def tenis(ruta):
     for i in range(3): L.linea([(150, 70 + i*78), (350, 70 + i*78)], G, 26)
     L.curva((110, 300), (90, 60), (150, 8), (176, 180, 196, 255), 8); L.curva((390, 300), (410, 60), (350, 8), (176, 180, 196, 255), 8); return L.guarda(ruta)
 
-def cara_vecino(ruta, ojos='punto', boca='sonrisa', bigote=None, rubor=None, gafas=False, cejas='#3A2A22', inc=0, lagrima=False, mira=(0, 0)):
+def cara_vecino(ruta, ojos='punto', boca='sonrisa', bigote=None, rubor=None, gafas=False, cejas='#3A2A22', inc=0, lagrima=False, mira=(0, 0), arrugas=False):
     """Cara sencilla de los secundarios: ojos de punto y boca de línea. 1024x820."""
     L = Lienzo(1024, 820); h = lambda c: tuple(int(c[i:i+2], 16) for i in (1, 3, 5)) + (255,)
     for q in (-1, 1):
@@ -122,6 +122,8 @@ def cara_vecino(ruta, ojos='punto', boca='sonrisa', bigote=None, rubor=None, gaf
     elif boca == 'o': L.elipse(512, 590, 52, 64, NEG); L.elipse(512, 594, 32, 44, (124, 26, 44, 255))
     elif boca == 'risa':
         L.d.pieslice(L.p(392, 440, 632, 700), 0, 180, fill=NEG); L.d.pieslice(L.p(416, 462, 608, 678), 0, 180, fill=(150, 34, 50, 255)); L.elipse(512, 658, 52, 22, (250, 112, 124, 255)); L.d.rectangle(L.p(424, 572, 600, 594), fill=(255, 255, 255, 255))
+    if arrugas:
+        for q in (-1, 1): [L.curva((512 + q*(286+k*6), 300 + k*36), (512 + q*(316+k*6), 300 + k*40), (512 + q*(338+k*4), 292 + k*52), h('#B98468'), 10) for k in (0, 1)]; L.curva((512 + q*176, 512), (512 + q*206, 560), (512 + q*184, 612), h('#B98468'), 10)
     if bigote:
         for q in (-1, 1): L.poli([(512, 486), (512 + q*90, 462), (512 + q*200, 520), (512 + q*236, 486), (512 + q*196, 578), (512 + q*90, 570), (512, 540)], h(bigote))
     return L.guarda(ruta)
@@ -142,6 +144,9 @@ def pecho(ruta, tipo, a, b='#FFFFFF'):
         L.poli([(380, 0), (820, 0), (600, 250)], h(b)); L.linea([(600, 250), (600, 1000)], N, 14)
         for q in (-1, 1): L.poli([(X(q, 190), 0), (X(q, 330), 0), (X(q, 300), 210), (600 + q*10, 300)], h(a)); L.linea([(X(q, 190), 0), (600 + q*8, 262), (X(q, 300), 210), (X(q, 335), 0)], N, 13); L.poli([(X(q, 190), 660), (X(q, 480), 640), (X(q, 480), 730), (X(q, 190), 750)], h(a)); L.linea([(X(q, 190), 660), (X(q, 480), 640), (X(q, 480), 730), (X(q, 190), 750), (X(q, 190), 660)], N, 12)
         for y in (400, 580, 760, 930): L.elipse(668, y, 34, 34, N); L.elipse(668, y, 24, 24, h('#D9403A'))
+    elif tipo == 'chal':
+        for i in range(34): x, y = 60 + (i*173) % 1090, 60 + (i*311) % 900; [L.elipse(x + 15*dx, y + 15*dy, 12, 12, h('#FFF3D6')) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))]; L.elipse(x, y, 9, 9, h('#F7B52C'))
+        for q in (-1, 1): P = [(X(q, 600), 0), (X(q, 130), 0), (X(q, -70), 560), (X(q, 90), 640), (X(q, 600), 300)]; L.poli(P, h(b)); L.linea(P[1:], N, 13); L.linea([(X(q, 520), 60), (X(q, 60), 520)], h(a), 12)
     elif tipo == 'peto':
         P = [(330, 330), (870, 330), (900, 1000), (300, 1000)]; L.poli(P, h(a)); L.linea(P + [P[0], P[1]], N, 13); L.poli([(480, 520), (720, 520), (720, 720), (480, 720)], h(b)); L.linea([(480, 520), (720, 520), (720, 720), (480, 720), (480, 520)], N, 11)
         for q in (-1, 1): L.poli([(X(q, 240), 340), (X(q, 180), 340), (X(q, 250), 0), (X(q, 320), 0)], h(a)); L.linea([(X(q, 180), 340), (X(q, 250), 0)], N, 11); L.linea([(X(q, 240), 340), (X(q, 320), 0)], N, 11); L.elipse(X(q, 212), 372, 34, 34, N); L.elipse(X(q, 212), 372, 23, 23, h('#F4C542'))

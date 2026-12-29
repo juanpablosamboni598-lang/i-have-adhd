@@ -70,7 +70,7 @@ class Rodaje:
         for n, o in s.A.items():
             if n not in s.usa: o.J['raiz'].location = (0, 300, 0)
         for n, o in s.uti.items():
-            if n not in s.lu: o.fuera() if isinstance(o, Nube) else setattr(o, 'location', (0, 300, 0))
+            if n not in s.lu: o.fuera() if hasattr(o, 'fuera') else setattr(o, 'location', (0, 300, 0))
     def aligera(s):
         """Materiales y luces más baratos: misma imagen, un tercio menos de tiempo."""
         for m in bpy.data.materials:

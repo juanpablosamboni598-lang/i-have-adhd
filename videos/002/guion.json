@@ -1,0 +1,182 @@
+[
+ {
+  "id": "a1",
+  "quien": "xeno",
+  "texto": "Donde yo vivo, cuando olvidas algo, se te cae una canica.",
+  "emocion": "regla"
+ },
+ {
+  "id": "a2",
+  "quien": "xeno",
+  "texto": "Toño olvidó dónde dejó las llaves, y se le cayó una azul.",
+  "emocion": "ejemplo"
+ },
+ {
+  "id": "a3",
+  "quien": "xeno",
+  "texto": "El alcalde olvidó todo lo que prometió, y tumbó a medio pueblo.",
+  "emocion": "risa"
+ },
+ {
+  "id": "b1",
+  "quien": "xeno",
+  "texto": "Nadie las recoge, porque nadie se acuerda de qué eran.",
+  "emocion": "dato"
+ },
+ {
+  "id": "b2",
+  "quien": "xeno",
+  "texto": "Nadie, menos yo. Yo las colecciono.",
+  "emocion": "orgullo"
+ },
+ {
+  "id": "b3",
+  "quien": "xeno",
+  "texto": "Las rojas son cumpleaños. Las verdes son tareas. De esas me sobran.",
+  "emocion": "risa"
+ },
+ {
+  "id": "c1",
+  "quien": "xeno",
+  "texto": "Pero un día apareció una dorada, en la puerta de mi casa.",
+  "emocion": "asombro"
+ },
+ {
+  "id": "c2",
+  "quien": "xeno",
+  "texto": "Al otro día había tres. Después, veinte.",
+  "emocion": "asombro"
+ },
+ {
+  "id": "c3",
+  "quien": "nina",
+  "texto": "¿Y de quién son?",
+  "emocion": "curiosa"
+ },
+ {
+  "id": "c4",
+  "quien": "xeno",
+  "texto": "Qué importa, Nina, ¡somos ricos!",
+  "emocion": "codicia"
+ },
+ {
+  "id": "c5",
+  "quien": "xeno",
+  "texto": "Llené un frasco, y otro, y otro más.",
+  "emocion": "orgullo"
+ },
+ {
+  "id": "d1",
+  "quien": "xeno",
+  "texto": "Por esos días, mi abuela andaba rarísima.",
+  "emocion": "divertido"
+ },
+ {
+  "id": "d2",
+  "quien": "xeno",
+  "texto": "Le echó sal al café.",
+  "emocion": "divertido"
+ },
+ {
+  "id": "d3",
+  "quien": "xeno",
+  "texto": "Le dio las buenas noches a la lámpara.",
+  "emocion": "divertido"
+ },
+ {
+  "id": "d4",
+  "quien": "xeno",
+  "texto": "Y a mí me daba risa.",
+  "emocion": "divertido"
+ },
+ {
+  "id": "e1",
+  "quien": "xeno",
+  "texto": "Hasta que un domingo me abrió la puerta y me dijo:",
+  "emocion": "serio"
+ },
+ {
+  "id": "e2",
+  "quien": "abuela",
+  "texto": "Buenas, joven. ¿Usted a quién busca?",
+  "emocion": "amable y confundida"
+ },
+ {
+  "id": "e3",
+  "quien": "xeno",
+  "texto": "Y se le cayó una canica.",
+  "emocion": "golpe"
+ },
+ {
+  "id": "e4",
+  "quien": "xeno",
+  "texto": "Dorada.",
+  "emocion": "golpe"
+ },
+ {
+  "id": "f1",
+  "quien": "xeno",
+  "texto": "Corrí a mirar mis frascos.",
+  "emocion": "prisa"
+ },
+ {
+  "id": "f2",
+  "quien": "xeno",
+  "texto": "En todas estaba yo.",
+  "emocion": "emocion"
+ },
+ {
+  "id": "f3",
+  "quien": "xeno",
+  "texto": "Yo, aprendiendo a caminar. Yo, con fiebre. Yo, dormido en sus brazos.",
+  "emocion": "emocion"
+ },
+ {
+  "id": "f4",
+  "quien": "xeno",
+  "texto": "No era un tesoro. Era todo lo que ella sabía de mí.",
+  "emocion": "emocion"
+ },
+ {
+  "id": "g1",
+  "quien": "xeno",
+  "texto": "Le llevé todos los frascos, y se las conté una por una.",
+  "emocion": "ternura"
+ },
+ {
+  "id": "g2",
+  "quien": "xeno",
+  "texto": "Ella me miró, y por un segundo, volvió.",
+  "emocion": "ternura"
+ },
+ {
+  "id": "g3",
+  "quien": "abuela",
+  "texto": "Mijo, ¿ya comiste?",
+  "emocion": "con mucho amor"
+ },
+ {
+  "id": "g4",
+  "quien": "xeno",
+  "texto": "Mañana se le van a volver a caer.",
+  "emocion": "ternura"
+ },
+ {
+  "id": "g5",
+  "quien": "xeno",
+  "texto": "Y mañana se las vuelvo a contar.",
+  "emocion": "ternura"
+ },
+ {
+  "id": "h1",
+  "quien": "xeno",
+  "texto": "Ah, y hoy se me cayó una a mí.",
+  "emocion": "divertido"
+ },
+ {
+  "id": "h2",
+  "quien": "xeno",
+  "texto": "Roja. Ni idea de qué era.",
+  "emocion": "divertido"
+ }
+]

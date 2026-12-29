@@ -151,7 +151,7 @@ def vecino(n, piel, torso, pierna, zapato, pelo, tipo, ca, cb='#FFFFFF', cara={}
     """Secundarios propios, sencillos: ojos de punto y una silueta distinta cada uno."""
     s = cuerpo(n, piel, torso, pierna, zapato, '#1A1620', manga=manga); H = s.P['cabeza']; Z = ZT + .345; m = mat(pelo, .6, .12)
     frente_torso(s, D.pecho(f'{TMP}/{n}_p.png', tipo, ca, cb)); s.dib = lambda *a, **k: D.cara_vecino(*a, **k); s.base = dict(cara); ponle_cara(s, D.cara_vecino(f'{TMP}/{n}_c.png', **cara))
-    if peinado not in ('calvo', 'lados'): H += [superelipse('pelo', (0, .055, Z + .06), (.83, .76, .72), m, .46, .82, -.55 if peinado in ('mono', 'corto', 'gorro') else -.8)]
+    if peinado not in ('calvo', 'lados', 'panoleta'): H += [superelipse('pelo', (0, .055, Z + .06), (.83, .76, .72), m, .46, .82, -.55 if peinado in ('mono', 'corto', 'gorro') else -.8)]
     if peinado == 'lados':
         for q in (-1, 1): H.append(superelipse('lado', (q*.37, .06, Z - .02), (.16, .46, .36), m, .7, .7))
         H.append(superelipse('atras', (0, .33, Z - .02), (.70, .18, .36), m, .7, .7))
@@ -176,6 +176,10 @@ def vecino(n, piel, torso, pierna, zapato, pelo, tipo, ca, cb='#FFFFFF', cara={}
         b = mat('#FAF6EC', .85, .06); H += [superelipse('banda', (0, .01, Z + .33), (.80, .78, .22), b, .3, .9)]
         for k in range(7): a = 2*pi*k/7; H.append(superelipse('copa', (.20*cos(a), .01 + .20*sin(a), Z + .56), (.46, .46, .42), b, .9, 1))
         H.append(superelipse('copa', (0, .01, Z + .63), (.52, .52, .44), b, .9, 1))
+    if peinado == 'panoleta': # pañuelo atado bajo la barbilla, con flequillo blanco
+        t = mat(ca, .8, .1); H += [superelipse('panuelo', (0, .06, Z + .07), (.90, .82, .80), t, .6, .86, -.86)] + [superelipse('nudo', (0, -.30, Z - .405), (.17, .13, .13), t, .7, .8)]
+        for q in (-1, 1): mechon(s, (q*.05, -.33, Z - .42), .26, t, (-6, -q*30, 0), .075, q, 3, .1); H.append(tubo('atado', [(q*.40, -.16, Z - .10), (q*.33, -.25, Z - .32), (q*.05, -.30, Z - .40)], .055, t)); mechon(s, (q*.04, -.315, Z + .31), .34, m, (-6, -q*56, 0), .12, q, 3.2, .1)
+        s.P['cadera'].append(superelipse('falda', (0, 0, .80), (1.42, .86, .86), mat(torso, .82, .17), .22, .5))
     s = arma(s); s.J['raiz'].scale = (alto,)*3; return s
 
 def escena(w=1080, h=1920, muestras=48, cielo='#BFD9F2', fuerza=.9):

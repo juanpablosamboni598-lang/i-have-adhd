@@ -42,3 +42,12 @@ def mezcla(voz, mus, efe, salida, mus_db=-19, efe_db=-3, bajones=()):
     for a, b in bajones: i, j = int(a*SR), int(b*SR); g[i:j] *= .06; k = int(.1*SR); g[max(0, i-k):i] = np.minimum(g[max(0, i-k):i], np.linspace(1, .06, min(k, i))) if i else 1
     x = voz + mus[:n]*10**(mus_db/20)*2*duck*g + efe[:n]*10**(efe_db/20)*d2; sf.write(salida+'.t.wav', x/max(1, np.abs(x).max()), SR); q = subprocess.run(['ffmpeg', '-hide_banner', '-i', salida+'.t.wav', '-af', 'loudnorm=I=-14:TP=-2:LRA=9:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; import json; j = json.loads(q[q.rindex('{'):q.rindex('}')+1])
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', salida+'.t.wav', '-af', f"loudnorm=I=-14:TP=-2:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,volume=1.5dB,alimiter=limit=0.70:level=false", '-ar', '48000', salida], check=True); os.remove(salida+'.t.wav')
+def tic(f=2600, v=1.): # golpe de una canica contra la piedra
+    t = np.arange(int(.12*SR))/SR; y = sum(a*np.sin(2*np.pi*f*k*t)*np.exp(-t*c) for k, a, c in ((1, 1, 60), (1.51, .5, 85), (2.76, .3, 130))) + .25*filtro(rng.standard_normal(len(t)), 'high', 3000)*np.exp(-t*420); return y*v*.45
+def canica_s(n=5, f=2600, oro=False, salto=.24): # firma del 002: rebotes que se acortan; la dorada además canta
+    b = np.zeros(int(1.6*SR)); t = 0.
+    for i in range(n): pon(b, tic(f*(1 + .03*rng.standard_normal()), .62**i), t); t += salto*.66**i
+    if oro: [pon(b, nota(hz(m), 1.1, 'caja'), .03 + .09*i, -11) for i, m in enumerate((79, 84, 88))]
+    return b
+def muchas(d, por_s=70, crece=True): # avalancha de canicas
+    b = np.zeros(int((d+.3)*SR)); [pon(b, tic(rng.uniform(1700, 3600), rng.uniform(.15, .6)), x) for x in d*rng.uniform(0, 1, int(d*por_s))**(.8 if crece else 1.6)]; return b/np.abs(b).max()*.6
