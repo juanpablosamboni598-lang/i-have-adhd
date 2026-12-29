@@ -7,8 +7,8 @@ Sale de `produccion-videos`. Reglas y decisiones del dueño: `CLAUDE.md`.
 |---|---|
 | Análisis de las 5 referencias | Hecho en otras ramas y traído aquí (`analisis/`). Solo dos videos medidos con archivo; el principal, `KucxF6NyP8k`, solo con Gemini: no está en la carpeta del dueño |
 | Plantilla de narración | `analisis/plantilla_niko.md`: hecha para largos (L1–L8, medida en dos videos enteros) y para Shorts (S1–S3). Los ejemplos de Shorts aún nombran a los personajes de jxseng |
-| Personajes | Rediseñados en `elenco/` (`ELENCO.md`, hojas y código) y enviados. **Esperan la aprobación del dueño.** Falta pose sentado; accesorios del guion: medio boleto en la gorra de Don Ramiro y «pañuelo» de Manolo |
-| Guion | «El museo cuenta tres» (idea aprobada): `largos/museo_tres/GUION.md`, `guion.json` y `SHORTS.md`. Unos 13:00. **Espera la aprobación del dueño** |
+| Personajes | Rediseñados en `elenco/` (`ELENCO.md`, hojas y código) y enviados. **APROBADOS por el dueño el 28 dic 2026: el diseño no cambia.** Falta pose sentado; accesorios del guion: medio boleto en la gorra de Don Ramiro y «pañuelo» de Manolo |
+| Guion | «El museo cuenta tres» (idea aprobada): `largos/museo_tres/GUION.md`, `guion.json` y `SHORTS.md`. Unos 13:00. **APROBADO por el dueño el 28 dic 2026** |
 | Largo y Short de prueba | Sin empezar. Falta decidir el narrador: voz real del dueño o inventada |
 
 ## Técnica
