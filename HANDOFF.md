@@ -18,9 +18,13 @@ Sale de `produccion-videos` (que salió de `estilo-niko`); esas ramas no se toca
 | Short «Tres segundos» | **Parado por el dueño.** Guion, voces, sonido y escena hechos; render sin terminar. Sirve de base para un video largo |
 | 3 Shorts diarios | **Anulado.** Nunca se programó |
 
-**Siguiente paso (en marcha):** motor `produccion/largo.py`, escena `produccion/escenas/tres_segundos_largo.py` (156 planos) y sonido `largos/tres_segundos/sonido.py` hechos; faltan voces finales, borrador y render. El dueño eligió «Tres segundos» como primer video largo (~6 min, 16:9). Guion en `largos/tres_segundos/GUION.md`, **APROBADO por el dueño**. Sigue: voces, tres decorados nuevos (patio, casa, gimnasio), borrador y render.
+**Estado (31 dic 2026):** el primer video largo, «Tres segundos» (4:39, 16:9), está **TERMINADO y enviado al dueño; falta su aprobación. No publicar.** Guion aprobado: `largos/tres_segundos/GUION.md`; escena: `produccion/escenas/tres_segundos_largo.py` (156 planos); motor: `produccion/largo.py`; sonido: `largos/tres_segundos/sonido.py`. Medido: −14,4 LUFS, pico −1,2 dB, 1080p a 30 cuadros. El mp4 no está en el repo.
 
-**Al terminar «Tres segundos» (video largo):** crear una sesión nueva para los siguientes videos largos (el dueño lo pidió el 28 dic 2026). Trabaja en la rama `videos-niko` y empieza leyendo este archivo. Necesita que el dueño mande otra vez el audio de Marco.
+**Render de un largo:** `python produccion/animar.py ESCENA SALIDA.mp4 --pct=67 --muestras=6 --audio=MEZCLA.wav --alto=1080`. Tarda de 3,2 a 4,5 s por cuadro (~9 h para 4:39). Cada orden en segundo plano se corta a las 2 h: repetir la misma, reanuda sola, y programar una revisión cada hora porque el contenedor se duerme. Antes, borrador al 22 % y 6 cuadros por segundo.
+
+**Detalles por mejorar en el próximo:** el número que flota roza el pelo de Sofía en sus primeros planos (3:22, 4:31, 4:33); subirlo o apartarlo.
+
+**Siguientes videos largos:** se hacen en una sesión nueva (lo pidió el dueño), en esta rama y empezando por este archivo. Primero, proponer historias y esperar su sí. Necesita que el dueño mande otra vez el audio de Marco.
 
 ## 1. PERSONAJES
 Solo cinco: Xeno, Sofía, Mateo, Bruno y la mamá de Xeno. Todo está en `personajes/`; colores exactos, medidas, huesos y claves, en `analisis/diseno.md`. Imágenes: `personajes/hojas/` (`elenco_nuevo.png`, `<nombre>.png`, `<nombre>_caras.png`).
