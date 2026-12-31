@@ -34,7 +34,7 @@ Convierte en cuadro lo que envuelve, de los pies hacia arriba. nivel 0 = normal,
 x, y = suelo entre los pies del personaje; alto = su altura en pantalla. Dibuja al personaje dos o tres veces: usar solo cuando haga falta. */
 const PLANA = (l) => ({ ...l, sombra: '#C9BBD6', borde: null, dir: [l.dir[0] * 0.55, l.dir[1] * 0.55] });
 const azar = (i) => { const s = Math.sin(i * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
-export const Pintado = ({ nivel = 0, x = 0, y = 0, alto = 900, ancho = 460, t = 0, children }) => { const l = useLuz(), id = 'p' + React.useId().replace(/[^\w]/g, ''), n = lim(nivel, 0, 1); if (n <= 0) return children;
+export const Pintado = ({ nivel = 0, x = 0, y = 0, alto = 900, ancho = 460, t = 0, fuerza = 1, children }) => { const l = useLuz(), id = 'p' + React.useId().replace(/[^\w]/g, ''), n = lim(nivel, 0, 1); if (n <= 0) return children;
   const Y = n >= 1 ? y - alto * 1.2 : y - alto * n, x0 = x - ancho / 2, x1 = x + ancho / 2, N = 14, u = alto / 900;
   const ola = Array.from({ length: N + 1 }, (_, i) => [x0 + ((x1 - x0) * i) / N, Y + (Math.sin(i * 1.9 + t * 1.3) * 5 + (azar(i) - 0.5) * 10) * u]), abajo = suave(ola, false) + `L${x1} ${y + 90 * u}L${x0} ${y + 90 * u}Z`, arriba = suave(ola, false) + `L${x1} ${y - alto * 1.6}L${x0} ${y - alto * 1.6}Z`;
   const trazos = Array.from({ length: Math.round((ancho / u) * 0.62) }, (_, i) => { const px = x0 + ancho * azar(i), py = y - alto * 1.12 * azar(i + 500) + 20, L = (46 + 70 * azar(i + 900)) * u, a = -0.5 + (azar(i + 1300) - 0.5) * 0.9, c = Math.cos(a) * L, s = Math.sin(a) * L; return { d: cinta([[px, py], [px + c * 0.5, py + s * 0.5 - 5 * u], [px + c, py + s]], (q) => (1.6 + 6.5 * Math.sin(Math.PI * (0.12 + 0.8 * q)) * (0.4 + azar(i + 70) * 0.6)) * u), claro: i % 2 }; });
@@ -46,10 +46,39 @@ export const Pintado = ({ nivel = 0, x = 0, y = 0, alto = 900, ancho = 460, t = 
     <g clipPath={`url(#${id}b)`}><Luz.Provider value={PLANA(l)}>{children}</Luz.Provider>
       <g mask={`url(#${id}m)`}>
         <rect x={x0} y={y - alto * 1.6} width={ancho} height={alto * 2} fill="#D9A24A" opacity=".17" style={{ mixBlendMode: 'multiply' }} />
-        {trazos.map((q, i) => <path key={i} d={q.d} fill={q.claro ? '#FFF1CF' : '#3A2348'} opacity={q.claro ? 0.21 : 0.15} />)}
+        {trazos.map((q, i) => <path key={i} d={q.d} fill={q.claro ? '#FFF1CF' : '#3A2348'} opacity={(q.claro ? 0.21 : 0.15) * fuerza} />)}
         {/* barniz: reflejos rectos y duros */}
-        {[[-0.36, 0.1], [-0.2, 0.035], [0.24, 0.06]].map(([a, w], i) => <path key={i} d={`M${x + ancho * a} ${y + 60 * u}L${x + ancho * (a + 0.42)} ${y - alto * 1.2}h${ancho * w}L${x + ancho * (a + w)} ${y + 60 * u}Z`} fill="#fff" opacity=".15" />)}
+        {[[-0.36, 0.1], [-0.2, 0.035], [0.24, 0.06]].map(([a, w], i) => <path key={i} d={`M${x + ancho * a} ${y + 60 * u}L${x + ancho * (a + 0.42)} ${y - alto * 1.2}h${ancho * w}L${x + ancho * (a + w)} ${y + 60 * u}Z`} fill="#fff" opacity={fuerza === 1 ? '.15' : 0.15 * fuerza} />)}
       </g></g>
     {n < 1 && <g mask={`url(#${id}m)`}><path d={suave(ola, false)} fill="none" stroke={l.linea} strokeWidth={13 * u} /><path d={suave(ola, false)} fill="none" stroke={l.c('#F0C24B')} strokeWidth={8 * u} /><path d={suave(ola.map(([a, b]) => [a, b - 1.6 * u]), false)} fill="none" stroke="#FFF3C9" strokeWidth={1.6 * u} />
       {ola.map(([a, b], i) => (azar(i + 40) > 0.45 ? <path key={i} d={`M${a} ${b}v${(14 + 26 * azar(i + 60)) * u}`} stroke={l.c('#F0C24B')} strokeWidth={6.5 * u} strokeLinecap="round" /> : null))}</g>}
+  </g>; };
+
+/* ---------- Cascara ---------- La pintura se cuartea y cae como cáscara; debajo queda el personaje vivo (`vivo`, o los mismos children).
+cuartea 0..1 = grietas que se abren; cae 0..1 = trozos que se sueltan (a 1 ya cayó todo y queda el montón en el suelo; `restos={false}` lo quita).
+nivel = hasta dónde estaba pintado (como en Pintado). desde = [x en fracción del ancho -0.5..0.5, alto 0..1] donde empieza. colores = [[alto 0..1, color]...] de abajo arriba. */
+export const COLORES_CASCARA = { nico: [[0.055, '#C5503C'], [0.1, '#8FA9A6'], [0.355, '#4E6A72'], [0.385, '#7A3E54'], [0.7, '#E0A336'], [0.88, '#F2C6A0'], [2, '#7B4A30']] };
+export const Cascara = ({ cuartea = 0, cae = 0, nivel = 1, x = 0, y = 0, alto = 900, ancho = 460, desde = [0.2, 0.42], colores = COLORES_CASCARA.nico, medio = (a) => (a < 0.36 ? 0.11 : a < 0.66 ? 0.165 : 0.125), restos = true, vivo, children }) => {
+  const l = useLuz(), id = 'c' + React.useId().replace(/[^\w]/g, ''), c = lim(Math.max(cuartea, cae > 0 ? 1 : 0), 0, 1), k = lim(cae, 0, 1); if (k >= 1 && !restos) return vivo || children;
+  const u = alto / 900, paso = 58 * u, x0 = x - ancho / 2, nx = Math.ceil(ancho / paso), ny = Math.ceil((alto * 1.16) / paso), V = (i, j) => [x0 + (i + (i > 0 && i < nx ? (azar(i * 31 + j * 7) - 0.5) * 0.78 : 0)) * paso, y + 14 * u - (j + (j > 0 && j < ny ? (azar(i * 13 + j * 57 + 9) - 0.5) * 0.78 : 0)) * paso];
+  const cel = []; for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const [a, b, d, e] = [[i, j], [i + 1, j], [i + 1, j + 1], [i, j + 1]], q = azar(i * 5 + j * 91); (q > 0.46 ? [[a, b, d, e]] : q > 0.23 ? [[a, b, d], [a, d, e]] : [[a, b, e], [b, d, e]]).forEach((v) => cel.push(v)); }
+  const ox = x + desde[0] * ancho, oy = y - desde[1] * alto, D = Math.hypot(ancho * 0.6, alto * 0.72);
+  const C = cel.map((v, n) => { const P = v.map(([i, j]) => V(i, j)), m = P.reduce((s, p) => [s[0] + p[0] / P.length, s[1] + p[1] / P.length], [0, 0]), o = lim((Math.hypot(m[0] - ox, m[1] - oy) / D) * 0.72 + azar(n + 3) * 0.28, 0, 1); return { n, v, P, m, o, d: recta(P) }; });
+  // ritmo parejo: el orden cuenta solo los trozos que caen sobre el cuerpo
+  const cuerpo = C.filter((q) => { const a = (y - q.m[1]) / alto; return a > 0 && a < 1.08 && Math.abs(q.m[0] - x) < medio(a) * alto; }).map((q) => q.o).sort((a, b) => a - b); C.forEach((q) => { q.o = cuerpo.filter((z) => z <= q.o).length / Math.max(1, cuerpo.length); q.t0 = q.o * 0.66; });
+  const lados = {}; C.forEach((q) => q.v.forEach((a, i) => { const b = q.v[(i + 1) % q.v.length], key = [a.join(), b.join()].sort().join('|'); (lados[key] ||= { a: V(...a), b: V(...b), c: [] }).c.push(q); }));
+  const quedan = C.filter((q) => k <= q.t0), L = Object.values(lados), tope = y - alto * Math.min(1.1, nivel);
+  const grieta = L.filter((e) => e.c.every((q) => k <= q.t0) && Math.max(e.a[1], e.b[1]) > tope).map((e) => { const o = Math.min(...e.c.map((q) => q.o)), t = lim((c * 1.25 - o) / 0.25, 0, 1); if (t <= 0) return null; const m = [(e.a[0] + e.b[0]) / 2 + (azar(e.a[0] + e.b[1]) - 0.5) * 9 * u, (e.a[1] + e.b[1]) / 2 + (azar(e.a[1]) - 0.5) * 9 * u], f = [lerp(e.a[0], e.b[0], t), lerp(e.a[1], e.b[1], t)]; return { d: recta(t > 0.5 ? [e.a, m, f] : [e.a, f], false), w: (1.4 + 2.6 * c * azar(e.a[0])) * u }; }).filter(Boolean);
+  const filo = k > 0 ? L.filter((e) => e.c.length === 2 && (k <= e.c[0].t0) !== (k <= e.c[1].t0)).map((e) => recta([e.a, e.b], false)).join('') : '';
+  const trozo = C.filter((q) => { const a = (y - q.m[1]) / alto; return k > q.t0 && a > 0 && a < Math.min(nivel, 1.08) && Math.abs(q.m[0] - x) < medio(a) * alto; }).map((q) => {
+    const a = (y - q.m[1]) / alto, s = lim((k - q.t0) / 0.33, 0, 1), dura = 0.45 + 0.5 * Math.sqrt(a), p = lim(s / dura, 0, 1), piso = y + (azar(q.n + 7) * 26 - 4) * u, Y = lerp(q.m[1], piso, p * p), lado = azar(q.n + 21) - 0.5, X = q.m[0] + lado * 190 * u * p + Math.sin(p * 7 + q.n) * 10 * u * (1 - p), giro = lado * 420 * p, vuelta = p >= 1 ? 0.3 : Math.cos(p * (5 + azar(q.n) * 5)), color = l.c((colores.find((z) => a < z[0]) || colores[colores.length - 1])[1]), reves = vuelta < 0 || (p >= 1 && azar(q.n + 4) > 0.55), P = q.P.flatMap(([m, n], i) => { const [m2, n2] = q.P[(i + 1) % q.P.length], h = 0.8 + azar(q.n + i * 3) * 0.24; return [[(m - q.m[0]) * 0.88, (n - q.m[1]) * 0.88, 0.75], [((m + m2) / 2 - q.m[0]) * h, ((n + n2) / 2 - q.m[1]) * h, 0.5]]; }), D2 = suave(P);
+    if (p >= 1 && !restos) return null; return { q, el: <g key={q.n} transform={`translate(${X} ${Y}) scale(1 ${Math.max(0.16, Math.abs(vuelta))}) rotate(${giro})`}><path d={D2} fill="#8A6A4C" stroke={l.linea} strokeWidth={6.5 * u} strokeLinejoin="round" transform={`translate(${1.5 * u} ${4 * u})`} /><path d={D2} fill={reves ? l.c('#F1E2C2') : color} stroke={l.linea} strokeWidth={2.4 * u} strokeLinejoin="round" />{!reves && <path d={suave([P[0], P[1], P[2], P[2].map((z) => z * 0.45), P[1].map((z) => z * 0.4), P[0].map((z) => z * 0.45)].map(([m, n]) => [m * 0.86, n * 0.86, 0.6]))} fill="#FFF1CF" opacity=".28" />}</g>, y: Y }; }).filter(Boolean).sort((a, b) => a.y - b.y);
+  return <g>
+    {k > 0 && (vivo || children)}
+    {quedan.length > 0 && <g><defs><g id={id}><Pintado nivel={nivel} x={x} y={y} alto={alto} ancho={ancho}>{children}</Pintado></g><clipPath id={id + 'q'}><path d={quedan.map((q) => q.d).join('')} /></clipPath>
+      <filter id={id + 'f'} x="-10%" y="-10%" width="120%" height="120%"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0" /></filter><mask id={id + 'm'} maskUnits="userSpaceOnUse" x={x0} y={y - alto * 1.6} width={ancho} height={alto * 2}><g filter={`url(#${id}f)`}><use href={`#${id}`} /></g></mask></defs>
+      <g clipPath={k > 0 ? `url(#${id}q)` : undefined}><use href={`#${id}`} /></g>
+      <g mask={`url(#${id}m)`} fill="none" strokeLinecap="round" strokeLinejoin="round">{grieta.map((g, i) => <g key={i}><path d={g.d} stroke="#FFF1CF" strokeWidth={g.w * 0.8} opacity=".6" transform={`translate(${1.8 * u} ${2 * u})`} /><path d={g.d} stroke={l.linea} strokeWidth={g.w} /></g>)}
+        {filo && <g><path d={filo} stroke={l.linea} strokeWidth={8 * u} /><path d={filo} stroke={l.c('#F1E2C2')} strokeWidth={3.6 * u} /></g>}</g></g>}
+    {trozo.map((q) => q.el)}
   </g>; };

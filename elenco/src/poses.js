@@ -111,9 +111,15 @@ const N = 'nico', R = 'ramiro', O = 'manolo';
 export const sentadoSilla = (quien, { asiento = 170, giro = 90, base = {}, manoIzq, manoDer, cuelga } = {}) => { const M = MEDIDAS[quien], cy = M.CA.izq[2][1], sube = asiento + M.nalga + cy - M.cadera, g = Math.abs(giro), A = lugar(M.CA, g, 'izq')[0], B = lugar(M.CA, g, 'der')[0], [m, n] = M.pierna, llega = asiento + M.nalga - M.suela < n + M.tobillo - 2, k = Math.sin(rad(g));
   const alto = asiento + M.nalga, flot = Math.max(0, alto - M.suela - n - M.tobillo + 4), pie = (x, d) => [x + m * k + d, flot, cuelga && !llega ? 8 : 0, 1];
   const r = poseIK(quien, { giro: g, base: { torso: -2, ...base, sube, sentado: 1 }, pieIzq: pie(A, -8), pieDer: pie(B, 14), manoIzq, manoDer }); r.piernaIzq.pliega = r.piernaDer.pliega = false; return giro < 0 ? reflejar(r) : r; };
+/* sentado de tres cuartos (giro 45; con giro -45 mira a la izquierda). Va con <SillaTresCuartos asiento={mismo} />, en el mismo x, y.
+El pie de cerca pisa 28 por debajo de `y` y el de lejos 6: así se ve el piso en perspectiva. asiento en unidades del personaje (px en pantalla / esc) */
+export const sentadoTresCuartos = (quien, { asiento = 185, giro = 45, base = {}, manoIzq, manoDer } = {}) => { const M = MEDIDAS[quien], g = 45, r = quien === 'ramiro', ang = r ? 70 : 62, e1 = r ? 0.9 : 0.8, H = asiento + (r ? 55 : 46), cy = M.CA.izq[1][1], baja = M.pierna[0] * e1 * Math.cos(rad(ang)), cana = (T) => lim((H + T - cy - baja - M.tobillo - M.suela - (r ? 6 : 0)) / M.pierna[1], 0.5, 1.12), Q = r ? [[44, 278], [140, 280]] : [[18, 272], [98, 262]], al = asiento - (r ? 185 : 190);
+  const p = poseIK(quien, { giro: g, base: { torso: -1, ...base, sube: H - M.cadera, sentado: 1, piernasDelante: true }, manoIzq: { en: [Q[0][0], Q[0][1] + al], tipo: 'relajada', mira: -56, ...manoIzq }, manoDer: { en: [Q[1][0], Q[1][1] + al], tipo: 'relajada', mira: -50, ...manoDer } });
+  p.piernaIzq = { cadera: -ang, rodilla: ang, esc: [e1, cana(28)], giroPie: 0 }; p.piernaDer = { cadera: ang, rodilla: -ang, esc: [e1, cana(6)], giroPie: 0 }; return giro < 0 ? reflejar(p) : p; };
 const ik = (q, o, resto) => ({ giro: o.giro || 0, pose: poseIK(q, o), ...resto });
 export const POSES_EXTRA = {
   nico: {
+    sentadoTresCuartos: { giro: 45, pose: sentadoTresCuartos(N, { asiento: 190 }), cabeza: { giro: 36, ladeo: 2 }, expresion: 'neutra' },
     sentadoSilla: { giro: 90, pose: sentadoSilla(N, { asiento: 188, giro: 90, cuelga: true, manoIzq: { en: [66, 280], tipo: 'relajada', mira: -64 }, manoDer: { en: [90, 284], tipo: 'relajada', mira: -64 } }), cabeza: { giro: 62, ladeo: 2 }, expresion: 'neutra' },
     sentadoSuelo: ik(N, { giro: 90, base: { sube: -304, torso: -7, piernasDelante: true }, pieIzq: [176, 0, 0, 1], pieDer: [206, 0, 0, 1], manoIzq: { en: [96, 142], tipo: 'relajada', mira: -40 }, manoDer: { en: [122, 150], tipo: 'relajada', mira: -40 } }, { cabeza: { giro: 58, ladeo: 6, cabeceo: 4 }, expresion: 'cansado' }),
     arrodillado: ik(N, { giro: 90, base: { sube: -148, torso: 7 }, pieIzq: [-126, 26, 66, 1], pieDer: [142, 0, 0, 1], manoIzq: { en: [30, 232], tipo: 'relajada', mira: -20 }, manoDer: { en: [176, 330], tipo: 'senalar', mira: -84 } }, { cabeza: { giro: 82, ladeo: 6 }, expresion: 'curioso' }),
@@ -123,6 +129,7 @@ export const POSES_EXTRA = {
     piensa: { giro: 0, pose: { ...contraposto(N, { peso: 'izq' }), ...poseIK(N, { base: { mueve: -9 }, manoDer: { en: [46, 612], esc: [0.8, 1.02], tipo: 'punno', delante: true, mira: 172, dobla: 1 }, manoIzq: { en: [44, 512], tipo: 'cadera', mira: -78, voltea: true, dobla: -1 } }), mueve: -9, torso: 1, sube: -0.5 }, cabeza: { giro: -14, ladeo: 6 }, expresion: 'pensativo', mirada: [-0.5, -0.8] },
   },
   ramiro: {
+    sentadoTresCuartos: { giro: 45, pose: sentadoTresCuartos(R), cabeza: { giro: 38 }, expresion: 'tierno' },
     sentadoSilla: { giro: 90, pose: sentadoSilla(R, { asiento: 165, giro: 90, manoIzq: { en: [92, 292], tipo: 'relajada', mira: -62 }, manoDer: { en: [128, 294], tipo: 'relajada', mira: -62 } }), cabeza: { giro: 74 }, expresion: 'cansado' },
     sentadoSuelo: ik(R, { giro: 90, base: { sube: -274, torso: -9, sentado: 0.9, faldon: 0.7 }, pieIzq: [252, 6, -70, 1], pieDer: [272, 8, -62, 1], manoIzq: { en: [-92, 96], tipo: 'relajada', mira: 24, dobla: -1 }, manoDer: { en: [150, 176], tipo: 'relajada', mira: -60 } }, { cabeza: { giro: 66, ladeo: 7 }, expresion: 'triste' }),
     arrodillado: ik(R, { giro: 90, base: { sube: -122, torso: 5, sentado: 0.75 }, pieIzq: [-116, 26, 66, 1], pieDer: [140, 0, 0, 1], manoIzq: { en: [100, 330], tipo: 'cadera', mira: -52 }, manoDer: { en: [190, 420], tipo: 'palma', mira: -88 } }, { cabeza: { giro: 82, ladeo: 5 }, expresion: 'ternura' }),

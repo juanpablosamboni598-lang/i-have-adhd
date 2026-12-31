@@ -6,7 +6,7 @@ import { OjoSimple, Ceja, Boca, expresion as leeExp, boca as leeBoca } from './c
 export const COLOR_NICO = { piel: '#F2C6A0', unna: '#FBDFC8', pelo: '#7B4A30', peloLuz: '#A56A42', rizo: '#96603C', corto: '#5E3726', ojo: '#4FA463', peca: '#C98A62', chaqueta: '#E0A336', chaqueta2: '#F0BE55', forro: '#7A3E54', camiseta: '#F4E9D6', raya: '#3E7C82', pantalon: '#4E6A72', vuelta: '#8FA9A6', zapato: '#C5503C', goma: '#F3EADB', bolso: '#8A5A3C', bolsoTapa: '#A36E48', chapa: '#7A4FC0' };
 const C = COLOR_NICO, W = 6.2, F = 2.4;
 import { Linterna, BOLETO } from './objetos.jsx';
-import { BoletoCara, Pintado } from './accesorios.jsx';
+import { BoletoCara, Pintado, Cascara } from './accesorios.jsx';
 
 /* ---------- Cabeza ---------- */
 const CARA = [
@@ -204,7 +204,8 @@ const NicoFigura = ({ x = 0, y = 0, esc = 1, giro = 0, cabeza = {}, pose: pp, ex
 };
 
 // pintura 0..1 = hasta dónde ya es un cuadro (rodillas 0.22, cintura 0.38, pecho 0.56, cuello 0.66). pinturaAncho = ancho del efecto si estira los brazos
-export const Nico = ({ pintura = 0, pinturaAncho = 460, ...p }) => (pintura > 0 ? <Pintado nivel={pintura} x={p.x} y={p.y} alto={962 * (p.esc || 1)} ancho={pinturaAncho * (p.esc || 1)}><NicoFigura {...p} /></Pintado> : <NicoFigura {...p} />);
+// cuartea 0..1 abre grietas en esa pintura y cascara 0..1 la hace caer (ver Cascara). vivo = props que cambian debajo (p. ej. otra pose u otra expresión)
+export const Nico = ({ pintura = 0, pinturaAncho = 460, cuartea = 0, cascara = 0, cascaraDesde, restos = true, vivo, ...p }) => (cuartea > 0 || cascara > 0 ? <Cascara cuartea={cuartea} cae={cascara} desde={cascaraDesde} restos={restos} nivel={pintura || 1} x={p.x} y={p.y} alto={962 * (p.esc || 1)} ancho={pinturaAncho * (p.esc || 1)} vivo={vivo && <NicoFigura {...p} {...vivo} />}><NicoFigura {...p} /></Cascara> : pintura > 0 ? <Pintado nivel={pintura} x={p.x} y={p.y} alto={962 * (p.esc || 1)} ancho={pinturaAncho * (p.esc || 1)}><NicoFigura {...p} /></Pintado> : <NicoFigura {...p} />);
 
 // medidas del esqueleto para poses.js (cinemática inversa)
 export const MEDIDAS_NICO = { id: 'nico', cadera: 352, HO, CA, brazo: [116, 102], pierna: [146, 138], tobillo: 30, suela: 38, piso: 4.5, altura: 962, nalga: 42 };

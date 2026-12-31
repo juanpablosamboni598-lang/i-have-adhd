@@ -10,6 +10,7 @@ import { Manolo, CabezaManolo, POSES_MANOLO, COLOR_MANOLO, EXPRESIONES_MANOLO, M
 import { Libreta, Linterna } from './objetos.jsx';
 import { Escenario } from './escenario.jsx';
 import { HOJAS_EXTRA } from './extras.jsx';
+import { HOJA_SECUNDARIOS } from './hoja_secundarios.jsx';
 
 export const ESCALA = { nico: 0.93, ramiro: 1.06, manolo: 1.1 };
 const W = 2700, PAPEL = '#EDE7F0', TINTA = '#2A1F42', GRIS = '#6D6288';
@@ -69,5 +70,5 @@ const Elenco = () => <g><rect width={W} height="1500" fill={PAPEL} /><Trio luz="
   {[0, 1350].map((x) => [['Don Ramiro', 300], ['Nico', 700], ['Manolo', 1080]].map(([t, a]) => <Txt key={t + x} x={x + a} y={1378} t={t} s={38} b={800} />))}<Txt x={675} y={1448} t="De día" s={32} c={GRIS} /><Txt x={2025} y={1448} t="De noche" s={32} c={GRIS} /></g>;
 const Siluetas = () => <g style={{ filter: 'brightness(0)' }}><Luz.Provider value={crearLuz('dia')}><Ramiro x={300} y={1290} esc={ESCALA.ramiro} /><Nico x={750} y={1290} esc={ESCALA.nico} /><Manolo x={1200} y={1290} esc={ESCALA.manolo} pose={{ izq: { hombro: 14 }, der: { hombro: 14 } }} /></Luz.Provider></g>;
 
-export const HOJAS = { nico: hoja(nico), ramiro: hoja(ramiro), manolo: hoja(manolo), elenco: { w: W, h: 1500, C: Elenco }, siluetas: { w: 1500, h: 1330, C: Siluetas }, ...HOJAS_EXTRA };
+export const HOJAS = { nico: hoja(nico), ramiro: hoja(ramiro), manolo: hoja(manolo), elenco: { w: W, h: 1500, C: Elenco }, siluetas: { w: 1500, h: 1330, C: Siluetas }, ...HOJAS_EXTRA, ...HOJA_SECUNDARIOS };
 
