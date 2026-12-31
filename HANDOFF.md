@@ -12,8 +12,8 @@ Sale de `produccion-videos`. Reglas y decisiones del dueño: `CLAUDE.md`.
 | Planos | `largos/museo_tres/PLANOS.md` y `planos.json`: 380, atados a cada frase; `validar_planos.py` los comprueba |
 | Decorados y utilería | Hechos: `motor/fondos/FONDOS.md` (53 cámaras) y `motor/objetos/`. Enviados al dueño |
 | Secundarios | Hechos: `elenco/hojas/secundarios.png`. **APROBADOS por el dueño el 31 dic 2026** |
-| Voces | **Narrador D elegido por el dueño el 31 dic 2026.** Nico 1 y Don Ramiro 1 son la sugerencia de la sesión: el dueño no se ha pronunciado sobre ellos. Descripciones y semillas en `voces/reparto_sinresolver.json`. Falta grabar: primero escenas 1–3, luego las 277 líneas |
-| Motor de video | Funciona: `motor/video/MOTOR.md`. Escenas 1–3 animadas (100,7 s, sin voz). Unos 0,10 s por cuadro con 4 procesos. Flojo: se mueve menos que Niko (1,7 frente a 3,8), planos p032, p037 y p039 oscuros, gorra de p038. Escenas 4–25: solo base automática |
+| Voces | **Narrador D elegido por el dueño el 31 dic 2026.** Nico 1 y Don Ramiro 1 son la sugerencia de la sesión: el dueño no se ha pronunciado sobre ellos. Escenas 1–3 grabadas (38 líneas, 103,9 s; texto correcto, actuación sin oír). `voces/grabar.py` es reanudable; las 277 líneas tomarían unas 2 h más. Los audios y las referencias de timbre están fuera del repo |
+| Motor de video | Funciona: `motor/video/MOTOR.md`. Escenas 1–3 animadas (**movimiento aprobado por el dueño el 31 dic 2026**). Unos 0,10 s por cuadro con 4 procesos. Flojo: se mueve menos que Niko (1,7 frente a 3,8), planos p032, p037 y p039 oscuros, gorra de p038. Escenas 4–25: solo base automática |
 | Largo y Short de prueba | Faltan voces, animación de las escenas 4–25, sonido y control de calidad |
 
 ## Técnica
