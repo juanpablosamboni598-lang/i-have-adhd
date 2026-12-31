@@ -9,6 +9,11 @@ Sale de `produccion-videos`. Reglas y decisiones del dueño: `CLAUDE.md`.
 | Plantilla de narración | `analisis/plantilla_niko.md`: hecha para largos (L1–L8, medida en dos videos enteros) y para Shorts (S1–S3). Los ejemplos de Shorts aún nombran a los personajes de jxseng |
 | Personajes | Rediseñados en `elenco/` (`ELENCO.md`, hojas y código) y enviados. **APROBADOS por el dueño el 28 dic 2026: el diseño no cambia.** Falta pose sentado; accesorios del guion: medio boleto en la gorra de Don Ramiro y «pañuelo» de Manolo |
 | Guion | «El museo cuenta tres» (idea aprobada): `largos/museo_tres/GUION.md`, `guion.json` y `SHORTS.md`. Unos 13:00. **APROBADO por el dueño el 28 dic 2026** |
+| Planos | `largos/museo_tres/PLANOS.md` y `planos.json`: 380, atados a cada frase; `validar_planos.py` los comprueba |
+| Decorados y utilería | Hechos: `motor/fondos/FONDOS.md` (53 cámaras) y `motor/objetos/`. Enviados al dueño |
+| Secundarios | Hechos: `elenco/hojas/secundarios.png`. **Esperan su aprobación** |
+| Voces | Muestras inventadas en preparación para que elija narrador, Nico y Don Ramiro |
+| Motor de video | En construcción: `motor/video/` y `largos/museo_tres/escenas/`, empezando por las escenas 1 a 3 |
 | Largo y Short de prueba | Sin empezar. Falta decidir el narrador: voz real del dueño o inventada |
 
 ## Técnica
