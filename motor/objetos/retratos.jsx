@@ -2,6 +2,7 @@
 import React from 'react';
 import { suave, recta, circ, cinta, Rotulo, useIdent, azar } from './base.jsx';
 import { Boleto } from './boleto.jsx';
+import { RetratoMujer, RetratoSenor } from '../../elenco/src/retratos_sec.jsx';
 const L = '#4A2F33', S = '#6B4E7E';
 const R = ({ d, c, w = 0, op = 1, m, l = L }) => <path d={d} fill={c || 'none'} stroke={w ? l : 'none'} strokeWidth={w} strokeLinejoin="round" strokeLinecap="round" opacity={op} style={m ? { mixBlendMode: 'multiply' } : undefined} />;
 const P = ({ d, c, w = 2.6 }) => <R d={d} c={c} w={w} />;
@@ -70,4 +71,6 @@ const T = {
   prisa: ({ m }) => <Lienzo c="#3E5A66" c2="#7E9C9E" n={12}><P d={suave([[124, 200], [120, 130], [200, 92], [282, 130], [280, 210], [268, 280], [246, 296], [252, 180], [150, 180], [154, 296], [132, 280]])} c="#2F2838" /><Hombros c="#A8443E" s="#74303E" /><P d={suave([[150, 350], [200, 326], [250, 350], [256, 380], [200, 400], [144, 380]])} c="#C95B4A" /><Rostro y={222} w={62} h={92} mand={0.8} piel="#E2B08A" som="#AF7A74" m={m} ojos="entre" cejas={[-5, 8]} nariz="media" boca="apretada" orejas={false} edad={0.5} /><P d={suave([[134, 196], [150, 120], [206, 112], [268, 140], [270, 206], [240, 158], [196, 150], [160, 164]])} c="#40364A" /><g fill="#CFE6EA" fillOpacity=".25" stroke="#241A2C" strokeWidth="4.5">{[170, 230].map((x) => <path key={x} d={circ(x, 218, 23, 19)} />)}<path d="M193 216h14" fill="none" /></g></Lienzo>,
 };
 export const RETRATOS = [['sombrero', 'Señora que miraba mucho'], ['bano', 'Señor que solo venía al baño'], ['tocona', 'Señora que tocó todo'], ['turista', 'Turista que buscaba otro museo'], ['duo', 'Dos que discutían quién pagaba'], ['dormido', 'Señor que se sentó un momento'], ['poeta', 'Poeta sin cambio'], ['experto', 'Experto en todo'], ['perrito', 'Señora con perrito. El perrito sí salió'], ['minuto', 'El que dijo «un minuto y nos vamos»'], ['cunado', 'Cuñado de alguien'], ['prisa', 'Señora que preguntó si faltaba mucho']];
-export const Retrato = ({ quien, mirada = [0, 0], vacio = false, ...r }) => { const C = T[quien]; return vacio ? <Lienzo c="#A87830" c2="#E2B457" n={20} /> : <C m={mirada} {...r} />; };
+// La mujer y el señor son los del elenco: el mismo dibujo en la sala, en el detalle y al salir del marco
+const sinDespierto = ({ despierto, ...r }) => r;
+export const Retrato = ({ quien, mirada = [0, 0], vacio = false, ...r }) => { if (quien === 'sombrero') return <RetratoMujer mirada={mirada} vacio={vacio} {...sinDespierto(r)} />; if (quien === 'bano') return <RetratoSenor plano="busto" mirada={mirada} vacio={vacio} {...sinDespierto(r)} />; const C = T[quien]; return vacio ? <Lienzo c="#A87830" c2="#E2B457" n={20} /> : <C m={mirada} {...r} />; };

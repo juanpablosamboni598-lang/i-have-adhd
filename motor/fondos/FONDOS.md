@@ -129,6 +129,9 @@ import { Fondo, En, Pegado, Rendija } from 'motor/fondos/Fondo.jsx';
 `pip install numpy opencv-python-headless pillow embreex numba` y `python hornear.py V1 R1 …` (sin nombres, todo). `--ensayo carpeta` saca pruebas rápidas a 960 px. `comunes` rehace anclas, luz de personajes y hojas sueltas.
 Cada cámara tarda de 1 a 3 min. Las imágenes son WebP y no PNG: en PNG pesan unas siete veces más y pasarían de los 40 MB.
 
+Después, `python ../video/borrosos.py CAMARA…` rehace los fondos desenfocados y los haces que usa el motor de video.
+La mujer del sombrero y el señor del baño se pintan con `RetratoMujer` y `RetratoSenor` del elenco: mismo dibujo en la sala, en el detalle y al salir.
+
 ## Límites
 - La luz de linterna de `retratos_linterna` está fija sobre el marco; para moverla usa la capa de haz de `LinternaSola`.
 - Los reflejos y sombras del decorado no cambian al abrir reja o puerta, salvo con `puerta_luz`.
