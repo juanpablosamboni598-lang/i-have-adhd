@@ -10,7 +10,7 @@ def S(t, f, db, d=None, vel=1): usa[f] = 1; pon(E, archivo(f'{SFX}/{f}.mp3', d, 
 c = lambda t, db=-14, **k: pon(E, canica_s(**k), t, db)
 F = L['h2']['fin'] + .15; d3 = I('d4') - I('d3'); h1 = I('h2') - I('h1')
 # la canica que rebota es la firma: suena cada vez que alguien olvida algo
-c(.62, -11); c(1.25, -18, f=3000); c(I('a1', 7) + .42, -9, f=1900)
+c(.42, -11); c(1.25, -18, f=3000); c(I('a1', 6) + .42, -9, f=1900)
 S(I('a2'), 'foley/keys-jingling-01', -25, 1.1); c(I('a2', 6) + .45, -11)
 S(I('a3') + .4, 'multitud/crowd-cheer-43', -31, 1.2); t = I('a3', 7); pon(E, muchas(1.5, 90), t - .1, -14); S(t + .35, 'multitud/crowd-ooh-01', -29, 1.2); [S(t + q, 'impactos/body-fall-01', -25, .5, v) for q, v in ((.55, 1), (.75, 1.15), (.9, .9))]
 S(I('b1'), 'pasos/footsteps-stone-01', -28, 1.4); c(I('b1', 4) + 1.0, -20, n=3); S(I('b2') + .05, 'ui-pops-clicks/ready-pop-01', -24, .4)

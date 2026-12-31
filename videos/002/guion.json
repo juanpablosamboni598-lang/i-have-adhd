@@ -2,7 +2,7 @@
  {
   "id": "a1",
   "quien": "xeno",
-  "texto": "Donde yo vivo, cuando olvidas algo, se te cae una canica.",
+  "texto": "Aquí, cada vez que olvidas algo, se te cae una canica.",
   "emocion": "regla"
  },
  {
@@ -74,7 +74,7 @@
  {
   "id": "d2",
   "quien": "xeno",
-  "texto": "Le echó sal al café.",
+  "texto": "Al café le echó sal.",
   "emocion": "divertido"
  },
  {
@@ -116,7 +116,7 @@
  {
   "id": "f1",
   "quien": "xeno",
-  "texto": "Corrí a mirar mis frascos.",
+  "texto": "Nunca las había mirado por dentro.",
   "emocion": "prisa"
  },
  {
@@ -170,13 +170,13 @@
  {
   "id": "h1",
   "quien": "xeno",
-  "texto": "Ah, y hoy se me cayó una a mí.",
+  "texto": "Ah, y hoy también a mí se me cayó una.",
   "emocion": "divertido"
  },
  {
   "id": "h2",
   "quien": "xeno",
-  "texto": "Roja. Ni idea de qué era.",
+  "texto": "Roja. ¿Y las rojas qué eran?",
   "emocion": "divertido"
  }
 ]
