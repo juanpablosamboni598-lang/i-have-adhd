@@ -1,0 +1,290 @@
+{
+ "motor": "Qwen3-TTS-12Hz-1.7B-VoiceDesign (referencia inventada) + Qwen3-TTS-12Hz-1.7B-Base (solo timbre)",
+ "nota": "Ninguna voz sale de una persona. Muestras sin aprobar: el dueño elige. timbre_parecido va de -1 a 1; entre dos narradores distintos ya fijados sale de 0.22 a 0.41.",
+ "voces": {
+  "narrador_A": {
+   "descripcion": "Hombre latinoamericano de 30 años, español latino neutro. Voz de barítono ligero, seca y limpia, muy cerca del micrófono. Tono irónico y contenido, como quien cuenta algo absurdo con cara seria. Ritmo ágil, frases que cierran hacia abajo, sin sonrisa y sin gritar. Dicción muy clara.",
+   "referencia_inventada": {
+    "texto": "Tienen cincuenta minutos para convencer a un museo. De que Manolo es una persona.",
+    "semilla": 102,
+    "tono_hz": 120.3
+   },
+   "semillas": {
+    "A-1": 100,
+    "A-2": 101,
+    "A-3": 101,
+    "A-4": 100,
+    "A-5": 101,
+    "A-6": 101
+   },
+   "medidas": {
+    "tono_hz": 114,
+    "tono_rango_st": 2.5,
+    "tono_desv_st": 0.81,
+    "timbre_parecido": 0.65,
+    "timbre_min": 0.45,
+    "palabras_s": 2.73,
+    "habla_s": 19.38,
+    "tomas_validas": "12/12",
+    "lufs": -16.0,
+    "pico_db": -2.0,
+    "dur_s": 21.67,
+    "sin_fijar": {
+     "tono_hz": [
+      92,
+      271
+     ],
+     "tono_desv_st": 5.77,
+     "timbre_parecido": 0.06
+    }
+   }
+  },
+  "narrador_B": {
+   "descripcion": "Hombre latinoamericano de 40 años, español latino neutro. Voz grave, profunda y redonda, con algo de aire. Narra un misterio con calma, sin prisa y sin dramatizar, volumen bajo y parejo. Pausas cortas, finales de frase graves y firmes. Dicción muy clara.",
+   "referencia_inventada": {
+    "texto": "Tienen cincuenta minutos para convencer a un museo. De que Manolo es una persona.",
+    "semilla": 100,
+    "tono_hz": 99.2
+   },
+   "semillas": {
+    "B-1": 101,
+    "B-2": 100,
+    "B-3": 100,
+    "B-4": 100,
+    "B-5": 101,
+    "B-6": 101
+   },
+   "medidas": {
+    "tono_hz": 106,
+    "tono_rango_st": 1.3,
+    "tono_desv_st": 0.53,
+    "timbre_parecido": 0.73,
+    "timbre_min": 0.58,
+    "palabras_s": 2.77,
+    "habla_s": 19.13,
+    "tomas_validas": "12/12",
+    "lufs": -16.0,
+    "pico_db": -1.9,
+    "dur_s": 21.42,
+    "sin_fijar": {
+     "tono_hz": [
+      68,
+      139
+     ],
+     "tono_desv_st": 2.83,
+     "timbre_parecido": 0.32
+    }
+   }
+  },
+  "narrador_C": {
+   "descripcion": "Mujer latinoamericana de 30 años, español latino neutro. Voz media tirando a grave, tersa y serena. Suena inteligente y observadora, con una calma que inquieta, como quien ya sabe el final. Ritmo medio y parejo, sin dulzura infantil ni susurro. Dicción muy clara.",
+   "referencia_inventada": {
+    "texto": "Tienen cincuenta minutos para convencer a un museo. De que Manolo es una persona.",
+    "semilla": 101,
+    "tono_hz": 178.8
+   },
+   "semillas": {
+    "C-1": 100,
+    "C-2": 100,
+    "C-3": 101,
+    "C-4": 100,
+    "C-5": 101,
+    "C-6": 100
+   },
+   "medidas": {
+    "tono_hz": 151,
+    "tono_rango_st": 2.9,
+    "tono_desv_st": 1.05,
+    "timbre_parecido": 0.63,
+    "timbre_min": 0.43,
+    "palabras_s": 2.94,
+    "habla_s": 18.01,
+    "tomas_validas": "11/12",
+    "lufs": -16.0,
+    "pico_db": -2.0,
+    "dur_s": 20.25,
+    "sin_fijar": {
+     "tono_hz": [
+      78,
+      230
+     ],
+     "tono_desv_st": 5.39,
+     "timbre_parecido": 0.12
+    }
+   }
+  },
+  "narrador_D": {
+   "descripcion": "Hombre latinoamericano joven de 24 años, español latino neutro. Voz media, clara y despierta, de amigo que te cuenta un secreto. Ritmo ágil, energía contenida, un toque de humor cómplice, sin tono de locutor ni de anuncio. Dicción muy clara.",
+   "referencia_inventada": {
+    "texto": "Tienen cincuenta minutos para convencer a un museo. De que Manolo es una persona.",
+    "semilla": 101,
+    "tono_hz": 142.3
+   },
+   "semillas": {
+    "D-1": 100,
+    "D-2": 101,
+    "D-3": 100,
+    "D-4": 100,
+    "D-5": 100,
+    "D-6": 101
+   },
+   "medidas": {
+    "tono_hz": 163,
+    "tono_rango_st": 2.2,
+    "tono_desv_st": 0.67,
+    "timbre_parecido": 0.75,
+    "timbre_min": 0.6,
+    "palabras_s": 3.07,
+    "habla_s": 17.29,
+    "tomas_validas": "12/12",
+    "lufs": -16.1,
+    "pico_db": -1.9,
+    "dur_s": 19.58,
+    "sin_fijar": {
+     "tono_hz": [
+      102,
+      308
+     ],
+     "tono_desv_st": 5.73,
+     "timbre_parecido": 0.1
+    }
+   }
+  },
+  "nico_1": {
+   "descripcion": "Chico latinoamericano de 14 años, español latino neutro. Voz juvenil media, clara y natural, curiosa y algo insegura. Habla normal, como en una conversación. No es aguda, ni infantil, ni de dibujo animado. Dicción muy clara.",
+   "referencia_inventada": {
+    "texto": "Siempre me salto al que cuenta. Tres.",
+    "semilla": 100,
+    "tono_hz": 256.5
+   },
+   "semillas": {
+    "nico_1-1": 100,
+    "nico_1-2": 102,
+    "nico_1-3": 101
+   },
+   "medidas": {
+    "tono_hz": 216,
+    "tono_rango_st": 0.7,
+    "tono_desv_st": 0.31,
+    "timbre_parecido": 0.56,
+    "timbre_min": 0.47,
+    "palabras_s": 3.02,
+    "habla_s": 5.97,
+    "tomas_validas": "9/9",
+    "lufs": -16.1,
+    "pico_db": -2.0,
+    "dur_s": 6.88,
+    "sin_fijar": {
+     "tono_hz": [
+      228,
+      317
+     ],
+     "tono_desv_st": 1.93,
+     "timbre_parecido": 0.38
+    }
+   }
+  },
+  "nico_2": {
+   "descripcion": "Adolescente latinoamericano de 14 años, español latino neutro. Voz que ya empezó a cambiar, media y un poco opaca, despierta y preguntona, con humor seco. Natural, sin exagerar y sin agudos. Dicción muy clara.",
+   "referencia_inventada": {
+    "texto": "¿Y usted sí cuenta? Usted trabaja aquí.",
+    "semilla": 101,
+    "tono_hz": 168.7
+   },
+   "semillas": {
+    "nico_2-1": 101,
+    "nico_2-2": 100,
+    "nico_2-3": 100
+   },
+   "medidas": {
+    "tono_hz": 171,
+    "tono_rango_st": 0.4,
+    "tono_desv_st": 0.17,
+    "timbre_parecido": 0.56,
+    "timbre_min": 0.47,
+    "palabras_s": 2.78,
+    "habla_s": 6.47,
+    "tomas_validas": "9/9",
+    "lufs": -16.1,
+    "pico_db": -1.9,
+    "dur_s": 7.44,
+    "sin_fijar": {
+     "tono_hz": [
+      169,
+      274
+     ],
+     "tono_desv_st": 2.79,
+     "timbre_parecido": 0.18
+    }
+   }
+  },
+  "ramiro_1": {
+   "descripcion": "Hombre latinoamericano de 60 años, español latino neutro, vigilante de museo. Voz ronca y grave, gastada, mandona pero con cariño de abuelo. Habla firme y directo, sin gritar. Dicción muy clara.",
+   "referencia_inventada": {
+    "texto": "En cuarenta años no se me ha colado nadie.",
+    "semilla": 101,
+    "tono_hz": 98.0
+   },
+   "semillas": {
+    "ramiro_1-1": 101,
+    "ramiro_1-2": 100,
+    "ramiro_1-3": 102
+   },
+   "medidas": {
+    "tono_hz": 102,
+    "tono_rango_st": 0.3,
+    "tono_desv_st": 0.13,
+    "timbre_parecido": 0.72,
+    "timbre_min": 0.71,
+    "palabras_s": 2.61,
+    "habla_s": 8.04,
+    "tomas_validas": "9/9",
+    "lufs": -16.1,
+    "pico_db": -2.0,
+    "dur_s": 8.95,
+    "sin_fijar": {
+     "tono_hz": [
+      89,
+      215
+     ],
+     "tono_desv_st": 5.07,
+     "timbre_parecido": 0.16
+    }
+   }
+  },
+  "ramiro_2": {
+   "descripcion": "Señor latinoamericano de 60 años, español latino neutro. Voz áspera y rasposa, de pecho, algo nasal, orgullosa y cascarrabias, con ternura debajo. Ritmo pausado, remarca las palabras importantes. Dicción muy clara.",
+   "referencia_inventada": {
+    "texto": "¡Tú! El del pelo raro. ¿Tienes fuerza?",
+    "semilla": 101,
+    "tono_hz": 105.7
+   },
+   "semillas": {
+    "ramiro_2-1": 100,
+    "ramiro_2-2": 100,
+    "ramiro_2-3": 102
+   },
+   "medidas": {
+    "tono_hz": 115,
+    "tono_rango_st": 0.9,
+    "tono_desv_st": 0.39,
+    "timbre_parecido": 0.6,
+    "timbre_min": 0.54,
+    "palabras_s": 2.63,
+    "habla_s": 7.98,
+    "tomas_validas": "8/9",
+    "lufs": -16.0,
+    "pico_db": -2.0,
+    "dur_s": 8.95,
+    "sin_fijar": {
+     "tono_hz": [
+      101,
+      256
+     ],
+     "tono_desv_st": 6.25,
+     "timbre_parecido": -0.07
+    }
+   }
+  }
+ }
+}
