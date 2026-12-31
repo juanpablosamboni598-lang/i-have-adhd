@@ -1,11 +1,12 @@
 import React from 'react';
 import { lim, rad, espejo } from './geo.js';
-import { K, suave, recta, cinta, circ, enFin, enIni, lerp, Vol, Linea, Contorno, Plano, Recorte, Giro, Arroja, Mano, useLuz, pose as armaPose, resuelve, Pliegues, Bordes, banda, zapatoForma } from './cuerpo.jsx';
+import { lugar, ladoIzq, pies, giroCuello, vivo, ladea, Tela, K, suave, recta, cinta, circ, enFin, enIni, lerp, Vol, Linea, Contorno, Plano, Recorte, Giro, Arroja, Mano, useLuz, pose as armaPose, resuelve, Pliegues, Bordes, banda, zapatoForma } from './cuerpo.jsx';
 import { OjoSimple, Ceja, Boca, expresion as leeExp, boca as leeBoca } from './cara.jsx';
 
 export const COLOR_NICO = { piel: '#F2C6A0', unna: '#FBDFC8', pelo: '#7B4A30', peloLuz: '#A56A42', rizo: '#96603C', corto: '#5E3726', ojo: '#4FA463', peca: '#C98A62', chaqueta: '#E0A336', chaqueta2: '#F0BE55', forro: '#7A3E54', camiseta: '#F4E9D6', raya: '#3E7C82', pantalon: '#4E6A72', vuelta: '#8FA9A6', zapato: '#C5503C', goma: '#F3EADB', bolso: '#8A5A3C', bolsoTapa: '#A36E48', chapa: '#7A4FC0' };
 const C = COLOR_NICO, W = 6.2, F = 2.4;
-import { Linterna } from './objetos.jsx';
+import { Linterna, BOLETO } from './objetos.jsx';
+import { BoletoCara, Pintado } from './accesorios.jsx';
 
 /* ---------- Cabeza ---------- */
 const CARA = [
@@ -28,8 +29,8 @@ const CORTO = [[
   [[120, -90], [110, -80], [110, -40], [110, -20], [110, -4], [112, 0], [120, 0], [120, -20]]]];
 const rizo = (x, y, r, i) => { const g = i * 47; return suave([0, 60, 120, 180, 240, 300].map((a, j) => { const q = r * (1 + 0.09 * Math.sin(i * 2.3 + j * 1.9)); return [x + Math.cos(rad(a + g)) * q, y + Math.sin(rad(a + g)) * q]; })); };
 
-export const CabezaNico = ({ giro = 0, ex, bocaForma, mira = [0, 0], cabeceo = 0, parpado = 1, W: w = W }) => {
-  const l = useLuz(), g = Math.min(180, Math.abs(giro)), cara = suave(K(g, CARA)), dy = cabeceo;
+export const CabezaNico = ({ giro = 0, ex, bocaForma, mira: mira0 = [0, 0], cabeceo = 0, parpado = 1, W: w = W, boleto = false }) => {
+  const l = useLuz(), g = Math.min(180, Math.abs(giro)), cara = suave(K(g, CARA)), dy = cabeceo + (ex.barbilla || 0), mira = ex.mira ? [mira0[0] + ex.mira[0], mira0[1] + ex.mira[1]] : mira0;
   const R = RIZOS.map(([lon, lat, r], i) => { const a = rad(lon + g), b = rad(lat), z = Math.cos(a) * Math.cos(b); return { i, z, d: rizo(83 * Math.sin(a) * Math.cos(b) - 4 * Math.sin(rad(g)), -16 - 88 * Math.sin(b) + (z > 0 ? dy * 0.5 : -dy * 0.3), r, i), x: 83 * Math.sin(a) * Math.cos(b), y: -16 - 88 * Math.sin(b), r }; }).sort((p, q) => p.z - q.z);
   const atras = R.filter((r) => r.z < 0.04), del = R.filter((r) => r.z >= 0.04), dA = atras.map((r) => r.d).join(''), dD = del.map((r) => r.d).join('');
   const qx = K(g, [-12, 26, 48, 60, 0]), qe = K(g, [1, 0.9, 0.72, -0.8, -1]);
@@ -56,7 +57,8 @@ export const CabezaNico = ({ giro = 0, ex, bocaForma, mira = [0, 0], cabeceo = 0
     </Vol>
     {orejaDentro && <Oreja o={O1} />}
     {visible && <g>
-      <Recorte d={cara}><Boca x={bx[0]} y={66 + dy * 1.1} sx={bx[1]} forma={bocaForma} raya={4.4} /></Recorte>
+      <Recorte d={cara}><Boca x={bx[0]} y={66 + dy * 1.1} sx={bx[1]} forma={boleto ? BOLETO.boca : bocaForma} raya={4.4} /></Recorte>
+      {boleto && <BoletoCara g={g} x={bx[0]} y={66 + dy * 1.1} k={bx[1]} />}
       {g < 70 && <Linea d={`M${nx + 6 + g * 0.11} ${33 + dy}q0 6 -8 5`} w={F} op={0.9} />}
       <Recorte d={g > 40 ? cara : 'M-300-300H300V300H-300Z'}>
       <OjoSimple x={oI[0]} y={cy} sx={oI[1]} lado={-1} {...E} abierto={Math.min(E.abierto, 1.2 * parpado) * 1} mira={mira} color={C.ojo} raya={5.6} {...tam} parpado />
@@ -110,8 +112,7 @@ const Pierna = ({ m, pie, giroPie = 0 }) => {
     <Contorno ds={[tob, m.d, vuelta]} w={W2} />
     <Vol d={tob} fill={C.camiseta} s={7} borde={0} />
     {zap}
-    <Vol d={m.d} fill={C.pantalon} s={13} borde={3} />
-    <Pliegues m={m} w={F} />
+    <Tela m={m} fill={C.pantalon} s={13} borde={3} W={W * 0.66} F={F} />
     {[[0.55, 40, -0.2], [-0.5, 52, 0.35]].map(([s, t, e], i) => <Linea key={i} d={suave([enFin(m, 34, s, t), enFin(m, 34, s + e, t - 6), enFin(m, 34, s + e * 1.8, t - 3)], false)} w={F} op={0.7} />)}
     <Linea d={suave([enIni(m, 42, 0.9, 28), enIni(m, 42, 0.5, 38), enIni(m, 42, 0.2, 62)], false)} w={F} op={0.6} /><Linea d={suave([enIni(m, 42, -0.9, 34), enIni(m, 42, -0.45, 46)], false)} w={F} op={0.6} />
     {m.pliegues.length === 0 && [[0.8, 0.35, -6], [-0.8, -0.3, 8]].map(([a, b, t], i) => <Linea key={i} d={suave([[m.B[0] + m.n2[0] * 36 * a, m.B[1] + m.n2[1] * 36 * a + t], [m.B[0] + m.n2[0] * 36 * (a + b) / 2, m.B[1] + t + 6], [m.B[0] + m.n2[0] * 36 * b, m.B[1] + t + 4]], false)} w={F} op={0.6} />)}
@@ -125,29 +126,28 @@ const Brazo = ({ m, p, voltea, objeto, sobre, l, lisa }) => {
   return { sil: [m.d, punno], encima: <g>{mano}{manga}</g>, el: <g>
     {mano}
     <Contorno ds={[punno]} w={F} />
-    <Vol d={m.d} fill={C.chaqueta} s={14} borde={m.lado * l.dir[0] > 0 && !lisa ? 3.2 : 0} />
-    <Pliegues m={m} w={F} />
+    <Tela m={m} fill={C.chaqueta} s={14} borde={m.lado * l.dir[0] > 0 && !lisa ? 3.2 : 0} W={W * 0.66} F={F} />
     <Linea d={suave([enFin(m, 34, 0.75, 28), enFin(m, 34, 0.45, 40), enFin(m, 34, 0.35, 50)], false)} w={F} op={0.75} /><Linea d={suave([enFin(m, 34, -0.7, 26), enFin(m, 34, -0.3, 34)], false)} w={F} op={0.75} />
     <Linea d={suave([enIni(m, 37, 0.98, 34), enIni(m, 37, 0.3, 16), enIni(m, 37, -0.4, 14), enIni(m, 37, -0.98, 34)], false)} w={F * 0.8} op={0.55} />
-    <Bordes m={m} w={W * 0.66} desde={sobre || [2, 2]} />
+    {!m.dos && <Bordes m={m} w={W * 0.66} desde={sobre || [2, 2]} />}
     {manga}
   </g> };
 };
 
-export const Nico = ({ x = 0, y = 0, esc = 1, giro = 0, cabeza = {}, pose: pp, expresion, mirada = [0, 0], boca, parpadeo = 1, objetoIzq, objetoDer }) => {
+const NicoFigura = ({ x = 0, y = 0, esc = 1, giro = 0, cabeza = {}, pose: pp, expresion, mirada = [0, 0], boca, parpadeo = 1, objetoIzq, objetoDer, boletoBoca = false, solo, sin = [] }) => {
   const v = giro < 0, g = Math.min(180, Math.abs(giro)), P = armaPose(pp), I = v ? 'der' : 'izq', Dd = v ? 'izq' : 'der';
-  const perf = g > 62 && g < 118, sI = perf ? 1 : -1, sD = 1, l = useLuz();
-  const mI = resuelve(K(g, HO.izq), sI, P[I], 116, 102, ANC), mD = resuelve(K(g, HO.der), sD, P[Dd], 116, 102, ANC);
-  const pI = resuelve(K(g, CA.izq), sI, P[v ? 'piernaDer' : 'piernaIzq'], 146, 138, ANP), pD = resuelve(K(g, CA.der), sD, P[v ? 'piernaIzq' : 'piernaDer'], 146, 138, ANP);
-  const pieI = perf ? 1 : K(g, [-0.5, 0.25, 1, -0.2, -0.35]), pieD = perf ? 1 : K(g, [0.5, 0.85, 1, 0.2, 0.35]);
-  const T = K(g, TORSO), torso = suave(T), espalda = g > 118;
+  const perf = g > 62 && g < 118, sI = ladoIzq(g), sD = 1, r = P.respira || 0, hb = (v ? -1 : 1) * (P.hombros || 0), cd = (v ? -1 : 1) * (P.caderas || 0), ve = (k) => !sin.includes(k) && (!solo || solo.includes(k)), l = useLuz();
+  const mI = resuelve(ladea(lugar(HO, g, 'izq'), r, hb), sI, P[I], 116, 102, ANC), mD = resuelve(ladea(lugar(HO, g, 'der'), r, hb), sD, P[Dd], 116, 102, ANC);
+  const pI = resuelve(ladea(lugar(CA, g, 'izq'), 0, 0, cd), sI, P[v ? 'piernaDer' : 'piernaIzq'], 146, 138, ANP), pD = resuelve(ladea(lugar(CA, g, 'der'), 0, 0, cd), sD, P[v ? 'piernaIzq' : 'piernaDer'], 146, 138, ANP);
+  const [pieI, pieD] = pies(g, [-0.5, 0.25, 1, -0.2, -0.35], [0.5, 0.85, 1, 0.2, 0.35]);
+  const T = vivo(K(g, TORSO), r, hb), torso = suave(T), espalda = g > 118;
   const bI = Brazo({ l, lisa: perf, m: mI, p: P[I], voltea: !(perf || g > 118 || P[I].tipo === 'relajada') !== !!P[I].voltea, objeto: v ? objetoDer : objetoIzq }), bD = Brazo({ l, m: mD, p: P[Dd], voltea: (g > 118 || (P[Dd].tipo === 'relajada' && !perf)) !== !!P[Dd].voltea, objeto: v ? objetoIzq : objetoDer });
-  const lejosD = g > 25 && g < 118; // el brazo derecho queda detrás del cuerpo
+  const lejosD = g > 25 && g < 118, lejosI = g > 118 && g < 152, gc = giroCuello(g); // el brazo derecho queda detrás del cuerpo
   const fr = K(g, [0, 46, 74, 100, 100]); // x del cierre
   const cuello = suave(K(g, [[[-24, -330], [24, -330], [27, -280], [0, -262], [-27, -280]], [[-18, -330], [28, -330], [32, -280], [6, -262], [-24, -280]], [[-20, -330], [24, -330], [24, -280], [4, -262], [-26, -280]], [[-24, -330], [24, -330], [27, -280], [0, -262], [-27, -280]], [[-24, -330], [24, -330], [27, -280], [0, -262], [-27, -280]]]));
-  const solI = K(g, [[[-36, -322], [-54, -300], [-64, -258], [-40, -236], [-10, -246], [-14, -284]], [[-20, -324], [-46, -304], [-50, -254], [-18, -232], [24, -240], [16, -284]], [[-34, -322], [-50, -306], [-52, -262], [-14, -244], [38, -240], [34, -290]], [[-34, -322], [-50, -306], [-52, -262], [-14, -244], [38, -240], [34, -290]], [[-36, -322], [-50, -306], [-56, -262], [-26, -250], [0, -248], [0, -318]]]);
-  const solD = K(g, [[[36, -322], [54, -300], [64, -258], [40, -236], [10, -246], [14, -284]], [[44, -318], [58, -300], [70, -262], [66, -240], [50, -240], [44, -282]], [[30, -314], [40, -300], [52, -266], [54, -246], [42, -240], [36, -286]], [[34, -314], [40, -300], [52, -266], [54, -246], [42, -240], [36, -286]], [[36, -322], [50, -306], [56, -262], [26, -250], [0, -248], [0, -318]]]);
-  const cuelloAtras = suave(K(g, [[[-40, -322], [0, -330], [40, -322], [48, -285], [0, -270], [-48, -285]], [[-30, -322], [8, -330], [44, -320], [46, -285], [4, -270], [-44, -285]], [[-36, -320], [0, -326], [32, -314], [34, -285], [0, -270], [-44, -285]], [[-30, -316], [0, -320], [32, -314], [34, -285], [0, -270], [-44, -285]], [[-30, -316], [0, -318], [30, -316], [40, -285], [0, -270], [-40, -285]]]));
+  const solI = K(gc, [[[-36, -322], [-54, -300], [-64, -258], [-40, -236], [-10, -246], [-14, -284]], [[-20, -324], [-46, -304], [-50, -254], [-18, -232], [24, -240], [16, -284]], [[-34, -322], [-50, -306], [-52, -262], [-14, -244], [38, -240], [34, -290]], [[-34, -322], [-50, -306], [-52, -262], [-14, -244], [38, -240], [34, -290]], [[-36, -322], [-50, -306], [-56, -262], [-26, -250], [0, -248], [0, -318]]]);
+  const solD = K(gc, [[[36, -322], [54, -300], [64, -258], [40, -236], [10, -246], [14, -284]], [[44, -318], [58, -300], [70, -262], [66, -240], [50, -240], [44, -282]], [[30, -314], [40, -300], [52, -266], [54, -246], [42, -240], [36, -286]], [[34, -314], [40, -300], [52, -266], [54, -246], [42, -240], [36, -286]], [[36, -322], [50, -306], [56, -262], [26, -250], [0, -248], [0, -318]]]);
+  const cuelloAtras = suave(K(gc, [[[-40, -322], [0, -330], [40, -322], [48, -285], [0, -270], [-48, -285]], [[-30, -322], [8, -330], [44, -320], [46, -285], [4, -270], [-44, -285]], [[-36, -320], [0, -326], [32, -314], [34, -285], [0, -270], [-44, -285]], [[-30, -316], [0, -320], [32, -314], [34, -285], [0, -270], [-44, -285]], [[-30, -316], [0, -318], [30, -316], [40, -285], [0, -270], [-40, -285]]]));
   const cinto = `M-140 -8Q${0} ${2} 140 -8V60H-140Z`;
   const cab = { giro: g, ladeo: 0, cabeceo: 0, ...cabeza }; const hg = v ? -(cabeza.giro ?? giro) : (cabeza.giro ?? giro);
   const ex = leeExp(expresion), piernaCerca = <Pierna m={pI} pie={pieI} giroPie={P[v ? 'piernaDer' : 'piernaIzq'].giroPie} />, piernaLejos = <Pierna m={pD} pie={pieD} giroPie={P[v ? 'piernaIzq' : 'piernaDer'].giroPie} />;
@@ -156,15 +156,18 @@ export const Nico = ({ x = 0, y = 0, esc = 1, giro = 0, cabeza = {}, pose: pp, e
   const bolsa = suave([[-34, -24, 0.7], [30, -26, 0.7], [35, 22, 0.4], [26, 34], [-26, 36], [-36, 24, 0.4]].map(([a, b]) => [a + bolso[0], b + bolso[1]])), tapa = suave([[-36, -26, 0.7], [32, -28, 0.7], [35, 4], [20, 12], [-24, 14], [-38, 5]].map(([a, b]) => [a + bolso[0], b + bolso[1]]));
   const chapa = K(g, [[-27, -188], [8, -188], [58, -188], [0, 0], [0, 0]]);
   const Bolso = <g><Contorno ds={[bolsa, tapa]} w={W * 0.8} /><Vol d={bolsa} fill={C.bolso} s={9} borde={2} fino={F} /><Vol d={tapa} fill={C.bolsoTapa} s={6} borde={2.5} fino={F} /><path d={suave([[-30, -21], [27, -23], [30, 2], [17, 7], [-21, 9], [-32, 2]].map(([a, b]) => [a + bolso[0], b + bolso[1]]))} fill="none" stroke={l.linea} strokeWidth="1.5" strokeDasharray="5 4" opacity=".55" /><Vol d={circ(bolso[0] - 2, bolso[1] + 11, 5)} fill="#E8C66A" s={2} fino={F * 0.8} /></g>;
-  return <Giro x={x} y={y - 352 * esc - (P.sube || 0) * esc} esc={esc} voltea={v}>
-    {piernaLejos}{piernaCerca}
+  const espera = P.piernasDelante; // sentado en el suelo, agachado: los muslos pasan por delante de la chaqueta
+  const Cabeza = <Giro x={K(g, [0, 6, 2, -2, 0]) + (v ? -1 : 1) * (cabeza.x || 0)} y={-414 - 3.6 * r + (cabeza.baja || 0)} rot={v ? -(cab.ladeo) : cab.ladeo} cx={0} cy={100}><CabezaNico giro={Math.abs(hg)} ex={ex} bocaForma={leeBoca(boca, ex.boca)} mira={v ? [-mirada[0], mirada[1]] : mirada} cabeceo={cab.cabeceo} parpado={parpadeo} boleto={boletoBoca} /></Giro>;
+  if (solo) return <Giro x={x + (P.mueve || 0) * esc} y={y - 352 * esc - (P.sube || 0) * esc} esc={esc} voltea={v} rot={P.inclina || 0} cx={0} cy={P.inclina ? (352 + (P.sube || 0)) * esc : 0}><Giro rot={v ? -P.torso : P.torso}>{ve(Dd) && bD.el}{ve(I) && bI.el}{solo.includes('cabeza') && Cabeza}</Giro></Giro>;
+  return <Giro x={x + (P.mueve || 0) * esc} y={y - 352 * esc - (P.sube || 0) * esc} esc={esc} voltea={v} rot={P.inclina || 0} cx={0} cy={P.inclina ? (352 + (P.sube || 0)) * esc : 0}>
+    {espalda && g < 172 ? <g>{piernaCerca}{piernaLejos}</g> : <g>{piernaLejos}{!espera && piernaCerca}</g>}
     <Giro rot={v ? -P.torso : P.torso}>
-      {lejosD && <g><Contorno ds={bD.sil} w={W} />{bD.el}</g>}
-      {!lejosD && <Contorno ds={bD.sil} w={W} />}{<Contorno ds={bI.sil} w={W} />}
+      {lejosD && ve(Dd) && <g><Contorno ds={bD.sil} w={W} />{bD.el}</g>}{lejosI && ve(I) && <g><Contorno ds={bI.sil} w={W} />{bI.el}</g>}
+      {!lejosD && ve(Dd) && <Contorno ds={bD.sil} w={W} />}{!lejosI && ve(I) && <Contorno ds={bI.sil} w={W} />}
       <Contorno ds={[torso]} w={W} />
       <Contorno ds={[cuelloAtras]} w={W * 0.8} /><Vol d={cuelloAtras} fill={C.forro} s={0} borde={0} /><Contorno ds={[cuello]} w={F} /><Vol d={cuello} fill={C.piel} s={30} borde={0} />
       <Vol d={torso} fill={C.chaqueta} s={24} borde={3.5} encima={<g>
-        {<Arroja d={mI.d} dist={13} />}{!lejosD && <Arroja d={mD.d} dist={13} />}<Arroja d={suave(solI)} dist={9} /><Arroja d={suave(solD)} dist={9} />
+        {ve(I) && !lejosI && <Arroja d={mI.d} dist={13} />}{!lejosD && ve(Dd) && <Arroja d={mD.d} dist={13} />}<Arroja d={suave(solI)} dist={9} /><Arroja d={suave(solD)} dist={9} />
       </g>}>
         {!espalda && <g>
           <Plano d={recta([[fr - 22 - g * 0.1, -300], [fr + 22 - g * 0.1, -300], [fr + 4, -196], [fr, -168], [fr - 6 - g * 0.05, -196]])} fill={C.camiseta} />
@@ -189,15 +192,22 @@ export const Nico = ({ x = 0, y = 0, esc = 1, giro = 0, cabeza = {}, pose: pp, e
         <Linea d={suave([[correaA[0] - 7, correaA[1]], [lerp(correaA[0], bolso[0], 0.5) + K(g, [6, 14, 20, 14, -6]) - 7, -143], [bolso[0] + 1, bolso[1] - 24]], false)} w={F} /><Linea d={suave([[correaA[0] + 7, correaA[1]], [lerp(correaA[0], bolso[0], 0.5) + K(g, [6, 14, 20, 14, -6]) + 7, -137], [bolso[0] + 15, bolso[1] - 24]], false)} w={F} />
       </Recorte>
       {!espalda && g < 66 && <g><Contorno ds={[circ(chapa[0], chapa[1], 16)]} w={F * 1.2} /><Vol d={circ(chapa[0], chapa[1], 16)} fill={C.chapa} s={5} borde={2.5} /><g transform={`translate(${chapa[0]} ${chapa[1]}) scale(${v ? -1 : 1} 1)`}><path d="M-5 -4C-5 -11 6 -11 6 -4C6 1 0 0 0 5" fill="none" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" /><circle cx="0" cy="10" r="2.1" fill="#fff" /></g></g>}
+      {espera && !espalda && <Giro rot={v ? P.torso : -P.torso}>{piernaCerca}</Giro>}
       {(g < 150) && Bolso}
-      {!lejosD && bD.el}{bI.el}
-      <Vol d={suave(solD)} fill={C.chaqueta2} s={8} borde={2.5} fino={F * 1.4} /><Vol d={suave(solI)} fill={C.chaqueta2} s={8} borde={2.5} fino={F * 1.4} />
-      {[solI, solD].map((q, i) => { const n = q.length, c = q.reduce((a, b) => [a[0] + b[0] / n, a[1] + b[1] / n], [0, 0]); return <path key={i} d={suave(q.map(([a, b]) => [c[0] + (a - c[0]) * 0.76, c[1] + (b - c[1]) * 0.84]))} fill="none" stroke={l.linea} strokeWidth="1.4" strokeDasharray="5 4" opacity=".45" />; })}
-      <Giro x={K(g, [0, 6, 2, -2, 0])} y={-414} rot={v ? -(cab.ladeo) : cab.ladeo} cx={0} cy={100}><CabezaNico giro={Math.abs(hg)} ex={ex} bocaForma={leeBoca(boca, ex.boca)} mira={v ? [-mirada[0], mirada[1]] : mirada} cabeceo={cab.cabeceo} parpado={parpadeo} /></Giro>
-      {P[Dd].delante && bD.encima}{P[I].delante && bI.encima}
+      {lejosI ? null : ve(I) && espalda && bI.el}{!lejosD && ve(Dd) && bD.el}{!espalda && ve(I) && bI.el}
+      <g transform={r || hb ? `translate(0 ${-3 * r}) rotate(${-hb * 0.18} 0 -270)` : undefined}><Vol d={suave(solD)} fill={C.chaqueta2} s={8} borde={2.5} fino={F * 1.4} /><Vol d={suave(solI)} fill={C.chaqueta2} s={8} borde={2.5} fino={F * 1.4} />
+      {[solI, solD].map((q, i) => { const n = q.length, c = q.reduce((a, b) => [a[0] + b[0] / n, a[1] + b[1] / n], [0, 0]); return <path key={i} d={suave(q.map(([a, b]) => [c[0] + (a - c[0]) * 0.76, c[1] + (b - c[1]) * 0.84]))} fill="none" stroke={l.linea} strokeWidth="1.4" strokeDasharray="5 4" opacity=".45" />; })}</g>
+      {Cabeza}
+      {P[Dd].delante && ve(Dd) && bD.encima}{P[I].delante && ve(I) && bI.encima}
     </Giro>
   </Giro>;
 };
+
+// pintura 0..1 = hasta dónde ya es un cuadro (rodillas 0.22, cintura 0.38, pecho 0.56, cuello 0.66). pinturaAncho = ancho del efecto si estira los brazos
+export const Nico = ({ pintura = 0, pinturaAncho = 460, ...p }) => (pintura > 0 ? <Pintado nivel={pintura} x={p.x} y={p.y} alto={962 * (p.esc || 1)} ancho={pinturaAncho * (p.esc || 1)}><NicoFigura {...p} /></Pintado> : <NicoFigura {...p} />);
+
+// medidas del esqueleto para poses.js (cinemática inversa)
+export const MEDIDAS_NICO = { id: 'nico', cadera: 352, HO, CA, brazo: [116, 102], pierna: [146, 138], tobillo: 30, suela: 38, piso: 4.5, altura: 962, nalga: 42 };
 
 export const POSES_NICO = {
   saludo: { giro: 0, pose: { torso: -2, der: { hombro: 42, codo: 108, tipo: 'abierta' }, izq: { hombro: 12, codo: -14 } }, cabeza: { giro: 12, ladeo: 5 }, expresion: 'feliz' },

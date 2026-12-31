@@ -1,8 +1,34 @@
 // Objetos de mano, en coordenadas de la mano (muñeca 0,0; dedos +y; pulgar +x)
 import React from 'react';
-import { suave, recta } from './geo.js';
-import { Vol, Linea, Contorno, Plano, useLuz } from './luz.jsx';
+import { suave, recta, circ } from './geo.js';
+import { Vol, Linea, Contorno, Plano, Giro, useLuz } from './luz.jsx';
 export const Linterna = ({ haz = true, largo = 380 }) => { const l = useLuz(), c = suave([[-62, 28, 0.6], [44, 28, 0.6], [44, 50, 0.6], [-62, 50, 0.6]]), b = recta([[44, 28], [70, 18], [84, 18], [84, 60], [70, 60], [44, 50]]); return <g>
   {haz && <path d={`M86 22L${86 + largo} ${22 - largo * 0.24}V${56 + largo * 0.24}L86 56Z`} fill={l.c('#FFE9A8')} opacity=".5" />}
   <Contorno ds={[c, b]} w={6} /><Vol d={c} fill="#C5503C" s={6} fino={2.6} /><Vol d={b} fill="#5A5468" s={7} fino={2.6} /><Plano d="M80 20H86V58H80Z" fill="#FFF3C4" /><Linea d="M-46 28V50M-38 28V50" w={2.2} /></g>; };
 export const Libreta = ({ color = '#7A4FC0' }) => { const d = recta([[0, 6], [74, -4], [84, 84], [10, 94]]), h = recta([[5, 12], [69, 3], [77, 79], [14, 87]]); return <g><Contorno ds={[d]} w={6} /><Vol d={d} fill={color} s={7} fino={2.6} /><Vol d={h} fill="#F6EFE0" s={0} fino={1.8} />{[0, 1, 2, 3].map((i) => <Linea key={i} d={`M${16 + i * 2} ${28 + i * 14}l${i === 3 ? 26 : 48} -6`} w={2.4} op={0.6} />)}</g>; };
+
+/* ---- «El museo cuenta tres» ---- */
+export const BOLETO = { papel: '#FFE066', tinta: '#D9573F', boca: { w: 17, a: 4, b: 3.5, com: 1, p: 2.8, di: 7, db: 0, len: 0, lx: 0 } };
+// medio boleto: borde impreso arriba y corte mordido a la derecha. Centrado en x; `y` = borde de arriba
+export const MedioBoleto = ({ w = 46, h = 40, y = 0, trazo = 3 }) => { const l = useLuz(), a = w / 2, p = h / 3, d = `M${-a} ${y}H${a}` + [0, 1, 2].map((i) => `V${y + p * i + p * 0.22}q${-w * 0.13} ${p * 0.28} 0 ${p * 0.56}`).join('') + `V${y + h}H${-a}Z`; return <g>
+  <path d={d} fill="none" stroke={l.linea} strokeWidth={trazo * 2} strokeLinejoin="round" /><Vol d={d} fill={BOLETO.papel} s={3} borde={1.6} />
+  <Linea d={`M${-a + 4} ${y + 5}H${a - 5}`} w={2.6} color={BOLETO.tinta} /><Linea d={`M${-a + 6} ${y + 13}H${a * 0.35}M${-a + 6} ${y + 19}H${a * 0.05}`} w={2} color={BOLETO.tinta} op={0.75} /></g>; };
+// boleto entero: línea de corte en el medio, sin cortar. Origen en el centro
+export const BoletoEntero = ({ x = 0, y = 0, rot = 0, w = 92, h = 44, trazo = 4, esc = 1 }) => { const l = useLuz(), a = w / 2, b = h / 2, d = `M${-a} ${-b}H-5a5 5 0 0 0 10 0H${a}V${b}H5a5 5 0 0 0 -10 0H${-a}Z`; return <Giro x={x} y={y} rot={rot} esc={esc}>
+  <path d={d} fill="none" stroke={l.linea} strokeWidth={trazo * 2} strokeLinejoin="round" /><Vol d={d} fill={BOLETO.papel} s={4} borde={2} />
+  <path d={`M0 ${-b + 8}V${b - 6}`} stroke={l.linea} strokeWidth="2.2" strokeDasharray="4 4" /><Linea d={`M${-a + 6} ${-b + 6}H-10M10 ${-b + 6}H${a - 6}M${-a + 6} ${b - 6}H-10M10 ${b - 6}H${a - 6}`} w={2.6} color={BOLETO.tinta} />
+  <Linea d={`M${-a + 9} -4H-14M${-a + 9} 4H-22`} w={2.4} color={BOLETO.tinta} op={0.8} /><path d={circ(a - 19, 0, 7)} fill="none" stroke={l.c(BOLETO.tinta)} strokeWidth="2.6" /></Giro>; };
+export const Moneda = ({ x = 0, y = 0 }) => { const d = circ(x, y, 9, 18); return <g><Contorno ds={[d]} w={3.4} /><Vol d={d} fill="#E3B34F" s={3} borde={2} /><Linea d={circ(x, y, 5, 11.5)} w={1.6} op={0.7} /></g>; };
+export const PeriodicoDoblado = () => { const d = recta([[-30, 26], [96, 12], [102, 62], [-24, 78]]), g = 1.45; return <g transform={`translate(-14 -14) scale(${g})`}><Contorno ds={[d]} w={4.4} /><Vol d={d} fill="#EFE8DA" s={7} borde={2.5} fino={2.6} /><Linea d="M-16 38L84 27" w={5} op={0.85} /><Linea d="M-14 50L30 45M-13 58L31 53M-12 66L32 61M44 44L86 39M45 52L87 47M46 60L88 55" w={2} op={0.5} /></g>; };
+// silla de madera: `asiento` = altura del asiento. frente=false: de lado, con el respaldo a la izquierda (voltea para el otro)
+export const Silla = ({ x = 0, y = 0, esc = 1, asiento = 170, frente = false, voltea = false }) => { const c = '#8A5A3C', o = '#6B432E', a = asiento, W = 5.6, F = 2.2;
+  const pata = (px, w = 13, k = 0, h = a) => recta([[px - w / 2, -h + 6], [px + w / 2, -h + 6], [px + w / 2 - 2 + k, 0], [px - w / 2 + 2 + k, 0]]);
+  const P = frente ? { tras: [pata(-62, 13, -2), pata(62, 13, 2)], res: [recta([[-78, -a - 190], [-64, -a - 190], [-62, -a], [-76, -a]]), recta([[78, -a - 190], [64, -a - 190], [62, -a], [76, -a]]), suave([[-80, -a - 196], [0, -a - 208], [80, -a - 196], [78, -a - 150], [0, -a - 160], [-78, -a - 150]])], sil: suave([[-80, -a - 6, 0.6], [80, -a - 6, 0.6], [92, -a + 12, 0.6], [92, -a + 24, 0.6], [-92, -a + 24, 0.6], [-92, -a + 12, 0.6]]), del: [pata(-78, 15, -4), pata(78, 15, 4)] }
+    : { tras: [pata(-42, 12, -5), pata(76, 12, 3)], res: [recta([[-92, -a - 196], [-78, -a - 198], [-64, -a + 8], [-80, -a + 8]]), suave([[-94, -a - 200, 0.6], [-74, -a - 204, 0.6], [-68, -a - 150, 0.6], [-88, -a - 148, 0.6]])], sil: suave([[-84, -a, 0.6], [90, -a, 0.6], [98, -a + 9], [92, -a + 21, 0.6], [-84, -a + 21, 0.6]]), del: [pata(-72, 15, -9), pata(80, 15, 8)] };
+  return <Giro x={x} y={y} esc={esc} voltea={voltea}><Contorno ds={[...P.tras, ...P.res, P.sil, ...P.del]} w={W} />{P.tras.map((d, i) => <Vol key={i} d={d} fill={o} s={4} fino={F} />)}{P.res.map((d, i) => <Vol key={i} d={d} fill={c} s={6} borde={2.5} fino={F} />)}{P.del.map((d, i) => <Vol key={i} d={d} fill={c} s={5} borde={2.5} fino={F} />)}<Vol d={P.sil} fill="#A36E48" s={8} borde={3} fino={F} /></Giro>; };
+// carrito de carga visto de lado: el manillar queda a la izquierda. Origen en el suelo, al centro. `rueda` = grados de giro
+export const Carrito = ({ x = 0, y = 0, esc = 1, largo = 430, manillar = 330, rueda = 0, voltea = false, children }) => { const l = useLuz(), a = largo / 2, W = 5.6, F = 2.2, plat = recta([[-a, -104], [a, -104], [a, -80], [-a, -80]]), tubo = `M${-a + 14} -92V${-manillar + 30}Q${-a + 12} ${-manillar} ${-a - 18} ${-manillar}`;
+  return <Giro x={x} y={y} esc={esc} voltea={voltea}><path d={tubo} fill="none" stroke={l.linea} strokeWidth={24} strokeLinecap="round" /><path d={tubo} fill="none" stroke={l.c('#B9B3C4')} strokeWidth={13} strokeLinecap="round" /><path d={tubo} fill="none" stroke={l.c('#DAD6E2')} strokeWidth={3.4} strokeLinecap="round" transform="translate(-2 -2)" />
+    {children}
+    <Contorno ds={[plat]} w={W} />{[-a + 62, a - 62].map((q, i) => <g key={i}><Contorno ds={[circ(q, -36, 34), recta([[q - 13, -84], [q + 13, -84], [q + 6, -36], [q - 6, -36]])]} w={W} /><Vol d={circ(q, -36, 34)} fill="#3A2F4A" s={7} borde={3} /><Vol d={circ(q, -36, 19)} fill="#B9B3C4" s={4} borde={2} fino={F} /><g transform={`translate(${q} -36) rotate(${rueda})`}><Linea d="M0 -15V15M-15 0H15" w={3} /></g><Vol d={recta([[q - 13, -84], [q + 13, -84], [q + 6, -36], [q - 6, -36]])} fill="#8E3442" s={5} borde={2} fino={F} /></g>)}
+    <Vol d={plat} fill="#8E3442" s={8} borde={3.5} fino={F} /><Linea d={`M${-a + 8} -96H${a - 8}`} w={F} op={0.4} />{[-a + 16, a - 16].map((q) => <path key={q} d={circ(q, -91, 3.4)} fill={l.linea} />)}</Giro>; };

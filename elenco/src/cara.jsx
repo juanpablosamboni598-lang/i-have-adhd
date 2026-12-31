@@ -5,7 +5,7 @@ import { Linea, Plano, Recorte, useLuz } from './luz.jsx';
 
 /* ---------- Ojo ----------
 abierto 0..1 (párpado de arriba), inf 0..1 (sube el de abajo), incl = inclinación del párpado, feliz 0..1 = ojo en arco */
-export const Ojo = ({ x, y, w = 17, h = 23, sx = 1, lado = 1, abierto = 1, inf = 0, incl = 0, feliz = 0, mira = [0, 0], iris = 1, color = '#4C9A5B', pupila = '#1B1430', raya = 5, pestana = 0, blanco = '#FBF7F4', parpado, orla = 1, tapa }) => {
+export const Ojo = ({ x, y, w = 17, h = 23, sx = 1, lado = 1, abierto = 1, inf = 0, incl = 0, feliz = 0, mira = [0, 0], iris = 1, color = '#4C9A5B', pupila = '#1B1430', raya = 5, pestana = 0, blanco = '#FBF7F4', parpado, orla = 1, tapa, agua = 0 }) => {
   const l = useLuz(), W = w * sx, N = 26, arr = [], aba = [];
   if (sx < 0.06) return null;
   const cierra = lim(abierto, 0, 1), cy = h * 0.16;
@@ -35,6 +35,8 @@ export const Ojo = ({ x, y, w = 17, h = 23, sx = 1, lado = 1, abierto = 1, inf =
       <Plano d={recta([...arr, ...[...arr].reverse().map(([a, b]) => [a, b + h * 0.24])])} mult />
       <path d={circ(ix - rx * 0.34, iy - ry * 0.4, rx * 0.3, ry * 0.3)} fill="#fff" />
       <path d={circ(ix + rx * 0.36, iy + ry * 0.42, rx * 0.15, ry * 0.14)} fill="#fff" opacity=".8" />
+      {agua > 0 && <g><path d={circ(ix - rx * 0.3, iy - ry * 0.36, rx * lerp(0.3, 0.44, agua), ry * lerp(0.3, 0.42, agua))} fill="#fff" /><path d={circ(ix + rx * 0.4, iy + ry * 0.4, rx * 0.24 * agua, ry * 0.22 * agua)} fill="#fff" /><path d={circ(ix - rx * 0.28, iy + ry * 0.52, rx * 0.13 * agua, ry * 0.12 * agua)} fill="#fff" />
+        <path d={recta([...aba, ...[...aba].reverse().map(([a, b], i) => [a, b - h * agua * (0.2 + 0.07 * Math.sin(i * 0.9))])])} fill="#BFE6F7" opacity=".9" /></g>}
     </Recorte>}
     <Linea d={recta(aba.slice(5, -4), false)} w={raya * 0.4} op={feliz > 0.5 || alto < 1.5 ? 0 : 0.75} />
     <path d={cresta} fill={l.linea} />
@@ -44,7 +46,7 @@ export const Ojo = ({ x, y, w = 17, h = 23, sx = 1, lado = 1, abierto = 1, inf =
 };
 
 /* Ojo simple del protagonista: óvalo oscuro con media luna de color y brillo; mismos parámetros que Ojo */
-export const OjoSimple = ({ x, y, w = 13, h = 21, sx = 1, lado = 1, abierto = 1, inf = 0, incl = 0, feliz = 0, mira = [0, 0], iris = 1, color = '#5FC078', raya = 5 }) => {
+export const OjoSimple = ({ x, y, w = 13, h = 21, sx = 1, lado = 1, abierto = 1, inf = 0, incl = 0, feliz = 0, mira = [0, 0], iris = 1, color = '#5FC078', raya = 5, agua = 0 }) => {
   const l = useLuz(), N = 26, arr = [], aba = [], susto = lim((abierto - 1) / 0.15, 0, 1);
   if (sx < 0.06) return null;
   const W = w * sx * (1 + susto * 0.25), H = h * (1 + susto * 0.18), c = lim(abierto * 1.13, 0, 1), X = x + mira[0] * 7, Y = y + mira[1] * 5;
@@ -65,6 +67,8 @@ export const OjoSimple = ({ x, y, w = 13, h = 21, sx = 1, lado = 1, abierto = 1,
       <Plano d={circ(X, Y - H * 0.02, W * 0.86, H * 0.62)} fill="#1F1733" />
       <path d={circ(X - W * 0.22, Y - H * 0.42 + (1 - c) * H * 0.35, W * 0.34, H * 0.25)} fill="#fff" />
       <path d={circ(X + W * 0.34, Y + H * 0.5, W * 0.15, H * 0.09)} fill="#fff" opacity=".85" />
+      {agua > 0 && <g><path d={circ(X - W * 0.2, Y - H * 0.34 + (1 - c) * H * 0.35, W * lerp(0.34, 0.46, agua), H * lerp(0.25, 0.32, agua))} fill="#fff" /><path d={circ(X + W * 0.36, Y + H * 0.24, W * 0.24 * agua, H * 0.15 * agua)} fill="#fff" />
+        <path d={recta([...aba, ...[...aba].reverse().map(([a, b], i) => [a, b - H * agua * (0.24 + 0.07 * Math.sin(i * 0.9))])])} fill="#BFE6F7" opacity=".9" /></g>}
     </Recorte>}
     {(k || incl) && <path d={linea} fill="none" stroke={l.linea} strokeWidth={raya * 0.95} strokeLinecap="round" strokeLinejoin="round" />}
     {k && feliz < 0.4 && <Linea d={`M${ext[0]} ${ext[1]}l${lado * 5 * sx} -2`} w={raya * 0.9} />}
@@ -87,6 +91,7 @@ export const BOCAS = {
   O: B(11.5, 10, 15, 0, 2.05, 0, 0, 0.6), U: B(6.5, 5, 7, 0, 2, 0, 0, 0), F: B(15, 3, 5, 0, 2.4, 6.5, 0, 0), L: B(17, 4, 14, 1, 2.4, 5, 0, 2), S: B(18, 4, 6, 2, 3, 6, 5, 0),
   sonrisaHabla: B(25, 2, 20, 8, 2.2, 7, 0, 1), sonrisa: B(20, 0, 0, 6, 2), risa: B(29, 3, 27, 9, 2.1, 8, 0, 1.1), triste: B(14, 0, 0, -6, 2), susto: B(12, 9, 18, -2, 2.1, 0, 0, 0.7),
   enojo: B(16, 4, 5, -6, 3, 5, 4, 0), mueca: B(16, 0, 0, 3, 2, 0, 0, 0, 6), pucheros: B(9, 0, 0, -4, 2), asombro: B(8, 6, 9, 0, 2, 0, 0, 0.4), llanto: B(24, 8, 14, -7, 2.4, 6, 0, 0.8),
+  carcajada: B(31, 5, 25, 10, 2.1, 9, 0, 1.2), apretada: B(12, 0, 0, 2.5, 2, 0, 0, 0, 3), temblor: B(10, 0, 0, -2.5, 2, 0, 0, 0, -2), morro: B(10, 0, 0, -5.5, 2), dientes: B(19, 6, 8, -1, 3.2, 7, 7, 0), susurro: B(8.5, 3, 5, 0, 2, 0, 0, 0), tensa: B(15, 2.4, 3.4, 2, 3, 3, 3, 0),
 };
 export const VISEMAS = ['M', 'A', 'E', 'I', 'O', 'U', 'F', 'L', 'S', 'sonrisaHabla'];
 export const Boca = ({ x, y, sx = 1, esc = 1, forma = 'neutra', raya = 4, giroLado = 0, fondo = '#4A1830', lengua = '#D9768A' }) => {
@@ -111,7 +116,7 @@ export const Boca = ({ x, y, sx = 1, esc = 1, forma = 'neutra', raya = 4, giroLa
 };
 
 /* ---------- Expresiones ---------- ceja: alto, ang, curva; ojo: abierto, inf, incl, feliz, iris */
-const X = (ceja, ojo, boca, extra = {}) => ({ ceja: { alto: 0, ang: 0, curva: 1, asim: 0, ...ceja }, ojo: { abierto: 0.88, inf: 0, incl: 0, feliz: 0, iris: 1, ...ojo }, boca, rubor: 0, sudor: 0, lagrima: 0, arruga: 0, ...extra });
+const X = (ceja, ojo, boca, extra = {}) => ({ ceja: { alto: 0, ang: 0, curva: 1, asim: 0, ...ceja }, ojo: { abierto: 0.88, inf: 0, incl: 0, feliz: 0, iris: 1, ...ojo }, boca, rubor: 0, sudor: 0, lagrima: 0, arruga: 0, mira: [0, 0], barbilla: 0, bigote: 0, ...extra }); // mira = hacia dónde se va la vista; barbilla < 0 = la sube
 export const EXPRESIONES = {
   neutra: X({}, {}, 'neutra'),
   feliz: X({ alto: 5 }, { inf: 0.28, abierto: 0.95 }, 'sonrisa', { rubor: 0.6 }),
@@ -124,11 +129,25 @@ export const EXPRESIONES = {
   pensativo: X({ alto: 2, asim: 7, ang: 0.3 }, { abierto: 0.62 }, 'pucheros'),
   cansado: X({ alto: -1, curva: 0.3 }, { abierto: 0.42 }, 'neutra'),
   tierno: X({ alto: 5, ang: -0.6 }, { abierto: 0.86, inf: 0.22, iris: 1.1 }, 'sonrisa', { rubor: 0.7 }),
+  // añadidas para «El museo cuenta tres»
+  brillantes: X({ alto: 7, ang: -0.75 }, { abierto: 1, iris: 1.15, agua: 1 }, 'temblor', { rubor: 0.4 }),
+  ternura: X({ alto: 2, ang: -0.95, curva: 0.7 }, { abierto: 0.72, inf: 0.2, agua: 0.55 }, 'apretada', { rubor: 0.55 }),
+  ofendido: X({ alto: 11, ang: 0.35, curva: 1.5 }, { abierto: 0.46 }, 'morro'),
+  susurro: X({ alto: 5, ang: 0.15 }, { abierto: 0.8, iris: 0.95 }, 'susurro'),
+  carcajada: X({ alto: 12, curva: 1.3 }, { feliz: 1 }, 'carcajada', { rubor: 1, lagrima: 0.7 }),
+  // las de PLANOS.md
+  conmovido: X({ alto: 6, ang: -1.05, curva: 0.6 }, { abierto: 0.94, iris: 1.12, agua: 0.9 }, 'M', { rubor: 0.35 }),
+  culpable: X({ alto: -1, ang: -0.75, curva: 0.3 }, { abierto: 0.58 }, 'M', { mira: [-0.6, 0.75] }),
+  esfuerzo: X({ alto: -6, ang: 1.05, curva: 0.4 }, { abierto: 0.1, inf: 0.5 }, 'dientes', { rubor: 0.9, sudor: 0.9, arruga: 1 }),
+  orgulloso: X({ alto: 9, ang: 0.1, curva: 1.3 }, { abierto: 0.52 }, 'sonrisa', { barbilla: -7, bigote: 1 }),
+  sonrisa_valiente: X({ alto: 4, ang: -1.05, curva: 0.5 }, { abierto: 0.84, agua: 0.5 }, 'sonrisa', { rubor: 0.3 }),
+  verguenza: X({ alto: 4, ang: -0.95, curva: 0.5 }, { abierto: 0.62, inf: 0.12 }, 'tensa', { rubor: 1.5, sudor: 0.9 }),
 };
+export const ALIAS_EXPRESION = { ojos_brillantes: 'brillantes', ternura_contenida: 'ternura', orgullo_ofendido: 'ofendido', 'vergüenza': 'verguenza', 'sonrisa valiente': 'sonrisa_valiente' };
 // 'feliz' | {de:'neutra', a:'susto', t:0..1} | objeto propio
 export const expresion = (e = 'neutra') => {
-  if (typeof e === 'string') { const r = EXPRESIONES[e] || EXPRESIONES.neutra; return { ...r, boca: BOCAS[r.boca] }; }
+  if (typeof e === 'string') { const r = EXPRESIONES[ALIAS_EXPRESION[e] || e] || EXPRESIONES.neutra; return { ...r, boca: BOCAS[r.boca] }; }
   if (e.de) return mezcla(expresion(e.de), expresion(e.a), lim(e.t, 0, 1));
-  return { ...expresion('neutra'), ...e };
+  return { ...expresion('neutra'), ...e, ...(typeof e.boca === 'string' ? { boca: BOCAS[e.boca] } : {}) };
 };
-export const boca = (b, base) => (b === undefined || b === null ? base : typeof b === 'string' ? BOCAS[b] : b.de ? mezcla(boca(b.de, base), boca(b.a, base), lim(b.t, 0, 1)) : b);
+export const boca = (b, base) => (b === undefined || b === null ? base : typeof b === 'string' ? BOCAS[b] : 't' in b ? mezcla(boca(b.de, base), boca(b.a, base), lim(b.t, 0, 1)) : b);

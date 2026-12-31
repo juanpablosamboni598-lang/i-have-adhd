@@ -67,7 +67,7 @@ export const huesos = (A, lado, { hombro = 8, codo = -10, esc = [1, 1] }, L1, L2
 };
 
 // Manga o pernera: UNA forma continua que se dobla. w = anchos [inicio, medio1, codo, medio2, fin]
-export const miembro = (A, B, C, w) => {
+export const miembro = (A, B, C, w, pliega) => {
   const u1 = uni(A, B), u2 = uni(B, C), n1 = [-u1[1], u1[0]], n2 = [-u2[1], u2[0]];
   let phi = Math.atan2(u1[0] * u2[1] - u1[1] * u2[0], u1[0] * u2[0] + u1[1] * u2[1]);
   const m = uni([0, 0], [n1[0] + n2[0], n1[1] + n2[1]]), dob = Math.abs(phi), q = lim(dob / 1.6, 0, 1);
@@ -99,6 +99,15 @@ export const miembro = (A, B, C, w) => {
     const k = rot(v, 0.35 * Math.sign(phi) * (ab < 0 ? -1 : 1));
     pl.push([o, suma(o, v, largo * 0.5), suma(suma(o, v, largo * 0.5), k, largo * 0.5)]);
   });
+  if (pliega && dob > 1.7) { // muy cerrado: dos piezas de tela, la de abajo pasa por encima de la de arriba
+    const r2 = w[2], h1 = Math.min(0.5, 0.5 * u1[2] / 60), pz = (s) => suma(suma(A, u1, u1[2] * h1), n1, s * w[1]), fin = suma(B, u1, r2 * 0.94), ini = suma(B, u2, -r2 * 0.94);
+    const L1 = [suma(A, n1, w[0]), pz(1), suma(B, n1, r2)], R1 = [suma(B, n1, -r2), pz(-1), suma(A, n1, -w[0])];
+    const L2 = [suma(B, n2, r2), suma(suma(B, u2, u2[2] * 0.52), n2, w[3]), suma(C, n2, w[4])], R2 = [suma(C, n2, -w[4]), suma(suma(B, u2, u2[2] * 0.52), n2, -w[3]), suma(B, n2, -r2)];
+    const d1 = suave([suma(A, u1, -w[0] * 0.85), ...L1, fin, ...R1]), d2 = suave([ini, ...L2.slice(0, 2), [...L2[2], 1], [...R2[0], 1], ...R2.slice(1)]);
+    const g = Math.sign(phi), dentro1 = (t, k) => suma(suma(B, u1, -t), n1, g * r2 * k), dentro2 = (t, k) => suma(suma(B, u2, t), n2, g * r2 * k);
+    const pl2 = [[dentro2(r2 * 0.75, 0.92), dentro2(r2 * 0.5, 0.45), dentro2(r2 * 0.05, 0.1)], [dentro2(r2 * 1.25, 0.95), dentro2(r2 * 1.1, 0.5), dentro2(r2 * 0.8, 0.12)]], pl1 = [[dentro1(r2 * 1.5, 0.2), dentro1(r2 * 0.9, -0.15), dentro1(r2 * 0.25, -0.35)]];
+    return { d: d1 + d2, dos: { d1, d2, l1: suave([...L1.slice(1), fin, ...R1.slice(0, 2)], false), l2: suave([...R2.slice(0, 3), ini, ...L2.slice(0, 3)], false), pl1, pl2 }, tapa: [0, 0], izq: L1, der: R1, u1, u2, n1, n2, A, B, C, phi, q, pliegues: [], X: dentro.X, hf };
+  }
   return { d, tapa: dentro.cerr > 0.4 ? (dentro === p ? [3, 0] : [0, 3]) : [0, 0], izq: p.pts, der: r.pts, u1, u2, n1, n2, A, B, C, phi, q, pliegues: pl, X: dentro.X, hf };
 };
 // punto sobre el segmento final (o inicial) de un miembro: s = -1..1 a lo ancho, t = distancia desde C hacia el codo

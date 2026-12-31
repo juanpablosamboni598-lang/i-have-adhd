@@ -65,9 +65,11 @@ export const Mano = ({ tipo = 'relajada', x = 0, y = 0, rot = 0, esc = 0.7, volt
   return <Giro x={x} y={y} rot={rot} esc={esc} voltea={voltea}>
     <Contorno w={w} ds={[palma, ...m.atras.map((q) => q.d), ...m.delante.map((q) => q.d)]} />
     {m.atras.map(Dedo)}
+    {m.objeto === 'debajo' && objeto}
     <Vol d={palma} fill={piel} s={7} borde={2.4} quieta={[l.dir[0], l.dir[1] * 0.35]} />
     {madera && <Linea d={suave([[-24, 32], [0, 37], [23, 32]], false)} w={f * 0.7} op={0.5} />}
     {!madera && m.lineas.map((p, i) => <Linea key={i} d={suave(p, false)} w={f * 0.75} op={0.55} />)}
+    {m.objeto && m.objeto !== 'debajo' && objeto}
     {tipo === 'agarrar' && objeto}
     {tipo === 'sostener' && objeto}
     {m.delante.map(Dedo)}
@@ -80,3 +82,27 @@ const Madera = ({ q, piel, f }) => <g>
   {q.P.slice(1, -1).map((p, i) => { const u = q.U[i], r = lerp(q.r0, q.r1, (i + 1) / (q.P.length - 1)) * 0.98, n = [-u[1], u[0]]; return <g key={i}>{[-2.6, 2.6].map((k) => <Linea key={k} d={`M${p[0] + n[0] * r + u[0] * k} ${p[1] + n[1] * r + u[1] * k}Q${p[0] + u[0] * k * 2} ${p[1] + u[1] * k * 2} ${p[0] - n[0] * r + u[0] * k} ${p[1] - n[1] * r + u[1] * k}`} w={f * 0.8} />)}</g>; })}
   {q.funde && <Linea d={circ(q.P[0][0], q.P[0][1], q.r0 * 0.62)} w={f * 0.8} />}
 </g>;
+
+/* ---------- Manos añadidas para «El museo cuenta tres» (no salen en la hoja aprobada) ---------- */
+// palma arriba: la mano se ve de canto, un poco desde arriba. El objeto se apoya en la palma.
+MANOS.palma = () => ({
+  atras: [D('in', [13, 52], [-4, 8, 10], [19, 14, 10], 7.6, 5.8), D('co', [7, 56], [-3, 8, 10], [21, 16, 11], 7.8, 6), D('an', [0, 56], [-2, 9, 11], [19, 15, 10], 7.6, 5.8)],
+  palma: [[-13, -8], [-17, 8], [-21, 26], [-18, 46], [-8, 57], [6, 61], [17, 56], [20, 42], [18, 24], [15, 8], [13, -8]],
+  delante: [D('me', [-11, 49], [0, 10, 12], [15, 12, 8], 7.2, 5.6, { funde: true }), D('pu', [15, 18], [62, -30], [19, 16], 9, 6.6, { funde: true })],
+  lineas: [[[8, 14], [2, 30], [6, 48]], [[-10, 36], [-3, 44], [6, 52]]], objeto: 'encima',
+});
+// pinza: índice y pulgar sujetan un papel; los otros dedos cerrados
+MANOS.pinza = () => ({
+  atras: [D('in', [16, 46], [16, 12, 22], [19, 17, 11], 8.8, 6.6)],
+  palma: [[-15, -8], [-19, 8], [-27, 24], [-29, 45], [-20, 57], [-2, 61], [16, 58], [27, 46], [27, 24], [20, 8], [15, -8]],
+  delante: [D('me', [-20, 51], [172], [16], 7.8, 7.2), D('an', [-7, 54], [176], [19], 8.4, 7.6), D('co', [6, 55], [178], [20], 8.6, 7.8), D('pu', [21, 22], [42, -24, -8], [21, 18, 10], 9.6, 6.8, { funde: true })],
+  lineas: [], objeto: 'debajo',
+});
+// alcanza: dedos muy separados y tensos
+MANOS.alcanza = () => ({
+  atras: [D('me', [-24, 43], [-32, 6], [19, 16], 7.4, 5.8), D('an', [-11, 51], [-12, 4], [24, 21], 8.2, 6.2), D('co', [5, 53], [3, 0], [27, 23], 8.6, 6.4), D('in', [20, 48], [20, -3], [24, 20], 8.6, 6.4)],
+  palma: [[-15, -8], [-19, 8], [-30, 26], [-32, 43], [-22, 53], [-4, 59], [14, 58], [27, 50], [30, 36], [26, 14], [17, 2], [15, -8]],
+  delante: [D('pu', [19, 20], [74, -14], [25, 21], 11, 7.2, { funde: true })],
+  lineas: [[[17, 12], [10, 24], [12, 40]], [[-24, 38], [-8, 42], [8, 38]], [[-14, 26], [-17, 42]], [[1, 28], [2, 46]]],
+});
+export const NOMBRES_MANOS_EXTRA = ['palma', 'pinza', 'alcanza'];
