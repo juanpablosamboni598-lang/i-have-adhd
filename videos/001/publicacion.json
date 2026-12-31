@@ -1,5 +1,5 @@
 {
- "estado": "aprobado por el dueño el 28 dic 2026; programado",
+ "estado": "aprobado por el dueño el 28 dic 2026; publicado en los dos canales",
  "canales": [
   "YouTube jxseng",
   "Facebook Quatoom"
@@ -16,7 +16,9 @@
  "youtube": {
   "cuenta": "jxseng",
   "fecha": "2026-12-28 20:00 Bogotá",
-  "zernio": "6b32d83eee3a2ca260d8583c"
+  "zernio": "6b32d83eee3a2ca260d8583c",
+  "enlace": "https://www.youtube.com/watch?v=KnCpsPE0RNg",
+  "idioma": "es/es puesto el 30 dic 2026"
  },
  "facebook": {
   "pagina": "Quatoom",
