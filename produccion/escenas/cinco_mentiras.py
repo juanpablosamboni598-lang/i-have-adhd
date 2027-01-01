@@ -202,7 +202,7 @@ P_(N(49), -.12, PT, reja(lambda u, d: 1 - m.suave(u, .3, .9), 'duda', 'duda', su
 P_(N(50), -.12, PT, [('M', RX, RY - 1, 'culpa', dict(cab=(4, 0, 0), cambia=(.6, 'feliz')))], ('M', 'PP', -4, -1, 0), foco=10, va=.04, haz=.25)
 P_(N(51), -.15, PT, [('X', RX, 5.6, 'vacio', dict(cambia=(.9, 'llora'), cab=(4, 0, 0)))], ('X', 'PP', 0, -1, 0), luego=lambda E, u, t, d: lagri(E, u, t, d) if u > 1.1 else None, foco=10, va=.06, apaga=lambda u, d: .62 * (1 - m.suave(u, .5, 1.3)), haz=.25)
 P_('bruno4', -.15, PT, [('B', RX + .5, 5.9, 'triste', dict(vuelta=-32, br=dict(L='tiende'), cab=(4, 0, 0))), ('X', RX - .45, 5.6, 'llora', dict(vuelta=14, cab=(8, 0, 0)))], ((RX, 5.7, 1.32), 2.9, 0, -1, 60), luego=lagri, foco=4, va=.05, haz=.2)
-P_('bruno4', 1.2, PT, [('B', RX, 5.6, 'triste', dict(cab=(4, 6, -6), mira=(-.4, 0)))], ('B', 'PP', 6, -1, -.05), foco=10, va=.03)
+P_('bruno4', 1.0, PT, [('B', RX, 5.6, 'triste', dict(cab=(4, 6, -6), mira=(-.4, 0)))], ('B', 'PP', 6, -1, -.05), foco=10, va=.03)
 P_('mateo4', -.15, PT, [('M', RX - .3, RY - .5, 'duda', dict(**SUELO, br=dict(R='cabeza'), cab=(-4, 6, 6)))], ((RX - .3, RY - .7, .78), 2.7, -4, 4, 60), foco=3, va=.03)
 # ================================================================ 7 la verdad
 P_('bruno5', -.15, PT, [('B', RX, 5.6, 'duda', dict(br=dict(R=CARGA), cab=(10, 0, -4), mira=(-.2, -.6)))], ('B', 'PM', -4, -2, .05), luego=balon(), foco=7, va=.07, haz=.2)
