@@ -5,6 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 from dibujos import letra
 T = json.load(open(sys.argv[1])); O = sys.argv[2]; os.makedirs(O, exist_ok=True); AL = json.load(open(sys.argv[3])) if len(sys.argv) > 3 else {}
 RU = ['#FDCE32', '#FF8F2A', '#56C658', '#62C4FC', '#C484FD', '#FF453F', '#FF77B0']; MENOS = set('en este si te y se le que su era de el la los las no él por a mí me soy es mi con un una ni le lo al del más yo fui dijo dije ha va para qué'.split()); B, c = [], 0
+FIJO = {'#FF453F': 'roja rojas rojo', '#56C658': 'verde verdes', '#62C4FC': 'azul azules', '#FDCE32': 'dorada doradas'}; FIJO = {w: k for k, v in FIJO.items() for w in v.split()} # la palabra que nombra un color va en ese color
 def parte(P):
     """Corta una frase en bloques parejos: ni palabras sueltas ni un "de" colgando al final."""
     n = len(P); mejor = [(0, 0)] + [(1e9, 0)]*n; W = [p[2] for p in P]
@@ -28,6 +29,8 @@ for i, (k, g) in enumerate(B): # el bloque dura hasta el siguiente si no hay pau
     while d.textlength(' '.join(W), font=letra(t, 800)) > 690: t -= 2
     f = letra(t, 800); x = 540 - d.textlength(' '.join(W), font=f)/2; col = None
     if i % 2 == 0: j = max(range(len(W)), key=lambda q: (re.sub(r'\W', '', W[q].lower()) not in MENOS, len(W[q]), q)); col = RU[c % 7]; c += 1
+    for q, w in enumerate(W):
+        if re.sub(r'\W', '', w.lower()) in FIJO: j, col = q, FIJO[re.sub(r'\W', '', w.lower())]
     for q, w in enumerate(W): d.text((x, 80), w, font=f, fill=col if col and q == j else '#FFFFFF', anchor='lm', stroke_width=7, stroke_fill='#000000'); x += d.textlength(w + ' ', font=f)
     I.save(f'{O}/s{i:03d}.png'); B[i] = dict(png=f's{i:03d}.png', a=round(a, 3), b=round(b, 3), y=int(1920*AL.get(k, .765)) - 80, t=' '.join(W))
 json.dump(B, open(f'{O}/bloques.json', 'w'), ensure_ascii=False); print(len(B), 'bloques', [b['t'] for b in B][:12])
