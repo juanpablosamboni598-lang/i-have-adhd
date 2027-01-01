@@ -21,7 +21,7 @@ ABRAZA = ((-.22, .62, -.28), (1, -.1, -.2), (-.95, .3, .05), (0, -1, 0), 'relaja
 SUELO = dict(z=-.62, pier=dict(L=((.12, .55, .60), 14), R=((.16, .62, .60), 14)))
 BANCA = dict(z=-.34, pier=dict(L=((.02, .42, .34), 10), R=((.02, .40, .34), 10)))
 def num(E, n, s, k=1., alfa=1., l='R', color='#D8321F', d=(0, 0, 0)):
-    p = mano(E, n, l); w = aplica(E[n].M, f'wrist.{l}', E[n].c.H[HUESO[f'wrist.{l}']]); letrero(s, w * .40 + p * .60 + np.array(d), .104 * k, color=color, borde='#FFF3DC', alfa=alfa)
+    p = mano(E, n, l); w = aplica(E[n].M, f'wrist.{l}', E[n].c.H[HUESO[f'wrist.{l}']]); letrero(s, w * .40 + p * .60 + np.array(d), .104 * k * (.78 if n == 'S' else 1), color=color, borde='#FFF3DC', alfa=alfa)
 def palma(n, a, b=None, en=.5, ex='susto', x=0, y=.5, cab=(6, 0, 0), ex2=None, **kw):
     """ensena la palma derecha con el numero a, que en la fraccion `en` se borra y pasa a b"""
     def f(E, u, t, d):
