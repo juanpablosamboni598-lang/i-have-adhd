@@ -93,3 +93,15 @@ def cable():
     m_ = Malla('cable', tubo(np.linspace((0, -60, 0), (0, -60, 1), 8), np.full(8, .012), 6), tubo_caras(8, 6), [toon('#2F3358', '#1E2142')], contorno=1., grueso=.8)
     class C: pon2 = staticmethod(lambda a, b: m_.pon(tubo(remuestrea(np.array([a, b], float), 8), np.full(8, .012), 6))); fuera = staticmethod(lambda: C.pon2((0, -60, 0), (0, -60, 1)))
     return C
+def balon_roto():
+    """el mismo balon, desinflado: aplastado por arriba y con un hundido"""
+    V, F = bola(20, 14); n = np.arange(len(F)); h = np.exp(-((V[:, 0] - .15) ** 2 + (V[:, 1] + .1) ** 2) / .28) * (V[:, 2] > 0); q = V * [1.12, 1.05, .74]; q[:, 2] -= .62 * h; q[:, 0] += .05 * np.sin(5 * V[:, 2]); return Objeto(q * .125, F, [toon('#F7F1E5', '#A99CBC'), toon('#C9554E', '#84384F')], idm=((np.abs(V[F].mean(1)[:, 0]) > .78) | (V[F].mean(1)[:, 2] < -.55)).astype(int), liso=True, nombre='balon roto')
+class Lagrimas:
+    """dos lagrimas que bajan por las mejillas de un personaje de cabeza lisa"""
+    def __init__(s, p):
+        V, F = bola(12, 9); V = V * np.c_[np.ones(len(V)), np.full(len(V), .45), 1 + .55 * (V[:, 2] > 0)]; s.p = p; s.g = [(Objeto(V, F, [toon('#8FD3F2', '#5E9CD0', tercero='#FFFFFF', corte3=.9)], contorno=.9, grueso=.7, liso=True, nombre='lagrima'), sg, f) for sg in (-1, 1) for f in (0., .5)]
+    def pon(s, t):
+        M = s.p.M[HUESO['head']]
+        for o, sg, f in s.g:
+            k = (t * .55 + f + .13 * sg) % 1; q = s.p.punto(sg * (19 + 3 * k), -12 - 30 * k, .004); o.pon(M[:, :3] @ q + M[:, 3], M[:, :3], .0135 * min(1, 5 * k, 6 * (1 - k)) + 1e-5)
+    def fuera(s): [o.fuera() for o, *_ in s.g]

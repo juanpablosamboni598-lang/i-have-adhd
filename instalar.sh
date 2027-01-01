@@ -6,6 +6,6 @@ if [[ $Q == todo || $Q == animacion ]]; then            # Blender como modulo de
 if [[ $Q == todo || $Q == voces ]]; then                # Qwen3-TTS (el modelo, ~4,5 GB, se baja solo en el primer uso)
   [ -d "$ENT/voces" ] || uv venv -q -p 3.12 "$ENT/voces"; uv pip install -q -p "$ENT/voces/bin/python" torch torchaudio --index-url https://download.pytorch.org/whl/cpu; uv pip install -q -p "$ENT/voces/bin/python" qwen-tts==0.1.1 soundfile; "$ENT/voces/bin/python" -c "import qwen_tts; print('qwen-tts ok')" | tail -1; fi
 if [[ $Q == todo || $Q == medir ]]; then
-  [ -d "$ENT/medir" ] || uv venv -q -p 3.12 "$ENT/medir"; uv pip install -q -p "$ENT/medir/bin/python" opencv-python-headless numpy scipy soundfile librosa pillow faster-whisper; "$ENT/medir/bin/python" -c "import cv2, librosa, faster_whisper; print('medir ok')"; fi
+  [ -d "$ENT/medir" ] || uv venv -q -p 3.12 "$ENT/medir"; uv pip install -q -p "$ENT/medir/bin/python" opencv-python-headless numpy scipy soundfile librosa 'numba>=0.60' 'av<16' pillow faster-whisper; "$ENT/medir/bin/python" -c "import cv2, librosa, faster_whisper; print('medir ok')"; fi
 command -v ffmpeg >/dev/null || echo 'FALTA ffmpeg: lo instala el setup del entorno (rama kit-video) o: apt-get install -y ffmpeg'
 command -v vk >/dev/null || echo 'FALTA vk (ver y oir videos): rama kit-video, kit-video/instalar.sh'

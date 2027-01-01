@@ -1,0 +1,825 @@
+{
+ "titulo": "¿Y si todas tus MENTIRAS se volvieran verdad?",
+ "dur_estimada": 236,
+ "lineas": [
+  {
+   "id": "narrador1",
+   "q": "narrador",
+   "t": "Bruno te tiene contra los casilleros.",
+   "e": "tenso",
+   "seg": 0.2,
+   "escena": "1 · Gancho",
+   "imagen": "Pasillo. Bruno acorrala a Xeno con el balón desinflado en la mano"
+  },
+  {
+   "id": "bruno1",
+   "q": "bruno",
+   "t": "¿Quién pinchó mi balón?",
+   "e": "furioso",
+   "seg": 2.7,
+   "escena": "1 · Gancho",
+   "imagen": "Primer plano de Bruno; en el balón se leen dos letras: X y B"
+  },
+  {
+   "id": "narrador2",
+   "q": "narrador",
+   "t": "Fuiste tú. Sin querer.",
+   "e": "en voz baja",
+   "seg": 4.53,
+   "escena": "1 · Gancho",
+   "imagen": "Xeno traga saliva"
+  },
+  {
+   "id": "xeno1",
+   "q": "xeno",
+   "t": "Fue Mateo.",
+   "e": "nervioso, rápido",
+   "seg": 6.37,
+   "escena": "1 · Gancho",
+   "imagen": "Xeno señala"
+  },
+  {
+   "id": "narrador3",
+   "q": "narrador",
+   "t": "Mateo nunca ha tocado ese balón.",
+   "e": "dato frío",
+   "seg": 7.53,
+   "escena": "1 · Gancho",
+   "imagen": "Mateo, al fondo, con su pizza"
+  },
+  {
+   "id": "mateo1",
+   "q": "mateo",
+   "t": "Sí. Fui yo.",
+   "e": "con culpa de verdad",
+   "seg": 10.03,
+   "escena": "1 · Gancho",
+   "imagen": "Primer plano de Mateo, culpable"
+  },
+  {
+   "id": "narrador4",
+   "q": "narrador",
+   "t": "No está mintiendo. De verdad lo recuerda.",
+   "e": "inquietante",
+   "seg": 11.53,
+   "escena": "1 · Gancho",
+   "imagen": "La cara de Xeno cambia"
+  },
+  {
+   "id": "narrador5",
+   "q": "narrador",
+   "t": "Tu mentira se volvió verdad.",
+   "e": "lento, asombrado",
+   "seg": 14.37,
+   "escena": "1 · Gancho",
+   "imagen": "Tiza: la frase sale de la boca y se vuelve un sello"
+  },
+  {
+   "id": "narrador6",
+   "q": "narrador",
+   "t": "En tu mano había un cuatro. Ahora hay un tres.",
+   "e": "como un secreto",
+   "seg": 16.53,
+   "escena": "1 · Gancho",
+   "imagen": "La palma de Xeno: el 4 se borra y queda un 3"
+  },
+  {
+   "id": "narrador7",
+   "q": "narrador",
+   "t": "Esta mañana viste el número por primera vez.",
+   "e": "serio",
+   "seg": 20.87,
+   "escena": "2 · La regla",
+   "imagen": "Xeno se frota la mano"
+  },
+  {
+   "id": "narrador8",
+   "q": "narrador",
+   "t": "Cambia a la gente. Nunca cambia las cosas.",
+   "e": "explicando",
+   "seg": 24.03,
+   "escena": "2 · La regla",
+   "imagen": "Tiza: muñeco que cambia, balón que sigue igual"
+  },
+  {
+   "id": "narrador9",
+   "q": "narrador",
+   "t": "Y solo lo recuerda quien ya tenía un número.",
+   "e": "explicando",
+   "seg": 27.2,
+   "escena": "2 · La regla",
+   "imagen": "Tiza: un muñeco entre muchos"
+  },
+  {
+   "id": "narrador10",
+   "q": "narrador",
+   "t": "Hay algo más. Hasta ayer, Bruno era tu amigo.",
+   "e": "misterioso",
+   "seg": 30.7,
+   "escena": "2 · La regla",
+   "imagen": "Bruno se aleja con el balón"
+  },
+  {
+   "id": "narrador11",
+   "q": "narrador",
+   "t": "Hoy te odia. Y no es por el balón.",
+   "e": "extrañado",
+   "seg": 34.2,
+   "escena": "2 · La regla",
+   "imagen": "Xeno lo mira irse"
+  },
+  {
+   "id": "narrador12",
+   "q": "narrador",
+   "t": "Cafetería. Bruno cobra su balón. Con la pizza de Mateo.",
+   "e": "con ironía",
+   "seg": 38.2,
+   "escena": "3 · Tres palabras",
+   "imagen": "Bruno se come la pizza delante de Mateo"
+  },
+  {
+   "id": "mateo2",
+   "q": "mateo",
+   "t": "Me lo merezco. Yo lo pinché.",
+   "e": "triste",
+   "seg": 42.03,
+   "escena": "3 · Tres palabras",
+   "imagen": "Mateo con las manos vacías"
+  },
+  {
+   "id": "narrador13",
+   "q": "narrador",
+   "t": "Podrías decir la verdad ahora mismo.",
+   "e": "lento",
+   "seg": 44.53,
+   "escena": "3 · Tres palabras",
+   "imagen": "Xeno aprieta los labios"
+  },
+  {
+   "id": "narrador14",
+   "q": "narrador",
+   "t": "No la dices.",
+   "e": "seco",
+   "seg": 47.03,
+   "escena": "3 · Tres palabras",
+   "imagen": "Xeno baja la mirada"
+  },
+  {
+   "id": "bruno2",
+   "q": "bruno",
+   "t": "Oye, Xeno. ¿Tú andas con este?",
+   "e": "burlón",
+   "seg": 48.53,
+   "escena": "3 · Tres palabras",
+   "imagen": "Bruno señala a Mateo"
+  },
+  {
+   "id": "narrador15",
+   "q": "narrador",
+   "t": "Toda la cafetería te mira.",
+   "e": "tenso",
+   "seg": 51.03,
+   "escena": "3 · Tres palabras",
+   "imagen": "Xeno, con la cámara cerrándose"
+  },
+  {
+   "id": "narrador16",
+   "q": "narrador",
+   "t": "Mateo te sonríe. Sabe lo que vas a decir.",
+   "e": "cálido",
+   "seg": 53.2,
+   "escena": "3 · Tres palabras",
+   "imagen": "Mateo, confiado"
+  },
+  {
+   "id": "xeno2",
+   "q": "xeno",
+   "t": "No lo conozco.",
+   "e": "bajito, con vergüenza",
+   "seg": 56.7,
+   "escena": "3 · Tres palabras",
+   "imagen": "Primer plano de Xeno"
+  },
+  {
+   "id": "mateo3",
+   "q": "mateo",
+   "t": "Perdón, ¿nos conocemos?",
+   "e": "amable, sin reconocerlo",
+   "seg": 58.2,
+   "escena": "3 · Tres palabras",
+   "imagen": "Mateo, educado, como con un extraño"
+  },
+  {
+   "id": "narrador17",
+   "q": "narrador",
+   "t": "Nueve años de amistad. Y te pregunta quién eres.",
+   "e": "dolido",
+   "seg": 59.7,
+   "escena": "3 · Tres palabras",
+   "imagen": "Xeno y Mateo, uno frente al otro"
+  },
+  {
+   "id": "sofia1",
+   "q": "sofia",
+   "t": "Te quedan dos.",
+   "e": "tranquila",
+   "seg": 63.2,
+   "escena": "3 · Tres palabras",
+   "imagen": "Sofía, detrás de Xeno"
+  },
+  {
+   "id": "narrador18",
+   "q": "narrador",
+   "t": "Es Sofía. La conoces desde los seis años.",
+   "e": "extrañado",
+   "seg": 64.7,
+   "escena": "3 · Tres palabras",
+   "imagen": "Xeno se gira"
+  },
+  {
+   "id": "narrador19",
+   "q": "narrador",
+   "t": "Nadie más ve tu número. ¿Por qué ella sí?",
+   "e": "misterioso",
+   "seg": 67.87,
+   "escena": "3 · Tres palabras",
+   "imagen": "Sofía ya se va, con una mano escondida"
+  },
+  {
+   "id": "narrador20",
+   "q": "narrador",
+   "t": "En tu casa hay una foto de primer grado.",
+   "e": "nostálgico",
+   "seg": 71.87,
+   "escena": "4 · Estoy bien",
+   "imagen": "La foto en la pared"
+  },
+  {
+   "id": "narrador21",
+   "q": "narrador",
+   "t": "Tú, Mateo y Bruno. Juntos.",
+   "e": "suave",
+   "seg": 75.37,
+   "escena": "4 · Estoy bien",
+   "imagen": "Foto: los tres"
+  },
+  {
+   "id": "narrador22",
+   "q": "narrador",
+   "t": "Sofía no sale. Ese día estaría enferma.",
+   "e": "como sin importancia",
+   "seg": 77.53,
+   "escena": "4 · Estoy bien",
+   "imagen": "Foto: un hueco al lado"
+  },
+  {
+   "id": "mama1",
+   "q": "mama",
+   "t": "Mi amor, ¿qué tienes? Traes una cara.",
+   "e": "cariñosa",
+   "seg": 80.37,
+   "escena": "4 · Estoy bien",
+   "imagen": "La mamá se asoma"
+  },
+  {
+   "id": "narrador23",
+   "q": "narrador",
+   "t": "La mentira más común del mundo. La dices todos los días.",
+   "e": "con ironía",
+   "seg": 83.2,
+   "escena": "4 · Estoy bien",
+   "imagen": "Xeno fuerza una sonrisa"
+  },
+  {
+   "id": "xeno3",
+   "q": "xeno",
+   "t": "Nada, ma. Estoy bien.",
+   "e": "apagado",
+   "seg": 87.37,
+   "escena": "4 · Estoy bien",
+   "imagen": "Primer plano de Xeno"
+  },
+  {
+   "id": "narrador24",
+   "q": "narrador",
+   "t": "No. Esa no.",
+   "e": "alarmado, rápido",
+   "seg": 89.2,
+   "escena": "4 · Estoy bien",
+   "imagen": "La palma: el 2 parpadea"
+  },
+  {
+   "id": "narrador25",
+   "q": "narrador",
+   "t": "Y se vuelve verdad.",
+   "e": "muy lento",
+   "seg": 90.7,
+   "escena": "4 · Estoy bien",
+   "imagen": "El color se va del mundo. 1"
+  },
+  {
+   "id": "narrador26",
+   "q": "narrador",
+   "t": "Ya no te duele perder a Mateo. Ni te asusta Bruno.",
+   "e": "plano, frío",
+   "seg": 92.53,
+   "escena": "4 · Estoy bien",
+   "imagen": "Xeno sin expresión"
+  },
+  {
+   "id": "narrador27",
+   "q": "narrador",
+   "t": "Tu mamá te abraza. Y no sientes nada.",
+   "e": "plano, frío",
+   "seg": 96.7,
+   "escena": "4 · Estoy bien",
+   "imagen": "La mamá lo abraza; él, con los brazos caídos"
+  },
+  {
+   "id": "mama2",
+   "q": "mama",
+   "t": "¿Ves? Ya estás mejor.",
+   "e": "cariñosa",
+   "seg": 99.87,
+   "escena": "4 · Estoy bien",
+   "imagen": "La mamá sonríe"
+  },
+  {
+   "id": "narrador28",
+   "q": "narrador",
+   "t": "Te queda una.",
+   "e": "seco",
+   "seg": 101.7,
+   "escena": "4 · Estoy bien",
+   "imagen": "La palma: 1"
+  },
+  {
+   "id": "narrador29",
+   "q": "narrador",
+   "t": "Al día siguiente, Mateo come solo.",
+   "e": "plano",
+   "seg": 103.7,
+   "escena": "5 · Falta una",
+   "imagen": "Mateo solo en una mesa"
+  },
+  {
+   "id": "narrador30",
+   "q": "narrador",
+   "t": "Pasas a su lado. Ni siquiera caminas más lento.",
+   "e": "plano, frío",
+   "seg": 106.2,
+   "escena": "5 · Falta una",
+   "imagen": "Xeno pasa de largo"
+  },
+  {
+   "id": "narrador31",
+   "q": "narrador",
+   "t": "Eso es estar bien.",
+   "e": "con ironía amarga",
+   "seg": 109.7,
+   "escena": "5 · Falta una",
+   "imagen": "Xeno, cara vacía"
+  },
+  {
+   "id": "sofia2",
+   "q": "sofia",
+   "t": "¿Con cuánto empezaste?",
+   "e": "seria",
+   "seg": 111.53,
+   "escena": "5 · Falta una",
+   "imagen": "Sofía le corta el paso"
+  },
+  {
+   "id": "xeno4",
+   "q": "xeno",
+   "t": "Con cuatro.",
+   "e": "sin emoción",
+   "seg": 113.03,
+   "escena": "5 · Falta una",
+   "imagen": "Xeno, plano"
+  },
+  {
+   "id": "sofia3",
+   "q": "sofia",
+   "t": "Nadie empieza con cuatro.",
+   "e": "en voz baja",
+   "seg": 114.2,
+   "escena": "5 · Falta una",
+   "imagen": "Primer plano de Sofía"
+  },
+  {
+   "id": "narrador32",
+   "q": "narrador",
+   "t": "Sofía abre la mano. Tiene un cero.",
+   "e": "revelación",
+   "seg": 116.03,
+   "escena": "5 · Falta una",
+   "imagen": "La palma de Sofía: 0"
+  },
+  {
+   "id": "sofia4",
+   "q": "sofia",
+   "t": "Todos empezamos con cinco.",
+   "e": "seria",
+   "seg": 118.87,
+   "escena": "5 · Falta una",
+   "imagen": "Los dos frente a frente"
+  },
+  {
+   "id": "narrador33",
+   "q": "narrador",
+   "t": "No sientes nada. Pero todavía sabes contar.",
+   "e": "frío",
+   "seg": 120.7,
+   "escena": "5 · Falta una",
+   "imagen": "Ojos de Xeno"
+  },
+  {
+   "id": "narrador34",
+   "q": "narrador",
+   "t": "Falta una. Una que dijiste antes de ver el número.",
+   "e": "descubriendo",
+   "seg": 123.53,
+   "escena": "5 · Falta una",
+   "imagen": "Tiza: cinco rayas, una en rojo"
+  },
+  {
+   "id": "narrador35",
+   "q": "narrador",
+   "t": "Hace dos noches.",
+   "e": "en voz baja",
+   "seg": 127.37,
+   "escena": "5 · Falta una",
+   "imagen": "Destello. La casa, de noche"
+  },
+  {
+   "id": "mama3",
+   "q": "mama",
+   "t": "¿Quién te rompió ese buzo?",
+   "e": "regañona",
+   "seg": 128.87,
+   "escena": "5 · Falta una",
+   "imagen": "La mamá, brazos en jarra"
+  },
+  {
+   "id": "narrador36",
+   "q": "narrador",
+   "t": "Fuiste tú. Saltaste una reja, y se rompieron el buzo y el balón.",
+   "e": "dato frío",
+   "seg": 131.03,
+   "escena": "5 · Falta una",
+   "imagen": "Tiza: Xeno en la reja"
+  },
+  {
+   "id": "xeno5",
+   "q": "xeno",
+   "t": "Bruno. Bruno me odia.",
+   "e": "excusa rápida",
+   "seg": 135.87,
+   "escena": "5 · Falta una",
+   "imagen": "Xeno, mirando al piso"
+  },
+  {
+   "id": "narrador37",
+   "q": "narrador",
+   "t": "Lo dices para que no te regañen.",
+   "e": "lento",
+   "seg": 137.7,
+   "escena": "5 · Falta una",
+   "imagen": "La mamá se queda seria"
+  },
+  {
+   "id": "narrador38",
+   "q": "narrador",
+   "t": "Bruno no cambió. Lo cambiaste tú.",
+   "e": "golpe",
+   "seg": 140.53,
+   "escena": "5 · Falta una",
+   "imagen": "La foto: Bruno se tacha en rojo"
+  },
+  {
+   "id": "narrador39",
+   "q": "narrador",
+   "t": "Bruno tiene a Mateo contra la reja.",
+   "e": "tenso",
+   "seg": 143.53,
+   "escena": "6 · La última",
+   "imagen": "Bruno acorrala a Mateo"
+  },
+  {
+   "id": "bruno3",
+   "q": "bruno",
+   "t": "¡Una pizza no paga un balón!",
+   "e": "furioso",
+   "seg": 146.37,
+   "escena": "6 · La última",
+   "imagen": "Bruno lo agarra"
+  },
+  {
+   "id": "narrador40",
+   "q": "narrador",
+   "t": "Mateo no corre. Cree que se lo merece.",
+   "e": "dolido",
+   "seg": 148.87,
+   "escena": "6 · La última",
+   "imagen": "Mateo, con los ojos cerrados"
+  },
+  {
+   "id": "narrador41",
+   "q": "narrador",
+   "t": "No te importa. Pero recuerdas que antes sí te importaba.",
+   "e": "frío",
+   "seg": 152.03,
+   "escena": "6 · La última",
+   "imagen": "Xeno, mirándose la palma: 1"
+  },
+  {
+   "id": "narrador42",
+   "q": "narrador",
+   "t": "Cuatro mentiras. Tres personas rotas.",
+   "e": "lento",
+   "seg": 155.87,
+   "escena": "6 · La última",
+   "imagen": "Tiza: Bruno, Mateo y Xeno tachados"
+  },
+  {
+   "id": "narrador43",
+   "q": "narrador",
+   "t": "Bruno levanta el puño. Y te queda una.",
+   "e": "rápido",
+   "seg": 158.03,
+   "escena": "6 · La última",
+   "imagen": "Bruno, con el puño arriba. La palma: 1"
+  },
+  {
+   "id": "narrador44",
+   "q": "narrador",
+   "t": "Si arreglas a Mateo, Bruno te odia para siempre.",
+   "e": "calculando",
+   "seg": 161.2,
+   "escena": "6 · La última",
+   "imagen": "Tiza: Mateo vuelve, Bruno no"
+  },
+  {
+   "id": "narrador45",
+   "q": "narrador",
+   "t": "Si arreglas a Bruno, Mateo no vuelve.",
+   "e": "calculando",
+   "seg": 164.7,
+   "escena": "6 · La última",
+   "imagen": "Tiza: Bruno vuelve, Mateo no"
+  },
+  {
+   "id": "narrador46",
+   "q": "narrador",
+   "t": "¿Y si una sola mentira borra todas las otras?",
+   "e": "urgente",
+   "seg": 167.53,
+   "escena": "6 · La última",
+   "imagen": "Ojos de Xeno"
+  },
+  {
+   "id": "xeno6",
+   "q": "xeno",
+   "t": "Yo nunca he dicho una mentira.",
+   "e": "plano, muy tranquilo",
+   "seg": 171.03,
+   "escena": "6 · La última",
+   "imagen": "Silencio antes. Xeno, en medio del patio"
+  },
+  {
+   "id": "narrador47",
+   "q": "narrador",
+   "t": "Cero.",
+   "e": "muy bajo",
+   "seg": 173.53,
+   "escena": "6 · La última",
+   "imagen": "La palma: el 1 se borra"
+  },
+  {
+   "id": "narrador48",
+   "q": "narrador",
+   "t": "Si nunca mentiste, nada de esto pasó.",
+   "e": "subiendo",
+   "seg": 174.63,
+   "escena": "6 · La última",
+   "imagen": "Tiza: las mentiras se borran una a una"
+  },
+  {
+   "id": "narrador49",
+   "q": "narrador",
+   "t": "Bruno nunca te odió.",
+   "e": "suave",
+   "seg": 177.47,
+   "escena": "6 · La última",
+   "imagen": "A Bruno se le abre la mano"
+  },
+  {
+   "id": "narrador50",
+   "q": "narrador",
+   "t": "Mateo nunca te olvidó.",
+   "e": "suave",
+   "seg": 179.3,
+   "escena": "6 · La última",
+   "imagen": "Mateo abre los ojos y lo reconoce"
+  },
+  {
+   "id": "narrador51",
+   "q": "narrador",
+   "t": "Y tú nunca estuviste bien.",
+   "e": "lento, quebrado",
+   "seg": 181.13,
+   "escena": "6 · La última",
+   "imagen": "Vuelve el color. Xeno llora"
+  },
+  {
+   "id": "bruno4",
+   "q": "bruno",
+   "t": "¿Xeno? ¿Por qué lloras, hermano?",
+   "e": "preocupado",
+   "seg": 183.3,
+   "escena": "6 · La última",
+   "imagen": "Bruno, preocupado"
+  },
+  {
+   "id": "mateo4",
+   "q": "mateo",
+   "t": "¿Y yo por qué estoy en el piso?",
+   "e": "confundido, gracioso",
+   "seg": 185.47,
+   "escena": "6 · La última",
+   "imagen": "Mateo, sentado en el piso"
+  },
+  {
+   "id": "bruno5",
+   "q": "bruno",
+   "t": "Oye, ¿y quién pinchó nuestro balón?",
+   "e": "tranquilo, curioso",
+   "seg": 189.13,
+   "escena": "7 · La verdad",
+   "imagen": "Bruno levanta el balón: X y B"
+  },
+  {
+   "id": "narrador52",
+   "q": "narrador",
+   "t": "Si nunca mentiste, no gastaste ninguna. Vuelves a tener cinco.",
+   "e": "misterioso",
+   "seg": 191.63,
+   "escena": "7 · La verdad",
+   "imagen": "La palma: 5"
+  },
+  {
+   "id": "narrador53",
+   "q": "narrador",
+   "t": "Podrías culpar a cualquiera. Otra vez.",
+   "e": "tentador",
+   "seg": 195.47,
+   "escena": "7 · La verdad",
+   "imagen": "Ojos de Xeno; Sofía lo mira desde lejos"
+  },
+  {
+   "id": "xeno7",
+   "q": "xeno",
+   "t": "Fui yo. Perdón.",
+   "e": "sincero",
+   "seg": 197.97,
+   "escena": "7 · La verdad",
+   "imagen": "Primer plano de Xeno"
+  },
+  {
+   "id": "narrador54",
+   "q": "narrador",
+   "t": "El balón sigue roto. La verdad no arregla las cosas.",
+   "e": "sereno",
+   "seg": 199.47,
+   "escena": "7 · La verdad",
+   "imagen": "El balón desinflado en el piso"
+  },
+  {
+   "id": "narrador55",
+   "q": "narrador",
+   "t": "Arregla a la gente.",
+   "e": "cálido",
+   "seg": 203.3,
+   "escena": "7 · La verdad",
+   "imagen": "Los tres sentados en la cancha"
+  },
+  {
+   "id": "mateo5",
+   "q": "mateo",
+   "t": "¿Y quién se comió mi pizza de ayer?",
+   "e": "dramático",
+   "seg": 205.13,
+   "escena": "7 · La verdad",
+   "imagen": "Mateo, ofendido"
+  },
+  {
+   "id": "mama4",
+   "q": "mama",
+   "t": "¿Y el buzo?",
+   "e": "con sospecha",
+   "seg": 208.3,
+   "escena": "7 · La verdad",
+   "imagen": "Casa: la mamá, con una ceja arriba"
+  },
+  {
+   "id": "xeno8",
+   "q": "xeno",
+   "t": "También fui yo.",
+   "e": "resignado",
+   "seg": 209.8,
+   "escena": "7 · La verdad",
+   "imagen": "Xeno, culpable"
+  },
+  {
+   "id": "mama5",
+   "q": "mama",
+   "t": "Ya lo sabía. Soy tu mamá.",
+   "e": "alegre",
+   "seg": 211.3,
+   "escena": "7 · La verdad",
+   "imagen": "La mamá sonríe"
+  },
+  {
+   "id": "narrador56",
+   "q": "narrador",
+   "t": "Solo Sofía lo recuerda todo. Igual que tú.",
+   "e": "en voz baja",
+   "seg": 214.3,
+   "escena": "8 · La última mentira de Sofía",
+   "imagen": "Los dos caminan por el pasillo"
+  },
+  {
+   "id": "xeno9",
+   "q": "xeno",
+   "t": "¿Y cuál fue tu última mentira?",
+   "e": "curioso",
+   "seg": 217.47,
+   "escena": "8 · La última mentira de Sofía",
+   "imagen": "Xeno la mira"
+  },
+  {
+   "id": "sofia5",
+   "q": "sofia",
+   "t": "La dije antes de que tú tuvieras número.",
+   "e": "tranquila",
+   "seg": 219.97,
+   "escena": "8 · La última mentira de Sofía",
+   "imagen": "Sofía no lo mira"
+  },
+  {
+   "id": "sofia6",
+   "q": "sofia",
+   "t": "Dije que tú y yo nos conocíamos desde los seis años.",
+   "e": "bajito",
+   "seg": 223.13,
+   "escena": "8 · La última mentira de Sofía",
+   "imagen": "Primer plano de Sofía"
+  },
+  {
+   "id": "narrador57",
+   "q": "narrador",
+   "t": "La foto.",
+   "e": "muy bajo",
+   "seg": 227.3,
+   "escena": "8 · La última mentira de Sofía",
+   "imagen": "La foto: el hueco donde falta Sofía"
+  },
+  {
+   "id": "narrador58",
+   "q": "narrador",
+   "t": "Las cosas nunca cambian.",
+   "e": "lento",
+   "seg": 228.47,
+   "escena": "8 · La última mentira de Sofía",
+   "imagen": "Xeno, helado"
+  },
+  {
+   "id": "xeno10",
+   "q": "xeno",
+   "t": "Entonces, ¿quién eres?",
+   "e": "con miedo",
+   "seg": 230.3,
+   "escena": "8 · La última mentira de Sofía",
+   "imagen": "Xeno y Sofía, frente a frente"
+  },
+  {
+   "id": "narrador59",
+   "q": "narrador",
+   "t": "A Sofía no le quedan mentiras.",
+   "e": "en voz baja",
+   "seg": 231.8,
+   "escena": "8 · La última mentira de Sofía",
+   "imagen": "La palma de Sofía: 0"
+  },
+  {
+   "id": "narrador60",
+   "q": "narrador",
+   "t": "Solo puede decirte la verdad.",
+   "e": "muy lento",
+   "seg": 234.3,
+   "escena": "8 · La última mentira de Sofía",
+   "imagen": "Sofía abre la boca para contestar. Corte a negro"
+  }
+ ]
+}

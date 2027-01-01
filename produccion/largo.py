@@ -8,7 +8,7 @@ import fondos as FO; from hoja import piso_de; from xeno import Xeno; from sofia
 import movimiento as m, acabado as A, utileria as U
 clip = lambda k: min(1, max(0, k)); LEJOS = (0, -40, 0); W, H = 1920, 1080
 QUIEN = dict(X=('xeno', Xeno), S=('sofia', Sofia), B=('bruno', Bruno), M=('mateo', Mateo), A=('mama', Mama)); LISO = 'XS'
-CL = dict(feliz=dict(boca='sonrisa', ceja=(.2, .2)), risa=dict(ojo='feliz', boca='risa', ceja=(.5, .5), rubor=1), serio=dict(boca='raya', ceja_giro=(.2, .2)), firme=dict(boca='raya', ceja=(-.3, -.3), ceja_giro=(1., 1.), ab=(.85, .85)), susto=dict(ojo='susto', boca='o', ceja=(.4, .4), gota=1), triste=dict(boca='triste', ceja=(.3, .3), ceja_giro=(-1., -1.)), culpa=dict(boca='triste', ceja=(.2, .2), ceja_giro=(-.9, -.9), mira=(0, -.8), ab=(.7, .7)), picara=dict(boca='picara', ab=(.8, .8), ceja=(.5, -.1)), nervioso=dict(boca='nervioso', ceja=(.35, .35), ceja_giro=(-.8, -.8)), presumido=dict(boca='picara', ab=(.6, .6), ceja=(.6, .6)), dolor=dict(ojo='apretado', boca='triste'), dulce=dict(boca='sonrisa', ceja=(.2, .2), rubor=1), duda=dict(boca='raya', ceja=(.6, -.1), ceja_giro=(-.3, .2)), cerrado=dict(ab=(0, 0), boca='sonrisa'), grito=dict(boca='abierta', tam_boca=1.3, ceja=(.4, .4), ceja_giro=(-.7, -.7), ab=(1.2, 1.2), gota=1))
+CL = dict(feliz=dict(boca='sonrisa', ceja=(.2, .2)), risa=dict(ojo='feliz', boca='risa', ceja=(.5, .5), rubor=1), serio=dict(boca='raya', ceja_giro=(.2, .2)), firme=dict(boca='raya', ceja=(-.3, -.3), ceja_giro=(1., 1.), ab=(.85, .85)), susto=dict(ojo='susto', boca='o', ceja=(.4, .4), gota=1), triste=dict(boca='triste', ceja=(.3, .3), ceja_giro=(-1., -1.)), culpa=dict(boca='triste', ceja=(.2, .2), ceja_giro=(-.9, -.9), mira=(0, -.8), ab=(.7, .7)), picara=dict(boca='picara', ab=(.8, .8), ceja=(.5, -.1)), nervioso=dict(boca='nervioso', ceja=(.35, .35), ceja_giro=(-.8, -.8)), presumido=dict(boca='picara', ab=(.6, .6), ceja=(.6, .6)), dolor=dict(ojo='apretado', boca='triste'), dulce=dict(boca='sonrisa', ceja=(.2, .2), rubor=1), duda=dict(boca='raya', ceja=(.6, -.1), ceja_giro=(-.3, .2)), vacio=dict(boca='raya', ab=(.70, .70), ceja=(.05, .05)), llora=dict(boca='triste', ab=(.62, .62), ceja=(.35, .35), ceja_giro=(-1.2, -1.2), rubor=1), cerrado=dict(ab=(0, 0), boca='sonrisa'), grito=dict(boca='abierta', tam_boca=1.3, ceja=(.4, .4), ceja_giro=(-.7, -.7), ab=(1.2, 1.2), gota=1))
 _u = lambda **k: {'mouth-' + a.replace('_', '-'): b for a, b in k.items()}
 CD = dict(feliz=dict(u=_u(corner_puller=1.)), risa=dict(ab=(0, 0), arco=1, mandibula=17, ceja_y=(.8, .8), u=_u(corner_puller=1.1, open=.3)), serio=dict(u={}), malo=dict(media=1., ab=(.62, .62), ceja_y=(.5, 0), u=_u(corner_puller=.3)), pasmo=dict(ab=(1.25, 1.25), abajo=(1.1, 1.1), tam_iris=.72, ceja_y=(1.2, 1.2), ceja_giro=(-.3, -.3), media=0, mandibula=13, u=_u(pursing=.5)), triste=dict(ab=(.9, .9), ceja_in=(1.2, 1.2), ceja_y=(.3, .3), ceja_giro=(-.4, -.4), media=0, u=_u(depression=.7)), culpa=dict(ab=(.6, .6), mira=(0, -.8), ceja_in=(1., 1.), media=0, u=_u(depression=.6)), llora=dict(ab=(0, 0), arco=-1, ceja_in=(1.3, 1.3), ceja_y=(.6, .6), mandibula=10, u=_u(depression=.6)), furia=dict(ab=(.72, .72), abajo=(.8, .8), ceja_y=(-.5, -.5), ceja_giro=(1.2, 1.2), media=0, u=_u(pursing=.3, depression=.4)), duda=dict(ab=(.8, 1.), ceja_y=(-.2, 1.), media=0, u=_u(pursing=.3)), amor=dict(ab=(.75, .75), ceja_in=(.8, .8), ceja_y=(.6, .6), u=_u(corner_puller=1.1)), cerrado=dict(ab=(0, 0), u=_u(corner_puller=1.)))
 BR = dict(cadera=((.20, .10, -.62), (1, -.35, .1), (-.30, .80, -.50), (-1, -.35, .05), 'cadera'), agarra=((.12, .54, -.50), (.9, -.2, -.6), (-.35, .6, .5), (-.2, -.9, .4), 'agarra'), pecho=((-.06, .46, -.42), (.9, -.3, -.5), (-.9, .2, .3), (0, -1, 0), 'relajada'), tiende=((.0, .90, -.30), (.8, -.2, -.6), (-.1, 1, .05), (-1, 0, .1), 'abierta'), arriba=((.30, .12, .86), (1, -.2, .2), (0, .15, 1), (0, 1, 0), 'abierta'), alza=((.36, .20, .74), (1, -.2, .1), (0, .3, .9), (-1, 0, 0), 'agarra'), cabeza=((.10, .34, .66), (1, -.2, .0), (-.6, .1, .8), (-.2, -1, 0), 'abierta'), nuca=((.26, -.16, .58), (1, .1, .2), (-.9, -.2, .2), (0, -1, 0), 'relajada'), senala=((.10, .96, -.02), (.8, -.2, -.6), (0, 1, 0), (0, 0, -1), 'senala'), senala_abajo=((.12, .62, -.70), (.8, -.2, -.6), (0, .6, -.8), (0, 0, -1), 'senala'), puno=((.16, .16, -.93), (.4, -.9, 0), None, None, 'puno'), manos=((-.02, .58, -.34), (.9, -.2, -.6), (-.35, .5, .75), (0, -.7, .7), 'abierta'), saluda=((.42, .30, .62), (1, -.2, -.2), (.05, .1, 1), (0, 1, 0), 'abierta'), tapa=((-.05, .40, .40), (.9, -.2, -.6), (-.5, .1, .9), (0, -1, 0), 'abierta'), atras=((.10, -.25, -.90), (.4, -.9, 0), None, None, 'relajada'), dedo=((.10, .40, .30), (.9, -.2, -.6), (0, .1, 1), (-1, 0, 0), 'senala'))
@@ -89,8 +89,21 @@ def cierra():
 def donde(t):
     c = max((k for k, p in enumerate(PL) if p['t'] <= t + 1e-6), default=0); return c, PL[c], t - PL[c]['t'], PL[c]['d']
 SOL = dict(pasillo=(.62, .85, -.70), cafe=(.70, .62, -.62), patio=(.70, .55, -.75), casa=(-.55, .75, -.60), gim=(.45, .75, -.85))
+LETRAS = []
+def letrero(txt, p, alto, giro=0, color='#F7F1E5', borde='#1C142E', alfa=1., sube=0.):
+    """texto pegado a un punto p del mundo (numero en la palma, letras del balon); alto en metros. Se dibuja en el acabado"""
+    LETRAS.append((txt, tuple(map(float, p)), alto, giro, color, borde, alfa, sube))
+def en_pantalla(p):
+    """punto del mundo -> (x, y en 0..1, pantalla por metro a esa distancia en altos de cuadro)"""
+    c = bpy.context.scene.camera; R = np.array(c.rotation_quaternion.to_matrix()); q = R.T @ (np.asarray(p, float) - np.array(c.location)); z = max(1e-3, -q[2]); f = c.data.lens / 36; return .5 + q[0] / z * f * H / W, .5 - q[1] / z * f, f / z
+def pinta_letras(im):
+    w, h = im.size; k = min(w, h) / 1080
+    for txt, p, al, gi, co, bo, alfa, su in LETRAS:
+        if alfa > .01: x, y, e = en_pantalla(p); im = A.tiza(im, txt, (x * w / k, (y * h - su * h) / k), al * e * 1080, giro=gi, color=co, borde=bo, alfa=alfa)
+    return im
 def _v(x, u, d): return x(u, d) if callable(x) else x
 def cuadro(E, t):
+    LETRAS.clear()
     c, p, u, d = donde(t); u0 = u
     if p.get('para'): u = min(u, p['para'])
     act = p['act']; Qs = p.get('quien', '') if callable(act) else ''.join(a[0] for a in act)
@@ -117,6 +130,9 @@ def acabado(gente, fondo, t):
     f = A.calido(A.pincel(fondo), (.55 + .5 * ta) * (1 - gris) * (1 - .7 * no), color=(255, 196, 128) if ta else (255, 214, 160)); im = A.junta(gente, f, enfoque=foco, gris=gris, oscurece=(.93 if foco >= 8 else 1) * (1 - .06 * ta) * (1 - .38 * no), **(dict(tinte=(40, 48, 120)) if no else {}))
     if p['dec'] != 'casa' and not no: im = A.haz(im, (.15 + .06 * ta) * (1 - gris), x=p.get('haz', .10), color=(255, 206, 140) if ta else (255, 236, 196))
     im = A.motas(im, t if gris < .5 else 0, semilla=3 + c)
+    ap = _v(p.get('apaga', 0), u, d)
+    if ap: im = A.ImageEnhance.Color(im).enhance(1 - ap)
+    im = pinta_letras(im)
     if 'golpe' in p and 0 <= u - p['golpe'] < .14: im = A.lineas(im, p.get('centro', (.5, .45)), alfa=.75, r0=.30, semilla=int(t * 15))
     if 'n' in p:
         a = p.get('na', .05); N_ = p['n'] if isinstance(p['n'], tuple) else (p['n'],); L = (d - a) / len(N_); k = int(clip((u - a) / (d - a)) * len(N_) * .999)
