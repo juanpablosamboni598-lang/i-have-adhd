@@ -1,5 +1,5 @@
 {
- "estado": "APROBADO por quality-controller el 31 dic 2026; programado en YouTube; Facebook pendiente de que el dueño acepte el permiso",
+ "estado": "publicado en YouTube el 1 ene 2027; Facebook pendiente de que el dueño acepte el permiso",
  "canales": [
   "YouTube jxseng",
   "Facebook Quatoom"
@@ -16,7 +16,9 @@
  "youtube": {
   "cuenta": "jxseng",
   "fecha": "2027-01-01 20:00 Bogotá",
-  "zernio": "6b36fddf3d35693fdb027acd"
+  "zernio": "6b36fddf3d35693fdb027acd",
+  "enlace": "https://www.youtube.com/watch?v=mQSYeLRsE2k",
+  "idioma": "es/es puesto el 1 ene 2027"
  },
  "facebook": {
   "pagina": "Quatoom",
