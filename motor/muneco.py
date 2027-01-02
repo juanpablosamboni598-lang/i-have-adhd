@@ -117,14 +117,15 @@ def mechon(s, p, l, m, r, g=.12, an=1, punta=2.6, dobla=.2):
         for j in range(N): f.append((i*N+j, i*N+(j+1) % N, (i+1)*N+(j+1) % N, (i+1)*N+j)[::-1])
     o = _malla('mechon', v, f, m); o.location = p; o.rotation_euler = [math.radians(z) for z in r]; o.scale.x = an; s.P['cabeza'].append(o); return o
 
-def xeno():
-    verde, verde2, azul, bl, sue, negro, ama = '#1FA84C', '#0F6E34', '#2A3E8C', '#F3F3F5', '#1E9C49', '#1D1A25', '#FFC21A'
-    s = cuerpo('xeno', '#F7EFEA', verde, azul, bl, sue, verde2); P = s.P; H = P['cabeza']; Z = ZT + .345; pelo = mat('#221D2C', .5, .12); neg = mat('#07060A', .8)
+def xeno(n='xeno', verde='#1FA84C', verde2='#0F6E34', azul='#2A3E8C', negro='#1D1A25', ama='#FFC21A', cpelo='#221D2C', cara={}):
+    """Con otro nombre y colores salen sus dobles (ver dobles.py)."""
+    bl, sue = '#F3F3F5', '#1E9C49'
+    s = cuerpo(n, '#F7EFEA', verde, azul, bl, sue, verde2); P = s.P; H = P['cabeza']; Z = ZT + .345; pelo = mat(cpelo, .5, .12); neg = mat('#07060A', .8)
     frente_torso(s, D.buzo_frente(f'{TMP}/buzo.png')); P['torso'].append(superelipse('cuello', (0, -.01, ZT + .0), (.62, .56, .15), mat(verde2, .82, .12), .45, .8))
     for l, q in (('I', -1), ('D', 1)):
         a, b = D.jean(f'{TMP}/jean{l}', q); P['pierna'+l].append(pega('jean', a, s.__dict__['muslo'+l], (.325*q, 0, .86), .61, .49)); P['rodilla'+l].append(pega('jean', b, s.__dict__['canilla'+l], (.325*q, 0, .40), .61, .39)); P['rodilla'+l].append(pega('cordon', D.tenis(f'{TMP}/tenis.png'), s.__dict__['zapato'+l], (.325*q, 0, .14), .42, .14))
         P['torso'] += [tubo('cordon', [(q*.13, -.285, ZT + .01), (q*.15, -.335, ZT - .05), (q*.15, -.332, ZT - .20), (q*.155, -.328, ZT - .30)], .019, mat(bl, .6)), superelipse('nudo', (q*.155, -.330, ZT - .315), (.06, .05, .08), mat(bl, .6), .6, .8)]
-    P['torso'].append(pega('resorte', D.resorte(f'{TMP}/resorte.png'), s.cintura, (0, 0, 1.177), AN*.97, .18, N=50)); ponle_cara(s, D.cara_xeno(f'{TMP}/xeno_base.png'))
+    P['torso'].append(pega('resorte', D.resorte(f'{TMP}/resorte.png'), s.cintura, (0, 0, 1.177), AN*.97, .18, N=50)); s.base = dict(cara); ponle_cara(s, D.cara_xeno(f'{TMP}/{n}_base.png', **cara))
     # pelo en bloque, con mechones gruesos
     H += [superelipse('nuca', (0, .075, Z + .03), (.80, .70, .66), pelo, .42, .8, -.78)]
     for q in (-1, 1): # capas pegadas a la cabeza, con punta, que se abren un poco abajo

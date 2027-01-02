@@ -24,7 +24,7 @@ class Lienzo:
     def guarda(s, ruta): s.im.resize((s.w, s.h), Image.LANCZOS).save(ruta); return ruta
 
 NEG = (30, 24, 34, 255)
-def cara_xeno(ruta, ojos='normal', boca='sonrisa', cejas='normal', mira=(0, 0), rubor=True, extra=None):
+def cara_xeno(ruta, ojos='normal', boca='sonrisa', cejas='normal', mira=(0, 0), rubor=True, extra=None, ceja='#1E1826', arrugas=False):
     """Cara de Xeno, 1024x820. Ojos ámbar, rubor y la rayita blanca de la ceja: rasgos fijos."""
     L = Lienzo(1024, 820); ox = 205; cx = 512; ey = 330
     if rubor:
@@ -45,7 +45,7 @@ def cara_xeno(ruta, ojos='normal', boca='sonrisa', cejas='normal', mira=(0, 0), 
     al, inc = dict(normal=(0, 0), arriba=(-34, 0), triste=(-6, -26), bravo=(20, 30), duda=(0, 0))[cejas]
     for q in (-1, 1):
         x = cx + q * ox; y = ey - 178 + al - (34 if cejas == 'duda' and q == 1 else 0); a = (x - 70, y + (inc if q > 0 else -inc) * 1.0 + 10); b = (x, y - 22); c = (x + 70, y + (-inc if q > 0 else inc) + 10)
-        L.curva(a, b, c, (30, 24, 38, 255), 36)
+        L.curva(a, b, c, tuple(int(ceja[i:i+2], 16) for i in (1, 3, 5)) + (255,), 36)
         if q == 1: L.linea([(x + 22, y - 34), (x + 38, y + 30)], (0, 0, 0, 0), 15)
     L.curva((cx - 20, ey + 128), (cx, ey + 146), (cx + 20, ey + 128), (206, 140, 122, 255), 11)
     my = ey + 268; R = (124, 26, 44, 255); T = (250, 112, 124, 255); B = (255, 255, 255, 255)
@@ -66,6 +66,8 @@ def cara_xeno(ruta, ojos='normal', boca='sonrisa', cejas='normal', mira=(0, 0), 
     elif boca == 'm': L.linea([(cx - 42, my), (cx + 42, my)], NEG, 25)
     elif boca == 'grito': L.elipse(cx, my + 10, 96, 96, NEG); L.elipse(cx, my + 10, 83, 83, R); L.elipse(cx, my + 62, 54, 30, T)
     elif boca == 'ondas': L.linea([(cx - 90 + 30*i, my + (16 if i % 2 else -16)) for i in range(7)], NEG, 23)
+    if arrugas:
+        for q in (-1, 1): [L.curva((cx + q*(332+k*6), ey - 40 + k*38), (cx + q*(364+k*6), ey - 36 + k*42), (cx + q*(388+k*4), ey - 46 + k*56), (196, 168, 160, 255), 11) for k in (0, 1)]; L.curva((cx + q*205 - 62, ey + 142), (cx + q*205, ey + 166), (cx + q*205 + 62, ey + 142), (206, 178, 170, 255), 10)
     if extra == 'sudor': L.elipse(cx + 400, ey - 60, 26, 34, (120, 200, 255, 255)); L.poli([(cx + 376, ey - 74), (cx + 424, ey - 74), (cx + 400, ey - 130)], (120, 200, 255, 255)); L.elipse(cx + 391, ey - 52, 7, 11, B)
     if extra == 'lagrima':
         for q in (-1, 1): L.elipse(cx + q*ox + q*50, ey + 150, 22, 32, (110, 196, 255, 255)); L.poli([(cx + q*ox + q*50 - 20, ey + 140), (cx + q*ox + q*50 + 20, ey + 140), (cx + q*ox + q*50, ey + 84)], (110, 196, 255, 255))

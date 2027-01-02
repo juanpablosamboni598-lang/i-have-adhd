@@ -51,3 +51,9 @@ def canica_s(n=5, f=2600, oro=False, salto=.24): # firma del 002: rebotes que se
     return b
 def muchas(d, por_s=70, crece=True): # avalancha de canicas
     b = np.zeros(int((d+.3)*SR)); [pon(b, tic(rng.uniform(1700, 3600), rng.uniform(.15, .6)), x) for x in d*rng.uniform(0, 1, int(d*por_s))**(.8 if crece else 1.6)]; return b/np.abs(b).max()*.6
+def toc(f=165, v=1.): # nudillos en una puerta de madera: firma del 003
+    t = np.arange(int(.22*SR))/SR; y = sum(a*np.sin(2*np.pi*f*k*t)*np.exp(-t*c) for k, a, c in ((1, 1, 26), (2.3, .55, 42), (4.1, .30, 70))) + .5*filtro(rng.standard_normal(len(t)), 'low', 1800)*np.exp(-t*160); k = 60; y[:k] *= np.linspace(0, 1, k); return y*v*.5
+def tocan(n=3, paso=.16, f=165): # tres golpes; lentos y suaves para el viejito
+    b = np.zeros(int((n*paso + .4)*SR)); [pon(b, toc(f*(1 + .02*i)), paso*i) for i in range(n)]; return b
+def cuac(d=.20, f=480): # pato de mentira: diente de sierra con nariz
+    t = np.arange(int(d*SR))/SR; g = f*(1 - .35*t/d); p = 2*np.pi*np.cumsum(g)/SR; y = sum(np.sin(p*k)/k**.7 for k in range(1, 14))*np.sin(np.pi*np.minimum(1, t/d))**.6; return filtro(filtro(y, 'low', 2600), 'high', 500)*.28
