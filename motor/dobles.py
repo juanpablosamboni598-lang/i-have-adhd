@@ -1,11 +1,18 @@
 """Dobles de Xeno y utilería del 003: accesorios que cuelgan de la cabeza o la espalda, Xeno viejo, Nico, pan, pato y canasto."""
 from canicas import *
 ZF = ZT + .345   # centro de la cabeza
-def pon(s, objs, donde='cabeza', n='extra'): o = hornea(objs, n); cuelga([o], s.J[donde]); return o
+def pon(s, objs, donde='cabeza', n='extra'):
+    """Cuelga piezas medidas a escala 1, aunque el muñeco ya esté encogido."""
+    o = hornea(objs, n); k = s.J['raiz'].scale.copy(); s.J['raiz'].scale = (1, 1, 1); cuelga([o], s.J[donde]); s.J['raiz'].scale = k; return o
+def rodillas(s, col):
+    """Tapas del color del pantalón para cuando se sienta con las piernas colgando. Escondidas el resto del tiempo."""
+    s.rod = [pon(s, [bloque('r', (.325*q, 0, .60), (.63, .605, .07), mat(col, .82, .17), .03)], 'pierna' + l, 'rodilla') for q, l in ((-1, 'I'), (1, 'D'))]
+    for o in s.rod: o.hide_render = True
+    return s
 def _gira(o, *r): o.rotation_euler = [math.radians(q) for q in r]; return o
 def xeno_curita():
-    s = xeno('curita'); m = mat('#E9A877', .7, .05); b = lambda c, t, g, mm=m: _gira(bloque('c', c, t, mm, .02), 0, g, 0)
-    pon(s, [b((0, -.372, ZF - .085), (.34, .05, .115), 24), b((0, -.380, ZF - .085), (.34, .05, .115), -24), b((0, -.392, ZF - .085), (.13, .05, .12), 0, mat('#F7D9BC', .8))]); return s
+    s = xeno('curita'); _t = lambda c, t, m: _gira(bloque('c', c, t, m, .02), 0, -22, 0)
+    pon(s, [_t((0, -.372, ZF - .085), (.30, .05, .10), mat('#E39A62', .7, .05)), _t((0, -.386, ZF - .085), (.11, .05, .105), mat('#FFE6CC', .8))]); return s
 def xeno_quemado():
     s = xeno('quemado', verde='#1B7F3D', negro='#2A2422', ama='#8A5A1E'); h = mat('#15110F', .95)
     pon(s, [superelipse('q', c, t, h, .9, 1, N=14, K=8) for c, t in (((-.30, -.24, ZF + .42), (.26, .22, .16)), ((.26, -.20, ZF + .50), (.30, .26, .16)), ((.02, .18, ZF + .545), (.34, .30, .10)))] + [_gira(bloque('t', c, (.11, .03, .05), mat('#6B5F5C', .95), .012), 0, g, 0) for c, g in (((-.25, -.362, ZF - .16), 20), ((.22, -.366, ZF - .20), -15), ((.05, -.374, ZF - .09), 35))])
@@ -19,19 +26,19 @@ def pato_p():
     cuelga([k], c); return c, k
 def xeno_pato():
     s = xeno('patito'); c, k = pato_p(); c.location = (0, .0, ZF + .50); cuelga([c], s.J['cabeza']); s.pato_k = k
-    pon(s, [_gira(superelipse('pl', p, (.07, .03, .20), mat('#FFFFFF', .9), .9, .8, N=12, K=8), 0, g, 0) for p, g in (((-.5, -.34, 1.95), 30), ((.38, -.34, 1.62), -40), ((.1, -.345, 1.42), 15))], 'torso'); return s
+    return s
 def xeno_cama():
     """Lleva la cama de pie en la espalda, como caparazón."""
     s = xeno('encamado'); m, a, c = mat('#8A5A34', .7, .1), mat('#CFE4FF', .9, .05), mat('#3FA65F', .95, .15); y = .62
     pon(s, [bloque('b', (0, y + .30, 1.75), (1.9, .22, 2.9), m, .05), bloque('c', (0, y + .08, 1.75), (1.78, .26, 2.78), mat('#FFFFFF', .9, .05), .08), bloque('m', (0, y - .0, 1.15), (1.86, .30, 1.55), c, .07), bloque('a', (0, y - .08, 2.82), (1.1, .22, .46), a, .08), bloque('r', (0, y + .12, 3.28), (2.0, .62, .18), mat('#A9683A', .7, .1), .05)] + [bloque('p', (q*.80, y - .02, .36), (.16, .5, .16), m, .03) for q in (-1, 1)] + [bloque('co', (q*.50, -.02, 1.72), (.13, .74, .92), mat('#FFF6E0', .9), .03) for q in (-1, 1)], 'torso', 'cama'); return s
 def xeno_viejo():
-    s = xeno('viejo', verde='#7FAE8E', verde2='#5B8A6C', azul='#5B6690', negro='#4A4754', ama='#E3C777', cpelo='#F1EEEA', cara=dict(ceja='#D9D4CE', arrugas=True)); b = mat('#F6F3EF', .85, .12)
-    pon(s, [superelipse('barba', (0, -.27, ZF - .39), (.56, .30, .30), b, .8, .9)] + [superelipse('pb', (q*.24, -.26, ZF - .27), (.20, .26, .26), b, .8, .9) for q in (-1, 1)] + [superelipse('pc', (0, -.28, ZF - .54), (.30, .22, .24), b, .8, .9)]); return s
+    s = xeno('viejo', verde='#7FAE8E', verde2='#5B8A6C', azul='#5B6690', negro='#4A4754', ama='#E3C777', cpelo='#C3CCDA', cara=dict(ceja='#A9B4C6', arrugas=True)); b = mat('#C3CCDA', .85, .14)
+    pon(s, [superelipse('barba', (0, -.25, ZF - .42), (.64, .32, .30), b, .7, .9), superelipse('punta', (0, -.27, ZF - .60), (.42, .26, .34), b, .8, .9)]); return s
 def gorro_lana(s, col='#7B4BB3', pom='#FF9A2E'):
     """Gorro morado con pompón: la pista que une a Nico niño con Nico viejo."""
     L = [superelipse('g', (0, .03, ZF + .17), (.90, .86, .80), mat(col, .9, .2), .8, .92, 0.), superelipse('b', (0, .02, ZF + .20), (.95, .91, .20), mat('#5F3592', .95, .2), .5, .92), superelipse('p', (0, .03, ZF + .64), (.30, .30, .28), mat(pom, .95, .25), 1, 1)]
     return pon(s, L, n='gorro')
-def nico(): s = vecino('nico', '#C98F66', '#E3A32B', '#3F6FB5', '#6B3E22', '#2B1A14', 'saco', '#F7E9C8', '#FFFFFF', dict(rubor='#E8795E', cejas='#2B1A14'), 'corto', alto=.84); s.alto = .84; gorro_lana(s); return s
+def nico(): s = vecino('nico', '#C98F66', '#E3A32B', '#3F6FB5', '#6B3E22', '#2B1A14', 'saco', '#F7E9C8', '#FFFFFF', dict(rubor='#E8795E', cejas='#2B1A14'), 'liso', alto=.84); s.alto = .84; gorro_lana(s); return s
 def nico_viejo():
     s = vecino('nicov', '#C98F66', '#E3A32B', '#3F6FB5', '#6B3E22', '#F1EEEA', 'saco', '#F7E9C8', '#FFFFFF', dict(rubor='#E8795E', cejas='#F1EEEA', arrugas=True), 'lados', alto=.97); s.alto = .97; gorro_lana(s); b = mat('#F6F3EF', .85, .12)
     pon(s, [superelipse('barba', (0, -.28, ZF - .37), (.52, .26, .24), b, .8, .9)] + [superelipse('pb', (q*.27, -.22, ZF - .24), (.16, .24, .26), b, .8, .9) for q in (-1, 1)]); return s
