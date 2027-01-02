@@ -119,7 +119,7 @@ def _(t, d, T): viejos(t); A('viejo', t, (-1.15, .2, 0), 8, 'come', torso=(5, 0,
 def _(t, d, T):
     R.lugar('fachadas'); noche(); P_(82); R.foco = 2.5
     for n, x, y, z in (('patito', .34, 3.95, .15),): A(n, t, (x, y, z), 0, 'quieto', cab=(0, 0, -x*20), boca='o', ojos='grande', cejas='arriba')
-    gira_pato(0); A('xeno', t, (-.62, 1.9, .23), 6, 'quieto', 'ofrece', .5*reb(t, .4, .7), T=T, habla='f4', boca='triste', ojos='normal', cejas='triste'); C(t/d, (.2, -5.4, 2.6), (-.15, 2.5, 2.3), (.1, -4.5, 2.65), (-.15, 2.5, 2.4))
+    gira_pato(0); A('xeno', t, (-.62, 2.2, .23), 6, 'quieto', 'ofrece', .5*reb(t, .4, .7), T=T, habla='f4', boca='triste', ojos='normal', cejas='triste'); C(t/d, (.2, -5.4, 2.6), (-.15, 2.5, 2.3), (.1, -4.5, 2.65), (-.15, 2.5, 2.4))
 @plano('f5')
 def _(t, d, T): R.lugar('calle'); noche(); U('luzf', (1.75, 1.4, 0), k=1.05); q = V.ini('f5', 2) - V.ini('f5'); A('viejo', t, (0, .2, 0), 0, 'quieto', 'palma', reb(t, q, q + .3), torso=(6, 0, 0), cab=(-3 + 5*sua(t, q, q + .3), 0, 4), T=T, habla='f5', boca='sonrisa', ojos='normal', cejas='normal'); C(sua(t, 0, d), (.15, -5.0, 2.4), (0, 0, 2.2), (.1, -3.3, 2.5), (0, 0, 2.42))
 @plano('f6')
@@ -146,9 +146,9 @@ def regado(): # lo que quedó en el suelo
     muchas('fru', [(x if abs(x) > .95 or y > 1.6 else (1.3 if x > 0 else -1.3) + x*.5, y, z, r) for x, y, z, r in PISO]); U('can0', (-1.75, .9, .36), (86, 0, 30), .9); U('can1', (1.8, 1.0, .36), (80, 0, -40), .9); U('can2', (1.35, -.9, .36), (84, 0, 70), .8)
 @plano('g3', 5)
 def _(t, d, T): R.lugar('plaza'); L(); regado(); h = V.ini('g3', 7) - V.ini('g3', 5) + .1; z = max(1.98, 4.6 - 2.6*(t/h)**2); A('alcalde', t, (0, 1.0, -.76), 0, 'sienta', cab=(5*math.exp(-max(0, t - h)*7)*(t > h), 0, 0), boca='grito' if t < h else 'seria', ojos='aro'); U('torta', (0, .95, z + .55), (180, 0, 0), .86); C(t/d, (.2, -6.6, 2.1), (0, 1, 1.5), (.15, -5.8, 2.1), (0, 1, 1.5))
-def risas(t, y=3.3, xt=0): [A(n, t + i*.2, (x, y + .5*(i % 2), 0), -x*9, p, q, .5 + .5*sin(t*11 + i*2), torso=(5*sin(t*11 + i), 0, 0), boca='risa', ojos='feliz') for i, (n, x, p, q) in enumerate((('tono', -1.9, 'pecho', 'encoge'), ('tila', xt, 'senala', 'senala'), ('alcalde', 1.9, 'encoge', 'pecho')))]
+def risas(t, y=3.3, xt=0, x0=1.9): [A(n, t + i*.2, (x, y + .5*(i % 2), 0), -x*9, p, q, .5 + .5*sin(t*11 + i*2), torso=(5*sin(t*11 + i), 0, 0), boca='risa', ojos='feliz') for i, (n, x, p, q) in enumerate((('tono', -x0, 'pecho', 'encoge'), ('tila', xt, 'senala', 'senala'), ('alcalde', x0, 'encoge', 'pecho')))]
 @plano('g4')
-def _(t, d, T): R.lugar('plaza'); L(); risas(t, 2.0); U('torta', (1.95, 1.9, 3.28), (180, 0, 0), .7); C(t/d, (0, -9.6, 1.9), (0, 2, 1.95), (0, -8.8, 1.9), (0, 2, 2.0))
+def _(t, d, T): R.lugar('plaza'); L(); risas(t, 2.0, x0=2.75); U('torta', (2.80, 1.9, 3.28), (180, 0, 0), .7); C(t/d, (0, -15.4, 2.1), (0, 2, 1.95), (0, -14.6, 2.1), (0, 2, 2.0))
 def sentado(t, **k): return A('xeno', t, (0, .2, -.76), 0, 'sienta', **k)
 @plano('g4', 3)
 def _(t, d, T): R.lugar('plaza'); L(); regado(); risas(t, xt=.95); sentado(t, cab=(4, 0, 22*sin(t*5)), boca='ondas', ojos='chico', cejas='triste', mira=(.9*sin(t*5), 0)); R.foco = 1.2; C(t/d, (.1, -5.4, 1.6), (0, .2, 1.5), (.05, -4.6, 1.65), (0, .2, 1.6))
@@ -159,12 +159,12 @@ def _(t, d, T): R.lugar('plaza'); L(**TARDE); regado(); sentado(t, cab=(10 - 8*s
 def _(t, d, T): R.lugar('plaza'); L(**TARDE); k = sua(t, .05, .55); A('nico', t, (-.62, 1.5 - .7*k, 0), 0, 'quieto', 'da', k, torso=(14, 0, 0), boca='seria', ojos='punto', vivo=.5); R.foco = .9; C(t/d, (.24, -2.9, 1.55), (.20, .2, 1.22), (.22, -2.6, 1.5), (.19, .2, 1.22))
 @plano('h2')
 def _(t, d, T): R.lugar('plaza'); L(**TARDE); k = sua(t, 0, .35); A('nico', t, (-.62, .8, 0), 0, 'da', torso=(14, 0, 0), T=T, habla='h2', boca='sonrisa', ojos='punto', inc=16, cab=(0, 0, 8)); C(k, (.22, -2.6, 1.5), (.19, .2, 1.22), (-.1, -5.0, 1.9), (-.30, .5, 1.80))
-def dos(t, kx, kn): R.lugar('plaza'); L(**TARDE); regado(); A('xeno', t, (-.92, .4, -.76), 16, 'sienta', **kx); A('nico', t, (.98, .4, -.62), -16, 'sienta', **kn)
+def dos(t, kx, kn): R.lugar('plaza'); L(**TARDE); regado(); U('can2', (2.75, -.2, .36), (84, 0, 70), .8); A('xeno', t, (-1.28, .4, -.76), 16, 'sienta', **kx); A('nico', t, (1.28, .4, -.62), -16, 'sienta', **kn)
 @plano('h3')
-def _(t, d, T): dos(t, dict(T=T, habla='h3', boca='lado', ojos='normal', cejas='triste', mira=(.6, .4), cab=(6, 0, 12)), dict(boca='sonrisa', ojos='punto', mira=(-.5, 0), cab=(0, 0, -14), a='sientacome', k=1)); U('pan', mano_('nico'), (0, 0, 4), .65); C(t/d, (.1, -7.4, 1.9), (0, .3, 1.25), (.05, -6.9, 1.9), (0, .3, 1.28))
+def _(t, d, T): dos(t, dict(T=T, habla='h3', boca='lado', ojos='normal', cejas='triste', mira=(.6, .4), cab=(6, 0, 12)), dict(boca='sonrisa', ojos='punto', mira=(-.5, 0), cab=(0, 0, -14), a='sientacome', k=1)); U('pan', mano_('nico'), (0, 0, 4), .65); C(t/d, (.1, -9.3, 2.0), (0, .3, 1.25), (.05, -8.8, 2.0), (0, .3, 1.28))
 @plano('h4')
 def _(t, d, T):
-    q = V.ini('h4', 1) - V.ini('h4'); k = sua(t, q + .15, q + .75); e = .22*sua(t, 0, .25); dos(t, dict(boca='seria' if t < q + .3 else 'sonrisa', ojos='grande', cejas='arriba', mira=(.6, .4), cab=(4, 0, 12), a='sientarecibe', k=k), dict(T=T, habla='h4', boca='sonrisa', ojos='punto', mira=(-.5, 0), cab=(0, 0, -14), a='sientada', k=1)); U('mi', mano_('nico'), (0, 0, 4), .7); U('md', mez(mano_('nico', 'I'), mano_('xeno'), k), (0, 0, 4), .7); C(t/d, (.05, -7.3, 2.0), (0, .2, 1.3), (0, -6.6, 2.0), (0, .2, 1.35))
+    q = V.ini('h4', 1) - V.ini('h4'); k = sua(t, q + .15, q + .75); e = .22*sua(t, 0, .25); dos(t, dict(boca='seria' if t < q + .3 else 'sonrisa', ojos='grande', cejas='arriba', mira=(.6, .4), cab=(4, 0, 12), a='sientarecibe', k=k), dict(T=T, habla='h4', boca='sonrisa', ojos='punto', mira=(-.5, 0), cab=(0, 0, -14), a='sientada', k=1)); U('mi', mano_('nico'), (0, 0, 4), .7); U('md', mez(mano_('nico', 'I'), mano_('xeno'), k), (0, 0, 4), .7); C(t/d, (.05, -9.2, 2.1), (0, .2, 1.3), (0, -8.5, 2.1), (0, .2, 1.35))
 # ---- i: el gorro
 @plano('i1')
 def _(t, d, T):

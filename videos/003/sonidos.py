@@ -4,7 +4,7 @@ from sonido import *
 T = json.load(open(AQ + '/tiempos.json')); L = T['lineas']; D = T['dur']; VO, OUT = sys.argv[1:3]; SFX = os.environ.get('SFX', '/home/user/i-have-adhd/assets/sfx')
 I = lambda l, w=0, d=0: (L[l]['palabras'][w][0] if w else L[l]['ini']) + d
 n = int(D*SR); voz, E = np.zeros(n), np.zeros(n)
-for k, l in L.items(): y, _ = sf.read(f'{VO}/{k}.wav'); pon(voz, y, l['ini'], 0 if l['quien'] == 'xeno' else -1)
+for k, l in L.items(): y, _ = sf.read(f'{VO}/{k}.wav'); pon(voz, y, l['ini'], {'xeno': 0, 'nico': -4}.get(l['quien'], -1))
 usa = {}
 def S(t, f, db, d=None, vel=1): usa[f] = 1; pon(E, archivo(f'{SFX}/{f}.mp3', d, vel), t, db)
 e = lambda t, y, db: pon(E, y, t, db)
