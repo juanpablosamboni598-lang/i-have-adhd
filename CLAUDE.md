@@ -37,6 +37,7 @@ trend-researcher → storytelling-director → scriptwriter → voice-producer �
 - Horarios por defecto: YouTube 8:00 pm, Facebook 10:00 am. Se ajustan con los números de las 48 horas.
 - Los .mp4 dentro del proyecto no se pueden adjuntar ni copiar (regla de permisos). Los videos para el dueño se montan en la carpeta temporal, con su permiso del 28 dic.
 - 1 ene: Short 002 "Las canicas del olvido" con APROBADO. YouTube 1 ene 8:00 pm; Facebook necesita que el dueño acepte un permiso en pantalla (Buffer): pedirlo cuando esté presente, porque si nadie responde la sesión se queda quieta.
+- 1 ene: Short 003 "Era yo" con APROBADO en la segunda revisión (la primera lo vetó por brazos cruzados). YouTube 2 ene 8:00 pm; Facebook pendiente del mismo permiso.
 - Otra sesión del dueño ("Viral Shorts y Reels strategy") hace otra prueba, x01, en `videos-geopolitica`. El dueño elige.
 
 ## Cómo se hace un Short (motor propio)
@@ -58,3 +59,8 @@ trend-researcher → storytelling-director → scriptwriter → voice-producer �
 - El golpe se pone en el contacto: `.10 + sqrt(2*(altura)/11)` después de soltar.
 - Subtítulos: la palabra que nombra un color sale en ese color. `alturas.json` sube los que tapan algo.
 - `motor/canicas.py`: canicas sueltas o en masa, frascos, esfera de recuerdo, casas, sala y colección.
+- `motor/dobles.py`: varios Xenos a la vez (curita, quemado, pato, cama, viejito), Nico, panes, canastos.
+- Dos personajes juntos con brazos extendidos: 2,5 unidades entre centros si están sentados y 2,75 de pie; con menos, los brazos se atraviesan. Mirarlo al 10, 50 y 90 % del plano.
+- Objeto en la mano: posición con `mano_()`, no a ojo. De pie sobre un escalón: comprobar que la sombra toca los pies.
+- Personaje caído cerca de la cámara: el subtítulo va a 0,81 en `alturas.json` para no tapar la boca.
+- `mezcla()` normaliza al final: bajar una voz secundaria en `sonidos.py` apenas se nota; habría que igualarla después.
