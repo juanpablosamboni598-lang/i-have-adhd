@@ -36,6 +36,7 @@ trend-researcher → storytelling-director → scriptwriter → voice-producer �
 - Tarea diaria activa a las 7:43 pm (Bogotá): hace 1 Short de Xeno y lo programa sin preguntar (autorizado por el dueño el 28 dic: "Publica sin preguntar"). Condición: `quality-controller` da APROBADO a la versión final. Después se le envía el video con título y horas. Vale solo para los Shorts diarios de Xeno en jxseng y Quatoom.
 - Horarios por defecto: YouTube 8:00 pm, Facebook 10:00 am. Se ajustan con los números de las 48 horas.
 - Los .mp4 dentro del proyecto no se pueden adjuntar ni copiar (regla de permisos). Los videos para el dueño se montan en la carpeta temporal, con su permiso del 28 dic.
+- 1 ene: Short 002 "Las canicas del olvido" con APROBADO. YouTube 1 ene 8:00 pm; Facebook necesita que el dueño acepte un permiso en pantalla (Buffer): pedirlo cuando esté presente, porque si nadie responde la sesión se queda quieta.
 - Otra sesión del dueño ("Viral Shorts y Reels strategy") hace otra prueba, x01, en `videos-geopolitica`. El dueño elige.
 
 ## Cómo se hace un Short (motor propio)
@@ -46,4 +47,14 @@ trend-researcher → storytelling-director → scriptwriter → voice-producer �
 5. Render: modo `tramo:i/n`, ancho 576, 5 muestras, tres procesos a la vez; cerca de 2,3 s por imagen y unos 80 minutos por video. Solo unos planos: `tramo:0/3:6,9`.
 6. Sonido: `videos/<id>/sonidos.py` (música y nube propias, efectos CC0, licencias en `licencias.csv`).
 7. `motor/subtitulos.py` y `motor/montar.py` → 1080x1920, -14 LUFS.
-8. Lanzar `quality-controller` antes de mostrarlo: en el 001 encontró un parecido y un error de historia que no se veían.
+8. Lanzar `quality-controller` dos veces: con la hoja antes del render (en el 002 corrigió 17 puntos sin repetir render) y sobre el video final.
+9. Arreglar solo unos planos: renderizarlos a otra carpeta con `tramo:0/4:<planos>`, copiar encima y volver a montar.
+
+## Lecciones del motor
+- Cada proceso de render con su carpeta `XENO_TMP`: si la comparten, se mezclan texturas.
+- Personajes con falda: no usar `anda`, las piernas atraviesan la tela.
+- Objeto que cae y llega a la mano: seguir su recorrido completo, nunca saltar de un sitio a otro.
+- Puertas: el plano empieza ya abierta si hay alguien en el hueco.
+- El golpe se pone en el contacto: `.10 + sqrt(2*(altura)/11)` después de soltar.
+- Subtítulos: la palabra que nombra un color sale en ese color. `alturas.json` sube los que tapan algo.
+- `motor/canicas.py`: canicas sueltas o en masa, frascos, esfera de recuerdo, casas, sala y colección.
