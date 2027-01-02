@@ -1,0 +1,248 @@
+[
+ {
+  "id": "a1",
+  "quien": "xeno",
+  "texto": "Anoche tocaron a mi puerta, y era yo.",
+  "emocion": "asombro"
+ },
+ {
+  "id": "a2",
+  "quien": "xeno",
+  "texto": "Yo, pero del día siguiente, con una curita en la nariz.",
+  "emocion": "divertido"
+ },
+ {
+  "id": "a3",
+  "quien": "xeno",
+  "texto": "Me dijo: mañana no vayas a la plaza.",
+  "emocion": "misterio"
+ },
+ {
+  "id": "a4",
+  "quien": "xeno",
+  "texto": "Te caes, se ríen todos, y sales corriendo.",
+  "emocion": "vergüenza"
+ },
+ {
+  "id": "b1",
+  "quien": "xeno",
+  "texto": "Fácil. Mañana no salgo.",
+  "emocion": "chulo"
+ },
+ {
+  "id": "b2",
+  "quien": "xeno",
+  "texto": "Y tocaron otra vez.",
+  "emocion": "seco"
+ },
+ {
+  "id": "b3",
+  "quien": "xeno",
+  "texto": "Era yo, con la gorra quemada.",
+  "emocion": "divertido"
+ },
+ {
+  "id": "b4",
+  "quien": "xeno",
+  "texto": "En casa tampoco. Quise hacer un huevo.",
+  "emocion": "culpa cómica"
+ },
+ {
+  "id": "c1",
+  "quien": "xeno",
+  "texto": "Bueno, entonces voy al parque.",
+  "emocion": "confiado"
+ },
+ {
+  "id": "c2",
+  "quien": "xeno",
+  "texto": "Tocaron. Era yo, con un pato en la cabeza.",
+  "emocion": "risa"
+ },
+ {
+  "id": "c3",
+  "quien": "xeno",
+  "texto": "Al parque tampoco. Y no preguntes.",
+  "emocion": "seco"
+ },
+ {
+  "id": "d1",
+  "quien": "xeno",
+  "texto": "Listo. Me escondo debajo de la cama.",
+  "emocion": "prisa"
+ },
+ {
+  "id": "d2",
+  "quien": "xeno",
+  "texto": "Tocaron.",
+  "emocion": "seco"
+ },
+ {
+  "id": "d3",
+  "quien": "xeno",
+  "texto": "Ese traía la cama puesta.",
+  "emocion": "risa"
+ },
+ {
+  "id": "e1",
+  "quien": "xeno",
+  "texto": "A medianoche, en mi casa, éramos cinco.",
+  "emocion": "cansado"
+ },
+ {
+  "id": "e2",
+  "quien": "xeno",
+  "texto": "Comiéndose mi pan y peleando.",
+  "emocion": "molesto"
+ },
+ {
+  "id": "e3",
+  "quien": "xeno",
+  "texto": "¡Es culpa tuya!",
+  "emocion": "grito"
+ },
+ {
+  "id": "e3b",
+  "quien": "xeno",
+  "texto": "¡No, tuya!",
+  "emocion": "grito"
+ },
+ {
+  "id": "e4",
+  "quien": "xeno",
+  "texto": "Y todos tenían razón.",
+  "emocion": "risa"
+ },
+ {
+  "id": "f1",
+  "quien": "xeno",
+  "texto": "Entonces tocaron otra vez. Despacito.",
+  "emocion": "misterio"
+ },
+ {
+  "id": "f2",
+  "quien": "xeno",
+  "texto": "Era yo, pero viejito.",
+  "emocion": "asombro"
+ },
+ {
+  "id": "f3",
+  "quien": "xeno",
+  "texto": "Venía con un señor que yo no conocía.",
+  "emocion": "misterio"
+ },
+ {
+  "id": "f4",
+  "quien": "xeno",
+  "texto": "¿Qué nos salió mal?, le pregunté.",
+  "emocion": "preocupado"
+ },
+ {
+  "id": "f5",
+  "quien": "viejo",
+  "texto": "Nada, muchacho. Mañana ve a la plaza.",
+  "emocion": "calmado y cariñoso"
+ },
+ {
+  "id": "f6",
+  "quien": "xeno",
+  "texto": "¿Y ya no me caigo?",
+  "emocion": "esperanza"
+ },
+ {
+  "id": "f7",
+  "quien": "viejo",
+  "texto": "Te caes horrible.",
+  "emocion": "divertido"
+ },
+ {
+  "id": "f8",
+  "quien": "viejo",
+  "texto": "Pero esta vez, no salgas corriendo.",
+  "emocion": "tierno y firme"
+ },
+ {
+  "id": "g1",
+  "quien": "xeno",
+  "texto": "Así que hoy fui a la plaza.",
+  "emocion": "valor"
+ },
+ {
+  "id": "g2",
+  "quien": "xeno",
+  "texto": "Me caí. Fue horrible.",
+  "emocion": "golpe"
+ },
+ {
+  "id": "g3",
+  "quien": "xeno",
+  "texto": "Tumbé una torta, tres canastos y al alcalde.",
+  "emocion": "risa"
+ },
+ {
+  "id": "g4",
+  "quien": "xeno",
+  "texto": "Todos se rieron. Yo quería correr.",
+  "emocion": "vergüenza"
+ },
+ {
+  "id": "g5",
+  "quien": "xeno",
+  "texto": "Pero me quedé.",
+  "emocion": "valor"
+ },
+ {
+  "id": "h1",
+  "quien": "xeno",
+  "texto": "Y vi una mano.",
+  "emocion": "emocion"
+ },
+ {
+  "id": "h2",
+  "quien": "nico",
+  "texto": "¿Te dolió mucho?",
+  "emocion": "dulce"
+ },
+ {
+  "id": "h3",
+  "quien": "xeno",
+  "texto": "Solo el orgullo.",
+  "emocion": "tímido"
+ },
+ {
+  "id": "h4",
+  "quien": "nico",
+  "texto": "Toma, te doy la mitad.",
+  "emocion": "dulce"
+ },
+ {
+  "id": "i1",
+  "quien": "xeno",
+  "texto": "Ese gorro yo ya lo había visto.",
+  "emocion": "giro"
+ },
+ {
+  "id": "i2",
+  "quien": "xeno",
+  "texto": "Anoche, en mi puerta.",
+  "emocion": "emocion"
+ },
+ {
+  "id": "i3",
+  "quien": "xeno",
+  "texto": "El de la curita nunca vio esa mano.",
+  "emocion": "emocion"
+ },
+ {
+  "id": "i4",
+  "quien": "xeno",
+  "texto": "Casi pierdo a mi mejor amigo por no pasar vergüenza.",
+  "emocion": "ternura"
+ },
+ {
+  "id": "j1",
+  "quien": "xeno",
+  "texto": "¿Y tú? ¿Cómo conociste al tuyo?",
+  "emocion": "cercano"
+ }
+]
