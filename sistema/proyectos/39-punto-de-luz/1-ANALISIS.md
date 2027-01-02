@@ -1,6 +1,6 @@
 # Paso 1 · Análisis y estilo «Punto de luz»
 
-Estado: **esperando aprobación del usuario.** Formato: vertical 1080×1920, máximo 2 minutos.
+Estado: **aprobado por el usuario.** Formato: vertical 1080×1920, máximo 2 minutos.
 Método: capturas cada 0,4 s, tres tramos a 15 cuadros/s, oído con Gemini, voz transcrita con Whisper y golpes medidos en el audio.
 Los BPM y la lista de efectos son aproximados. Las herramientas son deducción.
 

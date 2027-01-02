@@ -1,0 +1,37 @@
+<!doctype html><meta charset=utf-8><title>...</title><style>
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(/home/user/tiktok-marcas/motorweb/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:"Inter Tight";font-weight:800;src:url(/home/user/tiktok-marcas/motorweb/node_modules/@fontsource/inter-tight/files/inter-tight-latin-800-normal.woff2)}
+@font-face{font-family:"Inter Tight";font-weight:600;src:url(/home/user/tiktok-marcas/motorweb/node_modules/@fontsource/inter-tight/files/inter-tight-latin-600-normal.woff2)}
+body{margin:0;background:#000}canvas{display:block}</style><canvas id=k></canvas><script src="personajes.js"></script><script>
+const F=[['estratega','El Estratega','PAYPAL · PALANTIR','Peter Thiel',['Piensa diez','jugadas antes'],'Abrigo abierto y caballo de ajedrez',['JUGADA','PENSAR','VIGILAR'],'jugada'],
+['ausente','El Ausente','NO LLEGÓ A LA FOTO','Elon Musk',['Un hueco que','se llena de luz'],'Mochila de tanques y cohete',['LANZAR','LLEGAR','FLOTAR'],'lanzar'],
+['conector','El Conector','LINKEDIN','Reid Hoffman',['Une a todos','con hilos de luz'],'Bufanda al viento e hilos',['CONECTAR','TEJER','LANZAR'],'conectar'],
+['video','Los del video','YOUTUBE','Chen, Hurley y Karim',['Uno graba, otro oye,','otro muestra'],'Cámara, micrófono y pantalla',['GRABAR','MOSTRAR','CELEBRAR'],'reposo'],
+['resenas','Los de las reseñas','YELP','Stoppelman y Simmons',['El alto puntúa,','el bajo opina'],'Estrella, sombrero y globo',['PUNTUAR','ABRAZAR','ENTREGAR'],'reposo']];
+const W=1080,A=1000,CAB=300,GR=1250,PT=640,H=CAB+A*5+GR+PT;k.width=W;k.height=H;const c=k.getContext('2d'),{COL}=PDL;
+const ser=n=>`italic ${n}px "Instrument Serif"`,neg=(n,w=800)=>`${w} ${n}px "Inter Tight"`;
+function T(s,x,y,f,col,al='left',gl=0){c.save();c.font=f;c.fillStyle=col;c.textAlign=al;if(gl){c.shadowColor=col;c.shadowBlur=gl}c.fillText(s,x,y);c.restore()}
+function cen(id,x,y,h,o){const N=PDL.nube(id,h,o);let a=1e9,b=-1e9;for(const v of N){a=Math.min(a,v.x);b=Math.max(b,v.x)}PDL.dibuja(c,id,x-(a+b)/2,y,h,o)}
+Promise.all([ser(40),neg(40),neg(40,600)].map(f=>document.fonts.load(f))).then(r=>{
+ c.fillStyle=COL.N;c.fillRect(0,0,W,H);
+ T('Los personajes',60,140,ser(104),COL.C);T('PUNTO DE LUZ · PASO 2',64,205,neg(34),COL.O);PDL.punto(c,950,140,44,{t:.2});
+ F.forEach(([id,nom,emp,quien,papel,rasgo,ges,pg],i)=>{const y=CAB+i*A,col=PDL.dibuja&&({estratega:COL.C,ausente:COL.O,conector:COL.V,video:COL.R,resenas:COL.A})[id],duo=id=='video'||id=='resenas';
+  c.fillStyle='#1a1714';c.beginPath();c.roundRect(30,y,W-60,A-30,36);c.fill();c.save();c.clip();PDL.halo(c,280,y+330,430,col,.2);c.restore();
+  // figura grande
+  const g=id=='video'?220:id=='resenas'?375:id=='ausente'?400:id=='conector'?430:470;
+  if(id=='ausente'){cen(id,165,y+585,330,{t:.3,pose:'hueco',modo:'contorno',lleno:.42});cen(id,410,y+585,345,{t:.3,pose:pg,giro:14})}else cen(id,duo?300:280,y+585,g,{t:.3,pose:pg,giro:duo?0:14});
+  T(nom,575,y+98,ser(nom.length>15?62:74),COL.C);T(emp,577,y+150,neg(emp.length>12?33:40),col);T(quien,577,y+196,neg(30,600),'#cfc4b5');papel.forEach((s,j)=>T(s,577,y+254+j*42,ser(40),COL.C));
+  const ph=id=='video'?104:id=='resenas'?160:190;c.globalAlpha=1;
+  cen(id,685,y+545,ph,{t:.3,hilos:true});cen(id,920,y+545,ph,{t:.3,giro:id=='video'?38:90});T('FRENTE',685,y+590,neg(26),'#a99c8c','center');T(id=='video'?'TRES CUARTOS':'PERFIL',920,y+590,neg(26),'#a99c8c','center');
+  c.fillStyle='#2c2621';c.fillRect(70,y+622,W-140,2);
+  PDL.GESTOS[id].forEach((q,j)=>{const x=205+j*335;cen(id,x,y+900,id=='video'?140:id=='resenas'?172:id=='ausente'&&j==0?172:195,{t:.32,pose:q});T(ges[j],x,y+945,neg(27),col,'center')});
+ });
+ // grupo
+ let y=CAB+A*5;T('El Grupo',60,y+95,ser(84),COL.C);T('13 EN LA FOTO Y UN HUECO',62,y+148,neg(34),COL.O);
+ c.save();c.beginPath();c.roundRect(30,y+185,W-60,GR-230,36);c.clip();c.fillStyle='#15100d';c.fillRect(0,y,W,GR);c.translate(0,y+GR-1510);PDL.grupo(c,{t:.4});c.restore();
+ T('Naranja apagado: los que no se nombran. En color: los que salen en la historia.',540,y+238,neg(26,600),'#cfc4b5','center');
+ // punto
+ y+=GR;T('El Punto',60,y+62,ser(84),COL.C);T('EL HILO DE TODA LA HISTORIA',62,y+112,neg(34),COL.O);
+ c.fillStyle='#1a1714';c.beginPath();c.roundRect(30,y+150,W-60,450,36);c.fill();c.save();c.clip();
+ [['reposo','REPOSO',48],['salto','SALTO',42],['moneda','MONEDA',52],['mensaje','MENSAJE',45],['persona','PERSONA',78]].forEach(([e,n,r],i)=>{const x=135+i*202;PDL.punto(c,x,e=='salto'?y+460:y+390,r,{de:e,t:e=='salto'?.3:e=='moneda'?.15:.2});T(n,x,y+560,neg(27),COL.C,'center')});c.restore();
+ document.title='ok fuentes:'+r.map(x=>x.length)})</script>
