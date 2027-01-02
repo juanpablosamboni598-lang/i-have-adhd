@@ -50,3 +50,11 @@ Mejor rendimiento del canal: 12:00-15:00 hora de Nueva York (posts de 875-1769 v
 - Siguen mandando siempre: voz Will, zona segura, cierre sin "síguenos", música CC BY con crédito, horario y no repetir marcas.
 - Lo propio: historia y guion. Nunca usar imágenes, clips, música ni efectos de las referencias, ni subirlas al repo (es público).
 - Antes de entregar: comparar fotogramas con las referencias en los mismos momentos (sistema/herramientas/hoja.py) y pasar la lista de la sección 8. Si faltan los videos de referencia, pedirlos al usuario.
+
+## ESTILO «PUNTO DE LUZ» (desde 02/01/2027) — propuesto, falta aprobación
+- Análisis, tabla, reglas e historia: sistema/proyectos/39-punto-de-luz/1-ANALISIS.md. Lámina: estilo.png en esa carpeta. Para este proyecto manda sobre los estilos anteriores.
+- Videos animados de historias reales de grandes marcas y fundadores. Vertical, máximo 2 minutos.
+- Todo nace de un punto naranja que se transforma; personajes de puntos sin cara ni parecido a personas reales; cometas de luz como enlace.
+- 11 agentes en .claude/agents/, coordinados por la sesión principal. control-calidad devuelve lo que no supere a las referencias.
+- Pasos, esperando aprobación en cada uno: 1 análisis y estilo (ENTREGADO), 2 personajes, 3 guion con tiempos, 4 video de prueba comparado con las referencias. No publicar sin aprobación.
+- Herramientas gratis primero; decir el costo antes. Voz: Will como narrador; otras voces solo si el usuario lo aprueba.

@@ -1,0 +1,27 @@
+<canvas id=k width=2280 height=1080></canvas><script>
+const c=k.getContext('2d'),N='#11100f',O='#ff6a2b',R='#ff3f6e',C='#f4eadb',V='#8d6bff',A='#ffc247';
+const r=n=>{const x=Math.sin(n*127.1)*43758.5;return x-Math.floor(x)};
+c.fillStyle='#000';c.fillRect(0,0,2280,1080);
+function panel(i,f){c.save();c.translate(20+i*565,60);c.beginPath();c.roundRect(0,0,540,960,26);c.clip();c.fillStyle=N;c.fillRect(0,0,540,960);f();
+ const g=c.createRadialGradient(270,480,250,270,480,640);g.addColorStop(0,'#0000');g.addColorStop(1,'#000a');c.fillStyle=g;c.fillRect(0,0,540,960);for(let j=0;j<5000;j++){c.fillStyle=`rgba(255,255,255,${r(j)*.05})`;c.fillRect(r(j+.3)*540,r(j+.7)*960,1.5,1.5)}c.restore()}
+function T(s,x,y,f,col,al='center',gl=0){c.font=f;c.fillStyle=col;c.textAlign=al;c.shadowColor=col;c.shadowBlur=gl;c.fillText(s,x,y);c.shadowBlur=0}
+const sf='italic 46px "Instrument Serif",serif',bf=n=>`800 ${n}px "Inter Tight",Inter,sans-serif`;
+// figura de puntos: cuerpo propio, sin rostro; "tipo" cambia el rasgo
+function pers(x,y,h,col,o={}){const m=document.createElement('canvas');m.width=200;m.height=260;const g=m.getContext('2d');g.fillStyle='#fff';g.beginPath();g.ellipse(100,62,31,38,0,0,7);g.fill();g.fillRect(88,92,24,26);g.beginPath();g.moveTo(22,260);g.quadraticCurveTo(22,128,78,116);g.lineTo(122,116);g.quadraticCurveTo(178,128,178,260);g.fill();
+ if(o.t==1){g.beginPath();g.ellipse(100,38,38,22,0,0,7);g.fill()}if(o.t==2){g.fillRect(58,32,84,12);g.fillRect(74,6,52,30)}if(o.t==3){g.beginPath();g.arc(66,42,18,0,7);g.arc(134,42,18,0,7);g.arc(100,24,24,0,7);g.fill()}
+ g.globalCompositeOperation='destination-out';g.beginPath();g.moveTo(88,118);g.lineTo(100,190);g.lineTo(112,118);g.fill();if(o.t==4){g.fillRect(72,54,24,13);g.fillRect(104,54,24,13)}
+ const d=g.getImageData(0,0,200,260).data,z=h/260,p=o.p||6;for(let b=0;b<260;b+=p)for(let a=0;a<200;a+=p){if(d[(b*200+a)*4+3]<128)continue;const l=.45+.55*(1-a/200)*(1-b/420)+.2*r(a*7+b);c.globalAlpha=Math.min(1,l)*(o.al||1);c.fillStyle=col;const q=p*z*(.28+.2*l);c.beginPath();c.arc(x+(a-100)*z,y+(b-260)*z,q,0,7);c.fill()}c.globalAlpha=1}
+function luz(x0,y0,x1,y1,cx,cy,col,w=5){for(let i=0;i<60;i++){const t=i/59,a=(1-t)*(1-t),b=2*t*(1-t),d=t*t;c.globalAlpha=t*t;c.fillStyle=col;c.shadowColor=col;c.shadowBlur=18*t;c.beginPath();c.arc(a*x0+b*cx+d*x1,a*y0+b*cy+d*y1,.6+w*t,0,7);c.fill()}c.globalAlpha=1;c.fillStyle='#fff';c.beginPath();c.arc(x1,y1,w*.7,0,7);c.fill();c.shadowBlur=0}
+document.fonts.load(bf(40)).then(()=>document.fonts.load(sf)).then(()=>{
+panel(0,()=>{const g=c.createRadialGradient(270,520,10,270,520,380);g.addColorStop(0,'#ff6a2b55');g.addColorStop(1,'#0000');c.fillStyle=g;c.fillRect(0,0,540,960);
+ for(let i=0;i<5;i++)pers(110+i*80,520,120,O,{t:i%5,al:.45});for(let i=0;i<4;i++)pers(105+i*110,610,165,O,{t:(i+2)%5,al:.7});for(let i=0;i<4;i++)pers(85+i*123,730,215,i==1?C:O,{t:(i+4)%5});
+ c.strokeStyle=C;c.lineWidth=5;for(const[x,y,a,b]of[[50,370,1,1],[490,370,-1,1],[50,750,1,-1],[490,750,-1,-1]]){c.beginPath();c.moveTo(x+40*a,y);c.lineTo(x,y);c.lineTo(x,y+40*b);c.stroke()}
+ T('Trece personas.',270,210,sf,C);T('UNA FOTO.',270,290,bf(74),O,'center',26)});
+panel(1,()=>{const g=c.createLinearGradient(0,0,540,960);g.addColorStop(0,'#fff7ea');g.addColorStop(1,'#ffd6bd');c.fillStyle=g;c.fillRect(0,0,540,960);T('Venden su empresa por',270,300,sf,N);
+ for(const[d,a]of[[34,.35],[17,.65],[0,1]]){c.globalAlpha=a;c.fillStyle='#fff';c.shadowColor='#b0502055';c.shadowBlur=40;c.shadowOffsetY=18;c.beginPath();c.roundRect(60+d/2,400+d,420-d,130,65);c.fill();c.shadowBlur=0;c.shadowOffsetY=0}c.globalAlpha=1;
+ T('$1.500',200,488,bf(66),O);T('mi',325,488,bf(66),'#ff6a2baa');c.save();c.translate(405,505);c.rotate(.25);c.globalAlpha=.45;T('ll',0,0,bf(66),O);c.restore();c.save();c.translate(440,535);c.rotate(.5);c.globalAlpha=.2;T('o',0,0,bf(60),O);c.restore();
+ T('la cápsula de datos: las letras caen y se acomodan',270,640,'400 19px Inter,sans-serif','#7a5a48')});
+panel(2,()=>{pers(270,900,190,C,{t:3,al:.8});[['YouTube',120,300,R,60,600],['LinkedIn',415,270,V,480,560],['Yelp',105,520,A,90,720],['Palantir',430,500,C,470,700],['OpenAI',270,395,O,240,600]].forEach(([s,x,y,col,a,b])=>{luz(270,745,x,y,a,b,col,6);T(s,x,y-26,bf(s=='OpenAI'?46:31),col,'center',14)});T('Y cada uno',270,165,sf,C)});
+panel(3,()=>{c.strokeStyle='#ff6a2b55';for(let i=1;i<9;i++){c.lineWidth=i==4?3:1;c.beginPath();c.arc(270,520,i*48,0,7);c.stroke()}for(let i=0;i<12;i++){c.beginPath();c.moveTo(270,520);c.lineTo(270+Math.cos(i*.5236)*420,520+Math.sin(i*.5236)*420);c.stroke()}
+ for(let i=0;i<46;i++){const a=r(i)*6.28,d=90+r(i+9)*300;c.fillStyle=[O,R,C,A][i%4];c.globalAlpha=.9;c.beginPath();c.arc(270+Math.cos(a)*d,520+Math.sin(a)*d,2+r(i+4)*5,0,7);c.fill()}c.globalAlpha=1;c.fillStyle=O;c.shadowColor=O;c.shadowBlur=70;c.beginPath();c.arc(270,520,64,0,7);c.fill();c.shadowBlur=0;T('2015',270,536,bf(44),N);T('Todo vuelve a',270,190,sf,C);T('UN PUNTO.',270,265,bf(66),O,'center',26)});
+['1 · GANCHO: figuras de puntos','2 · DATO: cápsula clara','3 · GIRO: cometas de luz','4 · FINAL: mapa que se conecta'].forEach((s,i)=>T(s,290+i*565,40,'600 23px Inter,sans-serif','#ddd'));document.title='ok'})</script>
