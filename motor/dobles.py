@@ -11,8 +11,8 @@ def rodillas(s, col):
     return s
 def _gira(o, *r): o.rotation_euler = [math.radians(q) for q in r]; return o
 def xeno_curita():
-    s = xeno('curita'); _t = lambda c, t, m: _gira(bloque('c', c, t, m, .02), 0, -22, 0)
-    pon(s, [_t((0, -.372, ZF - .085), (.30, .05, .10), mat('#E39A62', .7, .05)), _t((0, -.386, ZF - .085), (.11, .05, .105), mat('#FFE6CC', .8))]); return s
+    s = xeno('curita'); _t = lambda c, t, m: _gira(bloque('c', c, t, m, .02), 0, -14, 0)
+    pon(s, [_t((0, -.372, ZF - .085), (.25, .05, .09), mat('#E39A62', .7, .05)), _t((0, -.386, ZF - .085), (.10, .05, .095), mat('#FFE6CC', .8))]); return s
 def xeno_quemado():
     s = xeno('quemado', verde='#1B7F3D', negro='#2A2422', ama='#8A5A1E'); h = mat('#15110F', .95)
     pon(s, [superelipse('q', c, t, h, .9, 1, N=14, K=8) for c, t in (((-.30, -.24, ZF + .42), (.26, .22, .16)), ((.26, -.20, ZF + .50), (.30, .26, .16)), ((.02, .18, ZF + .545), (.34, .30, .10)))] + [_gira(bloque('t', c, (.11, .03, .05), mat('#6B5F5C', .95), .012), 0, g, 0) for c, g in (((-.25, -.362, ZF - .16), 20), ((.22, -.366, ZF - .20), -15), ((.05, -.374, ZF - .09), 35))])
