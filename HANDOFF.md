@@ -24,6 +24,11 @@ Sale de `produccion-videos` (que salió de `estilo-niko`); esas ramas no se toca
 
 **Detalles por mejorar en el próximo:** el número que flota roza el pelo de Sofía en sus primeros planos (3:22, 4:31, 4:33); subirlo o apartarlo.
 
+**Segundo largo, «¿Y si todas tus MENTIRAS se volvieran verdad?» (2 ene 2027, 3:38):** TERMINADO y enviado al dueño; falta su aprobación. No publicar. Medido: −14,2 LUFS, pico −1,3 dB, 1080p a 30 cuadros. Por revisar: «Xeno» en voz de Bruno suena a «Sheno». Carpeta `largos/cinco_mentiras/` (`GUION.md`, `tiempos.py`, `musica.py` = música y efectos con código, `sonido.py`, `foto.py`); escena `produccion/escenas/cinco_mentiras.py` (123 planos). El dueño dijo «has la mejor historia y empieza de una vez el video».
+- **Voces:** narrador = Marco copiado. Los cinco amigos dieron permiso para usar su voz en el canal, pero **no para copiarla con IA**: los personajes llevan voces inventadas (Bruno ~126 Hz, Xeno ~189, Mateo ~222, Sofía ~244, mamá ~220). `voces/elige_tomas.py` transcribe y elige la mejor toma de cada frase.
+- **Revisar sin rendir:** `herramientas/muestra.py ESCENA HOJA.jpg --en=.06,.95` saca cuadros sueltos de cada plano; 4 partes a la vez (`--planos=a-b`) tardan ~7 min.
+- **Memoria (16 GB):** el modelo de voz usa ~9 GB y cada proceso de Blender ~2. No correr voces junto con 3 o más renders: el sistema mata las voces.
+
 **Siguientes videos largos:** se hacen en una sesión nueva (lo pidió el dueño), en esta rama y empezando por este archivo. Primero, proponer historias y esperar su sí. Necesita que el dueño mande otra vez el audio de Marco.
 
 ## 1. PERSONAJES
